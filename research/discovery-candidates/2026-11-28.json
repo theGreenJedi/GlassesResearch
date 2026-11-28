@@ -1,32 +1,41 @@
 {
   "schema": 3,
-  "discovered_utc": "2026-11-28T09:30:58.045066+00:00",
-  "candidate_count": 34,
-  "classifier_irrelevant_count": 34,
+  "discovered_utc": "2026-11-28T16:59:03.408083+00:00",
+  "candidate_count": 52,
+  "classifier_irrelevant_count": 44,
   "precision_rejected_count": 0,
   "channel_counts": {
-    "adjacent": 1,
-    "broad_web": 32,
-    "developer": 2
+    "adjacent": 7,
+    "broad_web": 44,
+    "developer": 1,
+    "manufacturer_catalog": 1
   },
   "relationship_counts": {
-    "direct": 0,
+    "direct": 1,
     "enabling": 0,
-    "adjacent": 0,
+    "adjacent": 7,
     "speculative": 0,
-    "irrelevant": 34
+    "irrelevant": 44
   },
   "type_counts": {
-    "model": 1,
-    "video": 7,
-    "news": 23,
-    "research": 1,
-    "tool": 8,
+    "model": 8,
+    "video": 3,
+    "news": 34,
+    "tool": 4,
     "sdk": 2,
-    "policy": 1
+    "policy": 5,
+    "retail": 3,
+    "community": 3
   },
   "routing_counts": {
-    "reject_noise": 34
+    "adjacent_radar": 7,
+    "community_evidence_review": 3,
+    "development_hacking": 3,
+    "model_catalog_review": 3,
+    "policy_privacy": 2,
+    "reject_noise": 44,
+    "research_news_review": 8,
+    "retail_rebrand_review": 1
   },
   "policy": {
     "collection": "high recall across ordinary search surfaces",
@@ -40,16 +49,284 @@
   "collector_errors": [],
   "candidates": [
     {
-      "id": "cc643d0cdaecdb57",
-      "title": "Google Translate",
-      "url": "https://translate.google.com.pl/",
-      "summary": "Google Translate is a free service that instantly translates words, phrases, and web pages between English and over 100 other languages.",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
+      "id": "a25ecb34de2b3e05",
+      "title": "Translation Glasses for Office and Travel - Walmart.com",
+      "url": "https://www.walmart.com/c/kp/translation-glasses",
+      "summary": "AI translation glasses, smart glasses supporting real-time translation in 160 languages, multi-functional audio glasses with HIFI sound quality, suitable for cycling and daily office work",
+      "discovery_channel": "broad_web",
+      "query": "translation smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 3,
+      "materiality_score": 2,
       "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "research_news_review",
+        "retail_rebrand_review"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: audio glasses, smart glasses",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "01dbac04c9016704",
+      "title": "Ban API: New Device Blocking Capability - Roblox",
+      "url": "https://devforum.roblox.com/t/ban-api-new-device-blocking-capability/4668265",
+      "summary": "Hi Creators, Following our beta, we’re launching Device Blocking via the Ban API, which allows you to restrict disruptive users at the device level. This feature is available to everyone today. Based on your feedback, we know account bans alone aren’t always enough to stop persistent bad actors from returning on burner accounts. By using device-based identifiers, you can implement a ...",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "api"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "model",
+        "sdk",
+        "policy"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review",
+        "development_hacking",
+        "policy_privacy",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1f02b6228dd18c53",
+      "title": "Administer // Modern & Modular free admin system [1.2] - Roblox",
+      "url": "https://devforum.roblox.com/t/administer-modern-modular-free-admin-system-12/3179989",
+      "summary": "NEW: Playground Roblox game: Administer Testing | Play on Roblox ⚠ Administer 1.0 is now discontinued Get Administer 2.0 here: Administer 2 | Simple & open administration [2.1.1] What is it? Administer is the admin panel that’s fully yours. You control what it does, who it belongs to, its design, and everything about it. Why Administer? Administer is quick. On linux (a traditionally slower ...",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f961c07c0aa5a4d2",
+      "title": "Blender rig exporter/animation importer - Community Tutorials ... - Roblox",
+      "url": "https://devforum.roblox.com/t/blender-rig-exporteranimation-importer/34729",
+      "summary": "I’ve developed a plugin for Roblox that can export any Roblox rig into Blender and generate a Blender Armature (rig) equivalent to the Roblox one using the accompanying Blender addon. Then, in Blender an animation can be designed. When done, the Blender addon can be used to generate Roblox animation data equivalent to the animation designed in Blender. Using the Roblox plugin, this can be ...",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "research_news_review",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "98e050753b79bb6c",
+      "title": "Can you get banned for using ReShade on roblox?",
+      "url": "https://devforum.roblox.com/t/can-you-get-banned-for-using-reshade-on-roblox/793199",
+      "summary": "Release Roblox FPS Unlocker 4.3.0 · axstin/rbxfpsunlocker Fixed unlocking Roblox's Windows 10 store app Added \"Unlock Roblox Player\" option Download Here (64-bit) Download Here (32-bit) 64-bit VirusTotal 32-bit VirusTotal Is allowed, you can also see youtubers commonly using it without getting banned. So its perfectly fine to use the fps unlocker.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "model",
+        "tool",
+        "policy"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review",
+        "development_hacking",
+        "policy_privacy",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1e5092e97506962d",
+      "title": "How to use loadstrings? - Scripting Support - Roblox",
+      "url": "https://devforum.roblox.com/t/how-to-use-loadstrings/605158",
+      "summary": "Hello! I’m basically new to loadstrings. I’m trying to make a command on my admin that goes like the following; :execute print (\"Hello\"). I need to use a Remote because everything I do is in a LocalScript. How would I d…",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "7b2292e26a0b4989",
+      "title": "Roblox can't move with keyboard keys : r/roblox - Reddit",
+      "url": "https://www.reddit.com/r/roblox/comments/7wyk97/roblox_cant_move_with_keyboard_keys/",
+      "summary": "So our issue was for ROBLOX on a Windows PC: Could not move the character with the keyboard, but the keyboard worked fine, even in Roblox chat. But in a game, could not use keys or arrows, could not move or jump with keyboard. Traced our issue to Discord, which is a popular and useful app for things like voice chat and connecting with friends.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "adjacent",
+      "content_types": [
+        "tool",
+        "community"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "research_news_review",
+        "development_hacking",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f727284efd74179f",
+      "title": "ViewportFrame Masking - Community Tutorials - Roblox",
+      "url": "https://devforum.roblox.com/t/viewportframe-masking/2964839",
+      "summary": "After stumbling upon an interesting interaction that meshes with erased vertex alpha have in a ViewportFrame, I’ve been experimenting with them for a while now and want to share my discoveries. In this tutorial I’ll be sharing these discoveries and I’ll try to explain how all of it works to the best of my ability. What Are Meshes With Erased Alpha? First things first it’s good to know ...",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "research_news_review",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "91b298edf9892b28",
+      "title": "AR-15 Rifles for Sale - Shop Online | Palmetto State Armory",
+      "url": "https://palmettostatearmory.com/ar-15/rifles.html",
+      "summary": "Shop AR-15 rifles for sale at PSA. Browse complete AR-15 rifles in 5.56, .300 Blackout & more with fast shipping and great prices.",
+      "discovery_channel": "developer",
+      "query": "AR glasses SDK developer",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 4,
+      "keyword_hits": [
+        "shipping"
+      ],
       "status": "candidate",
       "disposition": "collected",
       "evidence_class": "secondary",
@@ -58,10 +335,12 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
+        "model",
         "tool",
-        "sdk"
+        "sdk",
+        "retail"
       ],
-      "primary_type": "tool",
+      "primary_type": "model",
       "routing_targets": [
         "reject_noise"
       ],
@@ -71,16 +350,18 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "8ef72bb117cc9bad",
-      "title": "Outlook - Office",
-      "url": "https://outlook.cloud.microsoft/mail/",
-      "summary": "Outlook - Office ... Outlook",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
+      "id": "0247cae1f1f3788a",
+      "title": "Shipping Policy – ZipString",
+      "url": "https://zipstring.com/pages/shipping-policy",
+      "summary": "Shipping policy All orders are processed within 1 business day (excluding weekends and holidays) after receiving your order confirmation email. You will receive another notification when your order has shipped. Domestic Shipping Rates and Estimates Shipping charges for your order will be calculated and displayed at ch",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 3,
-      "keyword_hits": [],
+      "keyword_hits": [
+        "shipping"
+      ],
       "status": "candidate",
       "disposition": "collected",
       "evidence_class": "secondary",
@@ -89,10 +370,10 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "tool",
-        "sdk"
+        "model",
+        "policy"
       ],
-      "primary_type": "tool",
+      "primary_type": "model",
       "routing_targets": [
         "reject_noise"
       ],
@@ -102,10 +383,74 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "152c59eb9748f403",
-      "title": "2026 Iowa Hawkeyes football team - Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/2026_Iowa_Hawkeyes_football_team",
-      "summary": "The 2026 Iowa Hawkeyes football team represents the University of Iowa as a member of the Big Ten Conference during the 2026 NCAA Division I FBS football season.",
+      "id": "5a2a5b1bfeec5e7e",
+      "title": "ZipString Aracna",
+      "url": "https://zipstring.com/products/zipstring-aracna",
+      "summary": "The world’s first string-launching webshooter! Launch, fly, and retract a glowing loop of string. Your superhero adventure starts now.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "launch"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4a1a6b52e968e848",
+      "title": "ZipString | As seen on SHARK TANK!",
+      "url": "https://zipstring.com/",
+      "summary": "The world’s first string-launching webshooter! Launch, fly, and retract a glowing loop of string. Your superhero adventure starts now.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "launch"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b3bbdac3e9647df3",
+      "title": "1550 W Prien Lake Rd - Lake Charles - Louisiana - Hobby Lobby",
+      "url": "https://www.hobbylobby.com/stores/search/122",
+      "summary": "Hobby Lobby arts and crafts stores offer the best in project, party and home supplies. Visit us in person or online for a wide selection of products!",
       "discovery_channel": "broad_web",
       "query": "ENGO smart glasses",
       "source": "Bing web RSS",
@@ -120,9 +465,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "research"
+        "news"
       ],
-      "primary_type": "research",
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
@@ -132,12 +477,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "5ec7e36855b5ef49",
-      "title": "Allergies - Symptoms and causes - Mayo Clinic",
-      "url": "https://www.mayoclinic.org/diseases-conditions/allergies/symptoms-causes/syc-20351497",
-      "summary": "Allergy symptoms depend on what allergen is involved. The symptoms can affect the airways, sinuses and nasal passages, skin, and digestive system. Allergic reactions can range from mild to severe. Sometimes, allergies can trigger a life-threatening reaction known as anaphylaxis. Hay fever, also called allergic rhinitis, can cause: Sneezing. Itching of the skin, nose, eyes or roof of the mouth ...",
+      "id": "d5dafb25923f9bf2",
+      "title": "Army Combat Uniform-Alternate For female and smaller ... - Exchange",
+      "url": "https://www.shopmyexchange.com/assets/sizecharts/acu-a.pdf",
+      "summary": "Army Combat Uniform-Alternate For female and smaller-statured Soldiers",
       "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
+      "query": "XREAL AURA",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -162,12 +507,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "96a2420b3d1c018b",
-      "title": "Aspirin allergy: What are the symptoms? - Mayo Clinic",
-      "url": "https://www.mayoclinic.org/diseases-conditions/drug-allergy/expert-answers/aspirin-allergy/faq-20058225",
-      "summary": "An aspirin allergy or sensitivity, or a reaction to NSAIDs, can cause symptoms that range from mild to severe. Reactions occur within minutes to hours of taking the medication.",
+      "id": "13b803fab89b76e0",
+      "title": "Candy Mahjong",
+      "url": "https://www.freemahjong.com/games/candy-mahjong",
+      "summary": "Name: Candy Mahjong Instructions: This version of Mahjong has some similarities with Candy Crush. Match all the sweet candies together and complete all the levels. You have 5 minutes to clear the board, but luckily you can pause the game if you feel a sudden need to raid the candy drawer. Every match is worth 400 points. If you do not see any more open matches, you can shuffle the tiles but ...",
       "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
+      "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -192,131 +537,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "f9d3bfdd85461e94",
-      "title": "Cold or allergy: Which is it? - Mayo Clinic",
-      "url": "https://www.mayoclinic.org/diseases-conditions/common-cold/expert-answers/common-cold/faq-20057857",
-      "summary": "You can tell the difference between a cold and a seasonal allergy by key symptoms and how regularly symptoms appear. Colds are caused by your immune system's response when you catch a virus. Seasonal allergies are triggered by your immune system's response to allergens, such as pollen. Some symptoms ...",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "84e5d88384c02e79",
-      "title": "Egg allergy - Diagnosis and treatment - Mayo Clinic",
-      "url": "https://www.mayoclinic.org/diseases-conditions/egg-allergy/diagnosis-treatment/drc-20372119",
-      "summary": "Egg allergy treatment may include medicines to ease mild symptoms or treat severe reactions. The only way to prevent egg allergy symptoms is to not eat eggs or egg products. But some people with egg allergies can tolerate foods that have well-cooked eggs in them, such as baked goods.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "8fb703d9a926f6c3",
-      "title": "Egg allergy - Symptoms and causes - Mayo Clinic",
-      "url": "https://www.mayoclinic.org/diseases-conditions/egg-allergy/symptoms-causes/syc-20372115",
-      "summary": "Egg allergy symptoms vary from person to person. They usually happen soon after eating an egg or a food made with egg. Egg allergy symptoms can include: Skin swelling or itchy bumps called hives — the most common egg allergy reaction. Stuffy or runny nose and sneezing, also known as allergic rhinitis. Digestive symptoms such as cramps, upset stomach and vomiting. Asthma symptoms such as ...",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "14c3f29913bec5a6",
-      "title": "Get Pluto TV App on Smart TVs, Streaming Devices & Mobile",
-      "url": "https://pluto.tv/free/where-to-watch",
-      "summary": "Watch Pluto TV on your favorite streaming devices. Download Pluto TV app for free to watch on-demand movies & TV shows anytime.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "video",
-        "tool"
-      ],
-      "primary_type": "video",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "a2752f65209a41d8",
-      "title": "Google",
-      "url": "https://www.google.com/finance/quote/PHUN:NASDAQ",
-      "summary": "( / X &u0003* 1 u0004u0006 u0003 L ƶu000e f u0002 jJ1 f s u000f u000fV~v%v bu0013u000b N to z _ X ӧ=c ) V ﴫ Z m u001e) ^y = 7 Ǐq Ӿu001d . S u001d_>m * > e k N# V { S+_ z S| . ߯ Q F Kݫ ש ...",
+      "id": "236f0dfd699eb3ec",
+      "title": "Christmas Countdown 2026 - Find out how many days until Christmas 2026",
+      "url": "https://www.xmasclock.com/",
+      "summary": "How many days until Christmas 2026? www.xmasclock.com is your Christmas Countdown 2026! Set it as your homepage to count the number of days until Christmas 2026!",
       "discovery_channel": "broad_web",
       "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
@@ -343,12 +567,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "2b11c5d7262cd306",
-      "title": "Home Page - Football - Iowa Hawkeyes Athletics - Official ...",
-      "url": "https://hawkeyesports.com/sports/football",
-      "summary": "The Official Athletic Site of the Iowa Hawkeyes, partner of WMT Digital. The most comprehensive coverage of Iowa Hawkeyes on the web with highlights, scores, game summaries, schedules, rosters, ticket information, and more.",
+      "id": "a4c8a3ab7ab873a5",
+      "title": "Christmas Countdown 2026 - How Many Days Until Christmas 2026",
+      "url": "https://www.christmasdaycountdown.com/",
+      "summary": "27 days until Christmas 2026! Live countdown with weeks, days, hours, minutes, and seconds, plus sleeps, weekends, and fun facts for kids and families.",
       "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
+      "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -373,132 +597,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "2da1fb6ead720053",
-      "title": "Home Page - Iowa Hawkeyes Athletics - Official Athletics Website",
-      "url": "https://hawkeyesports.com/",
-      "summary": "The Official Athletic Site of the Iowa Hawkeyes, partner of WMT Digital. The most comprehensive coverage of Iowa Hawkeyes on the web with highlights, scores, game summaries, schedules, rosters, ticket information, and more.",
+      "id": "d6b662e0d4f36555",
+      "title": "Christmas Countdown – Countdown to Dec 25, 2026",
+      "url": "https://www.timeanddate.com/countdown/christmas",
+      "summary": "Watch our timer count down to Christmas, showing days, hours, minutes, and seconds ticking down to 0.",
       "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "130132971110e649",
-      "title": "Iowa depth chart & starting lineup — Who's Starting",
-      "url": "https://whosstarting.com/team/iowa/",
-      "summary": "The full Iowa Hawkeyes two-deep was last updated November 28, 2026. Depth charts are projections and can change week to week with injuries and coaching decisions.",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "0e12fedde679faf9",
-      "title": "Iowa Hawkeyes - Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Iowa_Hawkeyes",
-      "summary": "The Hawkeyes' men's cross country team won team Big Ten titles in 1961 and 1966 and have also had nine individual Big Ten champions, most recently with Larry Wieczorek in 1967.",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "e250758ca5d7135d",
-      "title": "Iowa Hawkeyes 2026 Football Rankings & Stats | CFB Rankings",
-      "url": "https://www.cfbrank.com/team/Iowa",
-      "summary": "Iowa 2026 college football ranking, scientific score breakdown, schedule analysis, strength of schedule, and game-by-game stats. Current record: 10-2. Ranked #8.",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "a16fda8c07a98b11",
-      "title": "Iowa Hawkeyes Scores, Stats and Highlights - ESPN",
-      "url": "https://www.espn.com/college-football/team/_/id/2294/iowa-hawkeyes",
-      "summary": "Visit ESPN for Iowa Hawkeyes live scores, video highlights, and latest news. Find standings and the full 2026 season schedule.",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
+      "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -523,12 +627,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "c0ff3a36fdc13565",
-      "title": "Milk allergy - Symptoms and causes - Mayo Clinic",
-      "url": "https://www.mayoclinic.org/diseases-conditions/milk-allergy/symptoms-causes/syc-20375101",
-      "summary": "Symptoms of milk allergy range from mild to severe and can include wheezing, vomiting, hives and digestive problems. Milk allergy also can cause anaphylaxis, a severe, life-threatening reaction. Avoiding milk and milk products is the primary treatment for milk allergy. Fortunately, most children outgrow milk allergy.",
+      "id": "bcf3c4067c18d49f",
+      "title": "Classic Mahjong",
+      "url": "https://www.freemahjong.com/games/classic-mahjong",
+      "summary": "Name: Classic Mahjong Instructions: The classic version of the Mahjong solitaire game always has 144 tiles and 5 layers arranged in a shape a bit like a pyramid, but also known as the tortoise shape. You play the game by the Mahjong rules: match pairs of tiles and eliminate them and you can only select tiles that are free. There are a few options at the bottom: the three buttons on the right ...",
       "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
+      "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -553,12 +657,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "9f73a25e92d0c8ca",
-      "title": "Nickel allergy - Symptoms and causes - Mayo Clinic",
-      "url": "https://www.mayoclinic.org/diseases-conditions/nickel-allergy/symptoms-causes/syc-20351529",
-      "summary": "Nickel allergy is an immune system reaction to nickel that usually causes an itchy rash where the metal comes in contact with the skin. Nickel allergy is usually related to earrings and other jewelry. But nickel can be found in many everyday items, such as coins, zippers, eyeglass frames, metal toys, cosmetics, cellphones, laptops and other objects.",
+      "id": "049cd93f0fa272b1",
+      "title": "Countdown To Christmas | Days Until Christmas - Online Stopwatch",
+      "url": "https://www.online-stopwatch.com/countdown/christmas/",
+      "summary": "Countdown the days until Christmas with this countdown timer clock.",
       "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
+      "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -583,12 +687,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "4c6a8ba37ac3be47",
-      "title": "Omegirl - Live Video Call Chat - Apps on Google Play",
-      "url": "https://play.google.com/store/apps/details?id=com.girl.phub.videocall&hl=en",
-      "summary": "Introducing Omegirl Video Chat, your gateway to a world of exciting connections and meaningful conversations. Omegirl redefines the way you interact with strangers, offering a unique platform where you can engage in live video chats, voice calls, and messages with people . Here's why Omegirl is your ultimate destination for making new friends and expanding your social circle: Omegirl - Live ...",
-      "discovery_channel": "adjacent+broad_web",
-      "query": "ActiveLook smart glasses; wearable AI interface; hearable AI interface; wearable gesture control interface; wearable eye tracking; wearable haptics interface",
+      "id": "b972905eefaeb851",
+      "title": "Daily Mahjong",
+      "url": "https://www.freemahjong.com/games/daily-mahjong",
+      "summary": "Name: Daily Mahjong Instructions: In this game, you get to enjoy a new challenge each day in the form of a Mahjong puzzle. Search for matching pairs to score points. There are also a few special tiles, like flowers, that do not look the same but you can still pair them together. The aim is to solve the puzzle within the time shown. If you get stuck, you can use the Hint button. But, watch out ...",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -601,8 +705,7 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "video",
-        "tool"
+        "video"
       ],
       "primary_type": "video",
       "routing_targets": [
@@ -614,10 +717,220 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "b8765b0342bdaa21",
-      "title": "On which devices can I watch Pluto TV?",
-      "url": "https://support.pluto.tv/s/article/PTV-On-which-devices-can-I-watch-Pluto-TV?language=en_US",
-      "summary": "The Pluto TV app is compatible with a wide range of smartphones, tablets, popular web browsers, streaming devices, and smart TVs. Enjoy streaming your favorite movies and TV shows on the following platforms and devices that are available in your region.",
+      "id": "2a7465840cfda328",
+      "title": "Dark Dimensions - Free Mahjong",
+      "url": "https://www.freemahjong.com/games/dark-dimensions",
+      "summary": "Name: Dark Dimensions Instructions: You play this fun game of Mahjong with an extra dimension since the tiles appear as blocks in a cube. You can rotate the cube to help you find matching pairs of tiles. Once you have cleared the board, you automatically move to the next level. But, watch out, because the time keeps counting down and you only have so many minutes for the whole game. Luckily ...",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "54b0cf06a27756c5",
+      "title": "Hobby Lobby - Lake Charles, LA - Hours & Weekly Ad",
+      "url": "https://www.storeopeninghours.com/hobby-lobby-lake-charles-la",
+      "summary": "Hobby Lobby occupies a prime space in Prien Lake Plaza at 1550 W Prien Lake Rd, in the south-west area of Lake Charles. This store primarily provides service to people from the locales of Sulphur, Westlake and Prien.",
+      "discovery_channel": "broad_web",
+      "query": "ENGO smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "132355537d9e0444",
+      "title": "How Many Days Until Christmas 2026? - Count Until",
+      "url": "https://countuntil.com/christmas/",
+      "summary": "Christmas falls on December 25. See the exact date and count down the days remaining until Christmas with a clear live countdown.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ad8c86ffb4ba59b6",
+      "title": "How Many Days Until Christmas 2026? - Inch Calculator",
+      "url": "https://www.inchcalculator.com/days-until/days-until-christmas/",
+      "summary": "There are twenty-seven days remaining until Christmas, which falls on Friday, December 25, 2026. This is calculated from today's date, which is November 28, 2026. Christmas is a U.S. federal holiday that falls on December 25th every year.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a749403b5ae5c7d4",
+      "title": "How Many Days until Christmas 2026? Christmas Countdown",
+      "url": "https://days.to/until/christmas",
+      "summary": "Whether you're counting down the sleeps until Santa arrives or planning the perfect holiday feast, the anticipation is half the fun 🎅 Track exactly how many days remain until Christmas with our live countdown timer.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "91593fcdf1369e81",
+      "title": "How Many Days Until Christmas? Calculator, Weeks & Weekdays",
+      "url": "https://howmanydaysuntilchristmas.org/days-until-christmas-calculator",
+      "summary": "Days until Christmas is the number of calendar days from the start date to December 25. It is also the number of dates you will live through before Christmas, counting the start date itself and ending with Christmas Eve.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "fd968daee68cfbd7",
+      "title": "How Many Days Until Christmas? Live Countdown",
+      "url": "https://christmascountdown.io/",
+      "summary": "See exactly how many days, hours, minutes and seconds are left until Christmas Day. A simple live Christmas countdown, accurate to your local timezone.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "befa70ea4588c0cb",
+      "title": "How to use ZipString Aracna",
+      "url": "https://zipstring.com/pages/how-to-use-zipstring-aracna",
+      "summary": "Introducing ZipString Aracna. The worlds first glow-in-the-dark, auto retracting, string launching web shooter. Wonderment Awaits!",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
@@ -632,9 +945,277 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "model",
-        "video",
-        "tool"
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b010b955166742f2",
+      "title": "Important Notice – ZipString",
+      "url": "https://zipstring.com/pages/important-notice",
+      "summary": "Hey Zipsters!!!! YA'LL ARE AMAZING. Thanks so much for your support on this journey. Counterfeits and Scams and Knockoffs, Oh my! If imitation is the highest form of flattery, then what is fraudulent impersonation? ;) WOW, we marvel at our daily whac-a-mole routine addressing all of the counterfeits and scams. Many sc",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8556727c8141c458",
+      "title": "Lake Charles - Louisiana - Store Directory | Hobby Lobby",
+      "url": "https://www.hobbylobby.com/stores?state=LA&city=Lake%20Charles",
+      "summary": "Founded in 1972, Hobby Lobby is one of the largest arts and crafts retailers in the USA – if not the world- with over 950 stores.",
+      "discovery_channel": "broad_web",
+      "query": "ENGO smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5fd03ded144337c9",
+      "title": "Live Translation Glasses | 35 Languages Displayed | Even G2",
+      "url": "https://www.evenrealities.com/translation-glasses",
+      "summary": "Understand conversations in 35 languages instantly without using your phone. See translated text while speaking. Travel and communicate without barriers.",
+      "discovery_channel": "broad_web+manufacturer_catalog",
+      "query": "translation smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1a8c6eb3c25f4d47",
+      "title": "Luma Lightning Pack – ZipString",
+      "url": "https://zipstring.com/products/luma-lightning-pack",
+      "summary": "Unleash new tricks with our ZipString Luma glow string pack! Featuring three incredible glow-in-the-dark strings designed to elevate your ZipString Luma experience! Each lightning pack includes a medium and long lightning string and a long strobe string.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "eb4b70c73de56590",
+      "title": "Mahjong Fortuna",
+      "url": "https://www.freemahjong.com/games/mahjong-fortuna",
+      "summary": "Name: Mahjong Fortuna Instructions: This is Mahjongg Fortuna but you could just as well call it Mahjong Horoscope as, before the game begins, you get to see the horoscope for the current month. If you were born in this month, then it is even more interesting! You will then see the different symbols from the world of Chinese and Western horoscopes. Pair the matching tiles within the set time ...",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "61e27bf749b1472c",
+      "title": "Mahjong Real",
+      "url": "https://www.freemahjong.com/games/mahjong-real",
+      "summary": "Name: Mahjong Real Instructions: The tiles in this superlative game are based on tiles from the 1800s and have been reproduced on the screen using scanner technology. So, when you play you are getting a real piece of history! There are 18 different boards for you to solve and you do not have to complete a level before moving on to the next one—you can choose a new level from the menu at any ...",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "63c71e15b813234e",
+      "title": "Mahjong Relax",
+      "url": "https://www.freemahjong.com/games/mahjong-relax",
+      "summary": "Name: Mahjong Relax Instructions: This is an extra relaxed version of Mahjong, where there is no time limit, no restriction on the number of times you can use the Hint button, and you can also shuffle the board whenever you want. A counter at the top left shows you how many tiles are left on the board and the number of open matches. So, take a moment and really unwind with this relaxed version ...",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "dcfb868f7b1b4c9a",
+      "title": "Mahjong Solitaire Rules",
+      "url": "https://www.freemahjong.com/mahjong-rules",
+      "summary": "Mahjong Solitaire Rules The rules of the game and explanation provided on this page are for the solitaire version of Mahjong. These are the little free online Mahjong games you will find on our website in which the aim is to match all the pairs and clear the board. Our games are for one player, so you are not trying to beat anyone. But, there’s no reason why you couldn’t play with someone ...",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "0eb4639f7672f585",
+      "title": "Mahjong Time",
+      "url": "https://www.freemahjong.com/games/mahjong-time",
+      "summary": "Name: Mahjong Time Instructions: In this fun Mahjong game with several levels you are playing against the clock; you have a total of 12 minutes to solve the puzzle. Use the ‘Hint’ and ‘Mix’ buttons to help you complete the game within the time available. But, be careful how you use them! Every time you click on one of the buttons, you lose time. Aside from that, the game works like all ...",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model"
       ],
       "primary_type": "model",
       "routing_targets": [
@@ -646,10 +1227,40 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "366623b2d54ead9d",
-      "title": "Peanut allergy - Symptoms and causes - Mayo Clinic",
-      "url": "https://www.mayoclinic.org/diseases-conditions/peanut-allergy/symptoms-causes/syc-20376175",
-      "summary": "Peanut allergy is a condition that causes the body's germ-fighting immune system to react to peanuts. It's one of the most common causes of a life-threatening allergic reaction to food. This life-threatening reaction is known as anaphylaxis.",
+      "id": "92abb14e8f6755a4",
+      "title": "Mahjong Titans",
+      "url": "https://www.freemahjong.com/games/mahjong-titans",
+      "summary": "Name: Mahjong Titans Instructions: This traditional version of Mahjong Titans comes with an interesting back story. Most online games are written in the HTML5 programming language. Before this software was in existence, they were created in the Adobe Flash program. The game on this page was also created in Flash around the year 2000, and came to be one of the popular Mahjong games on the ...",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "faf3a39a950c1f23",
+      "title": "My location is showing incorrectly in Google maps",
+      "url": "https://support.google.com/chrome/thread/335862646/my-location-is-showing-incorrectly-in-google-maps?hl=en",
+      "summary": "My location is showing incorrectly in Google maps Although I've turned on location in Chrome, using Google Maps my location is about 35 miles out.",
       "discovery_channel": "broad_web",
       "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
@@ -676,42 +1287,283 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "0e61cf97f3cf6a5b",
-      "title": "Pet allergy - Diagnosis and treatment - Mayo Clinic",
-      "url": "https://www.mayoclinic.org/diseases-conditions/pet-allergy/diagnosis-treatment/drc-20352198",
-      "summary": "A healthcare professional may suspect a pet allergy based on symptoms, an examination of your nose and your answers to questions. A lighted instrument may be used to look at the condition of the lining of your nose. If you have a pet allergy, the lining of the nose may be swollen or appear pale or discolored.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "a511f6dfc43e7d75",
-      "title": "Pluto TV: Disfruta de películas, programas y TV gratis online",
-      "url": "https://pluto.tv/latam/",
-      "summary": "Pluto TV es un servicio de streaming gratuito, seguro y legal. Puedes ver tu selección de TV en vivo, películas y programas gratis en línea o en la aplicación de streaming de Pluto TV en cualquier momento.",
+      "id": "3690cee5d4da4a96",
+      "title": "Original String Pack – ZipString",
+      "url": "https://zipstring.com/products/string-pack-1",
+      "summary": "A ZipString without its string is just a zip—and where’s the fun in that? The Original String Pack includes 3 string loops. Short Neon Pink String Loop Medium Neon Yellow String Loop Long Neon Green String Loop",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a116748d69d7bfb9",
+      "title": "Premiers pas avec Google Maps",
+      "url": "https://support.google.com/maps/answer/144349?hl=fr&co=GENIE.Platform=Android",
+      "summary": "Premiers pas avec Google Maps Cet article vous aidera à configurer Google Maps, à découvrir ses principes de base et à comprendre les différentes fonctionnalités. Vous pouvez utiliser l'application Google Maps sur votre appareil mobile ou Google Maps sur votre ordinateur.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "049340463279c5d1",
+      "title": "Shop Army & Air Force Exchange Service",
+      "url": "https://www.shopmyexchange.com/nebo-columbo-150-lumen-pen-light/2695471",
+      "summary": "Shop Army & Air Force Exchange Service ENTER TO WIN OUR SWEEPSTAKES! SAVINGS Weekly Ads Savings Center Rebates Coupon Acceptance Policy Price Match Policy EXCHANGE CREDIT: MILITARY STAR Manage Account & Pay Bill Promotions & Offers About the Military Star Card Apply now SHOP MY EXCHANGE Express Online Provide Store Feedback Business Delivery Reel Time Movie Guide Gift Card Balance Purchase ...",
+      "discovery_channel": "broad_web",
+      "query": "XREAL AURA",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "policy",
+        "retail"
+      ],
+      "primary_type": "policy",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1cec604969116ac0",
+      "title": "Shop Army & Air Force Exchange Service",
+      "url": "https://www.shopmyexchange.com/browse?pageCategories=Clothing%20%26%20Accessories",
+      "summary": "Shop Army & Air Force Exchange Service All Filters Category Men's Clothing (6326) Children's Clothing (5762) Women's Clothing (5559) Handbags & Wallets (3800) Sunglasses (1878) Fashion Accessories (1370) Luggage & Travel Gear (1339) Costumes (335) Brand '47 (1) 19V69 ITALIA (1) 20th Century Fox (2) 24seven Comfort Apparel (457) 3 Paces (84) 3BRAND by Russell Wilson (25) 5.11 (77) 90 Degree by ...",
+      "discovery_channel": "broad_web",
+      "query": "XREAL AURA",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "33a82ec43a312677",
+      "title": "Shop Army & Air Force Exchange Service",
+      "url": "https://www.shopmyexchange.com/browse/military/army-uniforms/women-s-uniforms/asu/maternity-uniforms/_/N-108281",
+      "summary": "Jade + Oake Maison Aura 3-Piece Reversible Quilt Set Log in for Exchange pricing (0) Compare",
+      "discovery_channel": "broad_web",
+      "query": "XREAL AURA",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a94b11d0f09b206d",
+      "title": "Shop Army & Air Force Exchange Service",
+      "url": "https://www.shopmyexchange.com/browse/electronics/apple/imac-macpro-mac-mini/_/N-103611",
+      "summary": "Shop Army & Air Force Exchange Service 0% interest + no payments for 6 months on all purchases $299 or more with MILITARY STAR®",
+      "discovery_channel": "broad_web",
+      "query": "XREAL AURA",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c693711fbe9e2d0f",
+      "title": "Sign In or Create an Account | Hobby Lobby",
+      "url": "https://www.hobbylobby.com/login",
+      "summary": "Hobby Lobby arts and crafts stores offer the best in project, party and home supplies. Visit us in person or online for a wide selection of products!",
+      "discovery_channel": "broad_web",
+      "query": "ENGO smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8166e841e923b1a5",
+      "title": "String Pack Replacement – ZipString",
+      "url": "https://zipstring.com/products/string-pack",
+      "summary": "A ZipString without String is just a Zip. And Zips alone are no fun. Included in the box are three strings. The Green String (Short) The Yellow String (Medium) The Pink String (Long) Zipsters, we appreciate your support! Happy Zipping!",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a59ad6334ab2b59e",
+      "title": "The String is Flying! – ZipString",
+      "url": "https://zipstring.com/pages/the-science-of-zipstring",
+      "summary": "The String is Flying! A ZipString is an incredible device that rapidly propels, a loop of string. When the strings momentum is balanced within the forces of gravity, lift, and drag, the string actually flies. The momentum of the string is derived from its speed and its mass. Optimal strings are moving fast, and the string is made light.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "25b6b346b71057c1",
+      "title": "US court convicts China’s Huawei for fraud, conspiring to steal ... - CNN",
+      "url": "https://www.cnn.com/2026/11/24/china/china-huawei-iran-conviction-intl-hnk",
+      "summary": "US court convicts China’s Huawei for fraud, conspiring to steal trade secrets, in sprawling trial over Iran business",
+      "discovery_channel": "broad_web",
+      "query": "Huawei AI Glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -736,100 +1588,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "82604142d40d2964",
-      "title": "Pluto TV: filmes, programas de TV & TV ao vivo online grátis",
-      "url": "https://pluto.tv/br/",
-      "summary": "Filmes de sucesso e séries imperdíveis grátis e TV ao vivo online. Assista agora. Não pague nunca.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "1532381b8dbe3e00",
-      "title": "Pluto TV: Guarda gratuitamente film, programmi TV e TV in diretta online",
-      "url": "https://pluto.tv/it/",
-      "summary": "Pluto TV ha centinaia di canali TV gratuiti e migliaia di film e programmi da guardare in streaming gratuitamente. Puoi guardare in binge-watching reality show, goderti documentari, guardare film horror e molto altro a seconda del genere che preferisci.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "c05a4da8dea9a443",
-      "title": "Pluto TV: Kostenlos Filme, Serien & Live-TV online ansehen",
-      "url": "https://pluto.tv/",
-      "summary": "Pluto TV bietet kostenlose Live-TV-Kanäle sowie beliebte Filme und Serien zum Streamen – komplett kostenlos. Binge deine liebsten Reality-TV-Shows, entdecke spannende Dokumentationen, gruselige Horrorfilme und vieles mehr aus deinen Lieblingsgenres.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "9f5ab3497d06ff96",
-      "title": "Samtse Primary School - Organogram - Google Sites",
-      "url": "https://sites.google.com/education.gov.bt/samtselss/about/organogram",
-      "summary": "We wanted to take a moment to express our heartfelt gratitude for your dedicated service and contribution to the school. It is with mixed emotions that we bid farewell as you embark on a new chapter in your life. Your time with us has been filled with professionalism, enthusiasm, and a deep commitment to our students' growth and development. You have made a significant impact on the lives of ...",
+      "id": "9c26010be108ed21",
+      "title": "Your Christmas Countdown 2026 | Days Until Christmas | Sleeps To Xmas",
+      "url": "https://yourchristmascountdown.com/",
+      "summary": "There are 28 until Christmas. Just add 1 to the number of days we are showing and that is how many sleeps remain until Santa comes. Make sure you keep checking the best Christmas Countdown regularly to see how many shopping days there are left until Christmas.",
       "discovery_channel": "broad_web",
       "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
@@ -856,195 +1618,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "320dab85f995606d",
-      "title": "Sign In / Sign Up for Free | Pluto TV",
-      "url": "https://pluto.tv/us/account/check-email/",
-      "summary": "Sign in or sign up - it's free We’ll check if there’s already an account linked to your email.",
+      "id": "0b7e9405ad3d8913",
+      "title": "ZipString Wholesale – Wholesale ZipString",
+      "url": "https://wholesale.zipstring.com/",
+      "summary": "Help spread the Smile of Wonderment to the world!",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "ef75255cf7dcfb91",
-      "title": "Wangdue Primary School - Google Sites",
-      "url": "https://sites.google.com/education.gov.bt/wangdueprimaryschool/home",
-      "summary": "Background History School Wangdue primary school was established in the year 1955. It is regarded as one of the oldest schools in the country. However, it had been downgraded in the year 2015 due to the congestion of space and infrastructure inadequacy. The school is located on the table land besides Thimphu - Trongsa highway just above the Wangduephodrang Dzong and adjacent to the Rada ...",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "18c557a893cde1df",
-      "title": "Watch CSI: Live TV Channel for Free | Pluto TV",
-      "url": "https://pluto.tv/us/watch/live-tv/27473/",
-      "summary": "Watch Free Live TV Stream free Live TV across multiple devices with Pluto TV’s free streaming app. Tune in to live sports, breaking news, live entertainment, and more. Enjoy a curated lineup of Live TV channels, streaming everything from movies, popular shows, live events, kids’ programs, and more.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "video",
-        "tool"
-      ],
-      "primary_type": "video",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "d949ec93649bcadb",
-      "title": "Watch Movies Channels on Live TV for Free | Pluto TV",
-      "url": "https://pluto.tv/us/watch/live-tv/category/movies-us/",
-      "summary": "Stream free Live TV across multiple devices with Pluto TV’s free streaming app. Tune in to live sports, breaking news, live entertainment, and more. Enjoy a curated lineup of Live TV channels, streaming everything from movies, popular shows, live events, kids’ programs, and more.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "video",
-        "tool"
-      ],
-      "primary_type": "video",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "c32ba402d0ace759",
-      "title": "Watch Pluto TV Horror: Live TV Channel for Free | Pluto TV",
-      "url": "https://pluto.tv/us/watch/live-tv/29198/",
-      "summary": "Watch Free Live TV Stream free Live TV across multiple devices with Pluto TV’s free streaming app. Tune in to live sports, breaking news, live entertainment, and more. Enjoy a curated lineup of Live TV channels, streaming everything from movies, popular shows, live events, kids’ programs, and more.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "video",
-        "tool"
-      ],
-      "primary_type": "video",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "15ee8730a9f7bb3e",
-      "title": "Wheat allergy - Symptoms and causes - Mayo Clinic",
-      "url": "https://www.mayoclinic.org/diseases-conditions/wheat-allergy/symptoms-causes/syc-20378897",
-      "summary": "Learn about the causes, symptoms and treatment of wheat allergy and how they differ from those of celiac disease. Managing either condition means avoiding wheat.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "c4221c573febb608",
-      "title": "‪Sangay Gyeltshen‬ - ‪Google Scholar‬",
-      "url": "https://scholar.google.com/citations?user=KUDSnkMAAAAJ&hl=en",
-      "summary": "Phub Dem Royal University of Bhutan Verified email at rub.edu.bt Padam B. Budha Verified email at oxfam.org.uk Rabindra Adhikari Tribhuvan University Verified email at pc.tu.edu.np LE THI HOA Institute of Microbiology and Biotechnology – Vietnam National University",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
