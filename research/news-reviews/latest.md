@@ -1,20 +1,20 @@
 # Automated editorial triage — latest
 
-Generated: `2026-11-28T13:47:17.448632+00:00`
+Generated: `2026-11-28T16:59:46.110463+00:00`
 
-- Intake files inspected: **164**
-- Candidates retained in this review window/history: **6779**
+- Intake files inspected: **163**
+- Candidates retained in this review window/history: **6767**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 1278
+- `adjacent_radar`: 1270
 - `catalog_review`: 12
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 467
-- `rejected_noise`: 4947
-- `source_review`: 41
+- `needs_editorial_verification`: 462
+- `rejected_noise`: 4946
+- `source_review`: 43
 - `watching`: 30
 
 ## Action queue
@@ -152,7 +152,6 @@ Generated: `2026-11-28T13:47:17.448632+00:00`
 | high | needs_editorial_verification | direct | [Meta Smart Glasses Privacy Update: What You Need to Know - Security Boulevard](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZWNTWElCbmtQdmY5MUR3TEpLWjRaR1pEalo3UTR5N2NuVHlDVHczbDVGS2hjU1BrYkhHNWZ5WVp2YzdhM2psT0RNZXIzWldjQWk1T3BfWS1pVWVGSDhsUjNveVFlbC1VamEtZUNCdVd1ajJCcFZtTTlqdkNrcGYtanpTd3NuNnhxTWVWOXRoWm9URy1ic3FkN2VR?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Samsung AI Smart Glasses Sell Out Before Launch as Meta Faces New Rival - ChannelNews.com.au](https://news.google.com/rss/articles/CBMipgFBVV95cUxQN1BaeUFGaEJxc1c0OXBWSlJhTWp2UTk5UWtSWlVGVXg0dU1KVHJJQ1h4cmxVZmVyVmNkOU1nckJ2dDBLQ0FqcXlLOWVQdDM1Q3lHXzI1akptV0xYdHpUUkFrTlhqT3pJbWZWWUs1YnBuSjJoYWxzTGdDNTlqSWg1cHUtODhpaWtkWDZKUmNXc2s4SFpwMUZpcUVwRlg2STJUX0tIaTBB?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Samsung AI Smart Glasses Sell Out Before Launch as Meta Faces New Rival - SmartHouse](https://news.google.com/rss/articles/CBMipAFBVV95cUxPVnJmSE55UExjX2toUUowaWpFbXJIS3lMMURMZUlWbkF1eHRyRmlDQXpvbC12a0l0c2VTbkhiVS1PWUF1cnM3QTFxLU4xX09xOGJkZ2d3ZG53WFJDbWZZOVFzWXJsOXJlNDVEaVpZc1pyWDlBN1UyX1h5ZTJCU2YwRDJIVnRqNDlMSWJXQ0tIQkZFT1lENGpmcEtTbnRjN1lYZ0R4SA?oc=5) | reachable (200) | research_news_review, model_catalog_review |
-| high | needs_editorial_verification | direct | [Samsung brings Gemini AI powered smart glasses: What they can do, launch date and price - Business Today](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTnhnVkJEVndTeE1PMXdsX3pSTXRCYUR0R3FZVk1EMkJDaHo4SHhyMVRkeS1mcEtPemNxUlZOLWI3djhLRTNaNjZXZFlJSG5XUm1CR3JtMlRNdnZSZlRib190eUVjbEVRNkx4bkE5QWs3cF9VeXVnQjJkVWhOeG1XSzM2UUZWTEZFQTF2aGNlVDFTWXg1VlFjX3ZIU1g2NWQ0bXhHdXZXYXhMN19sYk02Rkd1SWVzdHV1d2RZWXVuTGNmakhPZ2lReGxrSEJIYzFYbmJrNDVkYm1lY3pCQXVDMHo2ZWYxcUNoSWc?oc=5) | reachable (200) | research_news_review, model_catalog_review, retail_rebrand_review |
 | high | needs_editorial_verification | direct | [Samsung sets December 10 launch for Gemini-powered AI glasses - TNGlobal](https://news.google.com/rss/articles/CBMigwFBVV95cUxQLTlGdnA3aW1pNW9nTkc4OUV1TGloVEViLXZBaWlJdy1iOGFGLTE3NmljTW0yR3pOeE0zUDJQalBkSWJ2SXhiNDZPUDJiRC1ScXZSaUppY3ZURXlmU2RWMDdvVTVaZ2VVcEYtM2NsOFJCa29zNHZsT19WTjJIekxjSTFHbw?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Samsung unveils Gemini-powered AI glasses for December launch - upi](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNY3BWUGVBZkYwektFNFpVcHJMX05BLUpLdUIzUDVYamZIc0FqZjVSWktrT0JhSlZzdUNocmFEQUJGYnd3OVhrcE9PdVFiSWpDTGdidDV4M3VjR1V6TkhxVVo4WmpUU0pTZnNRc2ZMRW5KN1U3Y1lZQlJ1YVRtNlFjTFRoZTFHUzhNeXE2cW80eWVsUmJuVTJ4UDZXNmc2ZDB3Szg5cUV2UTA4TjFHUlFUSGZjdTFnRk11dEtnMWtsek5YOG5hQXZTYkpGN0g4aEJ1SVHSAdIBQVVfeXFMTWNwVlBlQWZGMHpLRTRaVXByTF9OQS1KS3VCM1A1WGpmSHNBamY1UlpLa09CYUpWc3VDaHJhREFCRmJ3dzlYa3BPT3VRYklqQ0xnYnQ1eDN1Y0dVek5IcVVaOFpqVFNKU2ZzUXNmTEVuSjdVN2NZWUJSdWFUbTZRY0xUaGUxR1M4TXlxNnFvNHllbFJiblUyeFA2VzZnNmQwd0s4OXFFdlEwOE4xR1JRVEhmY3UxZ0ZNdXRLZzFrbHpOWDhuYUF2U2JKRjdIOGhCdUlR?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Samsung's AI glasses take on Meta with December launch - digitimes](https://news.google.com/rss/articles/CBMijAFBVV95cUxPSmZSREdIWEt0SENOMjNtREgzVHVkRjA0NlRQenRJc19FX25IVmZWT1BnSDdnVXB6RjhfOTRKbkRMNUE5WTBoSFVGRkotRDFQUlM1OC1ZMm02VDdnMUtpbFRLdExmTkdGSU50Rm9yTXozeUpIREhmX1BtQXRGUnVfOW0tcU82S003TF8xQw?oc=5) | reachable (200) | research_news_review, model_catalog_review |
@@ -187,7 +186,6 @@ Generated: `2026-11-28T13:47:17.448632+00:00`
 | high | needs_editorial_verification | direct | [Ontario man accidentally records himself stealing Ray-Ban Meta Glasses - MobileSyrup](https://news.google.com/rss/articles/CBMihwFBVV95cUxNOFhGYWdRZG8temVnRjJoUWJ0aUpmRzBTU2VISU5nOVhVakQ5c3A3dnVJS2RTekFxZlMxbWJZSm4yb3ZqRVFfSHQyekdmUTBfX1dpWVJiUm13WmQ2M3ZXM2dDZzI4U2tnazBJVEJ3UVotbEJfRFRDX01yV0habE5DaHRlemhtQ28?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Ray-Ban Meta Arrives in PH, Offering Next-Gen AI Glasses - Gadget Pilipinas](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDR09nMThVYzdIaF91T2RqQmF3cjlOaXpxeVViTVhkSVNjZzIyNXg5NElqcktqREhUZGUxdENfaXV2ZGRKa1lxZ3JQWl83TWtIV2hCSDhTWl8td0ZDQnlRcF9XalVVdUk?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Ray-Ban Meta Gen 2 smart glasses fall nearly $100 to $284 for Black Friday - Sportskeeda Tech](https://news.google.com/rss/articles/CBMirgFBVV95cUxPMWNkTk9RRVpycEJHeDNyMHNLYjhMbnRGcDEyN2pRYWV5Q1B6Z0NoaUl2d0xFb1pYX2ZVdzB5b0tKLUdvdUFtQ1lSWkNWYUEzLURFVlFsQmVZbXJ6V3lNTzlJanJya3kzTEY4QkVLVzY2WmJ5NDB4WEZIb2VJal9vWGRkR0ZJaEJ0SVloV1c3dDVDVFFNOEdFNDVDb1MzTUFaOE1OeEdWUmZpZEVvV3c?oc=5) | reachable (200) | research_news_review, policy_privacy |
-| high | needs_editorial_verification | direct | [Samsung Intelligent Eyewear: $395 Price, December Launch - Techgenyz](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wSkF1Rm5jXzJ6bjFoWjJnaHNNaXUzc054a3hVX3VfR2tfMS1LY3dyaU5tQVF3MGo0MU4zeEhkbGwyUmIxd2k5ZEg3YUJuRGVxLUxITXl5WkpmcnlmdHFB?oc=5) | reachable (200) | research_news_review, model_catalog_review, retail_rebrand_review |
 | high | needs_editorial_verification | direct | [Samsung vs Apple smart glasses: Launch timeline, features, specs, price and everything else you can expect - Digit](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOR1dldHlBNGJ1S1JWUGpvV0Y3cUwySU1KX2wtLWlHVHZ0YWhENXU2ZzhDZXJRd3JGTDJQdnI0Z3ZiWG5rbkZKVGw5NWs4NG9mblJYajh5UGRUY3JUXzg4djBKeTB2Y2VmMlZzTHV2Z0ZwNjlfeEI5Y2ZIM1JXS3JsWUJCTDhBdEVlanF1Mm1zT29VRkROMnJ6NkZMaFBFZGNuODgyWHRNRzkyWTVuNGdUMHNwdkJsMkhJME4wRTBpRWVqelE2blladGNPUkZqUTY4M01BdkhBaV9CTHRXZnlWaVhnblE5VHVhLXfSAfABQVVfeXFMUHc0X1RjZlNqdzdiY0Zqb0lVRUhwOVpzMlhaTlJSel9DVVUzYVpRX0Y2Tjl0TnFaUGs1VFN1X2kzUUhVTkZ4UmItUkNwRy1YZS1UbE92OExPZGV2YjdnTFZYRWRjWUw0YkQ1UEhtRjBMalJFclowRmZhNHdXNXRQQXBxdWozWEt4YjYyV3FHYjBjenBzMkxkUXVyT0xzSXVZOWhtQllhSUcyRVFnTWtaRklkUlJhNmo0UU1oVy1kMWQ3dDk4SW1GVW9TTTFia25mMHdZNHZKU19oT0dZZ054bFU5eF9FXzlXMTVMZS1SMkZS?oc=5) | reachable (200) | research_news_review, model_catalog_review, retail_rebrand_review |
 | high | needs_editorial_verification | direct | [Samsung vs Apple smart glasses: Launch timeline, features, specs, price and everything else you can expect - Digit](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdzRfVGNmU2p3N2JjRmpvSVVFSHA5WnMyWFpOUlJ6X0NVVTNhWlFfRjZOOXROcVpQazVUU3VfaTNRSFVORnhSYi1SQ3BHLVhlLVRsT3Y4TE9kZXZiN2dMVlhFZGNZTDRiRDVQSG1GMExqUkVyWjBGZmE0d1c1dFBBcHF1ajNYS3hiNjJXcUdiMGN6cHMyTGRRdXJPTHNJdVk5aG1CWWFJRzJFUWdNa1pGSWRSUmE2ajRRTWhXLWQxZDd0OThJbUZVb1NNMWJrbmYwd1k0dkpTX2hPR1lnTnhsVTl4X0VfOVcxNUxlLVIyRlLSAfABQVVfeXFMUHc0X1RjZlNqdzdiY0Zqb0lVRUhwOVpzMlhaTlJSel9DVVUzYVpRX0Y2Tjl0TnFaUGs1VFN1X2kzUUhVTkZ4UmItUkNwRy1YZS1UbE92OExPZGV2YjdnTFZYRWRjWUw0YkQ1UEhtRjBMalJFclowRmZhNHdXNXRQQXBxdWozWEt4YjYyV3FHYjBjenBzMkxkUXVyT0xzSXVZOWhtQllhSUcyRVFnTWtaRklkUlJhNmo0UU1oVy1kMWQ3dDk4SW1GVW9TTTFia25mMHdZNHZKU19oT0dZZ054bFU5eF9FXzlXMTVMZS1SMkZS?oc=5) | reachable (200) | research_news_review, model_catalog_review, retail_rebrand_review |
 | high | needs_editorial_verification | direct | [Smart Glasses Launch Could Change The Case For Warby Parker Stock - Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMiigFBVV95cUxPT2s3eTRWaVRXR0FUMTlUb2lyZGs4am5XSHZPVVVMdEJjakxhVERoMHhkSnlFOXJMdEx5ZFp5Qms5amNDRnc2azlSNzRwc1NKcHhQRmtjakFnZGdCUGxFYmktUFlISEtGR3k0ZTdpOWFJMWxkNWxYWENrcnNJVTRLZjRuUTU2azQtUnc?oc=5) | reachable (200) | research_news_review, model_catalog_review |
@@ -271,6 +269,8 @@ Generated: `2026-11-28T13:47:17.448632+00:00`
 | normal | needs_editorial_verification | direct | [Halliday G2 AI smart glasses review: Helpful features done better ...](https://www.tomsguide.com/computing/smart-glasses/i-tested-the-halliday-g2-ai-smart-glasses-and-they-turned-me-into-a-walking-cheat-sheet-but-everyone-could-tell) | reachable (200) | research_news_review, report_card_evidence |
 | normal | needs_editorial_verification | direct | [Huawei Ai Glasses 2026 Unboxing & Full Review + Camera Test \| Best ...](https://m.youtube.com/watch?v=Dr56567cgQc) | reachable (200) | research_news_review, report_card_evidence |
 | normal | needs_editorial_verification | direct | [Huawei Ai Glasses 2026 Unboxing & Full Review + Camera Test \| Best ...](https://www.youtube.com/watch?v=Dr56567cgQc) | reachable (200) | research_news_review, report_card_evidence |
+| normal | needs_editorial_verification | enabling | [Intraocular Lenses (IOL) for Cataract Surgery](https://www.aao.org/eye-health/diseases/cataracts-iol-implants) | reachable (200) | research_news_review, development_hacking, research_optics |
+| normal | needs_editorial_verification | direct | [KGOnTech 22d ago AR in 2026 Year In Review Presentation (Part 2: Waveguide Trends)](https://kguttag.com/2026/11/05/ar-in-2026-year-in-review-presentation-part-2-waveguide-trends/) | reachable (200) | research_news_review |
 
 ## Meaning of states
 
