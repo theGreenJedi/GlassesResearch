@@ -1,6 +1,6 @@
 # Automated editorial triage — latest
 
-Generated: `2026-11-29T13:51:40.829415+00:00`
+Generated: `2026-11-29T13:54:31.913294+00:00`
 
 - Intake files inspected: **159**
 - Candidates retained in this review window/history: **6677**
@@ -12,9 +12,9 @@ Generated: `2026-11-29T13:51:40.829415+00:00`
 - `catalog_review`: 12
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 449
+- `needs_editorial_verification`: 454
 - `rejected_noise`: 4926
-- `source_review`: 47
+- `source_review`: 42
 - `watching`: 33
 
 ## Action queue
@@ -242,7 +242,10 @@ Generated: `2026-11-29T13:51:40.829415+00:00`
 | normal | needs_editorial_verification | direct | [AI 안경부터 탄소포집 공기청정기까지…대구국제디자인어워드 내달 3일 개막 - 매일신문](https://news.google.com/rss/articles/CBMiYkFVX3lxTE45VHQ1cUxqT2ZuZ0EyeTBzeGRmQV9NVVBDNk1ENVVJVHF2QUE3VmE4Z3lDNWY2YXhmOGNSZUF0RjkwRFVCMXB6dFR0UmVTRVp5SnJfTnR2enF5ZVZDbHBjY3JR?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [AI 안경으로 엿볼라…바이오 기업 금속 탐지에 특수 보안 용지까지 - Chosunbiz](https://news.google.com/rss/articles/CBMihwFBVV95cUxOQWRNaHNXeG9CNl9kZ2Njb19zQS1tNFBDU3pMTjlaR3JFRVFFVE44d2wyX18wUy11T3VCM2VwaHBwVVRPc0p2Z1hBemZyY0JIZ2VsXzNrQjJzTE9UbmFNS2ZBS3lSU2VMbHhMd0VhNjhSNHV5aUFXMk9mZG1QV0lvb0lRUDlXYWvSAZsBQVVfeXFMTUFmS0R1X09tNWtjVm9sbTBYZ0ZuU0RQRlZrbnZjd21WTENxWGpZSmxEX0RPSlZMNkU1YjlLdnZxRUkzamg1RmQtT1RvWDlXZGZ0MV9wTDNNRWF1b1ZZZkJxQ2V6cXZlMnJGQTAyZzNBVGR4Sjg4ajljdllSR2FTQjhKWG5zbUNpLUFUSWNBSkRJRnBCSGFicm94VXc?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [AI眼镜出货量增长263%：无屏方案为何成为主流 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QNDk4aTRsaVZiTW93bWFKR0MzdW5LazhEMkY2V2ZnclZveXpkTF9zeUhmdlVnOFFGOHhSWXFhUWlsbE11ZUVTQmtld1RWSWRxQ3E2Z2Ftb0l3elR3NkpN?oc=5) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Amazon.com: Video Display Glasses - Video Display Glasses / Televisions ...](https://www.amazon.com/video-glasses/b?node=3213034011) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence, retail_rebrand_review |
+| normal | needs_editorial_verification | direct | [Amazon.com: Ai Glasses](https://www.amazon.com/ai-glasses/s?k=ai+glasses) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Amazon.com: Ar Glasses](https://www.amazon.com/ar-glasses/s?k=ar+glasses) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Amazon.com: Augmented Reality Glasses](https://www.amazon.com/augmented-reality-glasses/s?k=augmented+reality+glasses) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Amazon.com: Smart Glasses](https://www.amazon.com/Smart-Glasses/s?k=Smart+Glasses) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Android Authority 23h ago XREAL AURA review: Is Android XR really worth it? Coverage Xreal](https://www.androidauthority.com/xreal-aura-review-3739471/) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Apple Smart Glasses: Will they be the most stylish alternative to Vision Pro in 2026? - آي-فون إسلام](https://news.google.com/rss/articles/CBMizwFBVV95cUxNOWtfaW1abUJ5TldUR3dLMmNKUHhaU05PdVdEVkJrRzczRXJPeUVPMEQtSnZDM2o1SlBLcnZmZEZTTGdudnFyZjU0U1NsVlNNRTQ0WWxPTS1iWFQ0YXZhQnp0ekEtR2VYQXE0NDc0eV9qRDB5UkVZMDFZME5KLVJTOGRaelhiQmF1Mzk0SkZvZzd4Q2ZFRUdnTUlEWFUyOHJDR0szRGE4blNaMUdUNWF1VktZNnJvVlBSWXFTTTRuam5fc3QyR2N2ay0waHhCTGc?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [AR Insider 19d ago Can AI Glasses Fill the Home-Services Skills Gap?](https://arinsider.co/2026/11/09/can-ai-glasses-fill-the-home-services-skills-gap/) | reachable (200) | research_news_review |
@@ -268,9 +271,6 @@ Generated: `2026-11-29T13:51:40.829415+00:00`
 | normal | needs_editorial_verification | direct | [Even G2 smart glasses have a rare $120 Black Friday deal - Yahoo Tech](https://news.google.com/rss/articles/CBMikwFBVV95cUxQRDFGRTRUTFJfTS0xcDl3V0RQZ2h3bk9BM1NDaEM0M2NFM3o1UFpmSkp2aFlhNUpYdzBfaHBLd1VxSWY3MzFUeWVKa0V3dHFrZVhtRGxYM1R2bm1ZRTl1TUpxeGFKM05LOUt3YkNmVFFXNklkSmpvQktNLXlnSk1xZUNtcTZKaTk1cDZZTDRnQlZrdDg?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Every single pair of Xreal smart glasses is now on sale for Black Friday](https://9to5google.com/2026/11/27/all-xreal-glasses-black-friday-sale-2026/) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Gafas inteligentes de Meta llegan a un tribunal de Ámsterdam tras polémica por privacidad y grabaciones ocultas - Noticias24hrs.com.ve](https://news.google.com/rss/articles/CBMi3gFBVV95cUxORVotVTdyVnhJcjJlWTRJQVJsSTJmeENxQ01wWE4zdmZuNUM4TXlFSmVzOUVWRldyVzgyR21xck4zTFZxTG5FeTAwdUcwYlkyQVJPN0RMeDAtV0N4TXpLaEoyU1p4ZzRMYjBUaU1TdTJLNUdSTU5uWmlOT3FvNXRlNHBidk5yemFkVE5tb1VPNi10M0tXZU9oNml0LXNCSHZTcVA1V1kwMTBzeXRfcGZEOWtOZWZMbmRpeGxPT0o5VlUtazh4VFk1bUtRVkZrSE8tRXdBU3VzTE1GaV9mZHc?oc=5) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Gobiernos y empresas restringen las gafas inteligentes de Meta por privacidad - Columna Digital](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWjRmbW9aM2hkc0FFaVhvd1kxSGs5WURRc2NLVnZpcXFKN3RTZDJuMDhYUnVXNkFKQ0lOTXJkSktxajdOVFBxTFdyaTg5ZkVPaEtRM0kwSEJMa0x1cG53WG5teFp5ZExCWDhyc3o0SXFfcHpsbm82eV91aEk2UDBaeFY5R3UteFBLSjhHSkw0N2Y3VGZSUTFr?oc=5) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Google and Samsung to release AI smart glasses in December - The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxNaUxKVkh1TGVsUzFwTFpNdnN5cDkwWEJzcFFQcVh0Qlpfc0VRd2VIQjJzbVVqQ1h6elR4Qm9IbmNsSUFGVGtrZUFnTDFENlBIYXBNNFpsOTFKT0NxaTNLSTcySmpkUTdhdUVDLUFVZ3dHNV9Oc0gtU09XRU5oaFQ3bGVLUnRPYlNPY1oyNzJyUXdHR3lCdFpoTUswMDdlQQ?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence |
-| normal | needs_editorial_verification | direct | [Governments Draft Rules Against Smart Glasses - Wisevoter](https://news.google.com/rss/articles/CBMijAFBVV95cUxOcHdFSzdFeHdNREkyMXdHaXNXdF9Bc1c4RWMxUkFmdV9KTzdoZHB1NGEwQXVLUlhLdjE0UzBHeGpXcXNhZ2N4NUhqanNtYnZEdUJYbzFwdEJaZ0thYVkyMjZ1a0hVNmtrcDZIWndNeG8xMERxNTNWU1BxemhvLS01UlptekhLX0ZQazNXQw?oc=5) | reachable (200) | research_news_review |
 
 ## Meaning of states
 
