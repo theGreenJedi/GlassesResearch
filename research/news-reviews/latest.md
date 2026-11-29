@@ -1,6 +1,6 @@
 # Automated editorial triage — latest
 
-Generated: `2026-11-29T12:41:41.303753+00:00`
+Generated: `2026-11-29T12:43:19.443487+00:00`
 
 - Intake files inspected: **158**
 - Candidates retained in this review window/history: **6635**
@@ -12,9 +12,9 @@ Generated: `2026-11-29T12:41:41.303753+00:00`
 - `catalog_review`: 12
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 448
+- `needs_editorial_verification`: 450
 - `rejected_noise`: 4893
-- `source_review`: 48
+- `source_review`: 46
 - `watching`: 33
 
 ## Action queue
@@ -185,6 +185,7 @@ Generated: `2026-11-29T12:41:41.303753+00:00`
 | high | needs_editorial_verification | direct | [Organizations and governments restrict Meta smart glasses over privacy concerns - Mezha.net](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ0I5TEcwTUtSYWhJSEk3emFPdl9ZR19zc0d3dVBsM2FBN3pxVVVBbUxzRy1wUUx6MFRqVUY0dngyYnNTMUFzRE1iLW9zaW54MGpXR29DMGhsd3IxQ1MyeXNkdHdWMV9YNFB4elZBdXdIdWVINjl4Ukx4bjJpUzNOejNCUGowbmdYd2V1a2xxWklWUQ?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Ray-Ban Meta AI glasses drop 25% — Black Friday cuts Quest 3S by 15% - Tom's Hardware](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcWxMbTVZWWt4SDQ2dWFVY0lLMGZUR1dZSDNDY3Q4dlpmZmxPRDl4Z0FuaVlaQjJfVE5pbVRaUnNHNnFJWlQzSkRBSDJaVm5pR0RiT0Y5VXVDSWl2aTh5QW9GT2dRX3JIU3VaYkVxM2tXa0JSanRCTU9Pc2djcEpya21XNllkWExOSW1GTENLUTJZMzhyblVxN2FOVG00OWs1RVFQNWdsNmRxaFlWQkRnR2dPQlpDeDNsZlZCaUlId0NRd1k?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Ray-Ban Meta Gen 2 hit $284 for Cyber Monday, $95 off and $165 under Gen 3 - The Mac Observer](https://news.google.com/rss/articles/CBMib0FVX3lxTE9HVm4zdEtyRmU2MmZMc1pPN0VDQ3VRWGo4SHR0TlE0VHI4R0RlUldYclAzTDgxNUhOREVsUVh1ZEdXbDJ6d1BHZzZtUERLNFIzMnZ3Y0NWMFpSNFhtRkluMnVfLTRZZWZ5OTJfbUJSOA?oc=5) | reachable (200) | research_news_review, policy_privacy |
+| high | needs_editorial_verification | direct | [Ray-Ban Meta lawsuit in the Netherlands: what two cases seek - NeoTeo](https://news.google.com/rss/articles/CBMijgFBVV95cUxOMkUtRHE4dkJPbzBwUnAwVnlLM0xXeG5FZE9rOVhjNm5GaWhqMk5HaERIWnF2ZVRMUlN2N2xGT3VkOC1oWk4zM1F1aXRMb3dqRERILTY2UTdnTmF6RXhKRG5waTdrSDFkOUIxUnBCc2JYcVh5MDhpc216RE45UkJkTTJSZ3ByMzlRSFlFc0lR?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Ray-Ban Meta sales ban: what the Dutch cases seek - NeoTeo](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkFsZWFUSG14WFVRWU5zS3ExcE9jXy1oY2xsR29OS3c5UW52UlduZU5LMk5Bc21QT3dpdmg5UXpvWkUyZ0U0X1gwYldibUlHeGlSVE1LeWVsUmhrMDI2bWxjX3NSWnRXNEdpTC1Rb19RLTc1bEFFVGVXQzY3VHJ4S3l4ZkVMb2t4V2c?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Ray-Ban Meta Wayfarer - The smart glasses deals you have to see!](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c1cfdb11144f693dd5571a02fd7e5&url=https%3a%2f%2fwww.msn.com%2fen-us%2flifestyle%2fother%2fray-ban-meta-wayfarer-the-smart-glasses-deals-you-have-to-see%2fvi-AA2is9VU&c=9013163557911149599&mkt=en-us) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Ray-Ban Metaを長野県飯田市で試着できる！メガネの一真堂 飯田本店が取り扱いを開始 Gen 3は78,980円から - スマートウォッチライフ](https://news.google.com/rss/articles/CBMiTkFVX3lxTE0xbDItUHBMdjVXa1YxcFNJdHI2NWlFeGNVMThBNGZWZFg5S1phQ1M1eFBrM184VmZ1aWNQQmtZdnRTMXA5YUc1aU1iM1dJdw?oc=5) | reachable (200) | research_news_review, policy_privacy |
@@ -270,7 +271,6 @@ Generated: `2026-11-29T12:41:41.303753+00:00`
 | normal | needs_editorial_verification | direct | [Gobiernos y empresas restringen las gafas inteligentes de Meta por privacidad - Columna Digital](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWjRmbW9aM2hkc0FFaVhvd1kxSGs5WURRc2NLVnZpcXFKN3RTZDJuMDhYUnVXNkFKQ0lOTXJkSktxajdOVFBxTFdyaTg5ZkVPaEtRM0kwSEJMa0x1cG53WG5teFp5ZExCWDhyc3o0SXFfcHpsbm82eV91aEk2UDBaeFY5R3UteFBLSjhHSkw0N2Y3VGZSUTFr?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Google and Samsung to release AI smart glasses in December - The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxNaUxKVkh1TGVsUzFwTFpNdnN5cDkwWEJzcFFQcVh0Qlpfc0VRd2VIQjJzbVVqQ1h6elR4Qm9IbmNsSUFGVGtrZUFnTDFENlBIYXBNNFpsOTFKT0NxaTNLSTcySmpkUTdhdUVDLUFVZ3dHNV9Oc0gtU09XRU5oaFQ3bGVLUnRPYlNPY1oyNzJyUXdHR3lCdFpoTUswMDdlQQ?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence |
 | normal | needs_editorial_verification | direct | [Governments Draft Rules Against Smart Glasses - Wisevoter](https://news.google.com/rss/articles/CBMijAFBVV95cUxOcHdFSzdFeHdNREkyMXdHaXNXdF9Bc1c4RWMxUkFmdV9KTzdoZHB1NGEwQXVLUlhLdjE0UzBHeGpXcXNhZ2N4NUhqanNtYnZEdUJYbzFwdEJaZ0thYVkyMjZ1a0hVNmtrcDZIWndNeG8xMERxNTNWU1BxemhvLS01UlptekhLX0ZQazNXQw?oc=5) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Halliday G2 AI smart glasses review: Helpful features done better ...](https://www.tomsguide.com/computing/smart-glasses/i-tested-the-halliday-g2-ai-smart-glasses-and-they-turned-me-into-a-walking-cheat-sheet-but-everyone-could-tell) | reachable (200) | research_news_review, report_card_evidence |
 
 ## Meaning of states
 
