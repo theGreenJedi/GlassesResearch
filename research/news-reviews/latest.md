@@ -1,21 +1,21 @@
 # Automated editorial triage — latest
 
-Generated: `2026-11-29T03:41:13.560580+00:00`
+Generated: `2026-11-29T03:49:50.935629+00:00`
 
-- Intake files inspected: **159**
-- Candidates retained in this review window/history: **6615**
+- Intake files inspected: **160**
+- Candidates retained in this review window/history: **6699**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 1205
+- `adjacent_radar`: 1218
 - `catalog_review`: 12
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 446
-- `rejected_noise`: 4866
-- `source_review`: 51
-- `watching`: 31
+- `needs_editorial_verification`: 453
+- `rejected_noise`: 4934
+- `source_review`: 45
+- `watching`: 33
 
 ## Action queue
 
@@ -28,7 +28,9 @@ Generated: `2026-11-29T03:41:13.560580+00:00`
 | high | needs_editorial_verification | direct | [CyanBridge v2.5.1](https://github.com/FerSaiyan/Alternative-HeyCyan-App-and-SDK/releases/tag/v2.5.1) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence, development_hacking |
 | high | needs_editorial_verification | direct | [CyanBridge v2.4.3](https://github.com/FerSaiyan/Alternative-HeyCyan-App-and-SDK/releases/tag/v2.4.3) | reachable (200) | research_news_review, model_catalog_review, development_hacking |
 | high | needs_editorial_verification | direct | [CyanBridge v2.4.5](https://github.com/FerSaiyan/Alternative-HeyCyan-App-and-SDK/releases/tag/v2.4.5) | reachable (200) | research_news_review, model_catalog_review, development_hacking |
+| high | needs_editorial_verification | direct | [Samsung Google Smart Glasses Launch Date, Price Revealed: Gemini AI, 12MP Camera and 9-Hour Battery - Dainik Jagran MP CG](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVzBNaS1pM01yQXBBYUVoeUNlWjRPUEhmSWpjTHdWQ1Nac3lHM3JUVlRoR282TEItc1VPbDRkUFkzdm9vTXAzMjRpTERZS0ZzVkhsd0FlZDU1bjJRaVBxdjE2a01PNlUzeUFLYXZFcXdFM3pmYlZOQktjMWJzbE5CM2xJcWR2M1g2OEpmcHhPMHNORU45NnRBbG1IUEVYcVlFQWZVakpvaF9DcTQ0czJLTXBQQUNQMGwxYTJkdVJn?oc=5) | reachable (200) | research_news_review, model_catalog_review, retail_rebrand_review |
 | high | needs_editorial_verification | direct | [AI glasses face privacy and cheating concerns before launch as manufacturers seek to prevent backlash - 머니투데이](https://news.google.com/rss/articles/CBMia0FVX3lxTE8xc1lvNkJ2ZFJJdXF2aExieHJOUEdSTml5ODFfNm9IUTkwbVhXZS1XaFdJZHNVekJSYnpwQUV3Z1R5bHZRUEZXR215LXBVcWxYeUNwQVEzbmJOX0tFbkJydE9wTFEzZWRQc2o0?oc=5) | reachable (200) | research_news_review, model_catalog_review, policy_privacy |
+| high | needs_editorial_verification | direct | [Google to launch AI-powered smart glasses in partnership with Samsung - Today.Az](https://news.google.com/rss/articles/CBMiWEFVX3lxTE81LXBCclN2VmQ5NjFLaDJCVDJ2SXFIT21OVkRvWFJDRDRKRnJneXlFLWg5YzAyNmpHMUNzR0VGdUxEZXZKOGl0X1FmWFA0MXVvcWFQNWUtcVU?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Mentra 3.4.1-beta.1426](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.4.1-beta.1426) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.4.1-beta.1433](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.4.1-beta.1433) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.4.1-beta.1436](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.4.1-beta.1436) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
@@ -186,6 +188,7 @@ Generated: `2026-11-29T03:41:13.560580+00:00`
 | high | needs_editorial_verification | direct | [Ray-Ban Meta lawsuit in the Netherlands: what two cases seek - NeoTeo](https://news.google.com/rss/articles/CBMijgFBVV95cUxOMkUtRHE4dkJPbzBwUnAwVnlLM0xXeG5FZE9rOVhjNm5GaWhqMk5HaERIWnF2ZVRMUlN2N2xGT3VkOC1oWk4zM1F1aXRMb3dqRERILTY2UTdnTmF6RXhKRG5waTdrSDFkOUIxUnBCc2JYcVh5MDhpc216RE45UkJkTTJSZ3ByMzlRSFlFc0lR?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Ray-Ban Meta Wayfarer - The smart glasses deals you have to see!](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b9e4ad8e64e7aa2e98e08c14d71aa&url=https%3a%2f%2fwww.msn.com%2fen-us%2flifestyle%2fother%2fray-ban-meta-wayfarer-the-smart-glasses-deals-you-have-to-see%2fvi-AA2is9VU&c=9013163557911149599&mkt=en-us) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Samsung vs Apple smart glasses: Launch timeline, features, specs, price and everything else you can expect - Digit](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOR1dldHlBNGJ1S1JWUGpvV0Y3cUwySU1KX2wtLWlHVHZ0YWhENXU2ZzhDZXJRd3JGTDJQdnI0Z3ZiWG5rbkZKVGw5NWs4NG9mblJYajh5UGRUY3JUXzg4djBKeTB2Y2VmMlZzTHV2Z0ZwNjlfeEI5Y2ZIM1JXS3JsWUJCTDhBdEVlanF1Mm1zT29VRkROMnJ6NkZMaFBFZGNuODgyWHRNRzkyWTVuNGdUMHNwdkJsMkhJME4wRTBpRWVqelE2blladGNPUkZqUTY4M01BdkhBaV9CTHRXZnlWaVhnblE5VHVhLXfSAfABQVVfeXFMUHc0X1RjZlNqdzdiY0Zqb0lVRUhwOVpzMlhaTlJSel9DVVUzYVpRX0Y2Tjl0TnFaUGs1VFN1X2kzUUhVTkZ4UmItUkNwRy1YZS1UbE92OExPZGV2YjdnTFZYRWRjWUw0YkQ1UEhtRjBMalJFclowRmZhNHdXNXRQQXBxdWozWEt4YjYyV3FHYjBjenBzMkxkUXVyT0xzSXVZOWhtQllhSUcyRVFnTWtaRklkUlJhNmo0UU1oVy1kMWQ3dDk4SW1GVW9TTTFia25mMHdZNHZKU19oT0dZZ054bFU5eF9FXzlXMTVMZS1SMkZS?oc=5) | reachable (200) | research_news_review, model_catalog_review, retail_rebrand_review |
+| high | needs_editorial_verification | direct | [Samsung vs Apple smart glasses: Launch timeline, features, specs, price and everything else you can expect - Digit](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdzRfVGNmU2p3N2JjRmpvSVVFSHA5WnMyWFpOUlJ6X0NVVTNhWlFfRjZOOXROcVpQazVUU3VfaTNRSFVORnhSYi1SQ3BHLVhlLVRsT3Y4TE9kZXZiN2dMVlhFZGNZTDRiRDVQSG1GMExqUkVyWjBGZmE0d1c1dFBBcHF1ajNYS3hiNjJXcUdiMGN6cHMyTGRRdXJPTHNJdVk5aG1CWWFJRzJFUWdNa1pGSWRSUmE2ajRRTWhXLWQxZDd0OThJbUZVb1NNMWJrbmYwd1k0dkpTX2hPR1lnTnhsVTl4X0VfOVcxNUxlLVIyRlLSAfABQVVfeXFMUHc0X1RjZlNqdzdiY0Zqb0lVRUhwOVpzMlhaTlJSel9DVVUzYVpRX0Y2Tjl0TnFaUGs1VFN1X2kzUUhVTkZ4UmItUkNwRy1YZS1UbE92OExPZGV2YjdnTFZYRWRjWUw0YkQ1UEhtRjBMalJFclowRmZhNHdXNXRQQXBxdWozWEt4YjYyV3FHYjBjenBzMkxkUXVyT0xzSXVZOWhtQllhSUcyRVFnTWtaRklkUlJhNmo0UU1oVy1kMWQ3dDk4SW1GVW9TTTFia25mMHdZNHZKU19oT0dZZ054bFU5eF9FXzlXMTVMZS1SMkZS?oc=5) | reachable (200) | research_news_review, model_catalog_review, retail_rebrand_review |
 | high | needs_editorial_verification | direct | [Save 25% on Meta Ray-Ban (Gen 2) Wayfarer AI Glasses - How-To Geek](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQl85RlRGNWxRYjhobzFHcUlmdTZoMGROS3FoZVVENmNnQjVHVEMtU2FFUld1UVBsSkdVVVcyQmd1dGJfTVgxSy16a0RadllsYTFGeU5nUllMOWxHbVlWUUhJX0FoMjRWaU43X1lwQ3UyUWZxMi13dzVDWGtJN3dQZUNFSzQxRW1WXzYxTWppYWc3clVhTHVScXdHOUxyRjYyTVNmcg?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Shop New Meta Glasses: Prices Starting at $249 \| Meta Store](https://www.meta.com/ai-glasses/meta-glasses/) | reachable (200) | research_news_review |
 | high | needs_editorial_verification | direct | [Smart Glasses Launch Could Change The Case For Warby Parker Stock - Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMiigFBVV95cUxPT2s3eTRWaVRXR0FUMTlUb2lyZGs4am5XSHZPVVVMdEJjakxhVERoMHhkSnlFOXJMdEx5ZFp5Qms5amNDRnc2azlSNzRwc1NKcHhQRmtjakFnZGdCUGxFYmktUFlISEtGR3k0ZTdpOWFJMWxkNWxYWENrcnNJVTRLZjRuUTU2azQtUnc?oc=5) | reachable (200) | research_news_review, model_catalog_review |
@@ -230,9 +233,8 @@ Generated: `2026-11-29T03:41:13.560580+00:00`
 | normal | needs_editorial_verification | direct | [AI 안경부터 탄소포집 공기청정기까지…대구국제디자인어워드 내달 3일 개막 - 매일신문](https://news.google.com/rss/articles/CBMiYkFVX3lxTE45VHQ1cUxqT2ZuZ0EyeTBzeGRmQV9NVVBDNk1ENVVJVHF2QUE3VmE4Z3lDNWY2YXhmOGNSZUF0RjkwRFVCMXB6dFR0UmVTRVp5SnJfTnR2enF5ZVZDbHBjY3JR?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [AI 안경으로 엿볼라…바이오 기업 금속 탐지에 특수 보안 용지까지 - Chosunbiz](https://news.google.com/rss/articles/CBMihwFBVV95cUxOQWRNaHNXeG9CNl9kZ2Njb19zQS1tNFBDU3pMTjlaR3JFRVFFVE44d2wyX18wUy11T3VCM2VwaHBwVVRPc0p2Z1hBemZyY0JIZ2VsXzNrQjJzTE9UbmFNS2ZBS3lSU2VMbHhMd0VhNjhSNHV5aUFXMk9mZG1QV0lvb0lRUDlXYWvSAZsBQVVfeXFMTUFmS0R1X09tNWtjVm9sbTBYZ0ZuU0RQRlZrbnZjd21WTENxWGpZSmxEX0RPSlZMNkU1YjlLdnZxRUkzamg1RmQtT1RvWDlXZGZ0MV9wTDNNRWF1b1ZZZkJxQ2V6cXZlMnJGQTAyZzNBVGR4Sjg4ajljdllSR2FTQjhKWG5zbUNpLUFUSWNBSkRJRnBCSGFicm94VXc?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Alleged smart glasses robber takes photo of himself; poppy donation box thief wanted - Toronto Sun](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV2VpOEZKcGpLNVhoQzlrQnFjTV9keWJDSEpZN3cwRUcwdm94NDd5dkJmN0JYN0FQc3Z6WXVsSnpXaFRGbTFUM2t1NkM5NV9GQVZZLTdGa3F4VzN2c2dTdWotT3RjRG5KVE9UMS12amVWRy1XYzVPcGNDQ2dYV0x5dTdpMTBsR1dDYmtoWlFTVXdSdUE0Szh0MGpOZVR0aFRiNUJ2MkV4dFRLM2J3aUZmazV2djBZWFhWS1pR?oc=5) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Amazon.com: Ar Glasses](https://www.amazon.com/ar-glasses/s?k=ar+glasses) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Amazon.com: Augmented Reality Glasses](https://www.amazon.com/augmented-reality-glasses/s?k=augmented+reality+glasses) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Amazon.com: Smart Glasses](https://www.amazon.com/Smart-Glasses/s?k=Smart+Glasses) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Amazon.com: Video Display Glasses - Video Display Glasses / Televisions ...](https://www.amazon.com/video-glasses/b?node=3213034011) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence, retail_rebrand_review |
+| normal | needs_editorial_verification | direct | [Amazon.com: Wearable Tech Glasses - Wearable Tech Glasses ...](https://www.amazon.com/Smart-Glasses/b?node=10048708011) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Android Authority 15h ago XREAL AURA review: Is Android XR really worth it? Coverage Xreal](https://www.androidauthority.com/xreal-aura-review-3739471/) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Apple Reorganizes Its Priorities: Smart Glasses Take Center Stage as Vision Pro Takes a Backseat - آي-فون إسلام](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMjY3NUFaeWhSVHVwbDE1Y25hS2xyWGFmT1hXTFJWR3kwenJJamlpMGM1T0lHS1djTmtDbWxzQTVxSXVEUVJURC1Wc0RkNEZtODJqb0thX1RpSTM0OVYzX1YtWUdQNVJCVnFlUl9UOUxkd3VEalBFdmdwWGQzcTZwbUE0ZEcxNEtpdmdjQklyZEp6RWRXTktEQUdjVi1LRDQzSlZ6cEJRbV9La0RrcWkyVGNtdjRMaTdTZGZBazEwODVKRTdXYVVIWEJ4c0ZweEphWFNmdFV4eW1KZDdraW9z?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Apple Smart Glasses: Will they be the most stylish alternative to Vision Pro in 2026? - آي-فون إسلام](https://news.google.com/rss/articles/CBMizwFBVV95cUxNOWtfaW1abUJ5TldUR3dLMmNKUHhaU05PdVdEVkJrRzczRXJPeUVPMEQtSnZDM2o1SlBLcnZmZEZTTGdudnFyZjU0U1NsVlNNRTQ0WWxPTS1iWFQ0YXZhQnp0ekEtR2VYQXE0NDc0eV9qRDB5UkVZMDFZME5KLVJTOGRaelhiQmF1Mzk0SkZvZzd4Q2ZFRUdnTUlEWFUyOHJDR0szRGE4blNaMUdUNWF1VktZNnJvVlBSWXFTTTRuam5fc3QyR2N2ay0waHhCTGc?oc=5) | reachable (200) | research_news_review |
@@ -269,8 +271,6 @@ Generated: `2026-11-29T03:41:13.560580+00:00`
 | normal | needs_editorial_verification | direct | [Huawei Ai Glasses 2026 Unboxing & Full Review + Camera Test \| Best ...](https://m.youtube.com/watch?v=Dr56567cgQc) | reachable (200) | research_news_review, report_card_evidence |
 | normal | needs_editorial_verification | direct | [Huawei Ai Glasses 2026 Unboxing & Full Review + Camera Test \| Best ...](https://www.youtube.com/watch?v=Dr56567cgQc) | reachable (200) | research_news_review, report_card_evidence |
 | normal | needs_editorial_verification | enabling | [Intraocular Lenses (IOL) for Cataract Surgery](https://www.aao.org/eye-health/diseases/cataracts-iol-implants) | reachable (200) | research_news_review, development_hacking, research_optics |
-| normal | needs_editorial_verification | direct | [I’ve found a $100 saving on Meta smart glasses for Black Friday - The Independent](https://news.google.com/rss/articles/CBMioAFBVV95cUxNeUt4UXd3c1M1OTBHQVNMMXNrU19taWVHZzU1MnlpS0ZJQnh6bmU4ZEVVN2daejUzV0RkRV8wYlAzeGRjX3pWcXJtZ1VwcTkwdGJjZmNmU1IwMGN0V0hOZ0JCRndLWE1hQVJURXNJYXkxbHZUMkp5LUIydU5oY0JzLXpISk8ydkhMYU0yTVJHYmNXeG5TTTc5cGFfNUgwT2NL?oc=5) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [KGOnTech 23d ago AR in 2026 Year In Review Presentation (Part 2: Waveguide Trends)](https://kguttag.com/2026/11/05/ar-in-2026-year-in-review-presentation-part-2-waveguide-trends/) | reachable (200) | research_news_review |
 
 ## Meaning of states
 
