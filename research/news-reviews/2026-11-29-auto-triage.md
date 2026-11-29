@@ -1,20 +1,20 @@
 # Automated editorial triage — latest
 
-Generated: `2026-11-29T12:43:19.443487+00:00`
+Generated: `2026-11-29T13:33:33.093482+00:00`
 
-- Intake files inspected: **158**
-- Candidates retained in this review window/history: **6635**
+- Intake files inspected: **159**
+- Candidates retained in this review window/history: **6677**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 1197
+- `adjacent_radar`: 1206
 - `catalog_review`: 12
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 450
-- `rejected_noise`: 4893
-- `source_review`: 46
+- `needs_editorial_verification`: 451
+- `rejected_noise`: 4926
+- `source_review`: 45
 - `watching`: 33
 
 ## Action queue
@@ -214,8 +214,8 @@ Generated: `2026-11-29T12:43:19.443487+00:00`
 | normal | needs_editorial_verification | direct | [Dutch DPA advises against AI glasses after detecting security flaws - Foro3D](https://news.google.com/rss/articles/CBMisgFBVV95cUxPeUJtYU8tR2s1Y1d0dGNWdFhHMFZneEJwSUZMRGJjQThKdFpwVzhWYW5XdFRMdlI2M3Z6MzM3RkU4OXhROEk4bklVTGQ4aUh6Z1lUTjc0d29MWDVlc0tHVFdkNl91S2Nja0lkRVVTT3kteUlZQVVTaEhJMHpOREdYRHdPVkJJel84T3pOTlpRWWtCTWwwWGg3enhyY0tVVERPbW1kd0FaY2l2TkpPTWJYdmJR?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | enabling | [How do intraocular lens materials influence the outcome of ...](https://pmc.ncbi.nlm.nih.gov/articles/PMC11620326/) | reachable (200) | research_news_review, report_card_evidence, development_hacking, research_optics |
 | normal | needs_editorial_verification | direct | [KAIGERR M08E AI Smart Glasses Review: With 13MP Camera, AI Translation and Open-Ear Audio - XiaomiToday](https://news.google.com/rss/articles/CBMisgFBVV95cUxQTURPSjhlNnRvM2Q1RVZBZXl2NFVkOERCWjFVaTZBOXJMYmhDQU5mZFFuYW9JWXltcGwyUWkyRXJEcWNIcDNrSEk2aWJFeFA1cXFVQXh4SmZ3TG5fZlB4NFZ3c1lsQUE4Z1gyVmt1anozT3VOVXNUYXB1eXhkaVdpTGtfMTFSU0FjaFBwZHdpSlNkNjBkX2Ruc3B3N3FmVGZHSHVVN25FZGI1RHRzcGtucFRR?oc=5) | reachable (200) | research_news_review, report_card_evidence |
-| normal | needs_editorial_verification | direct | [Korean biotech firms tighten security amid AI glasses spying concerns - Chosunbiz](https://news.google.com/rss/articles/CBMilAFBVV95cUxPTFNOMHd3TEV4UDYyYmNFcmplYlRNRERmZ05CdXpLSVFrRHdXLWt6VVVVQlgwQWoydFZPSkxpMkJodVhlSV9qcEZJYVhBV1FMdzNWTlBlMnJPcDB4RGktdW5jd0ptRVpPZTFmNGlCaFQxNkFRc3ZPUGpZUmFaUGZfclBqMWo4VE1Hc29JQXIyQkJyNWJr0gGUAUFVX3lxTE9MU04wd3dMRXhQNjJiY0VyamViVE1ERGZnTkJ1ektJUWtEd1cta3pVVVVCWDBBajJ0Vk9KTGkyQmh1WGVJX2pwRklhWEFXUUx3M1ZOUGUyck9wMHhEaS11bmN3Sm1FWk9lMWY0aUJoVDE2QVFzdk9QallSYVpQZl9yUGoxajhUTUdzb0lBcjJCQnI1Yms?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Korean biotech firms tighten security amid AI glasses spying concerns - Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZGpVNUJwclZ3Z3ZwUlYzMUh6Q040WTQ4el9jdDFfbUNINVAyWkFVYWs5Z2h3NVE3Tk11c3ppUFp6bzBiNTlSNUlzR1NVNThCenRmU3NMWV8waF9mektqZXYwaEdkSjR6Tk9BSnlPRF9SX0o4YmY1N1ZPSHNEdGRqQ9IBlAFBVV95cUxPTFNOMHd3TEV4UDYyYmNFcmplYlRNRERmZ05CdXpLSVFrRHdXLWt6VVVVQlgwQWoydFZPSkxpMkJodVhlSV9qcEZJYVhBV1FMdzNWTlBlMnJPcDB4RGktdW5jd0ptRVpPZTFmNGlCaFQxNkFRc3ZPUGpZUmFaUGZfclBqMWo4VE1Hc29JQXIyQkJyNWJr?oc=5) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Korean biotech firms tighten security amid AI glasses spying concerns - Chosunbiz](https://news.google.com/rss/articles/CBMilAFBVV95cUxPTFNOMHd3TEV4UDYyYmNFcmplYlRNRERmZ05CdXpLSVFrRHdXLWt6VVVVQlgwQWoydFZPSkxpMkJodVhlSV9qcEZJYVhBV1FMdzNWTlBlMnJPcDB4RGktdW5jd0ptRVpPZTFmNGlCaFQxNkFRc3ZPUGpZUmFaUGZfclBqMWo4VE1Hc29JQXIyQkJyNWJr0gGUAUFVX3lxTE9MU04wd3dMRXhQNjJiY0VyamViVE1ERGZnTkJ1ektJUWtEd1cta3pVVVVCWDBBajJ0Vk9KTGkyQmh1WGVJX2pwRklhWEFXUUx3M1ZOUGUyck9wMHhEaS11bmN3Sm1FWk9lMWY0aUJoVDE2QVFzdk9QallSYVpQZl9yUGoxajhUTUdzb0lBcjJCQnI1Yms?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [OpenGlass - Open Source Smart Glasses - GitHub](https://github.com/fre2d0m/OpenGlass-0527) | reachable (200) | research_news_review, development_hacking |
 | normal | needs_editorial_verification | enabling | [Reolink Takes 40% Off Duo 3 PoE Camera for Black Friday, Making Dual-Lens Home Security More Affordable Than Ever - Gizmodo](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNEo3VWwzbndVREVMRTdpaGMzVnNodHVSSHNiYkxGU3V4MGg4Vnp3WUdlUURQUUU5SExsMDdxY3MwcnJMbjduQWpERW9oVFMtUGtMbHEycGd0Ung1VlVLZXhtOGtEdHlaVnVXazBjMWc1LTJmX01zZWoydVJqLUN1d29BVDljUExMZndFOVlBcV9rcWN2RmhtcVFraS1nbFh4dDZmaWhXWDFkZGV3UEFPYWtkaVZoR09OZEtqLV9VclBwWUU0YkFyalNtRVFiOWotdUU1bUs2eThzUQ?oc=5) | reachable (200) | research_news_review, research_optics |
 | normal | needs_editorial_verification | direct | [Samsung AI Glasses Pose Security Risk to Semiconductor Facilities - 조선일보](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTFlOQktiQ2tQOWZOaTJBNUtCTkZfUFpQTWJ1QkV3RlVzM0FSbXpmTENETzFaelZZb2VQOEg0TFYwZFBqZnhWMjJRbVFWN1NvbFg2YWdIRWZUV3VRR3NlN04wMlFzbW5SVU9rWHhiV3R5bGJyMl9rNUxyckFZNDhST2laT0p6NlBB?oc=5) | reachable (200) | research_news_review |
