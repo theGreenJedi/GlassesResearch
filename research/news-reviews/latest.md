@@ -1,6 +1,6 @@
 # Automated editorial triage — latest
 
-Generated: `2026-11-29T13:33:33.093482+00:00`
+Generated: `2026-11-29T13:51:40.829415+00:00`
 
 - Intake files inspected: **159**
 - Candidates retained in this review window/history: **6677**
@@ -12,9 +12,9 @@ Generated: `2026-11-29T13:33:33.093482+00:00`
 - `catalog_review`: 12
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 451
+- `needs_editorial_verification`: 449
 - `rejected_noise`: 4926
-- `source_review`: 45
+- `source_review`: 47
 - `watching`: 33
 
 ## Action queue
