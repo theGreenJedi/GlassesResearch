@@ -1,6 +1,6 @@
 # GlassesResearch Search Opportunities
 
-Google Search Console page/query pairs for **2026-10-30 → 2026-11-26**.
+Google Search Console page/query pairs for **2026-10-31 → 2026-11-27**.
 
 > This is an evidence tool, not a keyword-chasing list. Improve a page only when the query genuinely matches the research the page should contain.
 
@@ -8,21 +8,20 @@ Google Search Console page/query pairs for **2026-10-30 → 2026-11-26**.
 
 | Page | Query | Impressions | Clicks | CTR | Position |
 |---|---|---:|---:|---:|---:|
-| https://glassesresearch.org/guides/smart-glasses-for-developers/ | best smart glass developers? | 185 | 0 | 0.00% | 9.3 |
-| https://glassesresearch.org/guides/smart-glasses-for-developers/ | top smart glasses developers | 58 | 0 | 0.00% | 9.4 |
+| https://glassesresearch.org/guides/smart-glasses-for-developers/ | best smart glass developers? | 172 | 0 | 0.00% | 9.3 |
+| https://glassesresearch.org/guides/smart-glasses-for-developers/ | top smart glasses developers | 54 | 0 | 0.00% | 9.4 |
 | https://glassesresearch.org/guides/prescription-smart-glasses/ | best prescription glasses platform | 50 | 0 | 0.00% | 9.0 |
-| https://glassesresearch.org/guides/smart-glasses-for-developers/ | best smart glasses developers | 49 | 0 | 0.00% | 8.9 |
 | https://glassesresearch.org/docs/SDK_API_MATRIX/ | what sdks or apis are available for spectacles development? | 43 | 0 | 0.00% | 7.4 |
+| https://glassesresearch.org/guides/smart-glasses-for-developers/ | best smart glasses developers | 42 | 0 | 0.00% | 8.9 |
 | https://glassesresearch.org/models/catalog/ | best prescription glasses platform | 38 | 0 | 0.00% | 3.1 |
 | https://glassesresearch.org/models/PROFILES_2026_09_03_MYVU_STARV/ | xga010c | 21 | 0 | 0.00% | 3.4 |
 | https://glassesresearch.org/guides/bluetooth-smart-glasses/ | best wireless sunglasses | 18 | 0 | 0.00% | 6.4 |
 | https://glassesresearch.org/research/populated/LENOVO_THINKREALITY_A3/ | thinkreality | 12 | 0 | 0.00% | 5.8 |
-| https://glassesresearch.org/guides/smart-glasses-for-developers/ | best smart glasses app development studio | 12 | 0 | 0.00% | 10.0 |
 | https://glassesresearch.org/models/catalog/ | which ai glasses are best for small faces? | 10 | 0 | 0.00% | 4.2 |
-| https://glassesresearch.org/guides/bluetooth-smart-glasses/ | best wireless sunglasses 2024 | 9 | 0 | 0.00% | 6.2 |
 | https://glassesresearch.org/ | smart glasses for documentation | 8 | 0 | 0.00% | 3.9 |
 | https://glassesresearch.org/research/ | smart glasses for documentation | 7 | 0 | 0.00% | 2.7 |
 | https://glassesresearch.org/guides/prescription-smart-glasses/ | do ray-ban meta glasses work with a prescription? | 7 | 0 | 0.00% | 5.4 |
+| https://glassesresearch.org/guides/bluetooth-smart-glasses/ | best wireless sunglasses 2024 | 7 | 0 | 0.00% | 5.7 |
 | https://glassesresearch.org/research/populated/HOLOLENS/ | microsoft hololens | 7 | 0 | 0.00% | 6.3 |
 | https://glassesresearch.org/research/populated/BOSE_FRAMES/ | bose frames | 6 | 0 | 0.00% | 3.7 |
 | https://glassesresearch.org/models/BoseFrames/ | frames bose | 6 | 0 | 0.00% | 6.8 |
@@ -36,14 +35,13 @@ Google Search Console page/query pairs for **2026-10-30 → 2026-11-26**.
 | https://glassesresearch.org/research/ | manufacturing challenges for smart glasses review | 4 | 0 | 0.00% | 4.5 |
 | https://glassesresearch.org/research/ | best sunglasses for developers | 4 | 0 | 0.00% | 6.8 |
 | https://glassesresearch.org/models/catalog/gls-0063/ | rokid rv203 | 4 | 0 | 0.00% | 7.5 |
-| https://glassesresearch.org/changes/gre-000003/ | cyanbridge | 4 | 1 | 25.00% | 7.8 |
 | https://glassesresearch.org/docs/SDK_API_MATRIX/ | what sdks or apis are available for spectacles development? recommendations | 4 | 0 | 0.00% | 8.5 |
 | https://glassesresearch.org/models/catalog/gls-0167/ | meizu myvu ar (xga010c) | 3 | 0 | 0.00% | 3.0 |
 | https://glassesresearch.org/guides/prescription-smart-glasses/ | can oakley meta glasses be made with prescription lenses? | 3 | 0 | 0.00% | 4.0 |
 | https://glassesresearch.org/research/questions/Q-000148-evidence/ | office chair vs camera lens | 3 | 0 | 0.00% | 5.0 |
 | https://glassesresearch.org/guides/smart-glasses-with-displays/ | glasses with hud | 3 | 0 | 0.00% | 7.0 |
+| https://glassesresearch.org/changes/gre-000003/ | cyanbridge | 3 | 1 | 33.33% | 9.3 |
 | https://glassesresearch.org/docs/community-research/cyanbridge/ | cyanbridge | 3 | 0 | 0.00% | 9.3 |
-| https://glassesresearch.org/ | research glasses | 3 | 0 | 0.00% | 10.0 |
 | https://glassesresearch.org/models/catalog/gls-0043/ | google glass explorer edition | 2 | 0 | 0.00% | 1.5 |
 | https://glassesresearch.org/research/ | smart glasses for manufacturing companies | 2 | 0 | 0.00% | 1.5 |
 | https://glassesresearch.org/models/catalog/ | best glasses with ai? | 2 | 0 | 0.00% | 2.0 |
@@ -58,6 +56,8 @@ Google Search Console page/query pairs for **2026-10-30 → 2026-11-26**.
 | https://glassesresearch.org/models/PROFILES_OPEN_CAMERA/ | which systems provide frameless views when open? | 2 | 0 | 0.00% | 5.5 |
 | https://glassesresearch.org/research/populated/BOSE_FRAMES/ | frames bose | 2 | 0 | 0.00% | 5.5 |
 | https://glassesresearch.org/models/catalog/gls-0014/ | bose rondo sunglasses | 2 | 0 | 0.00% | 6.0 |
+| https://glassesresearch.org/guides/prescription-smart-glasses/ | prescription lenses for smart glasses | 2 | 0 | 0.00% | 6.5 |
+| https://glassesresearch.org/models/catalog/gls-0014/ | bose frames rondo | 2 | 0 | 0.00% | 6.5 |
 
 ## How to use this report
 
