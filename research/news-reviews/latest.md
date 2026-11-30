@@ -1,19 +1,19 @@
 # Automated editorial triage — latest
 
-Generated: `2026-11-30T02:36:18.270939+00:00`
+Generated: `2026-11-30T03:33:36.846370+00:00`
 
 - Intake files inspected: **156**
-- Candidates retained in this review window/history: **6534**
+- Candidates retained in this review window/history: **6479**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 1181
+- `adjacent_radar`: 1135
 - `catalog_review`: 12
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 445
-- `rejected_noise`: 4818
+- `needs_editorial_verification`: 443
+- `rejected_noise`: 4811
 - `source_review`: 40
 - `watching`: 34
 
@@ -155,7 +155,6 @@ Generated: `2026-11-30T02:36:18.270939+00:00`
 | high | needs_editorial_verification | direct | [AI Glasses and Smart Glasses: Ray-Ban, Oakley \| Meta Store](https://www.meta.com/ai-glasses/) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Amazon.com: Everysight Maverick Sport AR Sunglasses: Run, Cycle, Golf ...](https://www.amazon.com/everysight-Maverick-Augmented-Reality-Waterproof/dp/B0H9NJC8FB) | reachable (200) | research_news_review, model_catalog_review, development_hacking, retail_rebrand_review |
 | high | needs_editorial_verification | direct | [Apple Smart Glasses Launch Set for 2027 at WWDC, Software Delays - rswebsols](https://news.google.com/rss/articles/CBMitgFBVV95cUxNQjJPaXdLUGlodjc4VFJOcURTSGxnZ2dtR3dmeGRUMllYMFZLTWczNzdEZDNIVm9EMFZERkpRQzFOdnM4Z0Ryb2VpbVo4SVBDbWQyRW9UY0Z3YzFCUWppMU5QbTIxMW5Fa1pDNnVlSXNTRGJkNndSR2Z6U0pEaVRzOXhZRmNNMHByZ3FRTkRVMEpPcElQR05rd2JzLVc1dHJhdHNwYXZUTWFmbDU0Q2lUQl9JRFAyQQ?oc=5) | reachable (200) | research_news_review, model_catalog_review |
-| high | needs_editorial_verification | direct | [Apple Smart Glasses Take Shape As 2027 Launch Plans Gather Pace - SmartHouse](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcXB3cTVyNV9XYVIzUGEtTmVKS1dqS3FOb05ObkFpd1N5TG85TTVuVDF0eFhJSnhLc19KUHZYRXZFYm04WkZ3QlIzczd1RlRIWThHeTNUaWpIc2xEOE8zazJpUTNnQmVhOUE2UXFQNWRWVjNNRnBjeEg3V0lTWjU4dnRERXI2RzN6dTkycDBYLTVWNTNPM1NzVHZR?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Apple targets 2027 launch for smart glasses, with Siri and iPhone apps at the core - Hiru News](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZVZSTDZLUS1tZWVOYmtvLXdqN05pNExqZXE0YVMxV0tZOUhIWnBpZ1hvd19PTmdXU1VVNU1jUDFVaU1ud2lrZFh4M1doTnI4RTMxaFhLTEp1V1Ruc0xoVjU0RWdFaDNhUzdISmRFalZiVzBQMU9vTGdFR1lybzM5OXJSU3daSXVsM09vYnR4ZUpFVFVVd19uMmNjcEVzOUZkZms2YWNHNVYtOV9yWnJjNGc3N0N0U1ZZWlBsOE9aSGtqR3c?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Apple to Launch Smart Glasses by 2027 with Siri Integration - The CSR Journal](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNb2RyNFhDNXYyNHRDdl9qRlpZa3VLeTZJTlhmdmY5NkZqU2p2NHVuWDY1RzdOdVV2NkNrMWRCLU4yWHRZU05VbjJrdXZyU3BHTFZaelFMQllrNkdoTW9jOEUzdWNGVWFPbGw1dVVpV05EcXFJN04wQTdjaGlJMHhFb28ySTl3U3VEY0QzYnhhMGhCREg5RGlzSmZ0MnFEMWd0amkzQTZ3ckhXOS1JOGVoZDFwMkNrb3F0SGN0eGxiUF9SR3ptTGo3cG5GWFM5NDhjY2hBemQ3d0xiOVNNMGkxdi1kRVVudUtndmsxUW55OA?oc=5) | reachable (200) | research_news_review, model_catalog_review, deep_research |
 | high | needs_editorial_verification | direct | [AR Glasses – XREAL US Shop](https://us.shop.xreal.com/collections/ar-glasses) | reachable (200) | research_news_review |
@@ -229,9 +228,9 @@ Generated: `2026-11-30T02:36:18.270939+00:00`
 | normal | needs_editorial_verification | direct | [AI 안경, 미국 기업·공공기관에서도 '골머리' - Radio Seoul](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vUFdZNlVhMkpUTEdnbDB0Vi1oWTZlZk1CQll4N2gxOTJzY2V0bmZtS3dJeVIyMWY0NHdLTlMtcExVN3pBdHo0c1BINnlxZzJNNEpXWHlGS1dTUQ?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [AI 안경·초소형카메라 규제 법안 잇따라 - 경인일보](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6YTFjVTQwUUd5bGNFeTV1TnJoSW84ZUcwY1VWZ3U3M2ZSU0RfcTFhUjV6eHJTeXR6YUtKSjQ2TU5uWDF2U2ttY1JhLTdubE9sVkE?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Alleged thief accidentally filmed himself with the smartglasses he took - Boing Boing](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVmhLV3dtRlFfbUNOVzFCNTJ6QjBGTkx0VUhpVVJiV3Zmby0zdFJzcjlmLUh2S1FDTFVCRjQ2UkYzS0todG9fS1hfY2hxZlEwSVVBaHpNTngxOUNXLWRHSTRmdVpONU5xV3RfUGVwZlpGSVhqeW5lNjhoSlJaQW1CTlRMMm16Vk05NEpwSTJFXzZNU3NLc1RJTUVxYjlpeTNJOUJxY3g0WGFEV2lBNExr0gG0AUFVX3lxTE9KVmktcHl2bUNjZkN6NnBIRndDU0c0dmttRngzUHJaRkl2Y2pMMV9mOXJPd2U4a04ybnhCbDZzbXluRlFYeVlSMGVXMGZEcDRoTXpqSjQ5UG44U3B3cWRCTWJRM2JUa0FvREFmNGJncFRVamo1SHJwcXcyd1JsSk16V1pwRk9kN3NlZUlSMEVGSzZsUHk5QkU0R2xFdldvN2F3X2l4REczUUVnR2tUekw3TjRmdQ?oc=5) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Amazon.com: Ai Glasses](https://www.amazon.com/ai-glasses/s?k=ai+glasses) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Amazon.com: Ar Glasses](https://www.amazon.com/ar-glasses/s?k=ar+glasses) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Amazon.com: Smart Glasses](https://www.amazon.com/Smart-Glasses/s?k=Smart+Glasses) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Amazon.com: Video Display Glasses - Video Display Glasses / Televisions ...](https://www.amazon.com/video-glasses/b?node=3213034011) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence, retail_rebrand_review |
-| normal | needs_editorial_verification | direct | [Amazon.com: Wearable Tech Glasses - Wearable Tech Glasses / Wearable ...](https://www.amazon.com/Smart-Glasses/b?node=10048708011) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Android Authority 1d ago XREAL AURA review: Is Android XR really worth it? Coverage Xreal](https://www.androidauthority.com/xreal-aura-review-3739471/) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Apple Smart Glasses: Will they be the most stylish alternative to Vision Pro in 2026? - آي-فون إسلام](https://news.google.com/rss/articles/CBMizwFBVV95cUxNOWtfaW1abUJ5TldUR3dLMmNKUHhaU05PdVdEVkJrRzczRXJPeUVPMEQtSnZDM2o1SlBLcnZmZEZTTGdudnFyZjU0U1NsVlNNRTQ0WWxPTS1iWFQ0YXZhQnp0ekEtR2VYQXE0NDc0eV9qRDB5UkVZMDFZME5KLVJTOGRaelhiQmF1Mzk0SkZvZzd4Q2ZFRUdnTUlEWFUyOHJDR0szRGE4blNaMUdUNWF1VktZNnJvVlBSWXFTTTRuam5fc3QyR2N2ay0waHhCTGc?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Apple's 2026 Roadmap: 18 New Products from the Foldable iPhone to Augmented Reality Glasses - آي-فون إسلام](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTE9ENFVjbUVNUDR0RTBQR1d4THROWkFwNWhrZkEyWkMwZEZKQTFfcHZTXzY3V0lfTHJ0YVE2bzNta0tDUVZuSWJCZ190VlZIV0xMZ0NXaXlNY0RpeVpkWTBJS3JXeDJ1YjF5SFhtZWFuNHhNUllaZW16NlpGYk5YOWtvWUtfbDZ1NTN0b3R1MV9oLUhvWE52ME9ocjRoWXJqT054TlgyQ2t2RWVlREZYbmZ0MXVjNWNRbUlUZ0w4VGtncGZuYjlSSHNTYU51YWNXWjJJb0h1cw?oc=5) | reachable (200) | research_news_review |
@@ -271,6 +270,7 @@ Generated: `2026-11-30T02:36:18.270939+00:00`
 | normal | needs_editorial_verification | direct | [Las gafas inteligentes de Meta bajo revisión judicial - HSB Noticias](https://news.google.com/rss/articles/CBMijwFBVV95cUxPWTlwZExMdUMwT1RnYzB2WUZtT2g5cy1nOGtBeE04OXRabERxMEl6NnRqU2Q4bzFUdGZGZElzWnZBekE2dmtLRlhTcWdleDJob3VjN2xFejZWSVE4NnpOb2h0bUwydnh4VU9PU1oyemZoSVUtU044bFhkeEk4RDhmMHh6MklfTURlVGhSdUc2OA?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Las gafas inteligentes de Meta bajo revisión judicial: organizaciones exigen alertas de grabación más claras - Infobae](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ2JTN2d0NEtHMlhwNkFCQXJsMnNkWERDS09UUlJVeThMTHN2aFc2OFprYVladVE1dWRiSGZoM0swbUZiVE1rSDRIUE5aNks5OW9VUnhPaVRQeC1kTDRsaGpzcXk4ZDZuOXdYRDQyMlZfUlFzakRuMzJ5RXJVUnBkMldIVGlOY1JqLV9JQXhobTdJNFAwelMyMlhpR05NUGo5V2syN0tVN2dQcWdmaTdYbXVhT01IbExrbUk4MkJqUWZBSFBjUFNMb0ZHU0kxMTN0cnJxcjdRTnFEc0ltUDlrNDN2TdIB_gFBVV95cUxQR2xRVDJldTBYdXBzVHpOZlAyalppcXlfbFcxYllEWV9TTW81eGJ6SlAyWGR6VVBaQmhoeWFXYnlhQ2IwX3JfUnJZbjhORHlnOU5rNDlPUkRQUDVxY3BqdlphdGFSWk9LaEJRVWtuUHZRYjVtcnZ6WlB6algta3JjSDc4SkhwQUxhYTJFTm5hNjkwNlp4ak1ha0F4QzluYm9xOUxkUGM0bjZfWnFTWHZSYklqdnVLaHotenJFQ29ERHFlT2NnLTJTUVlCWjZOODJxTUJMSWFaZHc3d0ZocGFUZ3VFaGFXZUtPd3FGajZvWVpRWlBfTlQ2anY1NGNHQQ?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Las gafas inteligentes también son un dolor de cabeza en EE. UU.: restricciones consecutivas en lugares de trabajo y tribunales - 재경일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tUE52eVZGY1o2dkpDVjRFVUxlb0xLNVd2T1ktX1dFOVJ0UDNidEVXRUQyQTZzcVItc0VPMXhWMFBQY2FSTVp5VzVkeEhudjFnbWh5Z3htQW5SVnluWWYxVmZ3?oc=5) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Maverick AI Glasses Review: AR Smart Glasses on Kickstarter](https://www.gizmocrowd.com/post/maverick-ai-glasses-review) | reachable (200) | research_news_review, report_card_evidence, retail_rebrand_review |
 
 ## Meaning of states
 
