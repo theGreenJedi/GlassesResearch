@@ -1,6 +1,6 @@
 # GlassesResearch Search Opportunities
 
-Google Search Console page/query pairs for **2026-10-31 → 2026-11-27**.
+Google Search Console page/query pairs for **2026-11-01 → 2026-11-28**.
 
 > This is an evidence tool, not a keyword-chasing list. Improve a page only when the query genuinely matches the research the page should contain.
 
@@ -8,13 +8,13 @@ Google Search Console page/query pairs for **2026-10-31 → 2026-11-27**.
 
 | Page | Query | Impressions | Clicks | CTR | Position |
 |---|---|---:|---:|---:|---:|
-| https://glassesresearch.org/guides/smart-glasses-for-developers/ | best smart glass developers? | 172 | 0 | 0.00% | 9.3 |
-| https://glassesresearch.org/guides/smart-glasses-for-developers/ | top smart glasses developers | 54 | 0 | 0.00% | 9.4 |
+| https://glassesresearch.org/guides/smart-glasses-for-developers/ | best smart glass developers? | 160 | 0 | 0.00% | 9.3 |
 | https://glassesresearch.org/guides/prescription-smart-glasses/ | best prescription glasses platform | 50 | 0 | 0.00% | 9.0 |
+| https://glassesresearch.org/guides/smart-glasses-for-developers/ | top smart glasses developers | 46 | 0 | 0.00% | 9.5 |
 | https://glassesresearch.org/docs/SDK_API_MATRIX/ | what sdks or apis are available for spectacles development? | 43 | 0 | 0.00% | 7.4 |
-| https://glassesresearch.org/guides/smart-glasses-for-developers/ | best smart glasses developers | 42 | 0 | 0.00% | 8.9 |
 | https://glassesresearch.org/models/catalog/ | best prescription glasses platform | 38 | 0 | 0.00% | 3.1 |
-| https://glassesresearch.org/models/PROFILES_2026_09_03_MYVU_STARV/ | xga010c | 21 | 0 | 0.00% | 3.4 |
+| https://glassesresearch.org/guides/smart-glasses-for-developers/ | best smart glasses developers | 38 | 0 | 0.00% | 8.8 |
+| https://glassesresearch.org/models/PROFILES_2026_09_03_MYVU_STARV/ | xga010c | 20 | 0 | 0.00% | 3.4 |
 | https://glassesresearch.org/guides/bluetooth-smart-glasses/ | best wireless sunglasses | 18 | 0 | 0.00% | 6.4 |
 | https://glassesresearch.org/research/populated/LENOVO_THINKREALITY_A3/ | thinkreality | 12 | 0 | 0.00% | 5.8 |
 | https://glassesresearch.org/models/catalog/ | which ai glasses are best for small faces? | 10 | 0 | 0.00% | 4.2 |
