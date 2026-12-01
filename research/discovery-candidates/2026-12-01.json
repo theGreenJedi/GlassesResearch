@@ -1,45 +1,44 @@
 {
   "schema": 3,
-  "discovered_utc": "2026-12-01T07:02:03.472032+00:00",
-  "candidate_count": 83,
-  "classifier_irrelevant_count": 60,
+  "discovered_utc": "2026-12-01T20:43:43.155193+00:00",
+  "candidate_count": 62,
+  "classifier_irrelevant_count": 39,
   "precision_rejected_count": 0,
   "channel_counts": {
-    "adjacent": 18,
-    "broad_web": 48,
+    "adjacent": 19,
+    "broad_web": 27,
+    "community": 6,
     "developer": 15,
     "manufacturer_catalog": 1,
-    "research": 1
+    "retail": 1
   },
   "relationship_counts": {
-    "direct": 5,
+    "direct": 10,
     "enabling": 0,
-    "adjacent": 18,
+    "adjacent": 13,
     "speculative": 0,
-    "irrelevant": 60
+    "irrelevant": 39
   },
   "type_counts": {
-    "model": 10,
-    "review": 1,
-    "video": 3,
-    "news": 42,
-    "research": 3,
-    "tool": 17,
+    "model": 6,
+    "review": 3,
+    "video": 5,
+    "news": 28,
+    "research": 2,
+    "tool": 18,
     "sdk": 16,
-    "optics": 1,
-    "retail": 5,
-    "community": 10
+    "policy": 9,
+    "community": 18
   },
   "routing_counts": {
-    "adjacent_radar": 18,
-    "deep_research": 3,
-    "development_hacking": 1,
-    "model_catalog_review": 2,
-    "reject_noise": 60,
-    "report_card_evidence": 3,
-    "research_news_review": 23,
-    "research_optics": 1,
-    "retail_rebrand_review": 1
+    "adjacent_radar": 13,
+    "community_evidence_review": 2,
+    "development_hacking": 3,
+    "model_catalog_review": 4,
+    "policy_privacy": 5,
+    "reject_noise": 39,
+    "report_card_evidence": 4,
+    "research_news_review": 23
   },
   "policy": {
     "collection": "high recall across ordinary search surfaces",
@@ -53,17 +52,18 @@
   "collector_errors": [],
   "candidates": [
     {
-      "id": "d159f746006be30a",
-      "title": "ENGO engo3 Titanium — specs, generations & status · Wearable Index",
-      "url": "https://wearableindex.com/devices/engo3-titanium/",
-      "summary": "The ENGO engo3 Titanium is a pair of smart glasses, shipping since 2026. Limited-run sports HUD with 3D-printed titanium temples, putting 40+ running and cycling metrics in a sunlight-readable color OLED display for 24+ hours.",
+      "id": "17e1042beefcb5a6",
+      "title": "Ray-Ban Meta Audio Review: The Best Smart Glasses | WIRED",
+      "url": "https://www.wired.com/review/ray-ban-meta-audio/",
+      "summary": "This feature has long been available in Meta’s smart glasses. But now I’m wearing the new Ray-Ban Meta Audio, camera-free glasses the company announced in September.",
       "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
+      "query": "best smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 3,
+      "materiality_score": 4,
       "keyword_hits": [
-        "shipping"
+        "announced",
+        "review"
       ],
       "status": "candidate",
       "disposition": "collected",
@@ -73,12 +73,87 @@
       "attribution_required": false,
       "relationship": "direct",
       "content_types": [
-        "model"
+        "model",
+        "review",
+        "policy"
       ],
       "primary_type": "model",
       "routing_targets": [
         "research_news_review",
-        "model_catalog_review"
+        "model_catalog_review",
+        "report_card_evidence",
+        "policy_privacy"
+      ],
+      "triage_priority": "high",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: smart glasses",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "25d8fe45bdfbbc25",
+      "title": "These New Smart Glasses From Solos Come With a Privacy Shield ... - WIRED",
+      "url": "https://www.wired.com/story/these-new-smart-glasses-from-solos-come-with-a-privacy-shield-for-the-cameras/",
+      "summary": "Smart glasses company Solos has long focused on audio-only smart glasses. On Tuesday, it announced two new pairs of glasses, one of which has a camera—but you can buy a separate accessory to ...",
+      "discovery_channel": "broad_web",
+      "query": "best smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 4,
+      "keyword_hits": [
+        "announced",
+        "privacy"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "model",
+        "policy"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review",
+        "policy_privacy"
+      ],
+      "triage_priority": "high",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: smart glasses",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e1b5dfb8a396abbb",
+      "title": "6 Smart Glasses Arrivals In 2026 That Upend Wearables - Here’s What ...",
+      "url": "https://glassalmanac.com/6-smart-glasses-arrivals-in-2026-that-upend-wearables-heres-what-changes/",
+      "summary": "What will these 6 new smart glasses mean for buyers and privacy in 2026? These devices push AR into everyday use, but buyers will face battery limits, app fragmentation, and unclear privacy rules.",
+      "discovery_channel": "broad_web",
+      "query": "new smart glasses 2026",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "privacy"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "tool",
+        "policy"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "research_news_review",
+        "development_hacking",
+        "policy_privacy"
       ],
       "triage_priority": "normal",
       "publication_eligible": true,
@@ -86,13 +161,13 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "35d7c52425c34c1e",
-      "title": "Manufacturer catalog lead: May 14, 2026 How Much Are Smart Glasses in 2026? Average Cost & Buying Guide View More",
-      "url": "https://www.rayneo.com/blogs/news/how-much-are-smart-glasses-average-cost",
-      "summary": "Same-domain catalog/developer link discovered from https://www.rayneo.com/collections/smart-glasses",
+      "id": "b3129b9d77b14ab7",
+      "title": "Manufacturer catalog lead: Shop Now",
+      "url": "https://www.inmoxr.com/products/inmo-go3",
+      "summary": "Same-domain catalog/developer link discovered from https://www.inmoxr.com/",
       "discovery_channel": "manufacturer_catalog",
       "query": "",
-      "source": "https://www.rayneo.com/collections/smart-glasses",
+      "source": "https://www.inmoxr.com/",
       "source_lane": "research_radar",
       "materiality_score": 3,
       "keyword_hits": [],
@@ -119,45 +194,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "46bf9bfd97ce69f4",
-      "title": "ENGO engo3 - Smart Glasses Geek",
-      "url": "https://smartglassesgeek.com/glasses/engo3/",
-      "summary": "The ENGO engo3 is an AR sports HUD glasses by French brand ENGO, built for runners and cyclists. A multi-colour micro-OLED floats pace, heart rate and power zones a few meters ahead, fed live by Garmin or Apple Watch.",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "direct",
-      "content_types": [
-        "video",
-        "optics"
-      ],
-      "primary_type": "video",
-      "routing_targets": [
-        "research_news_review",
-        "report_card_evidence",
-        "research_optics"
-      ],
-      "triage_priority": "normal",
-      "publication_eligible": true,
-      "publication_gate_reason": "explicit smart-glasses/eyewear signals: hud glasses, smart glasses",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "3ff0868c2de2e85f",
-      "title": "ENGO engo3 Titanium - Smart Glasses Geek",
-      "url": "https://smartglassesgeek.com/glasses/engo3-titanium/",
-      "summary": "The ENGO engo3 Titanium is a limited edition of the engo3 AR sports glasses: 500 numbered pairs with a 3D-printed titanium frame that brings the weight down to 28.9 g. Same colour heads-up display for runners and cyclists, fed by Garmin, Suunto or Apple Watch, rated for 24 hours.",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
+      "id": "e474e2b9457055d4",
+      "title": "5 New Smart Glasses That Could (Actually) Dominate 2026",
+      "url": "https://www.youtube.com/watch?v=EUE44Aeb_ak",
+      "summary": "5 New Smart Glasses That Could (Actually) Dominate 2026 Steven Sullivan 76.3K subscribers 1.2K",
+      "discovery_channel": "broad_web+retail",
+      "query": "new smart glasses 2026; titanium AI glasses ChatGPT site:walmart.com",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -183,14 +225,14 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "d4cc7bee7360d5f3",
-      "title": "Intelligent Eyewear with Gemini | Google",
-      "url": "https://glasses.google/",
-      "summary": "Meet intelligent eyewear powered by Gemini. Stylish smart glasses designed for all-day comfort, featuring hands-free help, real-time translation, open-ear speakers, and an ultra-wide 12 MP camera.",
-      "discovery_channel": "research",
-      "query": "smart eyewear site:media.mit.edu",
+      "id": "f49418f3ee5f5b5e",
+      "title": "Best Meta Glasses (2026): Ray-Ban, Oakley, AR | WIRED",
+      "url": "https://www.wired.com/story/best-meta-glasses/",
+      "summary": "Why do you want smart glasses that can play music or misidentify native flora in a weirdly cheery voice? I am a lifelong Ray-Ban Wayfarer wearer, and I’m also WIRED’s resident Meta wearer.",
+      "discovery_channel": "broad_web",
+      "query": "best smart glasses",
       "source": "Bing web RSS",
-      "source_lane": "research",
+      "source_lane": "research_radar",
       "materiality_score": 2,
       "keyword_hits": [],
       "status": "candidate",
@@ -201,12 +243,12 @@
       "attribution_required": false,
       "relationship": "direct",
       "content_types": [
-        "research"
+        "policy"
       ],
-      "primary_type": "research",
+      "primary_type": "policy",
       "routing_targets": [
         "research_news_review",
-        "deep_research"
+        "policy_privacy"
       ],
       "triage_priority": "normal",
       "publication_eligible": true,
@@ -214,52 +256,138 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "93eb50979a89efce",
-      "title": "Awe Quiz - Greater Good",
-      "url": "https://greatergood.berkeley.edu/quizzes/take_quiz/awe",
-      "summary": "Could your life be more awesome? The scientific study of awe is relatively new; the Greater Good Science Center’s director, Dacher Keltner, has been one of its pioneers. Already studies have linked it to better health and increased generosity, and researchers are zeroing in on how to cultivate ...",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
+      "id": "26ec61805444db3e",
+      "title": "Google and Samsung’s Android XR Smart Glasses Are Finally Here",
+      "url": "https://www.wired.com/story/google-samsung-intelligent-eyewear-launch-warby-parker-gentle-monster-smart-glasses/",
+      "summary": "Smart glasses are just one part of Android XR—there are also mixed-reality headsets and glasses for more immersive experiences, like last year's Samsung Galaxy XR and the upcoming Xreal Aura.",
+      "discovery_channel": "broad_web",
+      "query": "best smart glasses",
       "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
+      "source_lane": "research_radar",
       "materiality_score": 2,
-      "keyword_hits": [
-        "study"
-      ],
+      "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
       "evidence_class": "secondary",
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "adjacent",
+      "relationship": "direct",
       "content_types": [
-        "research"
+        "model"
       ],
-      "primary_type": "research",
+      "primary_type": "model",
       "routing_targets": [
         "research_news_review",
-        "deep_research",
-        "adjacent_radar"
+        "model_catalog_review"
       ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: smart glasses, xreal",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "c51acd76856628b6",
-      "title": "THE BEST 10 RESTAURANTS IN GARDENA, CA - (2026 GUIDE) - VERIFIED ... - Yelp",
-      "url": "https://www.yelp.com/search?cflt=restaurants&find_loc=gardena%2C+ca",
-      "summary": "What are people saying about restaurants in Gardena, CA? This is a review for restaurants in Gardena, CA: \"Loved that we found a place open late enough to get food after the BTS concert. Almost everyone in the restaurant came from the concert and it was PACKED. With that said, we were really hungry and it took them 30 minutes to get the food out.",
+      "id": "948cd32f8311856c",
+      "title": "Google’s Smart Glasses Will Have the Best Software. But They ... - WIRED",
+      "url": "https://www.wired.com/story/google-smart-glasses-software-style/",
+      "summary": "When Google releases its smart glasses in the coming months, the strength of its AI-powered software will be its biggest leg up on its rivals. But will people want to be seen wearing them?",
+      "discovery_channel": "broad_web",
+      "query": "best smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: smart glasses",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "994a24b8fed7035c",
+      "title": "Meta Has Already Won the Smart Glasses Race - WIRED",
+      "url": "https://www.wired.com/story/meta-has-already-won-the-smart-glasses-race/",
+      "summary": "Smart Specs, Meet Fashion World The Ray-Ban Meta glasses are a success largely because they look like Ray-Bans.",
+      "discovery_channel": "broad_web",
+      "query": "best smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "policy"
+      ],
+      "primary_type": "policy",
+      "routing_targets": [
+        "research_news_review",
+        "policy_privacy"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: smart glasses",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "18247ddbcc80ee98",
+      "title": "Smart Glasses | Latest News, Photos & Videos | WIRED",
+      "url": "https://www.wired.com/tag/smart-glasses/",
+      "summary": "Find the latest Smart Glasses news from WIRED. See related science and technology articles, photos, slideshows and videos.",
+      "discovery_channel": "broad_web",
+      "query": "best smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: smart glasses",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b24f5253da1d4adf",
+      "title": "Advanced Regenerative Aesthetics: A Masterclass with Dr. Kate Goldie ...",
+      "url": "https://training.n2aesthetics.com/product-page/advanced-regenerative-aesthetics-a-masterclass-with-dr-kate-goldie-dec-12",
+      "summary": "Join Dr. Kate Goldie for an advanced masterclass on regenerative aesthetics, focusing on tissue-led strategies, assessment, and long-term outcomes.",
       "discovery_channel": "adjacent",
-      "query": "near-eye display optics",
+      "query": "hearable AI interface",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
-      "materiality_score": 2,
-      "keyword_hits": [
-        "review"
-      ],
+      "materiality_score": 1,
+      "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
       "evidence_class": "secondary",
@@ -282,18 +410,16 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "9f1aa81c739201bb",
-      "title": "Why Your Brain Needs to Dream - Greater Good",
-      "url": "https://greatergood.berkeley.edu/article/item/why_your_brain_needs_to_dream",
-      "summary": "Research shows that dreaming is not just a byproduct of sleep, but serves its own important functions in our well-being.",
+      "id": "0cc355342fd0081d",
+      "title": "Cities Near Me - Port Saint Lucie, Florida | Travelmath",
+      "url": "https://www.travelmath.com/cities-near/Port+Saint+Lucie,+FL",
+      "summary": "Find the top 15 cities, towns, and suburbs near Port Saint Lucie, FL, like Jensen Beach and Stuart, and explore the surrounding area for a day trip.",
       "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
+      "query": "near-eye display optics",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
-      "materiality_score": 2,
-      "keyword_hits": [
-        "research"
-      ],
+      "materiality_score": 1,
+      "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
       "evidence_class": "secondary",
@@ -302,511 +428,427 @@
       "attribution_required": false,
       "relationship": "adjacent",
       "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "135b8b8b36296bbf",
+      "title": "Cities Nearby Port Saint Lucie, Florida, United States",
+      "url": "https://www.thecitiesnow.com/united_states/florida/port_saint_lucie",
+      "summary": "Find five hundred cities near Port Saint Lucie, Florida, United States from closest to farthest by distance. Distances from Port Saint Lucie to nearby cities are shown in miles, kilometers (km) and nautical miles (nm).",
+      "discovery_channel": "adjacent",
+      "query": "near-eye display optics",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "514417795c253ce3",
+      "title": "Comprehensive Med Spa Treatments | N2 Aesthetics | Manhattan Beach",
+      "url": "https://www.n2aesthetics.com/services",
+      "summary": "Our providers use cosmetic injectables, bio-regenerative treatments, lasers & energy devices to achieve the most naturally pleasing aesthetic outcome.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e8e7fab2a385186c",
+      "title": "Cosmetic Injectable Education and Training | N2 Aesthetics",
+      "url": "https://training.n2aesthetics.com/",
+      "summary": "N2 Aesthetics Training is a world leader in evidence based cosmetic injectable training. Join Nicola Lowrey MPAP, PA-C and an exclusive cast of global Key Opinion Leaders in education par excellence.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "7dc7a8e2b7d24e63",
+      "title": "Instagram from Meta: Social Media Photo & Video Sharing App",
+      "url": "https://www.meta.com/instagram/",
+      "summary": "We want Instagram to be a place where people can be inspired every day. We foster a safe and welcoming community where people can express themselves, feel closer to anyone they care about and turn a passion into a living.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "video",
+        "tool",
+        "community"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "research_news_review",
+        "report_card_evidence",
+        "development_hacking",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "30f4632c9f72c8b8",
+      "title": "Med Spa Manhattan Beach | Full Face Restoration | N2 Aesthetics",
+      "url": "https://www.n2aesthetics.com/",
+      "summary": "Enhance your natural beauty holistically with N2. Full face rejuvenation utilizing Botox, fillers, lasers, facials and more | South Bay, Los Angeles",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5ad5c7b1d59ca41a",
+      "title": "N2 Aesthetics | Join Our Team",
+      "url": "https://www.n2aesthetics.com/join-our-team",
+      "summary": "N2 Aesthetics is always on the look out for quality, caring, compassionate, and genuine individuals | Manhattan Beach, South Bay, Los Angeles",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b3fcb4fb26237c7c",
+      "title": "N2 Specials",
+      "url": "https://www.n2aesthetics.com/newsletter-specials",
+      "summary": "News, updates, and specials. Check here for the latest goings on with N2 Aesthetics | Manhattan Beach, South Bay, Los Angeles",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6959e62878f81980",
+      "title": "Our Team | Manhattan Beach | N2 Aesthetics",
+      "url": "https://www.n2aesthetics.com/team",
+      "summary": "Prior to joining N2 Aesthetics, he practiced in Beverly Hills and Newport Beach, CA and Las Vegas, NV. He is thrilled to join the N2 Family as he is passionate about serving the South Bay and providing elite aesthetic and medical treatments for our community.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "research_news_review",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "180064d1332eba64",
+      "title": "Reviews (List) | N2 Aesthetics",
+      "url": "https://www.n2aesthetics.com/client-reviews",
+      "summary": "My experiences with N2 Aesthetics have been absolutely wonderful. Jamilia is an amazing esthetician - kind, lovely and helpful.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1a281bc063064277",
+      "title": "Shop Skin Care | N2 Aesthetics",
+      "url": "https://www.n2aesthetics.com/store",
+      "summary": "Shop our curated list of medical grade skin care products from Environ, Skin Medica, Alastin & Elta MD | Manhattan Beach, South Bay, Los Angeles",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4288dbde9bc8b16c",
+      "title": "Sofwave | Manhattan Beach | N2 Aesthetics",
+      "url": "https://www.n2aesthetics.com/services/sofwave",
+      "summary": "Starting in our mid-20s, collagen and elastin begin to break down, causing our skin to wrinkle and lose its elasticity. Sofwave™ is a clinically proven, non-invasive approach to remodeling collagen, which improves facial lines and wrinkles and a lifting effect to the eyebrows, neck, and submental region. Using proprietary Synchronous Ultrasound Parallel Beam SUPERB™ technology, ultrasound ...",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "55ac7e27d5900d99",
+      "title": "FMHY.net - Reddit",
+      "url": "https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/system-tools/",
+      "summary": "System Debloating Warning - It's not recommended to use debloaters unless you know what you're doing. Always research first, never just \"Apply All\" randomly.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 4,
+      "keyword_hits": [
         "research"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "research",
+        "tool",
+        "sdk",
+        "community"
       ],
       "primary_type": "research",
       "routing_targets": [
-        "research_news_review",
-        "deep_research",
-        "adjacent_radar"
+        "reject_noise"
       ],
       "triage_priority": "low",
       "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "1ccb60be5781b755",
-      "title": "COASTAL NORTH TOWN CENTER - DICK'S Sporting Goods",
-      "url": "https://stores.dickssportinggoods.com/sc/north-myrtle-beach/1139/",
-      "summary": "Stop into DICK’S Sporting Goods in North Myrtle Beach SC and shop the best holiday deals on sports gear, equipment, apparel, shoes, trading cards and more. Take care of everyone on your list with the season’s best gifts and stocking stuffers from top brands like Nike, On, UGG, FP Movement & more.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "a7c8c58c81e032c0",
-      "title": "DICK'S Sporting Goods - Official Site - Every Season Starts at DICK'S",
-      "url": "https://www.dickssportinggoods.com/",
-      "summary": "On the search for deals? Start your Cyber Week shopping now! Learn More Best Golf Gifts For the experienced competitor to the beginner player, we have something for every golfer Learn More Best Basketball Hoops Score a gift the whole family will enjoy year-round Learn More Best Price Guarantee If You Find a Lower Price, We’ll Match It. Learn More Free One-Hour Pickup Curbside or In-Store ...",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "retail"
-      ],
-      "primary_type": "retail",
-      "routing_targets": [
-        "research_news_review",
-        "retail_rebrand_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "dd3f6eafb41b9d61",
-      "title": "Doing Something Creative Can Boost Your Well-Being",
-      "url": "https://greatergood.berkeley.edu/article/item/doing_something_creative_can_boost_your_well_being",
-      "summary": "Among other things, the questions asked how much time they’d spent in creative endeavors each day, and about their well-being: their levels of positive emotion, negative emotion, and what the researchers called “flourishing”—an overall sense of meaning, purpose, engagement, and social connection in their lives.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "1ff0a552b6d588f4",
-      "title": "Happiness at Work Quiz - Greater Good",
-      "url": "https://greatergood.berkeley.edu/quizzes/take_quiz/happiness_at_work",
-      "summary": "When you're done, you'll get your happiness-at-work score, along with ideas for cultivating more happiness at work. Any responses submitted here will never be shared with any organization outside the Greater Good Science Center under any circumstances, ever. All responses are anonymized and only used in aggregate for evaluation purposes.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "25b20a9d4bc8aa37",
-      "title": "How to Survive Your Midlife Blues - Greater Good",
-      "url": "https://greatergood.berkeley.edu/article/item/how_to_survive_your_midlife_blues",
-      "summary": "Rauch points to the work of Jonathan Haidt, who has found that making progress toward our goals—rather than achieving our goals—and living a life of purpose are what lead to lasting happiness. So, instead of going for a full-tilt reorganization of your life, think about making incremental changes that will bring smaller boosts of positivity.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "56873962040935a4",
-      "title": "Is a Happy Life Different from a Meaningful One? - Greater Good",
-      "url": "https://greatergood.berkeley.edu/article/item/happy_life_different_from_meaningful_life",
-      "summary": "A scientific controversy about the relationship between meaning and happiness raises fundamental questions about how to live a good life.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "57f84906fc211172",
-      "title": "Soccer Gear & Equipment - DICK'S Sporting Goods",
-      "url": "https://www.dickssportinggoods.com/c/soccer-gear-equipment",
-      "summary": "Work on your footwork with soccer gear and equipment from DICK'S. Find soccer cleats and professional soccer balls to help you perform on the pitch.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "c07765c37b680ddc",
-      "title": "Sporting Goods Store in Bel Air, MD 21014 | Holiday Deals at DICK'S",
-      "url": "https://stores.dickssportinggoods.com/md/bel-air/1534/",
-      "summary": "Stop into DICK’S Sporting Goods in Bel Air MD and shop the best holiday deals on sports gear, equipment, apparel, shoes, trading cards and more. Take care of everyone on your list with the season’s best gifts and stocking stuffers from top brands like Nike, On, UGG, FP Movement & more.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "47356c8640823322",
-      "title": "Sporting Goods Store in Canton, OH 44718 | Holiday Deals at DICK'S",
-      "url": "https://stores.dickssportinggoods.com/oh/canton/5203/",
-      "summary": "Stop into DICK’S Sporting Goods in Canton OH and shop the best holiday deals on sports gear, equipment, apparel, shoes, trading cards and more. Take care of everyone on your list with the season’s best gifts and stocking stuffers from top brands like Nike, On, UGG, FP Movement & more.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "d3bebe2ddf480be2",
-      "title": "Sporting Goods Store in Corpus Christi, TX 78411 | Holiday Deals at DICK'S",
-      "url": "https://stores.dickssportinggoods.com/tx/corpus-christi/1113/",
-      "summary": "Stop into DICK’S Sporting Goods in Corpus Christi TX and shop the best holiday deals on sports gear, equipment, apparel, shoes, trading cards and more. Take care of everyone on your list with the season’s best gifts and stocking stuffers from top brands like Nike, On, UGG, FP Movement & more.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "cbd6a1ad0246d78c",
-      "title": "Sporting Goods Store in Deptford, NJ 08096 | Holiday Deals at DICK'S",
-      "url": "https://stores.dickssportinggoods.com/NJ/deptford/1379/",
-      "summary": "Stop into DICK’S Sporting Goods in Deptford NJ and shop the best holiday deals on sports gear, equipment, apparel, shoes, trading cards and more. Take care of everyone on your list with the season’s best gifts and stocking stuffers from top brands like Nike, On, UGG, FP Movement & more.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "a2f37fbb165fb4f0",
-      "title": "Sporting Goods Store in Erie, PA 16565 | Holiday Deals at DICK'S",
-      "url": "https://stores.dickssportinggoods.com/pa/erie/1538/",
-      "summary": "Stop into DICK’S Sporting Goods in Erie PA and shop the best holiday deals on sports gear, equipment, apparel, shoes, trading cards and more. Take care of everyone on your list with the season’s best gifts and stocking stuffers from top brands like Nike, On, UGG, FP Movement & more.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "c64b54a82bde7040",
-      "title": "Sporting Goods Store in Lafayette, LA 70508 | Holiday Deals at DICK'S",
-      "url": "https://stores.dickssportinggoods.com/la/lafayette/1588/",
-      "summary": "Stop into DICK’S Sporting Goods in Lafayette LA and shop the best holiday deals on sports gear, equipment, apparel, shoes, trading cards and more. Take care of everyone on your list with the season’s best gifts and stocking stuffers from top brands like Nike, On, UGG, FP Movement & more.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "8a41d926863cfeee",
-      "title": "Sporting Goods Store in Midland, TX 79705 | Holiday Deals at DICK'S",
-      "url": "https://stores.dickssportinggoods.com/tx/midland/1371/",
-      "summary": "Stop into DICK’S Sporting Goods in Midland TX and shop the best holiday deals on sports gear, equipment, apparel, shoes, trading cards and more. Take care of everyone on your list with the season’s best gifts and stocking stuffers from top brands like Nike, On, UGG, FP Movement & more.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "e28dfc457578d4c0",
-      "title": "Three Ways to See Meaning in Your Life - Greater Good",
-      "url": "https://greatergood.berkeley.edu/article/item/three_ways_to_see_meaning_in_your_life",
-      "summary": "In a series of articles, podcast episodes, and other resources, we’re exploring why and how to deepen your sense of purpose at different stages of life. Of all of the facets of meaning, coherence likely represents a basic psychological need.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "4e0b566098dce1f2",
-      "title": "Blue Modern Wall Sconces You'll Love - Wayfair",
-      "url": "https://www.wayfair.com/lighting/sb2/blue-modern-wall-sconces-c416508-a123813~454335-a154686~516597.html",
-      "summary": "Shop Wayfair for all the best Blue Modern Wall Sconces. Enjoy Free Shipping on most stuff, even big stuff.",
+      "id": "142031f22a77139c",
+      "title": "PG Residency in Germany, why is no one talking about it?",
+      "url": "https://www.reddit.com/r/indianmedschool/comments/1bdw3w2/pg_residency_in_germany_why_is_no_one_talking/",
+      "summary": "A community for Indian Medical Students and Practitioners (under- and post-graduates) to discuss and share their opinions, tips, study recommendations, memes, and to help upcoming Medical students ease their transition into the field of medicine.",
       "discovery_channel": "developer",
       "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 4,
       "keyword_hits": [
-        "shipping"
+        "study"
       ],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
       "gr_conclusion_authorized": false,
-      "attribution_required": false,
+      "attribution_required": true,
       "relationship": "irrelevant",
       "content_types": [
-        "model",
+        "research",
         "tool",
-        "sdk"
+        "sdk",
+        "community"
       ],
-      "primary_type": "model",
+      "primary_type": "research",
       "routing_targets": [
         "reject_noise"
       ],
@@ -816,80 +858,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "ae6b9defa74714a8",
-      "title": "Blue Wall Sconces | Blue Wall Sconce Light - Wayfair",
-      "url": "https://www.wayfair.com/lighting/sb1/blue-wall-sconces-c416508-a123813~454335.html",
-      "summary": "Shop Wayfair for all the best Blue Wall Sconces. Enjoy Free Shipping on most stuff, even big stuff.",
+      "id": "2a6a30d647a1e786",
+      "title": "Book a Flight - Delta Air Lines",
+      "url": "https://www.delta.com/flightsearch/book-a-flight",
+      "summary": "Search for a Delta flight round-trip, multi-city or more. You choose from over 300 destinations worldwide to find a flight that fits your schedule.",
       "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 4,
-      "keyword_hits": [
-        "shipping"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "model",
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "model",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "b11a376cf15c5af2",
-      "title": "Modern Blue Wall Sconces - Lightopia",
-      "url": "https://www.lightopia.com/Store/nav/Category-Wall-Sconces+Color-Blue",
-      "summary": "Shop for Modern Blue Wall Sconces at Lightopia.com. Offering a wide selection of modern lighting to brighten your space and free shipping on all orders!",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 4,
-      "keyword_hits": [
-        "shipping"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "model",
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "model",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "c61e57926ce9960a",
-      "title": "Amazon.com: Blue Sconce",
-      "url": "https://www.amazon.com/blue-sconce/s?k=blue+sconce",
-      "summary": "Decorative ceramic accents add colorful modern-vintage character to vanities, bedrooms and hallways. Contains at least 50% recycled material.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
+      "query": "Everysight Maverick SDK",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 3,
@@ -900,11 +874,168 @@
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "0b6fb07f754edb55",
+      "title": "Cheap Delta (DL) Flight Reservations: Booking Flights ...",
+      "url": "https://www.expedia.com/Delta-Flights.cDL.Travel-Guide-Airlines",
+      "summary": "Find great deals on tickets and earn Delta frequent flyer points on top of our rewards. Check on Delta flight status and make your reservations with Expedia.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "0ba317d0517f2338",
+      "title": "Delta Air Lines - Facebook",
+      "url": "https://www.facebook.com/delta/",
+      "summary": "While flights are departing again, it will take time to fully restore our operation. We continue to offer flexible options for affected customers to change your flights at no extra cost. Visit the Delta app or delta.com for flight status and the latest updates.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c467406c8939225f",
+      "title": "Delta Air Lines Reviews and Flights - Tripadvisor",
+      "url": "https://www.tripadvisor.com/Airline_Review-d8729060-Reviews-Delta-Air-Lines",
+      "summary": "Compare and book Delta Air Lines: See traveler reviews and find great flight deals for Delta Air Lines.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "review",
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "review",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b70fc2dc0963acbb",
+      "title": "Find Your Trip: Delta Air Lines",
+      "url": "https://m.delta.com/my-trips/search",
+      "summary": "Search for your trip using the confirmation number for any item (Flight, Car or Delta Vacations) purchased from delta.com. Confirmation numbers can be found on the confirmation receipt you received after your purchase.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "fe428d9f181adece",
+      "title": "FMHY - Reddit",
+      "url": "https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/adblock-vpn-privacy/",
+      "summary": "⭐ searx.fmhy - Searx Instance ⭐ Metager ⭐ Stract ⭐ Araa ⭐ DuckDuckGo - Shortcuts whoogle.fmhy - Whoogle Instance searx-qt - Searx Desktop App Fuck Off Google - Searx Instance searx - Searx Instance tiekoetter - Searx Instance monocles - Searx Instance LibreY or LibreX 4get Mojeek Qwant Swisscows YaCy Startpage Search Encrypt ekoru ...",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
       "relationship": "irrelevant",
       "content_types": [
         "tool",
         "sdk",
-        "retail"
+        "policy",
+        "community"
       ],
       "primary_type": "tool",
       "routing_targets": [
@@ -916,10 +1047,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "7ad598dd9d011a5e",
-      "title": "Amazon.com: Blue Wall Sconce",
-      "url": "https://www.amazon.com/blue-wall-sconce/s?k=blue+wall+sconce",
-      "summary": "Discover blue wall sconces in contemporary and farmhouse designs for any room in your home.",
+      "id": "6c783aa21325b515",
+      "title": "FMHY - Reddit",
+      "url": "https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/misc/",
+      "summary": "⭐ FMHY Guides - Automated Rentry Guide List / Script / Download / Backup Rar ⭐ FMHY Search - Search the Wiki ⭐ /r/InternetIsBeautiful - Helpful / Fun Sites WebOas.is, 2 - Startpage / Site Index / Source Code / Archive / FAQ lists - List Index Curlie - Topic Directory ooh.directory - Blog Directory No-Signup Tools - No-Signup Tool Index",
       "discovery_channel": "developer",
       "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
@@ -928,15 +1059,15 @@
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
       "gr_conclusion_authorized": false,
-      "attribution_required": false,
+      "attribution_required": true,
       "relationship": "irrelevant",
       "content_types": [
         "tool",
         "sdk",
-        "retail"
+        "community"
       ],
       "primary_type": "tool",
       "routing_targets": [
@@ -948,152 +1079,28 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "3067d2758ae836f2",
-      "title": "Blue Modern Wall Lights | Wall Lamps & Sconces | Lumens",
-      "url": "https://www.lumens.com/wall-lights/blue-modern/",
-      "summary": "Shop wall lights, wall lamps, and sconces for every room, hardwired and plug-in designs curated from designer brands at Lumens.",
+      "id": "146721a3dbb85970",
+      "title": "Free online courses? : r/Piracy - Reddit",
+      "url": "https://www.reddit.com/r/Piracy/comments/1chgdii/free_online_courses/",
+      "summary": "⚓ Dedicated to the discussion of digital piracy, including ethical problems and legal advancements.",
       "discovery_channel": "developer",
       "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 3,
       "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "7bbfc4dd41ce5656",
-      "title": "Blue Wall Sconce - Etsy",
-      "url": "https://www.etsy.com/market/blue_wall_sconce",
-      "summary": "Discover enchanting blue wall sconces, perfect for adding a touch of color and light. Explore handcrafted, vintage, and modern designs, from elegant brass fixtures to unique resin creations.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "3fc60c846c0ba0be",
-      "title": "Blue Wall Sconces | Indoor Wall Sconce Lighting | Lumens",
-      "url": "https://www.lumens.com/wall-sconces/blue/",
-      "summary": "Shop wall sconces for hallways, bathrooms, and living rooms, hardwired and plug-in designs curated from designer brands at Lumens.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "bb40137428876202",
-      "title": "Can't activate Windows 11 on new PC. Says hardware changed?",
-      "url": "https://www.reddit.com/r/WindowsHelp/comments/1db7me2/cant_activate_windows_11_on_new_pc_says_hardware/",
-      "summary": "I just built a new gaming PC and installed Windows 11 via USB installation media. I signed in to my Microsoft account and bought an OEM key for Windows 11 Pro. But Windows won't let be activate, when I troubleshoot the activator it says hardware has changed (duh, it's a new PC) and says I can get a new key if I want.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "oem"
-      ],
       "status": "candidate",
       "disposition": "collected",
       "evidence_class": "community",
       "delegated_action": "record_community_signal",
       "gr_conclusion_authorized": false,
       "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "75909591fcf35bc8",
-      "title": "Modern Blue Wall Sconces - 2Modern",
-      "url": "https://www.2modern.com/collections/blue-wall-sconces",
-      "summary": "Shop for Modern Blue Wall Sconces at 2Modern. Low Price Guarantee and Expert Service. Shop Now!",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
         "tool",
         "sdk",
-        "retail"
+        "policy",
+        "community"
       ],
       "primary_type": "tool",
       "routing_targets": [
@@ -1105,1195 +1112,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "dda4235ecc87fd49",
-      "title": "Slide Preparation and Tissue Optimization: 4 Pro-Tips from Experts on ...",
-      "url": "https://www.10xgenomics.com/blog/slide-preparation-and-tissue-optimization",
-      "summary": "Back to Blog Slide Preparation and Tissue Optimization: 4 Pro-Tips from Experts on the Visium Spatial Gene Expression Solution (Part 1) We recently announced our Visium Spatial Gene Expression Scientific Challenge Winner!",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "announced"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "model"
-      ],
-      "primary_type": "model",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "c8cb5b6e25b9b8f9",
-      "title": "Sunrise & Sunset Times Today — Exact Times for Your Location",
-      "url": "https://suntimetoday.com/",
-      "summary": "What time is sunrise and sunset today at your location? Get exact sunrise, sunset, day length, golden hour and twilight times for any city in the world — updated daily.",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "f7c7e3dac3be4fd3",
-      "title": "Sunrise and Sunset Calendar 2026 - Sunset and sunrise times",
-      "url": "https://sunrise-sunset.org/calendar",
-      "summary": "You can see the sunrise and sunset calendar of any location of the world. If we are unable to find a location by its name, you can enter the latitude and longitude coordinates manually.",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "23619cba0bd3870c",
-      "title": "Sunset and sunrise Times today/tomorrow in Seattle",
-      "url": "https://www.sunsetnmoonrise.com/sun-time/united-states/washington/seattle",
-      "summary": "What time is sunrise in Seattle, Washington, United States today? Sunrise in Seattle, Washington, United States today is at 07:36 AM local time. What time does it get dark in Seattle, Washington, United States? The sun sets at 04:22 PM. Full darkness arrives around civil dusk at 04:57 PM.",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "e4763ffd10499211",
-      "title": "Sunset Time Today: When Is Sunset Tonight? | Sunset Timer",
-      "url": "https://sunsettimer.com/",
-      "summary": "Tonight's sunset time at your exact location, plus sunrise, golden hour, blue hour, and twilight. Check today, tomorrow, or any city.",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "768d2420e49fbc67",
-      "title": "Wall Sconces for Modern & Classic Lighting: Blue | Shades of Light",
-      "url": "https://www.shadesoflight.com/categories/wall-sconces?filterColor=Blue",
-      "summary": "Shop wall sconces in modern, classic and contemporary styles. Explore stylish wall lighting for living rooms, bedrooms, hallways, kitchens and bathrooms.",
+      "id": "df05c6242c5f2bbf",
+      "title": "Is this site safe? : r/Piracy - Reddit",
+      "url": "https://www.reddit.com/r/Piracy/comments/1dctmze/is_this_site_safe/",
+      "summary": "Is it on FMHY? Is it on the Megathread? I stand corrected. it IS on the megathread...also appears to be media files only? Should be safe. Just make sure to use proper adblocking, FF+uBlock highly recommended. I seem to recall someone complaining about this site before in regards to ads, but I believe I was able to navigate it safely with FF+uBlock.",
       "discovery_channel": "developer",
       "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "8e11d18da5b59b72",
-      "title": "What Time Does It Get Dark Tonight? Sunset by City",
-      "url": "https://brighterevenings.org/what-time-does-it-get-dark/",
-      "summary": "Find sunset and the end of civil, nautical and astronomical twilight for 29 U.S. cities. Choose a date, check local times and share your result.",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "a7b6ac4cfdee0b91",
-      "title": "Where to Buy Visium Pro Safely | Official Site & Pricing",
-      "url": "https://visiumprous.com/where-to-buy.html",
-      "summary": "Learn where to buy Visium Pro safely - the official website, current pricing, free shipping and the 60-day money-back guarantee. Avoid counterfeits.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "shipping"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "model"
-      ],
-      "primary_type": "model",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "788864771bfbc449",
-      "title": "1450 W. Independent Avenue - Grand Junction - Hobby Lobby",
-      "url": "https://www.hobbylobby.com/stores/search/102",
-      "summary": "Hobby Lobby arts and crafts stores offer the best in project, party and home supplies. Visit us in person or online for a wide selection of products!",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "65977c1f7d937434",
-      "title": "1840 Dell Range Blvd - Cheyenne - Wyoming - Hobby Lobby",
-      "url": "https://www.hobbylobby.com/stores/search/164",
-      "summary": "Hobby Lobby arts and crafts stores offer the best in project, party and home supplies. Visit us in person or online for a wide selection of products!",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "66a21c97134a0d30",
-      "title": "200 S. Creasy Lane, Suite 2040 - Lafayette - Hobby Lobby",
-      "url": "https://www.hobbylobby.com/stores/search/133",
-      "summary": "Hobby Lobby arts and crafts stores offer the best in project, party and home supplies. Visit us in person or online for a wide selection of products!",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "005a48dedcd82e82",
-      "title": "261 Indian Lake Blvd, Ste 200 - Hendersonville - Hobby Lobby",
-      "url": "https://www.hobbylobby.com/stores/search/611",
-      "summary": "Hobby Lobby arts and crafts stores offer the best in project, party and home supplies. Visit us in person or online for a wide selection of products!",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "8a173e31dd7cb8d0",
-      "title": "2805 Southwest Pkwy. - Wichita Falls - Texas - Hobby Lobby",
-      "url": "https://www.hobbylobby.com/stores/search/39",
-      "summary": "Hobby Lobby arts and crafts stores offer the best in project, party and home supplies. Visit us in person or online for a wide selection of products!",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "54428ce0359877b8",
-      "title": "4250 28th St. S.E. - Kentwood - Michigan - Store Finder | Hobby Lobby",
-      "url": "https://www.hobbylobby.com/stores/search/244",
-      "summary": "Hobby Lobby arts and crafts stores offer the best in project, party and home supplies. Visit us in person or online for a wide selection of products!",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "812ca5dda3ee3974",
-      "title": "489 Stillwater Avenue - Bangor - Maine - Store Finder | Hobby Lobby",
-      "url": "https://www.hobbylobby.com/stores/search/538",
-      "summary": "Hobby Lobby arts and crafts stores offer the best in project, party and home supplies. Visit us in person or online for a wide selection of products!",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "e148ada8ce5e75e5",
-      "title": "6007 Wade Hampton Blvd. - Taylors - South Carolina - Hobby Lobby",
-      "url": "https://www.hobbylobby.com/stores/search/328",
-      "summary": "Hobby Lobby arts and crafts stores offer the best in project, party and home supplies. Visit us in person or online for a wide selection of products!",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "7062a57a315d8562",
-      "title": "9 \"David Isenor\" profiles | LinkedIn",
-      "url": "https://www.linkedin.com/pub/dir/david/isenor",
-      "summary": "There are 9 professionals named \"David Isenor\", who use LinkedIn to exchange information, ideas, and opportunities.",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "5693c2107c2581c2",
-      "title": "Agentic AI Platform for Life Sciences | Visium",
-      "url": "https://www.visium.com/solutions",
-      "summary": "Deploy compliant AI agents for Life Sciences. Automate regulatory writing and deviation management in your own secure environment, with humans in control.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "95f1f866bba76c28",
-      "title": "Alerta sanitaria del INVIMA sobre los productos: Max Man y Visium Pro.",
-      "url": "https://www.atlantico.gov.co/index.php/farmacovigilancia/alertas-sanitarias-70413/23003-alerta-sanitaria-del-invima-sobre-los-productos-max-man-y-visium-pro",
-      "summary": "El Instituto Nacional de Vigilancia de Medicamentos y Alimentos (Invima), advierte a la ciudadanía sobre la comercialización fraudulenta de los productos MAX MAN y VISIUM PRO promocionados como medicamentos con diferentes propiedades que ayudan a la mejora sexual y mejoras en la visión, los cuales no se encuentran amparados bajo un registro sanitario emitido por la autoridad competente en ...",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "4a94e202e1d17500",
-      "title": "Animal Care Centers of NYC | NYC's Largest Animal Shelter",
-      "url": "https://www.nycacc.org/",
-      "summary": "If you have a passion for animals and are looking to make a difference, Animal Care Centers of NYC (ACC) needs your help. ACC is committed to reuniting lost and found pets with their families. We take in hundreds of animals every day at all locations.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "da82e23b174fdd82",
-      "title": "Animal Shelter - Adopt a homeless dog or cat from a local shelter or ...",
-      "url": "https://www.animalshelter.org/",
-      "summary": "Adopt a pet from the Animal Shelter, Search our online database of homeless pets.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "271b5cc882871c12",
-      "title": "Animal Shelter - City and County of Denver",
-      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Animal-Shelter",
-      "summary": "There are several ways to get involved and make a difference to animals in your community! We offer a variety of ways that you can lend a hand, including volunteer and foster programs, as well as community fundraising and partnership opportunities.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "1f8863370bc2543b",
-      "title": "Anvisa proíbe suplementos irregulares com indicação para ... - gov",
-      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2023/anvisa-proibe-suplementos-irregulares-com-indicacao-para-problemas-de-visao",
-      "summary": "Anvisa proíbe suplementos irregulares com indicação para problemas de visão Agência também alerta sobre propagandas enganosas de suplementos alimentares. Saiba como identificá-las.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "5337b52339e9325b",
-      "title": "David Isenor (7 matches): Phone Number, Email, Address - Spokeo",
-      "url": "https://www.spokeo.com/David-Isenor",
-      "summary": "7 records for David Isenor. Find David Isenor’s phone number, address, and email on Spokeo, the leading online directory for contact information.",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "a41131191be7c507",
-      "title": "David Isenor (@davidisenor) • Instagram photos and videos",
-      "url": "https://www.instagram.com/davidisenor/",
-      "summary": "135 Followers, 179 Following, 3 Posts - David Isenor (@davidisenor) on Instagram: \"\"",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "1b3a1a00df1a9ffd",
-      "title": "David Isenor (@sabihondo) • Instagram photos and videos",
-      "url": "https://www.instagram.com/sabihondo/",
-      "summary": "2,346 Followers, 7,181 Following, 655 Posts - David Isenor (@sabihondo) on Instagram: \"Hi! #pilot, #scubadiver, #adventurer, #explorer. Live your #life! 🚀🚗🛳🚂 ️🌯🍣🍕🍢 Twitter: @sabihondo_ #followback #USA #Ukraine . #🍍\"",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "6f37fcc08566a3fd",
-      "title": "David Isenor - actor - biography, photo, best movies and TV shows",
-      "url": "https://en.kinorium.com/name/6015091/",
-      "summary": "David Isenor — actor. biography, photo, best movies and TV shows, news, birthday and age. «Terror Academy», «Giving Up Forever» (2021)...",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "c53d2e2e12a832c0",
-      "title": "David Isenor - IMDb",
-      "url": "https://www.imdb.com/name/nm12993506/",
-      "summary": "David Isenor. Actor: Terror Academy. David Isenor is known for Terror Academy and Giving Up Forever (2021).",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "49de3be3f0f7c9ee",
-      "title": "David Isenor - Management | LinkedIn",
-      "url": "https://ca.linkedin.com/in/david-isenor-0b81a167",
-      "summary": "View David Isenor’s profile on LinkedIn, a professional community of 1 billion members.",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "13193a967a40323d",
-      "title": "David Isenor - Project Manager Winding River Homes ... - LinkedIn",
-      "url": "https://ca.linkedin.com/in/david-isenor-80b621ab",
-      "summary": "Project Manager Winding River Homes / Stewiacke Home Hardware · Experience: Winding River Homes / Stewiacke Home Hardware · Education: Hants East Rural High · Location: Halifax · 402 connections on...",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "1c40de3209f7be47",
-      "title": "David Isenor Profiles - Facebook",
-      "url": "https://www.facebook.com/public/David-Isenor/",
-      "summary": "View the profiles of people named David Isenor. Join Facebook to connect with David Isenor and others you may know. Facebook gives people the power to...",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "59af2c712712f000",
-      "title": "David Isenor, MBA, PM - Operations Manager at Agile Logistics | LinkedIn",
-      "url": "https://www.linkedin.com/in/isenor",
-      "summary": "View David Isenor, MBA, PM’s profile on LinkedIn, a professional community of 1 billion members.",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "838d556c2e2bbe2e",
-      "title": "Foothills Animal Shelter | Animal Shelter | Dog & Cat Shelter",
-      "url": "https://foothillsanimalshelter.org/",
-      "summary": "Making life better for pets and people. Foothills Animal Shelter serves as Jefferson County’s only full-service shelter and cares for thousands of pets each year. Together with our community, we’re creating brighter futures for pets and the people who love them.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "c5388cdd7c0ec05b",
-      "title": "Home - Ventura County Animal Services",
-      "url": "https://animalservices.venturacounty.gov/",
-      "summary": "Our Call to Action List, which updates every 3 hours, is a list of animals who are at high risk, struggling in a shelter setting and are in need of immediate rescue!",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "42f594c458df5b5b",
-      "title": "Humane Society of Tampa Bay | Animal Shelter",
-      "url": "https://hstb.org/",
-      "summary": "Adopt, foster, volunteer, or donate at the Humane Society of Tampa Bay. From rescue and medical care to loving homes, help give animals a second chance.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "c5103199cb0f1ebb",
-      "title": "I can not type in my windows search bar : r/techsupport - Reddit",
-      "url": "https://www.reddit.com/r/techsupport/comments/105b8lg/i_can_not_type_in_my_windows_search_bar/",
-      "summary": "Going to sound really dumb but try it: open windows explorer by pressing the windows key + E on the keyboard then open task manager by pressing ctrl+shift+esc. Go to the windows explorer process and when you click it, the end task button should say restart.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "912377efaaaf3e9b",
-      "title": "Innovative Solutions Across Industries | VisiumKMS",
-      "url": "https://www.visiumkms.com/industries/",
-      "summary": "INDUSTRIES Streamline workflows, centralise your processes, and enhance collaboration: Across Quality, HSE, Security, Financial, Operability, Operational Excellence, Asset and Operational Integrity teams. Manage risk Wherever it occurs and needs to be managed – at the operations, production, and maintenance levels. Do more Facilitate group collaboration and productivity. Stay ahead Gain ...",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "2598ffafe36934d5",
-      "title": "LIVORKA Visium Pro Vision Support - Official Health Supplement Capsules ...",
-      "url": "https://everymarket.com/products/livorka-visium-pro-vision-support-official-health-supplement-capsules-natural-visiumpro-vitamin-pills-for-visual-health-wellness-visium-pro-reviews-60-capsules-for-1-month",
-      "summary": "LIVORKA Visium Pro Vision Support - Official Health Supplement Capsules, Natural VisiumPro Vitamin Pills for Visual Health & Wellness, Visium Pro Reviews, 60 Capsules for 1 Month",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "95b3d5609cb297c0",
-      "title": "Los Angeles Animal Services promotes and protects the health, safety ...",
-      "url": "https://www.laanimalservices.com/",
-      "summary": "If you have the time and can allocate some space in your home for animals in our care, visit any of our LA Animal Services Centers in person during operating hours to sign up and begin fostering right away.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "4a98a349e3f18b99",
-      "title": "No audio device installed windows 11 : r/techsupport - Reddit",
-      "url": "https://www.reddit.com/r/techsupport/comments/11z2spq/no_audio_device_installed_windows_11/",
-      "summary": "If that doesn't work, go to Windows + X > Device Manager > Sound, video, and game controllers > Right-click on the audio driver and select \"Update Driver\" > Browse my computer for driver > Let me pick from a list of available drivers on my computer > Next > Reboot if needed.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -2304,10 +1131,108 @@
       "relationship": "irrelevant",
       "content_types": [
         "model",
+        "tool",
+        "sdk",
+        "community"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "9779a11c274948ae",
+      "title": "Public Discord Server : r/FREEMEDIAHECKYEAH - Reddit",
+      "url": "https://www.reddit.com/r/FREEMEDIAHECKYEAH/comments/17f8msf/public_discord_server/",
+      "summary": "Server Rules Please be kind and helpful to one another, especially beginners. No selling or advertising anything paid. No direct links to pirated content. No NSFW content (or requests) outside of NSFW channels. No racism, sexism, ableism, homophobia, transphobia.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
+        "community"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "44713a57bac9ef28",
+      "title": "Unsafe Sites / Software Thread : r/FREEMEDIAHECKYEAH - Reddit",
+      "url": "https://www.reddit.com/r/FREEMEDIAHECKYEAH/comments/10bh0h9/unsafe_sites_software_thread/",
+      "summary": "How-to Send Reports To suggest something for the list, please leave a comment on this thread, or contact us via Discord. Never include a URL, just the name of the site / software, and the reason you feel people should avoid it. Share Add a Comment Sort by: Best Open comment sort options Best Top New Controversial Old Q&A SleepingSicarii •",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
+        "community"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "34b509491e2a6d4c",
+      "title": "video - FREEMEDIAHECKYEAH - Reddit",
+      "url": "https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/revisions/video/",
+      "summary": "FMHY r/ FREEMEDIAHECKYEAH Join Posts Wiki 🔗 Website 🔎 Search 💬 Chat FAQs 📃 Updates Page history for /video Go to wiki page",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
         "video",
+        "tool",
+        "sdk",
         "community"
       ],
-      "primary_type": "model",
+      "primary_type": "video",
       "routing_targets": [
         "reject_noise"
       ],
@@ -2317,15 +1242,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "7ad6eb6306f4706b",
-      "title": "No wifi on Windows 11 clean install : r/buildapc - Reddit",
-      "url": "https://www.reddit.com/r/buildapc/comments/12k9cb6/no_wifi_on_windows_11_clean_install/",
-      "summary": "Everytime I reinstall windows I usually put the wifi/ethernet drivers on the USB also and sometimes the gpu driver. Might also check the mobo website for more drivers. Edit: Mobo may also have a driver disc but those are often outdated (but may be enough to get you online if you don't have another way to get drivers).",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
+      "id": "c3ffbf6a1cf21463",
+      "title": "Which community has a better megathreat, FMHY vs r/piracy? - Reddit",
+      "url": "https://www.reddit.com/r/Piracy/comments/1blwgqe/which_community_has_a_better_megathreat_fmhy_vs/",
+      "summary": "IMO fmhy is better not just because it is prettier but because there are lots of guides, glossary, search function etc. The community may not be growing as much as r/piracy due to posting restrictions but still its a great source for 🏴‍☠️ Reply reply taskylizard •",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 2,
+      "materiality_score": 3,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -2335,37 +1260,9 @@
       "attribution_required": true,
       "relationship": "irrelevant",
       "content_types": [
+        "tool",
+        "sdk",
         "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "af6f6ecd4283ef74",
-      "title": "Resolve the whole transcriptome within tissue architecture",
-      "url": "https://www.illumina.com/content/dam/illumina/gcs/assembled-assets/marketing-literature/10x-visium-tech-note-m-gl-00177/10x-visium-tech-note-m-gl-00177.pdf",
-      "summary": "sectioned onto a Visium glass slide. With your stained tissue section, use the Visium reagents to generate a barcoded, spatially aware, whole-transcriptome library. Sequence the library on an Illumina production-scale sequencing system, such as the NovaSeq 6000, NextSeq 2000, NextSeq 1000, or NextSeq 550 System. Data analysis with the Space Ranger pipeline (10x Genomics) links transcriptomic ...",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool"
       ],
       "primary_type": "tool",
       "routing_targets": [
@@ -2377,12 +1274,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "197e082bbb2fb53b",
-      "title": "Santa Cruz County Animal Shelter",
-      "url": "https://www.scanimalshelter.org/",
-      "summary": "Please view available animals here on our website and then visit the Shelter at 1001 Rodriguez St. in Santa Cruz to turn in your application. All adoptions require proof of home ownership or landlord approval.",
+      "id": "11aedee2d8497f9e",
+      "title": "7 Best Smartwatch Models: Apple, Google, Garmin (2026) | WIRED",
+      "url": "https://www.wired.com/story/best-smartwatch/",
+      "summary": "The best smartwatches do more than count steps. They keep you connected, track your health, and help you spend less time on your phone.",
       "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
+      "query": "best smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -2395,7 +1292,70 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "model"
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8395c18fa901ee9c",
+      "title": "7-Day Forecast 34.05N 118.25W - National Weather Service",
+      "url": "https://forecast.weather.gov/mapclick.php?site=lox&textfield1=34.0522&textfield2=-118.243&e=0",
+      "summary": "NOAA National Weather Service Current conditions at LOS ANGELES DOWNTOWN (FHMC1) Lat: 34.06778°N Lon: 118.24167°W Elev: 413.0ft.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8c9e9c8a42643a1d",
+      "title": "Balancing AI enthusiasm with practical implementation",
+      "url": "https://plus.reuters.com/lseg-balancing-ai-enthusiasm-with-practical-implementation/p/1",
+      "summary": "China is also experiencing an AI boom accelerated by the launch of the low-cost and popular DeepSeek-R1 GenAI model. GenAI is a technological breakthrough comparable to the “change from flip phone to smartphone,” says Abhay Pradhan, head of analytics technology at LSEG.",
+      "discovery_channel": "adjacent+community",
+      "query": "AI smart glasses real world test reddit; AI wearable camera",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "launch"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model",
+        "community"
       ],
       "primary_type": "model",
       "routing_targets": [
@@ -2407,40 +1367,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "21731cf9046e8629",
-      "title": "Seattle Animal Shelter",
-      "url": "https://www.seattle.gov/animal-shelter/",
-      "summary": "Seattle Animal Shelter is committed to saving the lives of animals through adoption, foster care, spay and neuter programs, law enforcement and community outreach.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "d7d76dc805bd714e",
-      "title": "The classic Print Queue is still present in Windows 11 22H2 ... - Reddit",
-      "url": "https://www.reddit.com/r/Windows11/comments/yryqd2/the_classic_print_queue_is_still_present_in/",
-      "summary": "The classic Print Queue is still present in Windows 11 22H2, and it's used in third-party software like printer software, classic Win32 scanner apps, and others that still uses the old one.",
+      "id": "aec91357e49952b0",
+      "title": "Best Restaurants Near Me - Tripadvisor",
+      "url": "https://www.tripadvisor.com/Restaurants",
+      "summary": "Find restaurants near you from 6 million restaurants worldwide with 233 million reviews and opinions from Tripadvisor travelers.",
       "discovery_channel": "broad_web",
       "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
@@ -2449,15 +1379,15 @@
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
-      "attribution_required": true,
+      "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "community"
+        "news"
       ],
-      "primary_type": "community",
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
@@ -2467,12 +1397,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "1533f412d7102cae",
-      "title": "Visium Max - Text Presentation",
-      "url": "https://getvisiummax.com/",
-      "summary": "",
+      "id": "009e33769158099b",
+      "title": "Best Restaurants Open Now Near Me - December 2026: Find Nearby ... - Yelp",
+      "url": "https://www.yelp.com/nearme/restaurants-open-now",
+      "summary": "Explore other popular cuisines and restaurants near you from over 7 million businesses with over 142 million reviews and opinions from Yelpers.",
       "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
+      "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -2497,42 +1427,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "6aaf7599ebcceb97",
-      "title": "Visium Max Liquid Drops, Visium Max Supplement, All Natural Formula for ...",
-      "url": "https://www.walmart.com/ip/Visium-Max-Liquid-Drops-Visium-Max-Supplement-All-Natural-Formula-for-Men-and-Women-Extra-Strength-Vision-Max-60-mL-per-Bottle-10-Pack/15295851395",
-      "summary": "Product details Elevate your daily routine with Visium Max Liquid Drops, a smooth, no-hassle way to stay on track. This maximum-strength formula delivers 30 servings per bottle, offering a convenient solution for men and women. With just half a dropper twice daily, you get a fast-absorbing liquid that fits effortlessly into your lifestyle.",
+      "id": "7dd8e85bc033a193",
+      "title": "ENGO® 3 Photochromique - Données en temps réel pour les athlètes d ...",
+      "url": "https://fr.engoeyewear.com/fr/products/engo-3-photochromic",
+      "summary": "Pour les athlètes de haut niveau axés sur les données, ENGO 3 permet un accès instantané et intuitif aux données en temps réel, directement dans leur champ de vision. Entraînez-vous et concourez à la vitesse du regard, avec ENGO.",
       "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "retail"
-      ],
-      "primary_type": "retail",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "b82c9370aac63ce7",
-      "title": "Visium Pro 2025 – globalreviews.blog",
-      "url": "https://globalreviews.blog/visium-pro-2025/",
-      "summary": "Instead, Visium Pro is designed to address the underlying factors behind vision decline — helping adults 40+ maintain clarity, confidence, and independence in their daily lives.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
+      "query": "ENGO smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -2557,40 +1457,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "443e4e75f711e9e3",
-      "title": "Visium Technologies Partners with Pro-Profit Consulting to Bring ...",
-      "url": "https://www.financialcontent.com/article/accwirecq-2025-8-14-visium-technologies-partners-with-pro-profit-consulting-to-bring-advanced-iot-asset-tracking-solutions-to-angola",
-      "summary": "The partnership enables Visium to leverage Pro-Profit's on-ground capabilities for implementation, compliance, and client relationships while Pro-Profit gains access to world-class IoT and AI technology. \"This partnership represents a strategic approach to international market expansion,\" said Mark Lucky, CEO of Visium Technologies.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "d8d3362a46097252",
-      "title": "Wake County Animal Center Adoption Gallery",
-      "url": "https://pets.wake.gov/",
-      "summary": "Animal Center Visit the center to see all of our amazing pets available for adoption! Learn More",
+      "id": "991972bf3eede119",
+      "title": "ESPN IS THE HOME OF MLB.TV.",
+      "url": "https://plus.espn.com/mlbtv",
+      "summary": "NHL SportsCenter, College GameDay, First Take, and more ESPN Originals, 30 for 30s, E60s Disney+: Stream movies and shows from Disney, Pixar, Marvel, Star Wars, National Geographic, and more Hulu: Originals, complete seasons, award-winning films, adult animation, and more All CW Sports live events *Effective at the end of the billing period ...",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
@@ -2605,9 +1475,522 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "model"
+        "news"
       ],
-      "primary_type": "model",
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "308dfc1077b0bb5e",
+      "title": "ESPN Select & Unlimited in bundled subscriptions with Disney+ and Hulu",
+      "url": "https://support.espn.com/hc/en-us/articles/13625304066836-ESPN-Select-Unlimited-in-bundled-subscriptions-with-Disney-and-Hulu",
+      "summary": "ESPN Select: With an ESPN Select subscription, you can expect to see content from the ESPN+ library. Watch thousands of live sporting events, the 30 for 30 library, and on-demand sports content, including games, news highlights, ESPN Originals, and more. You can stream directly on the ESPN app or access content on the Disney+ and Hulu apps.*",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video",
+        "tool"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b081b0f90ce3e24b",
+      "title": "Log In - ESPN",
+      "url": "https://www.espn.com/login",
+      "summary": "Log In",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "d4881f9dce948e21",
+      "title": "Los Angeles, CA - National Weather Service",
+      "url": "https://www.weather.gov/lox/",
+      "summary": "NOAA National Weather Service Los Angeles, CA There is a high risk for life threatening/damaging flooding for San Luis Obispo Co, Santa Barbara Co, Ventura Co and LA Co from 1AM to 10 PM on Tuesday. Expected Impacts: Significant urban roadway flooding, damaging debris flows likely in recent burn scars, numerous rockslides and mudslides in mountains, canyon roadways and vulnerable areas ...",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4fa264c7d0132dbc",
+      "title": "Los Angeles, CA - National Weather Service",
+      "url": "https://www.weather.gov/zla/",
+      "summary": "Los Angeles Center Weather Service Unit (ZLA) Mission: Los Angeles Center Weather Service Unit Center Weather Service meteorologists provide weather support and consultation to FAA air traffic managers and controllers. Rerouting of aircraft around hazardous weather is based largely on forecasts provided by the CWSU meteorologist. National products issued by the CWSU meteorologist include ...",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "0a29c7305853f8b7",
+      "title": "National Weather Service",
+      "url": "https://forecast.weather.gov/product.php?site=SGX&issuedby=LOX&product=AFD&format=CI&version=1&glossary=1",
+      "summary": "933 FXUS66 KLOX 281653 AFDLOX Area Forecast Discussion National Weather Service Los Angeles/Oxnard CA 853 AM PST Sat Nov 28 2026 .SYNOPSIS...28/212 AM. A cooling trend will kick off today as the offshore flow subsides and turns onshore. Sunday, the first in a series of storms will move through the region. The first chance for rain will be Sunday afternoon through Monday. A much stronger system ...",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "82b51032ca899b89",
+      "title": "Oxnard Weather Office - National Weather Service",
+      "url": "https://www.weather.gov/lox/office",
+      "summary": "OFFICE OVERVIEW We are the National Weather Service Office responsible for providing weather information for Los Angeles, Ventura, Santa Barbara, and San Luis Obispo counties, as well as adjacent coastal waters out 60 nautical miles.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3eb675b576d149de",
+      "title": "THE 10 BEST Restaurants in Long Beach - Tripadvisor",
+      "url": "https://www.tripadvisor.com/Restaurants-g32648-Long_Beach_California.html",
+      "summary": "Tequila Jack's Mexican Restaurant & Cantina. The food and drink were great and... 10. Yard House is always one of our favorite chain restaurants and Long Beach Yard... Nice Restaurant. Great service, huge beer selection. 11. Saint & Second.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8ee0386596fcbdd9",
+      "title": "The 30 Best Restaurants in Colorado Springs - Springsmag",
+      "url": "https://springsmag.com/best-restaurants-in-colorado-springs/",
+      "summary": "Here are our Top 30 best places to eat in the Springs in 2026. Find your new favorite hot spot here, and watch for ongoing updates as the dining scene changes. Executive Chef Ricky Biswas creates culinary artistry like this steak and beet salad at Roth's Sea and Steak. Photo by Souders Studio, courtesy of Roth's.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "baa85766636f2692",
+      "title": "The 38 Best Restaurants in Seattle | Eater Seattle",
+      "url": "https://seattle.eater.com/maps/best-restaurants-seattle-38",
+      "summary": "An all-day Central American cafe serving chicken mole tamales, an affordable dim sum destination in the CID, and a Thai restaurant channeling South Asian night markets are among the top picks for dining out in Seattle this fall.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "713c2d9e10154a37",
+      "title": "The 50 Best Restaurants in Philadelphia: 2026",
+      "url": "https://www.phillymag.com/restaurants/50-best-restaurants/",
+      "summary": "Our highly anticipated guide to the most exciting, compelling, and provocative restaurants in Philly right now.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8e5e55960459c2be",
+      "title": "Time Series Viewer - National Weather Service",
+      "url": "https://www.weather.gov/wrh/timeseries?site=KLAX",
+      "summary": "Weather.gov > Western Region Headquarters > Time Series Viewer Local Forecast Offices A-K Boise ID Billings MT Eureka CA Flagstaff AZ Glasgow MT San Joaquin Valley/Hanford CA Local Forecast Offices L-Z Elko NV Los Angeles/Oxnard CA Medford OR Missoula MT San Fransisco Bay/Monterey CA Spokane WA Pendleton OR Pocatello ID Portland OR Phoenix AZ ...",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "05339fd721988106",
+      "title": "Volkswagen Dealership in Janesville WI | New & Used Cars | Frank ...",
+      "url": "https://www.janesvillevw.com/",
+      "summary": "Our new Volkswagen inventory in Janesville gives southern Wisconsin shoppers a range of SUVs, sedans and performance-oriented models to compare. Current inventory is centered around models such as the Volkswagen Tiguan, Atlas, Atlas Cross Sport, Jetta, Taos, Jetta GLI and Golf GTI.",
+      "discovery_channel": "broad_web",
+      "query": "Volkswagen Smart Glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "13ae88eb9f01cc45",
+      "title": "AI encryption scare ebbs, but new security fears emerge",
+      "url": "https://www.reuters.com/legal/government/ai-encryption-scare-ebbs-new-security-fears-emerge-2026-11-30/",
+      "summary": "After days of speculation, including by Elon Musk, that AI might have cracked the encryption protecting much of the internet, the feared breach appears not to have materialized, at least for now.",
+      "discovery_channel": "adjacent+community",
+      "query": "AI smart glasses real world test reddit; AI wearable camera",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "policy",
+        "community"
+      ],
+      "primary_type": "policy",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "67427a77705ebbc1",
+      "title": "AI promised a revolution. Companies are still waiting. | Reuters",
+      "url": "https://www.reuters.com/business/business-leaders-agree-ai-is-future-they-just-wish-it-worked-right-now-2025-12-16/",
+      "summary": "Executives say they still believe generative AI will eventually transform their businesses, but they are reconsidering how quickly that will happen within their organizations.",
+      "discovery_channel": "adjacent+community",
+      "query": "AI smart glasses real world test reddit; AI wearable camera",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "cc692e8d86212400",
+      "title": "Body of AI: Scaling for the next generation of physical ...",
+      "url": "https://plus.reuters.com/tdk-body-of-ai",
+      "summary": "AI is rapidly moving beyond software into the physical world, powering robots, devices, and systems that interact with their real-world environment. In this fireside chat, Taro Ikushima, Corporate Officer and General Manager of TDK's Corporate Strategy Headquarters, joins Josh London, Head of Reuters Professional, to explore the hardware backbone of this new era. From physical AI and emerging ...",
+      "discovery_channel": "adjacent+community",
+      "query": "AI smart glasses real world test reddit; AI wearable camera",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "0481705394518b83",
+      "title": "Smart bots: China's sex doll makers jump on AI drive",
+      "url": "https://widerimage.reuters.com/story/smart-bots-chinas-sex-doll-makers-jump-on-ai-drive",
+      "summary": "Amid Beijing's push to turn the country into an artificial intelligence (AI) powerhouse and embed the technology in all facets of life, some Chinese entrepreneurs are taking the expertise to a new frontier: sex dolls.",
+      "discovery_channel": "adjacent+community",
+      "query": "AI smart glasses real world test reddit; AI wearable camera",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "76ed8a1e8bb27f65",
+      "title": "US judge balks at lawyer using AI to answer questions in ...",
+      "url": "https://www.reuters.com/legal/litigation/us-judge-balks-lawyer-using-ai-answer-questions-court-2026-11-30/",
+      "summary": "A US judge has barred lawyers from relying on AI platforms to formulate real-time answers in her court after an attorney repeatedly used a chatbot to respond to her questions at a hearing in his ...",
+      "discovery_channel": "adjacent+community",
+      "query": "AI smart glasses real world test reddit; AI wearable camera",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "policy",
+        "community"
+      ],
+      "primary_type": "policy",
       "routing_targets": [
         "reject_noise"
       ],
