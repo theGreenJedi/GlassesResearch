@@ -1,39 +1,44 @@
 {
   "schema": 3,
-  "discovered_utc": "2026-12-01T02:58:42.655857+00:00",
-  "candidate_count": 38,
-  "classifier_irrelevant_count": 27,
+  "discovered_utc": "2026-12-01T07:02:03.472032+00:00",
+  "candidate_count": 83,
+  "classifier_irrelevant_count": 60,
   "precision_rejected_count": 0,
   "channel_counts": {
-    "adjacent": 10,
-    "broad_web": 22,
-    "developer": 5,
-    "manufacturer_catalog": 1
+    "adjacent": 18,
+    "broad_web": 48,
+    "developer": 15,
+    "manufacturer_catalog": 1,
+    "research": 1
   },
   "relationship_counts": {
-    "direct": 1,
+    "direct": 5,
     "enabling": 0,
-    "adjacent": 10,
+    "adjacent": 18,
     "speculative": 0,
-    "irrelevant": 27
+    "irrelevant": 60
   },
   "type_counts": {
-    "model": 4,
-    "video": 6,
-    "news": 19,
+    "model": 10,
+    "review": 1,
+    "video": 3,
+    "news": 42,
     "research": 3,
-    "tool": 5,
-    "sdk": 6,
-    "policy": 4,
-    "retail": 3,
-    "rumor": 1
+    "tool": 17,
+    "sdk": 16,
+    "optics": 1,
+    "retail": 5,
+    "community": 10
   },
   "routing_counts": {
-    "adjacent_radar": 10,
+    "adjacent_radar": 18,
+    "deep_research": 3,
     "development_hacking": 1,
-    "model_catalog_review": 4,
-    "reject_noise": 27,
-    "research_news_review": 11,
+    "model_catalog_review": 2,
+    "reject_noise": 60,
+    "report_card_evidence": 3,
+    "research_news_review": 23,
+    "research_optics": 1,
     "retail_rebrand_review": 1
   },
   "policy": {
@@ -48,13 +53,46 @@
   "collector_errors": [],
   "candidates": [
     {
-      "id": "9f0983d83c6bfbd7",
-      "title": "Manufacturer catalog lead: Sale 20% off smart glasses, up to 34% on select styles",
-      "url": "https://lucyd.co/pages/early-black-friday",
-      "summary": "Same-domain catalog/developer link discovered from https://lucyd.co/",
+      "id": "d159f746006be30a",
+      "title": "ENGO engo3 Titanium — specs, generations & status · Wearable Index",
+      "url": "https://wearableindex.com/devices/engo3-titanium/",
+      "summary": "The ENGO engo3 Titanium is a pair of smart glasses, shipping since 2026. Limited-run sports HUD with 3D-printed titanium temples, putting 40+ running and cycling metrics in a sunlight-readable color OLED display for 24+ hours.",
+      "discovery_channel": "broad_web",
+      "query": "ENGO smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "shipping"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: smart glasses",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "35d7c52425c34c1e",
+      "title": "Manufacturer catalog lead: May 14, 2026 How Much Are Smart Glasses in 2026? Average Cost & Buying Guide View More",
+      "url": "https://www.rayneo.com/blogs/news/how-much-are-smart-glasses-average-cost",
+      "summary": "Same-domain catalog/developer link discovered from https://www.rayneo.com/collections/smart-glasses",
       "discovery_channel": "manufacturer_catalog",
       "query": "",
-      "source": "https://lucyd.co/",
+      "source": "https://www.rayneo.com/collections/smart-glasses",
       "source_lane": "research_radar",
       "materiality_score": 3,
       "keyword_hits": [],
@@ -67,15 +105,13 @@
       "relationship": "direct",
       "content_types": [
         "model",
-        "sdk",
-        "retail"
+        "sdk"
       ],
       "primary_type": "model",
       "routing_targets": [
         "research_news_review",
         "model_catalog_review",
-        "development_hacking",
-        "retail_rebrand_review"
+        "development_hacking"
       ],
       "triage_priority": "normal",
       "publication_eligible": true,
@@ -83,15 +119,678 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "e7531e0867da02c6",
-      "title": "Minn Kota Trolling Motors and Accessories - FishUSA",
-      "url": "https://www.fishusa.com/minn-kota/",
-      "summary": "Minn Kota trolling motors, boating equipment, and fishing electronics. Wide selection, fast shipping & excellent customer service. Buy now; ship today. Get the best Minn Kota fishing products at FishUSA.",
+      "id": "46bf9bfd97ce69f4",
+      "title": "ENGO engo3 - Smart Glasses Geek",
+      "url": "https://smartglassesgeek.com/glasses/engo3/",
+      "summary": "The ENGO engo3 is an AR sports HUD glasses by French brand ENGO, built for runners and cyclists. A multi-colour micro-OLED floats pace, heart rate and power zones a few meters ahead, fed live by Garmin or Apple Watch.",
+      "discovery_channel": "broad_web",
+      "query": "ENGO smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "video",
+        "optics"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "research_news_review",
+        "report_card_evidence",
+        "research_optics"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: hud glasses, smart glasses",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3ff0868c2de2e85f",
+      "title": "ENGO engo3 Titanium - Smart Glasses Geek",
+      "url": "https://smartglassesgeek.com/glasses/engo3-titanium/",
+      "summary": "The ENGO engo3 Titanium is a limited edition of the engo3 AR sports glasses: 500 numbered pairs with a 3D-printed titanium frame that brings the weight down to 28.9 g. Same colour heads-up display for runners and cyclists, fed by Garmin, Suunto or Apple Watch, rated for 24 hours.",
+      "discovery_channel": "broad_web",
+      "query": "ENGO smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "video"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "research_news_review",
+        "report_card_evidence"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: smart glasses",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "d4cc7bee7360d5f3",
+      "title": "Intelligent Eyewear with Gemini | Google",
+      "url": "https://glasses.google/",
+      "summary": "Meet intelligent eyewear powered by Gemini. Stylish smart glasses designed for all-day comfort, featuring hands-free help, real-time translation, open-ear speakers, and an ultra-wide 12 MP camera.",
+      "discovery_channel": "research",
+      "query": "smart eyewear site:media.mit.edu",
+      "source": "Bing web RSS",
+      "source_lane": "research",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "research"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "research_news_review",
+        "deep_research"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: smart glasses",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "93eb50979a89efce",
+      "title": "Awe Quiz - Greater Good",
+      "url": "https://greatergood.berkeley.edu/quizzes/take_quiz/awe",
+      "summary": "Could your life be more awesome? The scientific study of awe is relatively new; the Greater Good Science Center’s director, Dacher Keltner, has been one of its pioneers. Already studies have linked it to better health and increased generosity, and researchers are zeroing in on how to cultivate ...",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "study"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "research"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "research_news_review",
+        "deep_research",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c51acd76856628b6",
+      "title": "THE BEST 10 RESTAURANTS IN GARDENA, CA - (2026 GUIDE) - VERIFIED ... - Yelp",
+      "url": "https://www.yelp.com/search?cflt=restaurants&find_loc=gardena%2C+ca",
+      "summary": "What are people saying about restaurants in Gardena, CA? This is a review for restaurants in Gardena, CA: \"Loved that we found a place open late enough to get food after the BTS concert. Almost everyone in the restaurant came from the concert and it was PACKED. With that said, we were really hungry and it took them 30 minutes to get the food out.",
+      "discovery_channel": "adjacent",
+      "query": "near-eye display optics",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "review"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "review"
+      ],
+      "primary_type": "review",
+      "routing_targets": [
+        "research_news_review",
+        "report_card_evidence",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "9f1aa81c739201bb",
+      "title": "Why Your Brain Needs to Dream - Greater Good",
+      "url": "https://greatergood.berkeley.edu/article/item/why_your_brain_needs_to_dream",
+      "summary": "Research shows that dreaming is not just a byproduct of sleep, but serves its own important functions in our well-being.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "research"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "research"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "research_news_review",
+        "deep_research",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1ccb60be5781b755",
+      "title": "COASTAL NORTH TOWN CENTER - DICK'S Sporting Goods",
+      "url": "https://stores.dickssportinggoods.com/sc/north-myrtle-beach/1139/",
+      "summary": "Stop into DICK’S Sporting Goods in North Myrtle Beach SC and shop the best holiday deals on sports gear, equipment, apparel, shoes, trading cards and more. Take care of everyone on your list with the season’s best gifts and stocking stuffers from top brands like Nike, On, UGG, FP Movement & more.",
       "discovery_channel": "adjacent",
       "query": "electrochromic eyeglass lenses",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
-      "materiality_score": 2,
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a7c8c58c81e032c0",
+      "title": "DICK'S Sporting Goods - Official Site - Every Season Starts at DICK'S",
+      "url": "https://www.dickssportinggoods.com/",
+      "summary": "On the search for deals? Start your Cyber Week shopping now! Learn More Best Golf Gifts For the experienced competitor to the beginner player, we have something for every golfer Learn More Best Basketball Hoops Score a gift the whole family will enjoy year-round Learn More Best Price Guarantee If You Find a Lower Price, We’ll Match It. Learn More Free One-Hour Pickup Curbside or In-Store ...",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "research_news_review",
+        "retail_rebrand_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "dd3f6eafb41b9d61",
+      "title": "Doing Something Creative Can Boost Your Well-Being",
+      "url": "https://greatergood.berkeley.edu/article/item/doing_something_creative_can_boost_your_well_being",
+      "summary": "Among other things, the questions asked how much time they’d spent in creative endeavors each day, and about their well-being: their levels of positive emotion, negative emotion, and what the researchers called “flourishing”—an overall sense of meaning, purpose, engagement, and social connection in their lives.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1ff0a552b6d588f4",
+      "title": "Happiness at Work Quiz - Greater Good",
+      "url": "https://greatergood.berkeley.edu/quizzes/take_quiz/happiness_at_work",
+      "summary": "When you're done, you'll get your happiness-at-work score, along with ideas for cultivating more happiness at work. Any responses submitted here will never be shared with any organization outside the Greater Good Science Center under any circumstances, ever. All responses are anonymized and only used in aggregate for evaluation purposes.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "25b20a9d4bc8aa37",
+      "title": "How to Survive Your Midlife Blues - Greater Good",
+      "url": "https://greatergood.berkeley.edu/article/item/how_to_survive_your_midlife_blues",
+      "summary": "Rauch points to the work of Jonathan Haidt, who has found that making progress toward our goals—rather than achieving our goals—and living a life of purpose are what lead to lasting happiness. So, instead of going for a full-tilt reorganization of your life, think about making incremental changes that will bring smaller boosts of positivity.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "56873962040935a4",
+      "title": "Is a Happy Life Different from a Meaningful One? - Greater Good",
+      "url": "https://greatergood.berkeley.edu/article/item/happy_life_different_from_meaningful_life",
+      "summary": "A scientific controversy about the relationship between meaning and happiness raises fundamental questions about how to live a good life.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "57f84906fc211172",
+      "title": "Soccer Gear & Equipment - DICK'S Sporting Goods",
+      "url": "https://www.dickssportinggoods.com/c/soccer-gear-equipment",
+      "summary": "Work on your footwork with soccer gear and equipment from DICK'S. Find soccer cleats and professional soccer balls to help you perform on the pitch.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c07765c37b680ddc",
+      "title": "Sporting Goods Store in Bel Air, MD 21014 | Holiday Deals at DICK'S",
+      "url": "https://stores.dickssportinggoods.com/md/bel-air/1534/",
+      "summary": "Stop into DICK’S Sporting Goods in Bel Air MD and shop the best holiday deals on sports gear, equipment, apparel, shoes, trading cards and more. Take care of everyone on your list with the season’s best gifts and stocking stuffers from top brands like Nike, On, UGG, FP Movement & more.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "47356c8640823322",
+      "title": "Sporting Goods Store in Canton, OH 44718 | Holiday Deals at DICK'S",
+      "url": "https://stores.dickssportinggoods.com/oh/canton/5203/",
+      "summary": "Stop into DICK’S Sporting Goods in Canton OH and shop the best holiday deals on sports gear, equipment, apparel, shoes, trading cards and more. Take care of everyone on your list with the season’s best gifts and stocking stuffers from top brands like Nike, On, UGG, FP Movement & more.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "d3bebe2ddf480be2",
+      "title": "Sporting Goods Store in Corpus Christi, TX 78411 | Holiday Deals at DICK'S",
+      "url": "https://stores.dickssportinggoods.com/tx/corpus-christi/1113/",
+      "summary": "Stop into DICK’S Sporting Goods in Corpus Christi TX and shop the best holiday deals on sports gear, equipment, apparel, shoes, trading cards and more. Take care of everyone on your list with the season’s best gifts and stocking stuffers from top brands like Nike, On, UGG, FP Movement & more.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "cbd6a1ad0246d78c",
+      "title": "Sporting Goods Store in Deptford, NJ 08096 | Holiday Deals at DICK'S",
+      "url": "https://stores.dickssportinggoods.com/NJ/deptford/1379/",
+      "summary": "Stop into DICK’S Sporting Goods in Deptford NJ and shop the best holiday deals on sports gear, equipment, apparel, shoes, trading cards and more. Take care of everyone on your list with the season’s best gifts and stocking stuffers from top brands like Nike, On, UGG, FP Movement & more.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a2f37fbb165fb4f0",
+      "title": "Sporting Goods Store in Erie, PA 16565 | Holiday Deals at DICK'S",
+      "url": "https://stores.dickssportinggoods.com/pa/erie/1538/",
+      "summary": "Stop into DICK’S Sporting Goods in Erie PA and shop the best holiday deals on sports gear, equipment, apparel, shoes, trading cards and more. Take care of everyone on your list with the season’s best gifts and stocking stuffers from top brands like Nike, On, UGG, FP Movement & more.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c64b54a82bde7040",
+      "title": "Sporting Goods Store in Lafayette, LA 70508 | Holiday Deals at DICK'S",
+      "url": "https://stores.dickssportinggoods.com/la/lafayette/1588/",
+      "summary": "Stop into DICK’S Sporting Goods in Lafayette LA and shop the best holiday deals on sports gear, equipment, apparel, shoes, trading cards and more. Take care of everyone on your list with the season’s best gifts and stocking stuffers from top brands like Nike, On, UGG, FP Movement & more.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8a41d926863cfeee",
+      "title": "Sporting Goods Store in Midland, TX 79705 | Holiday Deals at DICK'S",
+      "url": "https://stores.dickssportinggoods.com/tx/midland/1371/",
+      "summary": "Stop into DICK’S Sporting Goods in Midland TX and shop the best holiday deals on sports gear, equipment, apparel, shoes, trading cards and more. Take care of everyone on your list with the season’s best gifts and stocking stuffers from top brands like Nike, On, UGG, FP Movement & more.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e28dfc457578d4c0",
+      "title": "Three Ways to See Meaning in Your Life - Greater Good",
+      "url": "https://greatergood.berkeley.edu/article/item/three_ways_to_see_meaning_in_your_life",
+      "summary": "In a series of articles, podcast episodes, and other resources, we’re exploring why and how to deepen your sense of purpose at different stages of life. Of all of the facets of meaning, coherence likely represents a basic psychological need.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4e0b566098dce1f2",
+      "title": "Blue Modern Wall Sconces You'll Love - Wayfair",
+      "url": "https://www.wayfair.com/lighting/sb2/blue-modern-wall-sconces-c416508-a123813~454335-a154686~516597.html",
+      "summary": "Shop Wayfair for all the best Blue Modern Wall Sconces. Enjoy Free Shipping on most stuff, even big stuff.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 4,
       "keyword_hits": [
         "shipping"
       ],
@@ -101,281 +800,99 @@
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "adjacent",
+      "relationship": "irrelevant",
       "content_types": [
-        "model"
+        "model",
+        "tool",
+        "sdk"
       ],
       "primary_type": "model",
       "routing_targets": [
-        "research_news_review",
-        "model_catalog_review",
-        "adjacent_radar"
+        "reject_noise"
       ],
       "triage_priority": "low",
       "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "c9adb8632821532e",
-      "title": "Minn Kota - Homepage - Minn Kota",
-      "url": "https://minnkota.com.au/",
-      "summary": "THIS IS MINN KOTA We build the toughest, most innovative trolling motors. The fastest, quietest, deepest-reaching shallow water anchors. And the most advanced battery chargers ever made. No matter what comes next, just know that it’ll keep you on the water, on the fish, and right smack in the middle of the thing that matters most to you.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
+      "id": "ae6b9defa74714a8",
+      "title": "Blue Wall Sconces | Blue Wall Sconce Light - Wayfair",
+      "url": "https://www.wayfair.com/lighting/sb1/blue-wall-sconces-c416508-a123813~454335.html",
+      "summary": "Shop Wayfair for all the best Blue Wall Sconces. Enjoy Free Shipping on most stuff, even big stuff.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
+      "source_lane": "research_radar",
+      "materiality_score": 4,
+      "keyword_hits": [
+        "shipping"
+      ],
       "status": "candidate",
       "disposition": "collected",
       "evidence_class": "secondary",
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "adjacent",
+      "relationship": "irrelevant",
       "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "a63cd4a4b7dc9c63",
-      "title": "Minn Kota Trolling Motors & Accessories | Bass Pro Shops",
-      "url": "https://www.basspro.com/b/minn-kota-humminbird-trolling-motors-sonar-gps",
-      "summary": "Find exclusive deals on freshwater and saltwater trolling motors from Minn Kota for all boats. Shop trolling motor parts & accessories at Bass Pro Shops.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "e5005dde6ff42f4b",
-      "title": "Minn Kota Trolling Motors | Freshwater & Saltwater Models",
-      "url": "https://www.trollingmotors.net/pages/minn-kota-trolling-motor",
-      "summary": "Shop Minn Kota trolling motors for freshwater and saltwater fishing. Compare Ulterra, Terrova, Ultrex, PowerDrive, Riptide and more.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "8e31aacbebb9bc21",
-      "title": "Minn Kota – Trolling Motors, Shallow Water Anchors, and ...",
-      "url": "https://minnkota.co.nz/",
-      "summary": "Freshwater Trolling Motors Built to outlast, outmuscle and outperform, we make the toughest, most innovative trolling motors for freshwater fishing.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "e00c4be58b4bbbe4",
-      "title": "Minn Kota® Ulterra Trolling Motors | Auto Stow/Deploy and ...",
-      "url": "https://www.trollingmotors.net/collections/minn-kota-ulterra",
-      "summary": "The Minn Kota Ulterra is the world's most advanced trolling motor - it's the only motor available with auto stow/deploy and power trim. The latest freshwater Ulterra model includes Minn Kota's all-new Advanced GPS, redesigned remote, additional auto-navigation features and Humminbird networking compatibility.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "model"
+        "model",
+        "tool",
+        "sdk"
       ],
       "primary_type": "model",
       "routing_targets": [
-        "research_news_review",
-        "model_catalog_review",
-        "adjacent_radar"
+        "reject_noise"
       ],
       "triage_priority": "low",
       "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "a6b2ac9a427732ca",
-      "title": "Shop Trolling Motors - Minn Kota",
-      "url": "https://minnkota.johnsonoutdoors.com/us/shop/trolling-motors",
-      "summary": "Minn Kota offers freshwater and saltwater trolling motors with different mounting styles, thrust levels and control options to fit a range of boats and fishing setups.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
+      "id": "b11a376cf15c5af2",
+      "title": "Modern Blue Wall Sconces - Lightopia",
+      "url": "https://www.lightopia.com/Store/nav/Category-Wall-Sconces+Color-Blue",
+      "summary": "Shop for Modern Blue Wall Sconces at Lightopia.com. Offering a wide selection of modern lighting to brighten your space and free shipping on all orders!",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
+      "source_lane": "research_radar",
+      "materiality_score": 4,
+      "keyword_hits": [
+        "shipping"
+      ],
       "status": "candidate",
       "disposition": "collected",
       "evidence_class": "secondary",
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "adjacent",
+      "relationship": "irrelevant",
       "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "94849f627f335a83",
-      "title": "The New Minn Kota® | One Seamless Fishing System",
-      "url": "https://minnkota.johnsonoutdoors.com/us",
-      "summary": "Minn Kota® Ultrex trolling motors give you the control and responsiveness needed to fish around cover and structure thanks to enhanced Spot-Lock® with up to a 50% tighter hold*, and new features like Draw & Navigate™ and Intelligent Depth Control™.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "177324c6951c9555",
-      "title": "Trolling Motor Selection Guide - Minn Kota",
-      "url": "https://minnkota-help.johnsonoutdoors.com/hc/en-us/articles/23982480905495-Trolling-Motor-Selection-Guide",
-      "summary": "The Trolling Motor Selection Guide above will walk you through the available features for trolling motors and then recommend the best motor (s) based on your choices.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "model"
+        "model",
+        "tool",
+        "sdk"
       ],
       "primary_type": "model",
       "routing_targets": [
-        "research_news_review",
-        "model_catalog_review",
-        "adjacent_radar"
+        "reject_noise"
       ],
       "triage_priority": "low",
       "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "8fe8b21c8e3d653d",
-      "title": "Trolling Motors - Minn Kota",
-      "url": "https://minnkota.com.au/minn-kota-shop-accessories/minn-kota-shop-accessories-trolling-motors/",
-      "summary": "Minn Kota? Corded Foot Pedal – For Terrova/Riptide Terrova 2017 to 2024 versions $639.00",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
+      "id": "c61e57926ce9960a",
+      "title": "Amazon.com: Blue Sconce",
+      "url": "https://www.amazon.com/blue-sconce/s?k=blue+sconce",
+      "summary": "Decorative ceramic accents add colorful modern-vintage character to vanities, bedrooms and hallways. Contains at least 50% recycled material.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
+      "source_lane": "research_radar",
+      "materiality_score": 3,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -383,25 +900,58 @@
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "adjacent",
+      "relationship": "irrelevant",
       "content_types": [
-        "news"
+        "tool",
+        "sdk",
+        "retail"
       ],
-      "primary_type": "news",
+      "primary_type": "tool",
       "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
+        "reject_noise"
       ],
       "triage_priority": "low",
       "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "45740a3ef086b1e3",
-      "title": "2026 Seattle Seahawks Rosters, Stats, Schedule, Team Draftees ...",
-      "url": "https://www.pro-football-reference.com/teams/sea/2026.htm",
-      "summary": "Check out the 2026 Seattle Seahawks Roster, Stats, Schedule, Team Draftees, Injury Reports and more on Pro-Football-Reference.com.",
+      "id": "7ad598dd9d011a5e",
+      "title": "Amazon.com: Blue Wall Sconce",
+      "url": "https://www.amazon.com/blue-wall-sconce/s?k=blue+wall+sconce",
+      "summary": "Discover blue wall sconces in contemporary and farmhouse designs for any room in your home.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
+        "retail"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3067d2758ae836f2",
+      "title": "Blue Modern Wall Lights | Wall Lamps & Sconces | Lumens",
+      "url": "https://www.lumens.com/wall-lights/blue-modern/",
+      "summary": "Shop wall lights, wall lamps, and sconces for every room, hardwired and plug-in designs curated from designer brands at Lumens.",
       "discovery_channel": "developer",
       "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
@@ -429,74 +979,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "28a77ce3fceda1a5",
-      "title": "Seattle Seahawks - Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Seattle_Seahawks",
-      "summary": "The Seattle Seahawks are a professional American football team based in Seattle. The Seahawks compete in the National Football League (NFL) as a member of the National Football Conference (NFC) West division. They have played their home games at Lumen Field in Seattle's SoDo neighborhood since 2002.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "research",
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "research",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "04b130f6ef2004f8",
-      "title": "Seattle Seahawks News, Scores, Stats, Schedule | NFL.com",
-      "url": "https://www.nfl.com/teams/seattle-seahawks/",
-      "summary": "Find news, video, standings, scores and schedule information for the Seattle Seahawks.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "video",
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "video",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "27b17b58f3d08f09",
-      "title": "Seattle Seahawks Team Records, Leaders, and League Ranks ...",
-      "url": "https://www.pro-football-reference.com/teams/sea/index.htm",
-      "summary": "Checkout the Seattle Seahawks Records, Top 12 Leaders, League Ranks, history and more on Pro-Football-Reference.com",
+      "id": "7bbfc4dd41ce5656",
+      "title": "Blue Wall Sconce - Etsy",
+      "url": "https://www.etsy.com/market/blue_wall_sconce",
+      "summary": "Discover enchanting blue wall sconces, perfect for adding a touch of color and light. Explore handcrafted, vintage, and modern designs, from elegant brass fixtures to unique resin creations.",
       "discovery_channel": "developer",
       "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
@@ -524,10 +1010,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "e8374b9992347a92",
-      "title": "Seattle Seahawks | Pro Football Hall of Fame",
-      "url": "https://www.profootballhof.com/teams/seattle-seahawks",
-      "summary": "In 2013, the Seahawks won Super Bowl XLVIII. The Seattle Seahawks have 13 Pro Football Hall of Famers and 15 members in their Ring of Honor. There are four players and coaches in both the Hall of Fame and the Seahawks Ring of Honor.",
+      "id": "3fc60c846c0ba0be",
+      "title": "Blue Wall Sconces | Indoor Wall Sconce Lighting | Lumens",
+      "url": "https://www.lumens.com/wall-sconces/blue/",
+      "summary": "Shop wall sconces for hallways, bathrooms, and living rooms, hardwired and plug-in designs curated from designer brands at Lumens.",
       "discovery_channel": "developer",
       "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
@@ -555,27 +1041,29 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "328bf9c129fe0c8f",
-      "title": "All of our positions - Huawei Technologies Canada Co., Ltd.",
-      "url": "https://huaweicanada.recruitee.com/all-of-our-positions",
-      "summary": "All of our positions Edmonton Kingston Markham Montreal Montréal Ottawa Vancouver Waterloo",
+      "id": "bb40137428876202",
+      "title": "Can't activate Windows 11 on new PC. Says hardware changed?",
+      "url": "https://www.reddit.com/r/WindowsHelp/comments/1db7me2/cant_activate_windows_11_on_new_pc_says_hardware/",
+      "summary": "I just built a new gaming PC and installed Windows 11 via USB installation media. I signed in to my Microsoft account and bought an OEM key for Windows 11 Pro. But Windows won't let be activate, when I troubleshoot the activator it says hardware has changed (duh, it's a new PC) and says I can get a new key if I want.",
       "discovery_channel": "broad_web",
-      "query": "Huawei AI Glasses",
+      "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
+      "materiality_score": 3,
+      "keyword_hits": [
+        "oem"
+      ],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
       "gr_conclusion_authorized": false,
-      "attribution_required": false,
+      "attribution_required": true,
       "relationship": "irrelevant",
       "content_types": [
-        "news"
+        "community"
       ],
-      "primary_type": "news",
+      "primary_type": "community",
       "routing_targets": [
         "reject_noise"
       ],
@@ -585,16 +1073,50 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "852788e1867a928b",
-      "title": "Customs Consultant",
-      "url": "https://customssupport.recruitee.com/l/nl/customs-consultant",
-      "summary": "Customs Consultant Als Customs Consultant ben je de vertrouwde adviseur voor diverse klanten. Van kleine, ambitieuze bedrijven tot grote multinationals, jouw klanten rekenen op jouw deskundigheid. Je taken zullen variëren van het aanvragen van douanevergunningen (denk aan AEO, Douane entrepot, etc.) tot het geven van strategisch advies op het gebied van compliance en risicomanagement. Je ...",
+      "id": "75909591fcf35bc8",
+      "title": "Modern Blue Wall Sconces - 2Modern",
+      "url": "https://www.2modern.com/collections/blue-wall-sconces",
+      "summary": "Shop for Modern Blue Wall Sconces at 2Modern. Low Price Guarantee and Expert Service. Shop Now!",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
+        "retail"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "dda4235ecc87fd49",
+      "title": "Slide Preparation and Tissue Optimization: 4 Pro-Tips from Experts on ...",
+      "url": "https://www.10xgenomics.com/blog/slide-preparation-and-tissue-optimization",
+      "summary": "Back to Blog Slide Preparation and Tissue Optimization: 4 Pro-Tips from Experts on the Visium Spatial Gene Expression Solution (Part 1) We recently announced our Visium Spatial Gene Expression Scientific Challenge Winner!",
       "discovery_channel": "broad_web",
-      "query": "Huawei AI Glasses",
+      "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
+      "materiality_score": 3,
+      "keyword_hits": [
+        "announced"
+      ],
       "status": "candidate",
       "disposition": "collected",
       "evidence_class": "secondary",
@@ -603,9 +1125,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "news"
+        "model"
       ],
-      "primary_type": "news",
+      "primary_type": "model",
       "routing_targets": [
         "reject_noise"
       ],
@@ -615,10 +1137,228 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "e0124e380f9ee65d",
-      "title": "Football - Syracuse University Athletics",
-      "url": "https://cuse.com/sports/football/",
-      "summary": "Orange to Close Regular Season at Home Against Notre Dame Hatcher Earns ACC Offensive Receiver of the Week Honors Orange Drop Road Contest to Boston College 27",
+      "id": "c8cb5b6e25b9b8f9",
+      "title": "Sunrise & Sunset Times Today — Exact Times for Your Location",
+      "url": "https://suntimetoday.com/",
+      "summary": "What time is sunrise and sunset today at your location? Get exact sunrise, sunset, day length, golden hour and twilight times for any city in the world — updated daily.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f7c7e3dac3be4fd3",
+      "title": "Sunrise and Sunset Calendar 2026 - Sunset and sunrise times",
+      "url": "https://sunrise-sunset.org/calendar",
+      "summary": "You can see the sunrise and sunset calendar of any location of the world. If we are unable to find a location by its name, you can enter the latitude and longitude coordinates manually.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "23619cba0bd3870c",
+      "title": "Sunset and sunrise Times today/tomorrow in Seattle",
+      "url": "https://www.sunsetnmoonrise.com/sun-time/united-states/washington/seattle",
+      "summary": "What time is sunrise in Seattle, Washington, United States today? Sunrise in Seattle, Washington, United States today is at 07:36 AM local time. What time does it get dark in Seattle, Washington, United States? The sun sets at 04:22 PM. Full darkness arrives around civil dusk at 04:57 PM.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e4763ffd10499211",
+      "title": "Sunset Time Today: When Is Sunset Tonight? | Sunset Timer",
+      "url": "https://sunsettimer.com/",
+      "summary": "Tonight's sunset time at your exact location, plus sunrise, golden hour, blue hour, and twilight. Check today, tomorrow, or any city.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "768d2420e49fbc67",
+      "title": "Wall Sconces for Modern & Classic Lighting: Blue | Shades of Light",
+      "url": "https://www.shadesoflight.com/categories/wall-sconces?filterColor=Blue",
+      "summary": "Shop wall sconces in modern, classic and contemporary styles. Explore stylish wall lighting for living rooms, bedrooms, hallways, kitchens and bathrooms.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8e11d18da5b59b72",
+      "title": "What Time Does It Get Dark Tonight? Sunset by City",
+      "url": "https://brighterevenings.org/what-time-does-it-get-dark/",
+      "summary": "Find sunset and the end of civil, nautical and astronomical twilight for 29 U.S. cities. Choose a date, check local times and share your result.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a7b6ac4cfdee0b91",
+      "title": "Where to Buy Visium Pro Safely | Official Site & Pricing",
+      "url": "https://visiumprous.com/where-to-buy.html",
+      "summary": "Learn where to buy Visium Pro safely - the official website, current pricing, free shipping and the 60-day money-back guarantee. Avoid counterfeits.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "shipping"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "788864771bfbc449",
+      "title": "1450 W. Independent Avenue - Grand Junction - Hobby Lobby",
+      "url": "https://www.hobbylobby.com/stores/search/102",
+      "summary": "Hobby Lobby arts and crafts stores offer the best in project, party and home supplies. Visit us in person or online for a wide selection of products!",
       "discovery_channel": "broad_web",
       "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
@@ -645,103 +1385,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "16a93c31aecb5429",
-      "title": "Galpin Volkswagen of the San Fernando Valley: New & Used VW ...",
-      "url": "https://www.galpinvolkswagenofthesanfernandovalley.com/",
-      "summary": "Browse our vehicle inventory for new or used Volkswagen cars and SUVs for sale in North Hills at Galpin Volkswagen of the San Fernando Valley dealership near Los Angeles, CA.",
+      "id": "65977c1f7d937434",
+      "title": "1840 Dell Range Blvd - Cheyenne - Wyoming - Hobby Lobby",
+      "url": "https://www.hobbylobby.com/stores/search/164",
+      "summary": "Hobby Lobby arts and crafts stores offer the best in project, party and home supplies. Visit us in person or online for a wide selection of products!",
       "discovery_channel": "broad_web",
-      "query": "Volkswagen Smart Glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "retail"
-      ],
-      "primary_type": "retail",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "b351d629caec7fb0",
-      "title": "Here's what Miranda Rights are and why they are important",
-      "url": "https://www.cbsnews.com/video/what-miranda-rights-why-important/",
-      "summary": "Here's what Miranda Rights are and why they are important CBS News legal contributor Jessica Levinson takes a closer look at Miranda Rights and how they factored into the Supreme Court's decision ...",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "video",
-        "policy"
-      ],
-      "primary_type": "video",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "625bff45939ee358",
-      "title": "How Miranda Rights Work | STUFF YOU SHOULD KNOW - YouTube Music",
-      "url": "https://music.youtube.com/watch?v=AYK5g8uvIX4",
-      "summary": "Episode • Episodes from the Archives Sign in to create & share playlists, get personalized recommendations, and more.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "video"
-      ],
-      "primary_type": "video",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "4a95e01e23357ab4",
-      "title": "Interim opdrachten - Athora Netherlands",
-      "url": "https://athora.recruitee.com/interim",
-      "summary": "Interim Neem alvast een kijkje in ons kantoor Interim",
-      "discovery_channel": "broad_web",
-      "query": "Huawei AI Glasses",
+      "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -766,12 +1415,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "4e9d3c0626a065c2",
-      "title": "Kevin Kehr - Kundenberater - Vollzeit (German Speaking)",
-      "url": "https://kevinkehr.recruitee.com/o/kundenberater-vollzeit-german-speaking-148",
-      "summary": "Du bist eine durchsetzungsstarke Persönlichkeit, die klare Abläufe, Effizienz und Ergebnisse schätzt? Dann bist du bei uns genau richtig. Als Kundenberater stellst du sicher, dass unsere Kunden vom er",
+      "id": "66a21c97134a0d30",
+      "title": "200 S. Creasy Lane, Suite 2040 - Lafayette - Hobby Lobby",
+      "url": "https://www.hobbylobby.com/stores/search/133",
+      "summary": "Hobby Lobby arts and crafts stores offer the best in project, party and home supplies. Visit us in person or online for a wide selection of products!",
       "discovery_channel": "broad_web",
-      "query": "Huawei AI Glasses",
+      "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -796,12 +1445,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "a1db4620baa2c075",
-      "title": "Miranda Rights - HISTORY",
-      "url": "https://www.history.com/videos/miranda-rights",
-      "summary": "This Day In History brings us back to June 13th, 1966. Learn how the Miranda warning came to be for policeman across the United States. You have the right to remain silent was never used before ...",
+      "id": "005a48dedcd82e82",
+      "title": "261 Indian Lake Blvd, Ste 200 - Hendersonville - Hobby Lobby",
+      "url": "https://www.hobbylobby.com/stores/search/611",
+      "summary": "Hobby Lobby arts and crafts stores offer the best in project, party and home supplies. Visit us in person or online for a wide selection of products!",
       "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
+      "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -826,43 +1475,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "55021cc25a980556",
-      "title": "NV Lagardère Travel Retail Belgium - HR LEGAL (M/V)",
-      "url": "https://lagarderetravelretail.recruitee.com/l/fr/o/hr-legal-mv",
-      "summary": "Wil je jouw expertise in arbeidsrecht en sociale wetgeving verder uitbouwen? Als HR Legal bied je juridisch advies en ondersteun je het HR-team bij het uitwerken en toepassen van een sterk en correct",
+      "id": "8a173e31dd7cb8d0",
+      "title": "2805 Southwest Pkwy. - Wichita Falls - Texas - Hobby Lobby",
+      "url": "https://www.hobbylobby.com/stores/search/39",
+      "summary": "Hobby Lobby arts and crafts stores offer the best in project, party and home supplies. Visit us in person or online for a wide selection of products!",
       "discovery_channel": "broad_web",
-      "query": "Huawei AI Glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "policy",
-        "retail"
-      ],
-      "primary_type": "policy",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "e0f567c45640b926",
-      "title": "Otsuka Pharma GmbH - Lead Medical Affairs Nephrology DACH (m/w/d)",
-      "url": "https://otsukapharmagmbh.recruitee.com/o/lead-medical-affairs-nephrology-dach-mwd",
-      "summary": "Als Medical Affairs Lead Nephrologie DACH führen und entwickeln Sie das Medical-Advisor-Team in Deutschland, Österreich und der Schweiz. Sie sorgen für einen konsistenten DACH-Ansatz und stellen zugle",
-      "discovery_channel": "broad_web",
-      "query": "Huawei AI Glasses",
+      "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -887,10 +1505,190 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "3b7d48fc7bca8943",
-      "title": "Overview - ChatGPT",
-      "url": "https://chatgpt.com/overview/",
-      "summary": "ChatGPT helps you learn, create, and get things done. Ask questions, explore ideas, write content, analyze information, and more with AI.",
+      "id": "54428ce0359877b8",
+      "title": "4250 28th St. S.E. - Kentwood - Michigan - Store Finder | Hobby Lobby",
+      "url": "https://www.hobbylobby.com/stores/search/244",
+      "summary": "Hobby Lobby arts and crafts stores offer the best in project, party and home supplies. Visit us in person or online for a wide selection of products!",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "812ca5dda3ee3974",
+      "title": "489 Stillwater Avenue - Bangor - Maine - Store Finder | Hobby Lobby",
+      "url": "https://www.hobbylobby.com/stores/search/538",
+      "summary": "Hobby Lobby arts and crafts stores offer the best in project, party and home supplies. Visit us in person or online for a wide selection of products!",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e148ada8ce5e75e5",
+      "title": "6007 Wade Hampton Blvd. - Taylors - South Carolina - Hobby Lobby",
+      "url": "https://www.hobbylobby.com/stores/search/328",
+      "summary": "Hobby Lobby arts and crafts stores offer the best in project, party and home supplies. Visit us in person or online for a wide selection of products!",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "7062a57a315d8562",
+      "title": "9 \"David Isenor\" profiles | LinkedIn",
+      "url": "https://www.linkedin.com/pub/dir/david/isenor",
+      "summary": "There are 9 professionals named \"David Isenor\", who use LinkedIn to exchange information, ideas, and opportunities.",
+      "discovery_channel": "broad_web",
+      "query": "smartglasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5693c2107c2581c2",
+      "title": "Agentic AI Platform for Life Sciences | Visium",
+      "url": "https://www.visium.com/solutions",
+      "summary": "Deploy compliant AI agents for Life Sciences. Automate regulatory writing and deviation management in your own secure environment, with humans in control.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "95f1f866bba76c28",
+      "title": "Alerta sanitaria del INVIMA sobre los productos: Max Man y Visium Pro.",
+      "url": "https://www.atlantico.gov.co/index.php/farmacovigilancia/alertas-sanitarias-70413/23003-alerta-sanitaria-del-invima-sobre-los-productos-max-man-y-visium-pro",
+      "summary": "El Instituto Nacional de Vigilancia de Medicamentos y Alimentos (Invima), advierte a la ciudadanía sobre la comercialización fraudulenta de los productos MAX MAN y VISIUM PRO promocionados como medicamentos con diferentes propiedades que ayudan a la mejora sexual y mejoras en la visión, los cuales no se encuentran amparados bajo un registro sanitario emitido por la autoridad competente en ...",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4a94e202e1d17500",
+      "title": "Animal Care Centers of NYC | NYC's Largest Animal Shelter",
+      "url": "https://www.nycacc.org/",
+      "summary": "If you have a passion for animals and are looking to make a difference, Animal Care Centers of NYC (ACC) needs your help. ACC is committed to reuniting lost and found pets with their families. We take in hundreds of animals every day at all locations.",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
@@ -917,72 +1715,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "f552320a72574dd6",
-      "title": "Right to Remain Silent: Miranda v. Arizona - Annenberg Classroom",
-      "url": "https://www.annenbergclassroom.org/resource/right-remain-silent-miranda-v-arizona/",
-      "summary": "This documentary explores the landmark Supreme Court decision Miranda v. Arizona that said criminal suspects, at the time of their arrest but before any interrogation, must be told of their Fifth Amendment protection against self-incrimination and Sixth Amendment right to an attorney. The decision led to the familiar Miranda warning that begins “You have the right to remain silent ...",
+      "id": "da82e23b174fdd82",
+      "title": "Animal Shelter - Adopt a homeless dog or cat from a local shelter or ...",
+      "url": "https://www.animalshelter.org/",
+      "summary": "Adopt a pet from the Animal Shelter, Search our online database of homeless pets.",
       "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "policy"
-      ],
-      "primary_type": "policy",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "b34a8361a99862f5",
-      "title": "Simple Civics | What Are Your Miranda Rights? | PBS",
-      "url": "https://www.pbs.org/video/what-are-your-miranda-rights-v8iaaz/",
-      "summary": "TV and movies have made these essential rights common knowledge. What do they really mean? Miranda Rights is the term used to describe the constitutional protections you still have while being ...",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "video"
-      ],
-      "primary_type": "video",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "57489c02046ead5d",
-      "title": "Syracuse basketball roster 2026-27: Bios, outlook for each ...",
-      "url": "https://www.syracuse.com/orangebasketball/2026/10/syracuse-basketball-roster-2026-27-bios-outlook-for-each-player.html",
-      "summary": "Here's an outlook for each member of the 2026-27 Syracuse men's basketball team listed on the official roster.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
+      "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1007,12 +1745,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "4ccc005e92b4baca",
-      "title": "Syracuse Orange - Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Syracuse_Orange",
-      "summary": "Syracuse Orange is the NCAA Division I women's college soccer team for Syracuse University in Syracuse, New York. They play in the Atlantic Coast Conference and play their games at the Syracuse Soccer Stadium.",
+      "id": "271b5cc882871c12",
+      "title": "Animal Shelter - City and County of Denver",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Animal-Shelter",
+      "summary": "There are several ways to get involved and make a difference to animals in your community! We offer a variety of ways that you can lend a hand, including volunteer and foster programs, as well as community fundraising and partnership opportunities.",
       "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
+      "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1025,9 +1763,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "research"
+        "community"
       ],
-      "primary_type": "research",
+      "primary_type": "community",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1037,42 +1775,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "47368c9ea5a9a78b",
-      "title": "Syracuse Orange football - Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Syracuse_Orange_football",
-      "summary": "The Syracuse Orange football team represents Syracuse University in the Football Bowl Subdivision (FBS) of the National Collegiate Athletic Association (NCAA) as members of the Atlantic Coast Conference (ACC).",
+      "id": "1f8863370bc2543b",
+      "title": "Anvisa proíbe suplementos irregulares com indicação para ... - gov",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2023/anvisa-proibe-suplementos-irregulares-com-indicacao-para-problemas-de-visao",
+      "summary": "Anvisa proíbe suplementos irregulares com indicação para problemas de visão Agência também alerta sobre propagandas enganosas de suplementos alimentares. Saiba como identificá-las.",
       "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "research"
-      ],
-      "primary_type": "research",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "2e1913c1d2c0e300",
-      "title": "Syracuse Orange Men's College Basketball Roster - ESPN",
-      "url": "https://www.espn.com/mens-college-basketball/team/roster/_/id/183/syracuse-orange",
-      "summary": "Explore the 2026-27 Syracuse Orange NCAAM roster on ESPN. Includes full details on point guards, shooting guards, power forwards, small forwards and centers.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
+      "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1097,42 +1805,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "708ac1750fa2c1b0",
-      "title": "Syracuse Orange Scores, Stats and Highlights - ESPN",
-      "url": "https://www.espn.com/college-football/team/_/id/183/syracuse-orange",
-      "summary": "Visit ESPN for Syracuse Orange live scores, video highlights, and latest news. Find standings and the full 2026 season schedule.",
+      "id": "5337b52339e9325b",
+      "title": "David Isenor (7 matches): Phone Number, Email, Address - Spokeo",
+      "url": "https://www.spokeo.com/David-Isenor",
+      "summary": "7 records for David Isenor. Find David Isenor’s phone number, address, and email on Spokeo, the leading online directory for contact information.",
       "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "video"
-      ],
-      "primary_type": "video",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "b38a23ffe6aca206",
-      "title": "Syracuse University Athletics - Official Athletics Website",
-      "url": "https://cuse.com/",
-      "summary": "The home of the Orange is officially the John A. Lally Athletics Complex. Named after alumnus and three-time football letterwinner John Lally '82, the state-of-the-art academic and athletics village is home to 20 Syracuse Athletic teams",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
+      "query": "smartglasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1157,10 +1835,340 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "b00927b953bee5c6",
-      "title": "The misuse of Miranda Rights - Police1",
-      "url": "https://www.police1.com/legal/videos/the-misuse-of-miranda-rights-mV0IGnOTdU3eiduU/",
-      "summary": "In this video, Jon Turbett discusses the legal and investigative implications of the misuse of the Miranda warning. While not Mirandizing a subject may lead to problems, the overuse of Miranda rights may also create negative consequences during the course of an investigation. Turbett explains the concept of custody, as well.",
+      "id": "a41131191be7c507",
+      "title": "David Isenor (@davidisenor) • Instagram photos and videos",
+      "url": "https://www.instagram.com/davidisenor/",
+      "summary": "135 Followers, 179 Following, 3 Posts - David Isenor (@davidisenor) on Instagram: \"\"",
+      "discovery_channel": "broad_web",
+      "query": "smartglasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1b3a1a00df1a9ffd",
+      "title": "David Isenor (@sabihondo) • Instagram photos and videos",
+      "url": "https://www.instagram.com/sabihondo/",
+      "summary": "2,346 Followers, 7,181 Following, 655 Posts - David Isenor (@sabihondo) on Instagram: \"Hi! #pilot, #scubadiver, #adventurer, #explorer. Live your #life! 🚀🚗🛳🚂 ️🌯🍣🍕🍢 Twitter: @sabihondo_ #followback #USA #Ukraine . #🍍\"",
+      "discovery_channel": "broad_web",
+      "query": "smartglasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6f37fcc08566a3fd",
+      "title": "David Isenor - actor - biography, photo, best movies and TV shows",
+      "url": "https://en.kinorium.com/name/6015091/",
+      "summary": "David Isenor — actor. biography, photo, best movies and TV shows, news, birthday and age. «Terror Academy», «Giving Up Forever» (2021)...",
+      "discovery_channel": "broad_web",
+      "query": "smartglasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c53d2e2e12a832c0",
+      "title": "David Isenor - IMDb",
+      "url": "https://www.imdb.com/name/nm12993506/",
+      "summary": "David Isenor. Actor: Terror Academy. David Isenor is known for Terror Academy and Giving Up Forever (2021).",
+      "discovery_channel": "broad_web",
+      "query": "smartglasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "49de3be3f0f7c9ee",
+      "title": "David Isenor - Management | LinkedIn",
+      "url": "https://ca.linkedin.com/in/david-isenor-0b81a167",
+      "summary": "View David Isenor’s profile on LinkedIn, a professional community of 1 billion members.",
+      "discovery_channel": "broad_web",
+      "query": "smartglasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "13193a967a40323d",
+      "title": "David Isenor - Project Manager Winding River Homes ... - LinkedIn",
+      "url": "https://ca.linkedin.com/in/david-isenor-80b621ab",
+      "summary": "Project Manager Winding River Homes / Stewiacke Home Hardware · Experience: Winding River Homes / Stewiacke Home Hardware · Education: Hants East Rural High · Location: Halifax · 402 connections on...",
+      "discovery_channel": "broad_web",
+      "query": "smartglasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1c40de3209f7be47",
+      "title": "David Isenor Profiles - Facebook",
+      "url": "https://www.facebook.com/public/David-Isenor/",
+      "summary": "View the profiles of people named David Isenor. Join Facebook to connect with David Isenor and others you may know. Facebook gives people the power to...",
+      "discovery_channel": "broad_web",
+      "query": "smartglasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "59af2c712712f000",
+      "title": "David Isenor, MBA, PM - Operations Manager at Agile Logistics | LinkedIn",
+      "url": "https://www.linkedin.com/in/isenor",
+      "summary": "View David Isenor, MBA, PM’s profile on LinkedIn, a professional community of 1 billion members.",
+      "discovery_channel": "broad_web",
+      "query": "smartglasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "838d556c2e2bbe2e",
+      "title": "Foothills Animal Shelter | Animal Shelter | Dog & Cat Shelter",
+      "url": "https://foothillsanimalshelter.org/",
+      "summary": "Making life better for pets and people. Foothills Animal Shelter serves as Jefferson County’s only full-service shelter and cares for thousands of pets each year. Together with our community, we’re creating brighter futures for pets and the people who love them.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c5388cdd7c0ec05b",
+      "title": "Home - Ventura County Animal Services",
+      "url": "https://animalservices.venturacounty.gov/",
+      "summary": "Our Call to Action List, which updates every 3 hours, is a list of animals who are at high risk, struggling in a shelter setting and are in need of immediate rescue!",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "42f594c458df5b5b",
+      "title": "Humane Society of Tampa Bay | Animal Shelter",
+      "url": "https://hstb.org/",
+      "summary": "Adopt, foster, volunteer, or donate at the Humane Society of Tampa Bay. From rescue and medical care to loving homes, help give animals a second chance.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c5103199cb0f1ebb",
+      "title": "I can not type in my windows search bar : r/techsupport - Reddit",
+      "url": "https://www.reddit.com/r/techsupport/comments/105b8lg/i_can_not_type_in_my_windows_search_bar/",
+      "summary": "Going to sound really dumb but try it: open windows explorer by pressing the windows key + E on the keyboard then open task manager by pressing ctrl+shift+esc. Go to the windows explorer process and when you click it, the end task button should say restart.",
       "discovery_channel": "broad_web",
       "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
@@ -1169,17 +2177,137 @@
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "912377efaaaf3e9b",
+      "title": "Innovative Solutions Across Industries | VisiumKMS",
+      "url": "https://www.visiumkms.com/industries/",
+      "summary": "INDUSTRIES Streamline workflows, centralise your processes, and enhance collaboration: Across Quality, HSE, Security, Financial, Operability, Operational Excellence, Asset and Operational Integrity teams. Manage risk Wherever it occurs and needs to be managed – at the operations, production, and maintenance levels. Do more Facilitate group collaboration and productivity. Stay ahead Gain ...",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
       "evidence_class": "secondary",
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "2598ffafe36934d5",
+      "title": "LIVORKA Visium Pro Vision Support - Official Health Supplement Capsules ...",
+      "url": "https://everymarket.com/products/livorka-visium-pro-vision-support-official-health-supplement-capsules-natural-visiumpro-vitamin-pills-for-visual-health-wellness-visium-pro-reviews-60-capsules-for-1-month",
+      "summary": "LIVORKA Visium Pro Vision Support - Official Health Supplement Capsules, Natural VisiumPro Vitamin Pills for Visual Health & Wellness, Visium Pro Reviews, 60 Capsules for 1 Month",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "95b3d5609cb297c0",
+      "title": "Los Angeles Animal Services promotes and protects the health, safety ...",
+      "url": "https://www.laanimalservices.com/",
+      "summary": "If you have the time and can allocate some space in your home for animals in our care, visit any of our LA Animal Services Centers in person during operating hours to sign up and begin fostering right away.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4a98a349e3f18b99",
+      "title": "No audio device installed windows 11 : r/techsupport - Reddit",
+      "url": "https://www.reddit.com/r/techsupport/comments/11z2spq/no_audio_device_installed_windows_11/",
+      "summary": "If that doesn't work, go to Windows + X > Device Manager > Sound, video, and game controllers > Right-click on the audio driver and select \"Update Driver\" > Browse my computer for driver > Let me pick from a list of available drivers on my computer > Next > Reboot if needed.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model",
         "video",
-        "policy",
-        "rumor"
+        "community"
       ],
-      "primary_type": "video",
+      "primary_type": "model",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1189,12 +2317,162 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "ef67706aaef300b3",
-      "title": "User Clip: Miranda Rights as Used in TV and Movies",
-      "url": "https://www.c-span.org/clip/landmark-cases/user-clip-miranda-rights-as-used-in-tv-and-movies/4894083",
-      "summary": "As part of C-SPAN's Landmark Cases: Miranda v Arizona, Susan Swain C-SPAN host introduces scenes from a variety of TV shows and movies that illustrate the Miranda Rights.",
+      "id": "7ad6eb6306f4706b",
+      "title": "No wifi on Windows 11 clean install : r/buildapc - Reddit",
+      "url": "https://www.reddit.com/r/buildapc/comments/12k9cb6/no_wifi_on_windows_11_clean_install/",
+      "summary": "Everytime I reinstall windows I usually put the wifi/ethernet drivers on the USB also and sometimes the gpu driver. Might also check the mobo website for more drivers. Edit: Mobo may also have a driver disc but those are often outdated (but may be enough to get you online if you don't have another way to get drivers).",
       "discovery_channel": "broad_web",
       "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "af6f6ecd4283ef74",
+      "title": "Resolve the whole transcriptome within tissue architecture",
+      "url": "https://www.illumina.com/content/dam/illumina/gcs/assembled-assets/marketing-literature/10x-visium-tech-note-m-gl-00177/10x-visium-tech-note-m-gl-00177.pdf",
+      "summary": "sectioned onto a Visium glass slide. With your stained tissue section, use the Visium reagents to generate a barcoded, spatially aware, whole-transcriptome library. Sequence the library on an Illumina production-scale sequencing system, such as the NovaSeq 6000, NextSeq 2000, NextSeq 1000, or NextSeq 550 System. Data analysis with the Space Ranger pipeline (10x Genomics) links transcriptomic ...",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "197e082bbb2fb53b",
+      "title": "Santa Cruz County Animal Shelter",
+      "url": "https://www.scanimalshelter.org/",
+      "summary": "Please view available animals here on our website and then visit the Shelter at 1001 Rodriguez St. in Santa Cruz to turn in your application. All adoptions require proof of home ownership or landlord approval.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "21731cf9046e8629",
+      "title": "Seattle Animal Shelter",
+      "url": "https://www.seattle.gov/animal-shelter/",
+      "summary": "Seattle Animal Shelter is committed to saving the lives of animals through adoption, foster care, spay and neuter programs, law enforcement and community outreach.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "d7d76dc805bd714e",
+      "title": "The classic Print Queue is still present in Windows 11 22H2 ... - Reddit",
+      "url": "https://www.reddit.com/r/Windows11/comments/yryqd2/the_classic_print_queue_is_still_present_in/",
+      "summary": "The classic Print Queue is still present in Windows 11 22H2, and it's used in third-party software like printer software, classic Win32 scanner apps, and others that still uses the old one.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1533f412d7102cae",
+      "title": "Visium Max - Text Presentation",
+      "url": "https://getvisiummax.com/",
+      "summary": "",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1210,6 +2488,126 @@
         "news"
       ],
       "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6aaf7599ebcceb97",
+      "title": "Visium Max Liquid Drops, Visium Max Supplement, All Natural Formula for ...",
+      "url": "https://www.walmart.com/ip/Visium-Max-Liquid-Drops-Visium-Max-Supplement-All-Natural-Formula-for-Men-and-Women-Extra-Strength-Vision-Max-60-mL-per-Bottle-10-Pack/15295851395",
+      "summary": "Product details Elevate your daily routine with Visium Max Liquid Drops, a smooth, no-hassle way to stay on track. This maximum-strength formula delivers 30 servings per bottle, offering a convenient solution for men and women. With just half a dropper twice daily, you get a fast-absorbing liquid that fits effortlessly into your lifestyle.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b82c9370aac63ce7",
+      "title": "Visium Pro 2025 – globalreviews.blog",
+      "url": "https://globalreviews.blog/visium-pro-2025/",
+      "summary": "Instead, Visium Pro is designed to address the underlying factors behind vision decline — helping adults 40+ maintain clarity, confidence, and independence in their daily lives.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "443e4e75f711e9e3",
+      "title": "Visium Technologies Partners with Pro-Profit Consulting to Bring ...",
+      "url": "https://www.financialcontent.com/article/accwirecq-2025-8-14-visium-technologies-partners-with-pro-profit-consulting-to-bring-advanced-iot-asset-tracking-solutions-to-angola",
+      "summary": "The partnership enables Visium to leverage Pro-Profit's on-ground capabilities for implementation, compliance, and client relationships while Pro-Profit gains access to world-class IoT and AI technology. \"This partnership represents a strategic approach to international market expansion,\" said Mark Lucky, CEO of Visium Technologies.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "d8d3362a46097252",
+      "title": "Wake County Animal Center Adoption Gallery",
+      "url": "https://pets.wake.gov/",
+      "summary": "Animal Center Visit the center to see all of our amazing pets available for adoption! Learn More",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
       "routing_targets": [
         "reject_noise"
       ],

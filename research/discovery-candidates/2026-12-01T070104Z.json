@@ -1,0 +1,1222 @@
+{
+  "schema": 3,
+  "discovered_utc": "2026-12-01T02:58:42.655857+00:00",
+  "candidate_count": 38,
+  "classifier_irrelevant_count": 27,
+  "precision_rejected_count": 0,
+  "channel_counts": {
+    "adjacent": 10,
+    "broad_web": 22,
+    "developer": 5,
+    "manufacturer_catalog": 1
+  },
+  "relationship_counts": {
+    "direct": 1,
+    "enabling": 0,
+    "adjacent": 10,
+    "speculative": 0,
+    "irrelevant": 27
+  },
+  "type_counts": {
+    "model": 4,
+    "video": 6,
+    "news": 19,
+    "research": 3,
+    "tool": 5,
+    "sdk": 6,
+    "policy": 4,
+    "retail": 3,
+    "rumor": 1
+  },
+  "routing_counts": {
+    "adjacent_radar": 10,
+    "development_hacking": 1,
+    "model_catalog_review": 4,
+    "reject_noise": 27,
+    "research_news_review": 11,
+    "retail_rebrand_review": 1
+  },
+  "policy": {
+    "collection": "high recall across ordinary search surfaces",
+    "classification": "relationship + content type + routing target before review",
+    "publication": "editorial verification required",
+    "retail": "lead only; resolve manufacturer/OEM/rebrand before canonical identity",
+    "research": "source lead; classify question answered before promotion",
+    "community": "attributed experience lead; never canonical specification evidence by itself",
+    "watch_pages": "once a high-value source is discovered, retain it as a durable watch while measuring broad-query recall separately"
+  },
+  "collector_errors": [],
+  "candidates": [
+    {
+      "id": "9f0983d83c6bfbd7",
+      "title": "Manufacturer catalog lead: Sale 20% off smart glasses, up to 34% on select styles",
+      "url": "https://lucyd.co/pages/early-black-friday",
+      "summary": "Same-domain catalog/developer link discovered from https://lucyd.co/",
+      "discovery_channel": "manufacturer_catalog",
+      "query": "",
+      "source": "https://lucyd.co/",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "model",
+        "sdk",
+        "retail"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review",
+        "development_hacking",
+        "retail_rebrand_review"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "known smart-glasses source",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e7531e0867da02c6",
+      "title": "Minn Kota Trolling Motors and Accessories - FishUSA",
+      "url": "https://www.fishusa.com/minn-kota/",
+      "summary": "Minn Kota trolling motors, boating equipment, and fishing electronics. Wide selection, fast shipping & excellent customer service. Buy now; ship today. Get the best Minn Kota fishing products at FishUSA.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "shipping"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c9adb8632821532e",
+      "title": "Minn Kota - Homepage - Minn Kota",
+      "url": "https://minnkota.com.au/",
+      "summary": "THIS IS MINN KOTA We build the toughest, most innovative trolling motors. The fastest, quietest, deepest-reaching shallow water anchors. And the most advanced battery chargers ever made. No matter what comes next, just know that it’ll keep you on the water, on the fish, and right smack in the middle of the thing that matters most to you.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a63cd4a4b7dc9c63",
+      "title": "Minn Kota Trolling Motors & Accessories | Bass Pro Shops",
+      "url": "https://www.basspro.com/b/minn-kota-humminbird-trolling-motors-sonar-gps",
+      "summary": "Find exclusive deals on freshwater and saltwater trolling motors from Minn Kota for all boats. Shop trolling motor parts & accessories at Bass Pro Shops.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e5005dde6ff42f4b",
+      "title": "Minn Kota Trolling Motors | Freshwater & Saltwater Models",
+      "url": "https://www.trollingmotors.net/pages/minn-kota-trolling-motor",
+      "summary": "Shop Minn Kota trolling motors for freshwater and saltwater fishing. Compare Ulterra, Terrova, Ultrex, PowerDrive, Riptide and more.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8e31aacbebb9bc21",
+      "title": "Minn Kota – Trolling Motors, Shallow Water Anchors, and ...",
+      "url": "https://minnkota.co.nz/",
+      "summary": "Freshwater Trolling Motors Built to outlast, outmuscle and outperform, we make the toughest, most innovative trolling motors for freshwater fishing.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e00c4be58b4bbbe4",
+      "title": "Minn Kota® Ulterra Trolling Motors | Auto Stow/Deploy and ...",
+      "url": "https://www.trollingmotors.net/collections/minn-kota-ulterra",
+      "summary": "The Minn Kota Ulterra is the world's most advanced trolling motor - it's the only motor available with auto stow/deploy and power trim. The latest freshwater Ulterra model includes Minn Kota's all-new Advanced GPS, redesigned remote, additional auto-navigation features and Humminbird networking compatibility.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a6b2ac9a427732ca",
+      "title": "Shop Trolling Motors - Minn Kota",
+      "url": "https://minnkota.johnsonoutdoors.com/us/shop/trolling-motors",
+      "summary": "Minn Kota offers freshwater and saltwater trolling motors with different mounting styles, thrust levels and control options to fit a range of boats and fishing setups.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "94849f627f335a83",
+      "title": "The New Minn Kota® | One Seamless Fishing System",
+      "url": "https://minnkota.johnsonoutdoors.com/us",
+      "summary": "Minn Kota® Ultrex trolling motors give you the control and responsiveness needed to fish around cover and structure thanks to enhanced Spot-Lock® with up to a 50% tighter hold*, and new features like Draw & Navigate™ and Intelligent Depth Control™.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "177324c6951c9555",
+      "title": "Trolling Motor Selection Guide - Minn Kota",
+      "url": "https://minnkota-help.johnsonoutdoors.com/hc/en-us/articles/23982480905495-Trolling-Motor-Selection-Guide",
+      "summary": "The Trolling Motor Selection Guide above will walk you through the available features for trolling motors and then recommend the best motor (s) based on your choices.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8fe8b21c8e3d653d",
+      "title": "Trolling Motors - Minn Kota",
+      "url": "https://minnkota.com.au/minn-kota-shop-accessories/minn-kota-shop-accessories-trolling-motors/",
+      "summary": "Minn Kota? Corded Foot Pedal – For Terrova/Riptide Terrova 2017 to 2024 versions $639.00",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "45740a3ef086b1e3",
+      "title": "2026 Seattle Seahawks Rosters, Stats, Schedule, Team Draftees ...",
+      "url": "https://www.pro-football-reference.com/teams/sea/2026.htm",
+      "summary": "Check out the 2026 Seattle Seahawks Roster, Stats, Schedule, Team Draftees, Injury Reports and more on Pro-Football-Reference.com.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "28a77ce3fceda1a5",
+      "title": "Seattle Seahawks - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Seattle_Seahawks",
+      "summary": "The Seattle Seahawks are a professional American football team based in Seattle. The Seahawks compete in the National Football League (NFL) as a member of the National Football Conference (NFC) West division. They have played their home games at Lumen Field in Seattle's SoDo neighborhood since 2002.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "research",
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "04b130f6ef2004f8",
+      "title": "Seattle Seahawks News, Scores, Stats, Schedule | NFL.com",
+      "url": "https://www.nfl.com/teams/seattle-seahawks/",
+      "summary": "Find news, video, standings, scores and schedule information for the Seattle Seahawks.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video",
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "27b17b58f3d08f09",
+      "title": "Seattle Seahawks Team Records, Leaders, and League Ranks ...",
+      "url": "https://www.pro-football-reference.com/teams/sea/index.htm",
+      "summary": "Checkout the Seattle Seahawks Records, Top 12 Leaders, League Ranks, history and more on Pro-Football-Reference.com",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e8374b9992347a92",
+      "title": "Seattle Seahawks | Pro Football Hall of Fame",
+      "url": "https://www.profootballhof.com/teams/seattle-seahawks",
+      "summary": "In 2013, the Seahawks won Super Bowl XLVIII. The Seattle Seahawks have 13 Pro Football Hall of Famers and 15 members in their Ring of Honor. There are four players and coaches in both the Hall of Fame and the Seahawks Ring of Honor.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "328bf9c129fe0c8f",
+      "title": "All of our positions - Huawei Technologies Canada Co., Ltd.",
+      "url": "https://huaweicanada.recruitee.com/all-of-our-positions",
+      "summary": "All of our positions Edmonton Kingston Markham Montreal Montréal Ottawa Vancouver Waterloo",
+      "discovery_channel": "broad_web",
+      "query": "Huawei AI Glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "852788e1867a928b",
+      "title": "Customs Consultant",
+      "url": "https://customssupport.recruitee.com/l/nl/customs-consultant",
+      "summary": "Customs Consultant Als Customs Consultant ben je de vertrouwde adviseur voor diverse klanten. Van kleine, ambitieuze bedrijven tot grote multinationals, jouw klanten rekenen op jouw deskundigheid. Je taken zullen variëren van het aanvragen van douanevergunningen (denk aan AEO, Douane entrepot, etc.) tot het geven van strategisch advies op het gebied van compliance en risicomanagement. Je ...",
+      "discovery_channel": "broad_web",
+      "query": "Huawei AI Glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e0124e380f9ee65d",
+      "title": "Football - Syracuse University Athletics",
+      "url": "https://cuse.com/sports/football/",
+      "summary": "Orange to Close Regular Season at Home Against Notre Dame Hatcher Earns ACC Offensive Receiver of the Week Honors Orange Drop Road Contest to Boston College 27",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "16a93c31aecb5429",
+      "title": "Galpin Volkswagen of the San Fernando Valley: New & Used VW ...",
+      "url": "https://www.galpinvolkswagenofthesanfernandovalley.com/",
+      "summary": "Browse our vehicle inventory for new or used Volkswagen cars and SUVs for sale in North Hills at Galpin Volkswagen of the San Fernando Valley dealership near Los Angeles, CA.",
+      "discovery_channel": "broad_web",
+      "query": "Volkswagen Smart Glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b351d629caec7fb0",
+      "title": "Here's what Miranda Rights are and why they are important",
+      "url": "https://www.cbsnews.com/video/what-miranda-rights-why-important/",
+      "summary": "Here's what Miranda Rights are and why they are important CBS News legal contributor Jessica Levinson takes a closer look at Miranda Rights and how they factored into the Supreme Court's decision ...",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video",
+        "policy"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "625bff45939ee358",
+      "title": "How Miranda Rights Work | STUFF YOU SHOULD KNOW - YouTube Music",
+      "url": "https://music.youtube.com/watch?v=AYK5g8uvIX4",
+      "summary": "Episode • Episodes from the Archives Sign in to create & share playlists, get personalized recommendations, and more.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4a95e01e23357ab4",
+      "title": "Interim opdrachten - Athora Netherlands",
+      "url": "https://athora.recruitee.com/interim",
+      "summary": "Interim Neem alvast een kijkje in ons kantoor Interim",
+      "discovery_channel": "broad_web",
+      "query": "Huawei AI Glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4e9d3c0626a065c2",
+      "title": "Kevin Kehr - Kundenberater - Vollzeit (German Speaking)",
+      "url": "https://kevinkehr.recruitee.com/o/kundenberater-vollzeit-german-speaking-148",
+      "summary": "Du bist eine durchsetzungsstarke Persönlichkeit, die klare Abläufe, Effizienz und Ergebnisse schätzt? Dann bist du bei uns genau richtig. Als Kundenberater stellst du sicher, dass unsere Kunden vom er",
+      "discovery_channel": "broad_web",
+      "query": "Huawei AI Glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a1db4620baa2c075",
+      "title": "Miranda Rights - HISTORY",
+      "url": "https://www.history.com/videos/miranda-rights",
+      "summary": "This Day In History brings us back to June 13th, 1966. Learn how the Miranda warning came to be for policeman across the United States. You have the right to remain silent was never used before ...",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "55021cc25a980556",
+      "title": "NV Lagardère Travel Retail Belgium - HR LEGAL (M/V)",
+      "url": "https://lagarderetravelretail.recruitee.com/l/fr/o/hr-legal-mv",
+      "summary": "Wil je jouw expertise in arbeidsrecht en sociale wetgeving verder uitbouwen? Als HR Legal bied je juridisch advies en ondersteun je het HR-team bij het uitwerken en toepassen van een sterk en correct",
+      "discovery_channel": "broad_web",
+      "query": "Huawei AI Glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "policy",
+        "retail"
+      ],
+      "primary_type": "policy",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e0f567c45640b926",
+      "title": "Otsuka Pharma GmbH - Lead Medical Affairs Nephrology DACH (m/w/d)",
+      "url": "https://otsukapharmagmbh.recruitee.com/o/lead-medical-affairs-nephrology-dach-mwd",
+      "summary": "Als Medical Affairs Lead Nephrologie DACH führen und entwickeln Sie das Medical-Advisor-Team in Deutschland, Österreich und der Schweiz. Sie sorgen für einen konsistenten DACH-Ansatz und stellen zugle",
+      "discovery_channel": "broad_web",
+      "query": "Huawei AI Glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3b7d48fc7bca8943",
+      "title": "Overview - ChatGPT",
+      "url": "https://chatgpt.com/overview/",
+      "summary": "ChatGPT helps you learn, create, and get things done. Ask questions, explore ideas, write content, analyze information, and more with AI.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f552320a72574dd6",
+      "title": "Right to Remain Silent: Miranda v. Arizona - Annenberg Classroom",
+      "url": "https://www.annenbergclassroom.org/resource/right-remain-silent-miranda-v-arizona/",
+      "summary": "This documentary explores the landmark Supreme Court decision Miranda v. Arizona that said criminal suspects, at the time of their arrest but before any interrogation, must be told of their Fifth Amendment protection against self-incrimination and Sixth Amendment right to an attorney. The decision led to the familiar Miranda warning that begins “You have the right to remain silent ...",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "policy"
+      ],
+      "primary_type": "policy",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b34a8361a99862f5",
+      "title": "Simple Civics | What Are Your Miranda Rights? | PBS",
+      "url": "https://www.pbs.org/video/what-are-your-miranda-rights-v8iaaz/",
+      "summary": "TV and movies have made these essential rights common knowledge. What do they really mean? Miranda Rights is the term used to describe the constitutional protections you still have while being ...",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "57489c02046ead5d",
+      "title": "Syracuse basketball roster 2026-27: Bios, outlook for each ...",
+      "url": "https://www.syracuse.com/orangebasketball/2026/10/syracuse-basketball-roster-2026-27-bios-outlook-for-each-player.html",
+      "summary": "Here's an outlook for each member of the 2026-27 Syracuse men's basketball team listed on the official roster.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4ccc005e92b4baca",
+      "title": "Syracuse Orange - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Syracuse_Orange",
+      "summary": "Syracuse Orange is the NCAA Division I women's college soccer team for Syracuse University in Syracuse, New York. They play in the Atlantic Coast Conference and play their games at the Syracuse Soccer Stadium.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "research"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "47368c9ea5a9a78b",
+      "title": "Syracuse Orange football - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Syracuse_Orange_football",
+      "summary": "The Syracuse Orange football team represents Syracuse University in the Football Bowl Subdivision (FBS) of the National Collegiate Athletic Association (NCAA) as members of the Atlantic Coast Conference (ACC).",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "research"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "2e1913c1d2c0e300",
+      "title": "Syracuse Orange Men's College Basketball Roster - ESPN",
+      "url": "https://www.espn.com/mens-college-basketball/team/roster/_/id/183/syracuse-orange",
+      "summary": "Explore the 2026-27 Syracuse Orange NCAAM roster on ESPN. Includes full details on point guards, shooting guards, power forwards, small forwards and centers.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "708ac1750fa2c1b0",
+      "title": "Syracuse Orange Scores, Stats and Highlights - ESPN",
+      "url": "https://www.espn.com/college-football/team/_/id/183/syracuse-orange",
+      "summary": "Visit ESPN for Syracuse Orange live scores, video highlights, and latest news. Find standings and the full 2026 season schedule.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b38a23ffe6aca206",
+      "title": "Syracuse University Athletics - Official Athletics Website",
+      "url": "https://cuse.com/",
+      "summary": "The home of the Orange is officially the John A. Lally Athletics Complex. Named after alumnus and three-time football letterwinner John Lally '82, the state-of-the-art academic and athletics village is home to 20 Syracuse Athletic teams",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b00927b953bee5c6",
+      "title": "The misuse of Miranda Rights - Police1",
+      "url": "https://www.police1.com/legal/videos/the-misuse-of-miranda-rights-mV0IGnOTdU3eiduU/",
+      "summary": "In this video, Jon Turbett discusses the legal and investigative implications of the misuse of the Miranda warning. While not Mirandizing a subject may lead to problems, the overuse of Miranda rights may also create negative consequences during the course of an investigation. Turbett explains the concept of custody, as well.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video",
+        "policy",
+        "rumor"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ef67706aaef300b3",
+      "title": "User Clip: Miranda Rights as Used in TV and Movies",
+      "url": "https://www.c-span.org/clip/landmark-cases/user-clip-miranda-rights-as-used-in-tv-and-movies/4894083",
+      "summary": "As part of C-SPAN's Landmark Cases: Miranda v Arizona, Susan Swain C-SPAN host introduces scenes from a variety of TV shows and movies that illustrate the Miranda Rights.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    }
+  ]
+}
