@@ -1,6 +1,6 @@
 # GlassesResearch Search Opportunities
 
-Google Search Console page/query pairs for **2026-11-01 → 2026-11-28**.
+Google Search Console page/query pairs for **2026-11-03 → 2026-11-30**.
 
 > This is an evidence tool, not a keyword-chasing list. Improve a page only when the query genuinely matches the research the page should contain.
 
@@ -8,22 +8,22 @@ Google Search Console page/query pairs for **2026-11-01 → 2026-11-28**.
 
 | Page | Query | Impressions | Clicks | CTR | Position |
 |---|---|---:|---:|---:|---:|
-| https://glassesresearch.org/guides/smart-glasses-for-developers/ | best smart glass developers? | 160 | 0 | 0.00% | 9.3 |
+| https://glassesresearch.org/guides/smart-glasses-for-developers/ | best smart glass developers? | 142 | 0 | 0.00% | 9.2 |
 | https://glassesresearch.org/guides/prescription-smart-glasses/ | best prescription glasses platform | 50 | 0 | 0.00% | 9.0 |
-| https://glassesresearch.org/guides/smart-glasses-for-developers/ | top smart glasses developers | 46 | 0 | 0.00% | 9.5 |
 | https://glassesresearch.org/docs/SDK_API_MATRIX/ | what sdks or apis are available for spectacles development? | 43 | 0 | 0.00% | 7.4 |
 | https://glassesresearch.org/models/catalog/ | best prescription glasses platform | 38 | 0 | 0.00% | 3.1 |
-| https://glassesresearch.org/guides/smart-glasses-for-developers/ | best smart glasses developers | 38 | 0 | 0.00% | 8.8 |
-| https://glassesresearch.org/models/PROFILES_2026_09_03_MYVU_STARV/ | xga010c | 20 | 0 | 0.00% | 3.4 |
+| https://glassesresearch.org/guides/smart-glasses-for-developers/ | best smart glasses developers | 37 | 0 | 0.00% | 8.8 |
+| https://glassesresearch.org/guides/smart-glasses-for-developers/ | top smart glasses developers | 37 | 0 | 0.00% | 9.7 |
 | https://glassesresearch.org/guides/bluetooth-smart-glasses/ | best wireless sunglasses | 18 | 0 | 0.00% | 6.4 |
+| https://glassesresearch.org/models/PROFILES_2026_09_03_MYVU_STARV/ | xga010c | 15 | 0 | 0.00% | 3.3 |
 | https://glassesresearch.org/research/populated/LENOVO_THINKREALITY_A3/ | thinkreality | 12 | 0 | 0.00% | 5.8 |
 | https://glassesresearch.org/models/catalog/ | which ai glasses are best for small faces? | 10 | 0 | 0.00% | 4.2 |
 | https://glassesresearch.org/ | smart glasses for documentation | 8 | 0 | 0.00% | 3.9 |
 | https://glassesresearch.org/research/ | smart glasses for documentation | 7 | 0 | 0.00% | 2.7 |
 | https://glassesresearch.org/guides/prescription-smart-glasses/ | do ray-ban meta glasses work with a prescription? | 7 | 0 | 0.00% | 5.4 |
-| https://glassesresearch.org/guides/bluetooth-smart-glasses/ | best wireless sunglasses 2024 | 7 | 0 | 0.00% | 5.7 |
 | https://glassesresearch.org/research/populated/HOLOLENS/ | microsoft hololens | 7 | 0 | 0.00% | 6.3 |
 | https://glassesresearch.org/research/populated/BOSE_FRAMES/ | bose frames | 6 | 0 | 0.00% | 3.7 |
+| https://glassesresearch.org/guides/bluetooth-smart-glasses/ | best wireless sunglasses 2024 | 6 | 0 | 0.00% | 4.7 |
 | https://glassesresearch.org/models/BoseFrames/ | frames bose | 6 | 0 | 0.00% | 6.8 |
 | https://glassesresearch.org/models/catalog/ | find me ai glasses options with top device and software compatibility. | 5 | 0 | 0.00% | 5.0 |
 | https://glassesresearch.org/models/PROFILES_LEGACY_DISPLAY/ | how do snapchat spectacles handle syncing and storage? | 5 | 0 | 0.00% | 5.6 |
