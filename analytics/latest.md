@@ -1,14 +1,14 @@
 # GlassesResearch Analytics — Latest
 
-Generated automatically: **2026-11-30T18:24:22+00:00**
+Generated automatically: **2026-12-02T01:15:29+00:00**
 
 > **Interpretation rule:** Google Search Console measures search discovery; Cloudflare Web Analytics/RUM measures browser-side page loads; Cloudflare HTTP edge traffic is infrastructure traffic and must not be treated as a count of human readers.
 
 ## Executive summary
 
-- **Google, latest final 7 days (2026-11-22 → 2026-11-28):** 74 impressions, 0 clicks, 0.00% CTR, average position 46.2.
-- **7-day change:** impressions -95.8%; clicks -100.0%.
-- **Rolling 28 days:** 3412 impressions, 22 clicks, 0.64% CTR, average position 15.8.
+- **Google, latest final 7 days (2026-11-24 → 2026-11-30):** 50 impressions, 0 clicks, 0.00% CTR, average position 51.5.
+- **7-day change:** impressions -96.2%; clicks -100.0%.
+- **Rolling 28 days:** 3232 impressions, 19 clicks, 0.59% CTR, average position 16.1.
 
 ## Practical Answers — search discovery
 
@@ -24,47 +24,47 @@ _No rows yet._
 
 | Item | Clicks | Impressions | CTR | Position |
 |---|---:|---:|---:|---:|
-| 3d eyewear database | 0 | 1 | 0.00% | 97.0 |
-| bose frames audio sunglasses official website | 0 | 1 | 0.00% | 7.0 |
-| bose glasses | 0 | 1 | 0.00% | 34.0 |
-| eye tracking smart glasses | 0 | 7 | 0.00% | 83.3 |
+| eye tracking smart glasses | 0 | 7 | 0.00% | 83.7 |
 | eyeglass camera | 0 | 1 | 0.00% | 43.0 |
-| google glass explorer edition | 0 | 1 | 0.00% | 1.0 |
 | high resolution glasses | 0 | 2 | 0.00% | 66.5 |
 | hololens | 0 | 3 | 0.00% | 71.0 |
 | meta smart glasses prescription | 0 | 1 | 0.00% | 71.0 |
 | realwear arc 3 | 0 | 1 | 0.00% | 70.0 |
+| realwear navigator z1 | 0 | 1 | 0.00% | 72.0 |
+| remote support glasses | 0 | 1 | 0.00% | 76.0 |
+| smart glasses eye tracking | 0 | 6 | 0.00% | 83.5 |
+| snap spectacles lenses | 0 | 1 | 0.00% | 63.0 |
 
 ## Google — top pages
 
 | Item | Clicks | Impressions | CTR | Position |
 |---|---:|---:|---:|---:|
-| https://glassesresearch.org/ | 0 | 6 | 0.00% | 25.0 |
-| https://glassesresearch.org/docs/ABOUT/ | 0 | 3 | 0.00% | 2.7 |
-| https://glassesresearch.org/docs/CITING_GLASSESRESEARCH/ | 0 | 3 | 0.00% | 1.7 |
+| https://glassesresearch.org/ | 0 | 3 | 0.00% | 3.3 |
+| https://glassesresearch.org/docs/ABOUT/ | 0 | 2 | 0.00% | 2.5 |
+| https://glassesresearch.org/docs/CITING_GLASSESRESEARCH/ | 0 | 2 | 0.00% | 1.5 |
 | https://glassesresearch.org/docs/COMPARISON_ENGINE/ | 0 | 1 | 0.00% | 5.0 |
 | https://glassesresearch.org/docs/EVENTS/ | 0 | 1 | 0.00% | 10.0 |
-| https://glassesresearch.org/docs/FEEDS/ | 0 | 3 | 0.00% | 2.7 |
+| https://glassesresearch.org/docs/FEEDS/ | 0 | 2 | 0.00% | 2.0 |
 | https://glassesresearch.org/docs/OPEN_RESEARCH/ | 0 | 2 | 0.00% | 9.5 |
 | https://glassesresearch.org/docs/REFERENCE_DESK/ | 0 | 2 | 0.00% | 6.0 |
-| https://glassesresearch.org/docs/RESEARCH_NEWS/ | 0 | 3 | 0.00% | 5.7 |
+| https://glassesresearch.org/docs/RESEARCH_NEWS/ | 0 | 2 | 0.00% | 6.0 |
 | https://glassesresearch.org/docs/ReverseEngineering/ | 0 | 1 | 0.00% | 92.0 |
 
 ## Cloudflare Web Analytics — browser traffic
 
-- Rolling 24h: **60 browser pageviews**, **56 RUM visits**.
-- Rolling 7d: **210 browser pageviews**, **178 RUM visits**.
+- Rolling 24h: **15 browser pageviews**, **15 RUM visits**.
+- Rolling 7d: **159 browser pageviews**, **143 RUM visits**.
 - Browser-side RUM is the preferred Cloudflare signal for readership; it is still not a unique-person count.
 
 ### Paths readers are finding — rolling 7 days
 
 | Destination | Observed browser pageviews |
 |---|---:|
-| Practical Answers | 6 |
+| Practical Answers | 4 |
 | Buying and use-case guides | 4 |
-| Model research | 6 |
-| Find & Compare | 18 |
-| Follow verified work | 3 |
+| Model research | 4 |
+| Find & Compare | 7 |
+| Follow verified work | 2 |
 
 These are minimum counts from RUM's returned popular paths, **not a session funnel** or proof a reader moved between pages. Cloudflare Web Analytics does not provide custom journey events; do not invent conversion rates.
 
@@ -72,46 +72,44 @@ These are minimum counts from RUM's returned popular paths, **not a session funn
 
 | Path | Pageviews | RUM visits |
 |---|---:|---:|
-| /docs/INDUSTRY_TIMELINE/ | 26 | 26 |
-| /docs/COMPARISON_ENGINE/ | 6 | 2 |
-| /models/CATALOG/ | 2 | 2 |
-| /docs/Firmware/ | 2 | 2 |
-| /models/BrilliantFrame/ | 2 | 2 |
-| /docs/SHENZHEN_SMART_GLASSES_SUPPLY_CHAIN/ | 2 | 2 |
-| /docs/BLE/ | 2 | 2 |
-| /docs/faq/05-displays/ | 2 | 2 |
-| / | 2 | 2 |
-| /models/W610/software/ | 2 | 2 |
+| / | 3 | 3 |
+| /docs/report-cards/BATCH_01/ | 2 | 2 |
+| /docs/community-research/bimapdev-smartglasses/ | 2 | 2 |
+| /research/investigations/MYVU_XGA010C_TECHNICAL_NETWORK_2026-09-14/ | 1 | 1 |
+| /docs/COMPANION_APP_DATABASE/ | 1 | 1 |
+| /models/catalog/gls-0052/ | 1 | 1 |
+| /models/catalog/gls-0104/ | 1 | 1 |
+| /resources/COMMUNITY_AND_DEVELOPMENT/ | 1 | 1 |
+| /research/populated/EVEN_REALITIES/ | 1 | 1 |
+| /models/PROFILES_2026_09_03_MYVU_STARV/ | 1 | 1 |
 
 ### Top referrers — rolling 24h
 
 | Referrer | Pageviews | RUM visits |
 |---|---:|---:|
-| (direct / none) | 53 | 53 |
-| glassesresearch.org | 4 | 0 |
-| www.bing.com | 2 | 2 |
-| duckduckgo.com | 1 | 1 |
+| (direct / none) | 14 | 14 |
+| cn.bing.com | 1 | 1 |
 
 ## Cloudflare edge traffic
 
-- Rolling 24h: **16,627 requests**, **2,942 HTTP visits**, **252.3 MB** served.
-- Rolling 7d: **73,608 requests**, **13,277 HTTP visits**, **1412.4 MB** served.
+- Rolling 24h: **8,125 requests**, **1,290 HTTP visits**, **174.3 MB** served.
+- Rolling 7d: **66,510 requests**, **12,025 HTTP visits**, **1308.2 MB** served.
 - These figures can contain bots, scanners, crawlers and owner/development traffic; do **not** equate them with unique human readers.
 
 ### Top countries by request count — rolling 24h
 
 | Country | Requests | HTTP visits |
 |---|---:|---:|
-| US | 11,509 | 2,560 |
-| BE | 2,250 | 11 |
-| MX | 610 | 5 |
-| NL | 427 | 3 |
-| DE | 304 | 208 |
-| SG | 220 | 8 |
-| GB | 214 | 4 |
-| JP | 130 | 10 |
-| CN | 109 | 14 |
-| BR | 102 | 8 |
+| US | 3,425 | 934 |
+| BE | 1,763 | 5 |
+| MX | 748 | 42 |
+| CN | 657 | 27 |
+| NL | 398 | 6 |
+| SG | 195 | 14 |
+| GB | 160 | 5 |
+| AU | 118 | 4 |
+| JP | 87 | 7 |
+| KR | 78 | 7 |
 
 ## What to watch
 
