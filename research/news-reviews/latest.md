@@ -1,21 +1,21 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-01T23:21:36.609006+00:00`
+Generated: `2026-12-02T04:41:16.953215+00:00`
 
-- Intake files inspected: **146**
-- Candidates retained in this review window/history: **6155**
+- Intake files inspected: **145**
+- Candidates retained in this review window/history: **5992**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 1080
+- `adjacent_radar`: 1040
 - `catalog_review`: 12
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 448
-- `rejected_noise`: 4553
-- `source_review`: 37
-- `watching`: 21
+- `needs_editorial_verification`: 449
+- `rejected_noise`: 4426
+- `source_review`: 39
+- `watching`: 22
 
 ## Action queue
 
@@ -139,9 +139,17 @@ Generated: `2026-12-01T23:21:36.609006+00:00`
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1612](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1612) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1613](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1613) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1615](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1615) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1621](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1621) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1622](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1622) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1623](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1623) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1624](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1624) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1625](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1625) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1627](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1627) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1630](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1630) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Gentle Monster AI Glasses: Pre-Reservations Open for Product Experiences Ahead of Launch - 머니투데이](https://news.google.com/rss/articles/CBMia0FVX3lxTE41a29zVkZ6ejA4QVVRSUVVaWJIaWF4OUdrbUw0RFduQWx2QXlUS1NUVU9wWmI4MG9sWnA3eXFWZmY4MWR5NDA4cXVGYWZWSkpaS3lPMlFncFZmVnpkdV9mdXg4a3dNd0ZtWThn?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Google smart glasses open for preorder from a $395 with live translation - Yahoo Tech](https://news.google.com/rss/articles/CBMikAFBVV95cUxNN0hqeHY0Q1FueW9oSlozYnM3NEp3MEpQQUVNTG9mMkpod0dJdWxrUFJhVDVvSTIwekVNTEJUNVBsS2ZmOU1XTzlrSFhMNGxMWjlZMmtwa0J2Z3pweW5uYkJpWklKTTByV0dpcWZZdHhWZDNoalpfYzBmblNqOWktMk84bzhoRXczZ1U5NWJfVFk?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Meta Smart Glasses Privacy Update: What You Need to Know - Security Boulevard](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZWNTWElCbmtQdmY5MUR3TEpLWjRaR1pEalo3UTR5N2NuVHlDVHczbDVGS2hjU1BrYkhHNWZ5WVp2YzdhM2psT0RNZXIzWldjQWk1T3BfWS1pVWVGSDhsUjNveVFlbC1VamEtZUNCdVd1ajJCcFZtTTlqdkNrcGYtanpTd3NuNnhxTWVWOXRoWm9URy1ic3FkN2VR?oc=5) | reachable (200) | research_news_review, policy_privacy |
+| high | needs_editorial_verification | direct | [onnxruntime-c 1.18.0 (CocoaPods mirror)](https://github.com/Mentra-Community/MentraOS/releases/tag/onnxruntime-c-1.18.0) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [A suspect accused of stealing Ray-Ban Meta smart glasses from an eyewear store in Cookstown, Canada, may have accidentally recorded himself ](https://news.google.com/rss/articles/CBMilANBVV95cUxObWRXLXE0dUtLdC1Xdm9PUTBIQlhUZ0FTeDRpM1lBeEEwSmtnRTlhTlNnZjJHbTR0c1ljZktVeU9PSFBKU2VZNmhCOWtoSzl4MlNhSlluWXhteHZPNlphazFEdFFONnNpVmhDMWgwVDhyY1BVMWRVRDRTYk9LN1hrdS1xZFBvcVVsTjNMbnQ3WFVWUlluUjRMOEZkNndrQm5sdWR3bmhGVWlLTlYySi1pZTFRelF0XzB3eVU1djVxRXNQSGprRzNXR3hYNHRYc1VSNlF4T0ZTcmh5M0o3WDVwZWI3U1RQZDZ2eThRejZYd3M0VjFYc2l3al9zcTVtMDB3LVdpSE1JOHQzRHJWSjg0czgtMXltSFRyTjVWYlI0U3cycUZTRzNNNTdVZ21GSTk0LThuOHFIUUthODctN1RwcHc2ZXBMQS1ITVVWWFpXUWJ0U3JQb0QzNnhVdGY4NERkc2xFUGZGRHZyMVQ0QWpsdDloc0k5Q05qTUd2WG5NUXlnTXFrNVczUzA2V1E3N1ZDbGQ2dQ?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [AI Glasses and Smart Glasses: Ray-Ban, Oakley \| Meta Store](https://www.meta.com/ai-glasses/) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Araguaína sai na frente no Brasil com óculos inteligentes para diagnóstico e terapia do autismo - AF Notícias](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcUVGejdyeUQwQUZkSDNKSDdDWUJvWkFDWERjdVBOVThOTjNBdFBXX1FxOEVsd093WVJhd0lwNjRReVFoRkYxbVBDcVF2Z3hqZmNrTzNSZkEwMnpQa2NmS19UNWxiaXV1dVd3SUpIVVJvMTRGT0x3ajVLVE1Oby1rWjR5N0hRV2F6MXdjVzc2bkhTVnBmSE9wNHJnSGlBRGdvNG0yX3NsaXh3N2FRUndabUxJQk1hRnhZWDVoZXFnMk5BVkZ6TmVldQ?oc=5) | reachable (200) | research_news_review |
@@ -263,14 +271,6 @@ Generated: `2026-12-01T23:21:36.609006+00:00`
 | normal | needs_editorial_verification | direct | [Mercedes-Benz y Meta conectarán las gafas inteligentes con el audio del automóvil - DiarioBitcoin](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPclN3TXZMMFRuZXpVQ3FyZ2JucW1ULVFrMGNKa2cwa0VyeFZjSTlDMXhNNDBOUnhmNnlXLUFwY1V6QTV1Sy1DMXU0Qmxaek4ydmg2R0xGR3RTdEQyQ1l6Qzg3elFGSnRpc2ExNC1hUnNUdEN6NjRCLTZqQzJudTZoVmczQlRvblRwUE5STEtCSkdiMVd4ZGVUX1hrQnNrSll3OTI5d1pCV05VYTQzNV94a195UGlSUmkxZ2o2MDRKam0?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Mercedes-Benz y Meta: integración de gafas inteligentes en los coches, llamadas privadas y navegación desde 2027 - KarloBag.eu](https://news.google.com/rss/articles/CBMivgFBVV95cUxONE0wc2k4ZGRzZTh5UVhockRFS05nNGtLVlZVbFZNNlZlN1RkSS1QVV84Y1Fud1FqTzBOSktqRHVXSG1BamNsVHlEcjVYRDhyb3BvNmVHbU5YazhMNlhPcC1nVl9RSlBmcWVjaWNWNU9zRkJSZ1plLXlPOV9yeEZuVDBDSk1VR19UREJvR3dZdndNTVRxRWRiOFpyUFlyTDlGWUlqQU8tckhmdlZtX3hWZFVGOWFXTWZheUJ0WUxB?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Mercedes-Benz, 일부 차량 내 오디오를 Meta AI 안경으로 전송한다 - Unite.AI](https://news.google.com/rss/articles/CBMilAFBVV95cUxNUWZkejBmb0ZqZng4UWZHbDVvellWNW5rbVhLb0NKN01oNXFuODQ4OHY2anRkZzRIeUJWUmxhV05ESHlxTTA0M0Q3dVV5TmkyMHF4ZjE2YkxIcE1mQ0s0R09TSGZVRXEza3NYdThyZ2ZVNWNvOWNjR3VxVmlBd3l3NmQzblJ1SnUzR2s2dWpnT1hfVkFH?oc=5) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Mercedes-Benz、車内の一部音声をMeta AIグラスに振り分けへ - Unite.AI](https://news.google.com/rss/articles/CBMilAFBVV95cUxQRll5b1JXQkFEeXZWcjZKWVhfWVYtZ1FWQm5fakJSb18wWVc1M25aLW9lNGJ2WVNyeC1DemlLb09kc1VaZzB3cko4b1pWWmJ5Tk9ZMU83OXQ3Vzk5bXBJck5IaDR3UTZYckxSQV9VbEJqMENWTk91Y0FNU19SS0tRb3Z6ejJGblRSdEFiQTh4M0VrVldk?oc=5) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Mercedes-Benz计划在部分车型中集成Meta AI眼镜——Engadget - UA.NEWS](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ1pobFZoYkJzeE9ESDFDTG9ld0JITzh1U2JFNW1YOUU1OEpUM2t2VHl2ck9xTGIzdWpaQTliZ1FEM1U0TU5YblNxeUtIWjJEeWt2c1ZTVXNQdmFtTC1STXMzUTg5SDVjOThEUzBxbFFWQS1yU2FIcjAxT1Q4aHNqLXAtSTF3dnZLZlNqQzVnSGVDM1RKWnZwT1N4QlFBLWdpc1h0eUpMTmhxQlRDWkE?oc=5) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Meta AI glasses will integrate with some Mercedes-Benz vehicles next year - Mezha.net](https://news.google.com/rss/articles/CBMif0FVX3lxTFBVTlA5N2lpWGtqaFk0T1pTbXhCRVF5YVdmM21RLUhDM0VJTlpWY1I2Y0ZCSWlxbVpLOGVXbGpBd1ViTkZJY09vVk1EVWpYR0RuQnVseFpBX0EzSE5qTWVQUlJham4yMS1JYVBVaTMyV1FVZGVZcEhieUFqa0kzUjA?oc=5) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Meta AIグラス、来年Mercedes-Benzの一部車種に対応へ - Mezha.net](https://news.google.com/rss/articles/CBMimAFBVV95cUxOcUxqMnczTzBXc2gtMklOY2hDaG96TURlVUFZNHpvaW1fLTJONlBYdmJOeENSWlNnQlhhVmE5OEc1djlxM09UUmpEQ2czMDJlNG5VRGVlbDFBbGlFSW1JYTBCT0w2U2NqUXVHNGxBNlA1bTZqVHEwRUI1TXlpR1E0Mk9uYzRoNjBkZHNFbWlKM1Ftd2tTcUtOeg?oc=5) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Meta and Mercedes-Benz Partner on AI Glasses for Cars - The Tech Buzz](https://news.google.com/rss/articles/CBMijwFBVV95cUxPc2p4WFZTMEh0WkhjSzhCQXR2emo4YjZnd0czTHVUT1VnbllkTFcwOVRUM1JwUHlBZHRUaUVtT25SaExSWXFlaS1UcEtGNVhET0hzM0xsOVlDSG1wdElFXzBiYkVMTllmU0pXcHhjN3VmWERmdUNvUzYtVUtsODJXNGV6VTFJWDVORVFuYS1aZw?oc=5) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Meta's Adventurer Smart Glasses Can Record, Play Music, and Live Translate, and They're $45 Off - Yahoo Tech](https://news.google.com/rss/articles/CBMimgFBVV95cUxPdkFIN3ViVE8zd2czTzd0TExYb1c5dTA3RDd4UkN3bzhzMmpEYzFZZlJlWTNuYUJ5SW96YlhxaS1QN0haZlp0WEozUGhRUkRHaWoyNTY5X2NWSHl6azJ3VjNMSDBjSnkxLXZ6V0VmRGdVWmFmMlY3TWdYajFHVGJaUEh2c1ktNGd1MlE3c0RJNVJ4NjRreUtCVTVB?oc=5) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Meta's AI Glasses Will Soon Integrate Directly With Some Mercedes-Benz Vehicles - Engadget](https://news.google.com/rss/articles/CBMisgFBVV95cUxPczNYNjRsQ3ZEOTd3eEJuUHVSQkdNeFdmYkVsbU9IUW4ydUxJTTBIZXYtZFFsNzhXeEhGeWhYT0sxR3lRTHRoZFVCME5ocGNtcl9TNXFGOUxOeDZLOFJ4UHhVSm5JYkRBdE5wV1RiSU9Zb2c1ZW9nN0ZKdUh0NUE0bEoydXZ3RUEtLUlQeUpPeENBcUNOZ1lURG8wU2x2Um00cDRUbVJ6V2xPVkk2TlZocHh3?oc=5) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Noruega quer suspender uso de óculos inteligentes em locais públicos - Estadão](https://news.google.com/rss/articles/CBMioAFBVV95cUxNN3JRVzZqczJYUTZQZzlqMFlZdDFUTURIVUtZa0ozZ3hCR0dkb0RlX2hBQVRoMEgzMUNHd0pPWGxpSWxjNTczWndGdll2bU9COXBLRHRtaWhJQU9Xdmg5ZWlndFBjQ3ZVR0pVWFYtOTRWZXR1MkxHMkJYcnpjM3JtSXpXejBGZkRmcFFacWlYck4yMWFvbE5OYTB4Q1dsaC1l?oc=5) | reachable (200) | research_news_review |
 
 ## Meaning of states
 
