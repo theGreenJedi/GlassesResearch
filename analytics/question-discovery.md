@@ -1,25 +1,25 @@
 # Question Discovery — Latest
 
-Generated: **2026-12-02T08:01:34+00:00**
+Generated: **2026-12-03T12:39:43+00:00**
 
 - Published evidence-backed answers: **232** (minimum **1000**, no ceiling)
 - Remaining to minimum: **768**
 - Canonical registry size: **412** (not the published count)
 - Unanswered research candidates: **118**
-- Observations this run: **54**
-- New distinct questions: **1**
+- Observations this run: **53**
+- New distinct questions: **0**
 
 ## Source health
 
 - github_issues: ok — 14 observations
 - stackexchange: ok — 20 observations
 - reddit_rss: unavailable — all Reddit RSS feeds failed: https://www.reddit.com/r/smartglasses/new/.rss?limit=100: 404 Client Error: Not Found for url: https://www.reddit.com/r/smartglasses/new/.rss?limit=100
-- google_search_console: ok — 20 observations
+- google_search_console: ok — 19 observations
 - approved_feed: ok — 0 observations
 
 ## New questions
 
-- **Q-000412** — Could you add a way to enter Wi‑Fi passwords directly on the Rokid AI Glasses through AI Glasses Manager?
+_No new materially distinct questions in this run._
 
 ## Research queue (first 20)
 
