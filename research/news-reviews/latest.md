@@ -1,6 +1,6 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-03T04:24:37.077295+00:00`
+Generated: `2026-12-03T04:30:13.874733+00:00`
 
 - Intake files inspected: **136**
 - Candidates retained in this review window/history: **5728**
@@ -12,9 +12,9 @@ Generated: `2026-12-03T04:24:37.077295+00:00`
 - `catalog_review`: 13
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 406
+- `needs_editorial_verification`: 402
 - `rejected_noise`: 4230
-- `source_review`: 37
+- `source_review`: 41
 - `watching`: 20
 
 ## Action queue
@@ -204,10 +204,8 @@ Generated: `2026-12-03T04:24:37.077295+00:00`
 | normal | needs_editorial_verification | direct | [AI glasses prove more of hindrance than a help when translation is needed, stay in case throughout overseas trip [Review] - 머니투데이](https://news.google.com/rss/articles/CBMia0FVX3lxTE4ybFdiLXM2U0psUkNjZHVCTWpPVGN0UW9UekVBNEdPamlpUW5uVTVrWHlzb2pudW03M2xoaFBRT1JMc2FUd09ZM0FkQjRvR3l5ZTQ5Tzc5UGlPU05CSFlhSVZ4X1RsVHlQZVo0?oc=5) | reachable (200) | research_news_review, report_card_evidence |
 | normal | needs_editorial_verification | direct | [AI smart glasses are here, but do you really need a pair?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1047911b634e89aa511c3e28ae4c82&url=https%3a%2f%2fwww.livemint.com%2fgadgets-and-appliances%2fai-smart-glasses-are-here-but-do-you-really-need-a-pair-11796154672875.html&c=16574802189427741021&mkt=en-us) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [AI Smart Glasses with Bluetooth, 165+ Languages Translation ... - Amazon](https://www.amazon.com/Glasses-Bluetooth-Languages-Translation-Assistant/dp/B0HGLZQBB4) | reachable (200) | research_news_review, retail_rebrand_review, deep_research |
-| normal | needs_editorial_verification | direct | [Amazon.com: Ai Glasses](https://www.amazon.com/ai-glasses/s?k=ai+glasses) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Amazon.com: Ai Smart Glasses](https://www.amazon.com/ai-smart-glasses/s?k=ai+smart+glasses) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Amazon.com: Ar Glasses](https://www.amazon.com/ar-glasses/s?k=ar+glasses) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Amazon.com: Smart Glasses](https://www.amazon.com/Smart-Glasses/s?k=Smart+Glasses) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Amazon.com: Video Display Glasses - Video Display Glasses / Televisions ...](https://www.amazon.com/video-glasses/b?node=3213034011) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence, retail_rebrand_review |
+| normal | needs_editorial_verification | direct | [Amazon.com: Wearable Tech Glasses - Wearable Tech Glasses / Wearable ...](https://www.amazon.com/Smart-Glasses/b?node=10048708011) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [AR Insider 23d ago Can AI Glasses Fill the Home-Services Skills Gap?](https://arinsider.co/2026/11/09/can-ai-glasses-fill-the-home-services-skills-gap/) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Audio-First AI Glasses in 2026: When a Camera and Display Are More Than You Need - Root-Nation.com](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTmVSRlE1c0lvRkVyV2l3dGpxVldHenRxclpoRTRoTFlZUWhmd29HOHBXWWJuN3A0bk1JckI1d0d2dUxReGFfb05FY2dZZ29YOEJBbm5LdUFzeHdHbnJleWdKcl9ZTUIxNEVROHlmVERGelNXVnUtV3JoWDNleEt6dDh3TU9HVFpTQmpvdFNGdUdSSmdQOHUtaUVlREN6NEEwU1FnUjRVWmZneFI5dzczcmYtSTJaX1EzRkk4aW9uVHpDX1lVWUFjVmt2Umt3ckxp?oc=5) | reachable (200) | research_news_review, development_hacking |
 | normal | needs_editorial_verification | direct | [Auganix 7d ago Miru and Biel Partner to Develop Electrochromic Lenses for AR Glasses](https://www.auganix.org/ar-news-miru-biel-electrochromic-lenses-ar-glasses/) | reachable (200) | research_news_review |
@@ -271,6 +269,8 @@ Generated: `2026-12-03T04:24:37.077295+00:00`
 | normal | needs_editorial_verification | direct | [Smart glasses to be banned in Parliament over security concerns - Yahoo](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcHBIbFBkN29IQkVIeTdsRm1fUk5GeWZ2eUFKZ3pHcy1lX2FJNmV4ZWV5OF8zRjBKWEJfMTNBWlE5OTExZFlQTVdLbUJ2NHdwSDNmeVV1cEdyZTAxMmRSaFdqNUZzVzdTZ08wRHFFMmNDdUlLTy1CeW4yb0p2ZlhVa1pVaTVSQUE0WUJRT01MLUdSSDlFekZvcg?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | normal | needs_editorial_verification | direct | [Smart Glasses with AI and Bluetooth Features - Walmart.com](https://www.walmart.com/browse/electronics/smart-glasses/3944_1229723_2776031) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [smart-glasses · GitHub Topics · GitHub](https://github.com/topics/smart-glasses) | reachable (200) | research_news_review, development_hacking, policy_privacy |
+| normal | needs_editorial_verification | direct | [Smartglasses - Wikipedia](https://en.wikipedia.org/wiki/Smartglasses) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Taking Off Glasses in Bed for Big-Screen Work: Why Galaxy Z Fold6's "DeX × VITURE One" Is More Convenient Than iPhone Mirroring](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10478e259741b68aa3a4ab1891c21b&url=https%3a%2f%2fnote.com%2fyurui_log%2fn%2fn3cbae91880e4%3fhl%3den&c=9167537387940268647&mkt=en-us) | reachable (200) | research_news_review |
 
 ## Meaning of states
 
