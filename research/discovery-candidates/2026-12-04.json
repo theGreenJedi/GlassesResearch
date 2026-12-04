@@ -1,37 +1,38 @@
 {
   "schema": 3,
-  "discovered_utc": "2026-12-04T06:06:15.047258+00:00",
-  "candidate_count": 39,
-  "classifier_irrelevant_count": 30,
+  "discovered_utc": "2026-12-04T09:49:42.527599+00:00",
+  "candidate_count": 22,
+  "classifier_irrelevant_count": 20,
   "precision_rejected_count": 0,
   "channel_counts": {
-    "adjacent": 8,
-    "broad_web": 19,
-    "developer": 2,
-    "research": 10
+    "adjacent": 1,
+    "broad_web": 21,
+    "community": 7,
+    "developer": 1,
+    "research": 7,
+    "retail": 8
   },
   "relationship_counts": {
     "direct": 1,
-    "enabling": 0,
-    "adjacent": 8,
+    "enabling": 1,
+    "adjacent": 0,
     "speculative": 0,
-    "irrelevant": 30
+    "irrelevant": 20
   },
   "type_counts": {
-    "model": 4,
-    "news": 20,
-    "research": 11,
-    "tool": 2,
-    "sdk": 2,
+    "model": 1,
+    "video": 2,
+    "news": 15,
+    "research": 1,
+    "optics": 1,
     "policy": 1,
-    "retail": 4,
-    "teardown": 1
+    "retail": 1
   },
   "routing_counts": {
-    "adjacent_radar": 8,
-    "policy_privacy": 1,
-    "reject_noise": 30,
-    "research_news_review": 9
+    "reject_noise": 20,
+    "report_card_evidence": 1,
+    "research_news_review": 2,
+    "research_optics": 1
   },
   "policy": {
     "collection": "high recall across ordinary search surfaces",
@@ -45,12 +46,12 @@
   "collector_errors": [],
   "candidates": [
     {
-      "id": "7c89517cd1d60b92",
-      "title": "XREAL AURA Gaming Bundle",
-      "url": "https://us.shop.xreal.com/products/xreal-aura-gaming-bundle",
-      "summary": "Learn more about ️XREALAURA Learn more about ️XREAL Game Controller Purchase Limits Each customer can purchase up to ten XREAL AURA units, including bundles that contain an AURA device. There is no purchase limit for controller or keyboard accessories. For bulk order inquiries, please contact auratob@xreal.com.",
+      "id": "95ce4522f1f86398",
+      "title": "XREAL 1 Pro+ User Guide | Tutorials",
+      "url": "https://tutorials.xreal.com/docs/glasses/1-pro-plus/",
+      "summary": "XREAL 1 Pro+ User Guide This guide introduces the features, controls, and settings of XREAL 1 Pro+ and helps you get started with your glasses. Product Overview XREAL 1 Pro+ brings a personal spatial screen to compatible phones, computers, and gaming devices. Connect the glasses to watch movies, play games, or work on a large virtual display.",
       "discovery_channel": "broad_web",
-      "query": "XREAL AURA",
+      "query": "XREAL xbx a01+",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -63,11 +64,12 @@
       "attribution_required": false,
       "relationship": "direct",
       "content_types": [
-        "news"
+        "video"
       ],
-      "primary_type": "news",
+      "primary_type": "video",
       "routing_targets": [
-        "research_news_review"
+        "research_news_review",
+        "report_card_evidence"
       ],
       "triage_priority": "normal",
       "publication_eligible": true,
@@ -75,17 +77,48 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "5355d80816a66c01",
-      "title": "Judge hands down huge discovery ruling in Kash Patel lawsuit",
-      "url": "https://lawandcrime.com/high-profile/adequately-explained-the-need-major-discovery-ruling-in-kash-patels-lawsuit-threatens-to-expose-impulsive-decision-making/",
-      "summary": "The Atlantic convinced a federal judge to halt \"all\" discovery as Kash Patel's defamation lawsuit continues — except as to documents the FBI director apparently \"relie[d] on\" to accuse the magazine of falsely reporting on his \"excessive drinking.\" Senior U.S. District Judge Emmet Sullivan's 16 ...",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
+      "id": "22763454c63611d3",
+      "title": "PanzerGlass® Fender Camera Lens Protector Midnight iPhone Duo",
+      "url": "https://universdigital.com/products/panzerglass-fender-camera-lens-protector-midnight-iphone-duo",
+      "summary": "PanzerGlass® Fender Camera Lens Protector Midnight iPhone Duo, disponible chez Univers Digital au Maroc, en ligne ou en magasin à Casablanca (Zerktouni et CFC).",
+      "discovery_channel": "broad_web+community+research+retail",
+      "query": "smart glasses; smart glasses site:amazon.com; smart glasses site:walmart.com; smart glasses site:aliexpress.com; smart glasses site:alibaba.com; smart glasses site:spectrum.ieee.org; smart glasses site:reddit.com/r/SmartGlasses",
       "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
+      "source_lane": "research_radar",
       "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "enabling",
+      "content_types": [
+        "optics"
+      ],
+      "primary_type": "optics",
+      "routing_targets": [
+        "research_news_review",
+        "research_optics"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": true,
+      "publication_gate_reason": "enabling technology signals: lens",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "fc07b93ce5079d6c",
+      "title": "Introducing OpenAI",
+      "url": "https://openai.com/index/introducing-openai/",
+      "summary": "OpenAI is a non-profit artificial intelligence research company. Our goal is to advance digital intelligence in the way that is most likely to benefit humanity as a whole, unconstrained by a need to generate financial return. Since our research is free from financial obligations, we can better focus on a positive human impact.",
+      "discovery_channel": "broad_web",
+      "query": "open source smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
       "keyword_hits": [
-        "lawsuit"
+        "research"
       ],
       "status": "candidate",
       "disposition": "collected",
@@ -93,247 +126,60 @@
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "adjacent",
+      "relationship": "irrelevant",
+      "content_types": [
+        "research"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "98215f8dde8033ee",
+      "title": "PanzerGlass PREMIUM iPhone 6/6s/7+ Protection Anti-Privacy",
+      "url": "https://universdigital.com/products/panzerglass-premium-iphone-6-6s-7-privacy-black",
+      "summary": "Découvrez la protection ultime avec PanzerGlass PREMIUM pour iPhone 6/6s/7+. Profitez de la confidentialité tout en préservant votre écran.",
+      "discovery_channel": "broad_web+community+research+retail",
+      "query": "smart glasses; smart glasses site:amazon.com; smart glasses site:walmart.com; smart glasses site:aliexpress.com; smart glasses site:alibaba.com; smart glasses site:spectrum.ieee.org; smart glasses site:reddit.com/r/SmartGlasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "privacy"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
       "content_types": [
         "policy"
       ],
       "primary_type": "policy",
       "routing_targets": [
-        "research_news_review",
-        "policy_privacy",
-        "adjacent_radar"
+        "reject_noise"
       ],
       "triage_priority": "low",
       "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "af47d43e6f05f200",
-      "title": "AUTOMATICICEMAKER A - images.thdstatic.com",
-      "url": "https://images.thdstatic.com/catalog/pdfImages/28/28eb201a-9bd6-46c0-92bf-3509526b59fa.pdf",
-      "summary": "Use this appliance only for its intended purpose as described in this owner’s manual. This ice-maker must be properly installed in accordance with the installation instructions before it is used.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
+      "id": "5bc76ab16212a6a1",
+      "title": "Shipping & Returns - In-N-Out Burger Company Store",
+      "url": "https://shop.in-n-out.com/pages/shipping-and-returns",
+      "summary": "At In-N-Out Burger®, the customer is our number one asset. We hope you are completely satisfied with your order, and if for any reason you are dissatisfied with your purchase, we are here to help.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "f15010e62525981a",
-      "title": "Blowjobs: What Are They and How to Give One - WebMD",
-      "url": "https://www.webmd.com/sex/how-to-give-blow-job",
-      "summary": "Learn all you need to know about blowjobs. Discover how to do one, how to feel comfortable during the act, and the risks associated with it.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "212a56e4114236d2",
-      "title": "K24 Digital – Your Home for Lifestyle and Sports",
-      "url": "https://k24.digital/",
-      "summary": "Stay updated with the latest Lifestyle, Sports, Entertainment and Breaking News from Kenya and beyond",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "58dc808e48f568f4",
-      "title": "Movie Showtimes and Theaters near Wilsonville, OR | Fandango",
-      "url": "https://www.fandango.com/wilsonville_or_movietimes",
-      "summary": "Discover showtimes and movie theaters near you with Fandango! Find showtimes, tickets, and more for your favorite cinema experience in Wilsonville, OR",
-      "discovery_channel": "adjacent",
-      "query": "near-eye display optics",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "b87e890ab91a2eb3",
-      "title": "OPERATION MANUAL PACER 112 UE PACER 115 UE - resources.sweepscrub.com",
-      "url": "https://resources.sweepscrub.com/wp-content/uploads/2016/12/nss-pacer-112-ue-115-ue-upright-vacuum-operator-manual.pdf",
-      "summary": "SAVE THESE INSTRUCTIONS 5.961-070 A2006855 Pacer Operation Manual - Orig. 10-03 9097171",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "ca42e98d652f46fd",
-      "title": "Product document - Manuals+",
-      "url": "https://manuals.plus/m/08ac8db39480cedc820578cef8bc7dfcf87fe3e413f6629206e6c88ee8c45c46",
-      "summary": "Series. Continued on page A.1.2. Section. A. |. C onten ts. 607 Challenger Series - Rotary Vane Pumps & Packages. 607 Challenger Series Brochure.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "441cd2f34b377271",
-      "title": "The Home Depot® Consumer Credit Card: Log In or Apply",
-      "url": "https://citiretailservices.citibankonline.com/RSauth/signon?pageName=signon&siteId=PLCN_HOMEDEPOT&langId=en_US",
-      "summary": "1-800-677-0232 Mon-Sat 6:00 am - 1:00 am ET Sun 7:00 am - 12:00 am ET Additional Phone Numbers Technical Assistance 1-866-875-5488 For TTY: Use 711 or other Relay Service Outside the U.S., Canada and Puerto Rico, Call Collect 1-423-467-6124 Home Depot Credit Services P.O. Box 7032 Sioux Falls, SD 57117-7032 PAYMENT ADDRESSES",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "19a2a760ac3d138e",
-      "title": "Face - Makeup - 1981 Products | Ulta Beauty",
-      "url": "https://www.ulta.com/shop/makeup/face",
-      "summary": "Shop Face at Ulta Beauty. Free Shipping Offers & Free Store Pickup Available Same Day. Join ULTAmate Rewards To Earn Points.",
-      "discovery_channel": "research",
-      "query": "prescription smart glasses lens research",
-      "source": "Bing web RSS",
-      "source_lane": "research",
+      "source_lane": "research_radar",
       "materiality_score": 3,
       "keyword_hits": [
         "shipping"
@@ -346,8 +192,7 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "model",
-        "research"
+        "model"
       ],
       "primary_type": "model",
       "routing_targets": [
@@ -359,141 +204,14 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "d8ceef9af7393e7c",
-      "title": "GTA 6 fans are hissing mad about Dolores the snake - Polygon",
-      "url": "https://www.polygon.com/gta-6-dolores-snake/",
-      "summary": "Ultimately, the dismayed snake fan concluded, “They [Rockstar] spent 13 years on this thing and did no fucking research.” If you've actually spent any time at all with GTA 6, you'll realize...",
+      "id": "50e918e3e1f3296f",
+      "title": "Accessories - In-N-Out Burger Company Store",
+      "url": "https://shop.in-n-out.com/collections/specialty-items",
+      "summary": "Our collection of specialty items include unique accessories such as an In-N-Out keychain, a die-cast truck modeled after our classic In-N-Out delivery truck, and our infamous apron pin.",
       "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
+      "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "research"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "research"
-      ],
-      "primary_type": "research",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "190fc4e6afbfd2de",
-      "title": "Most Viewed Sex videos - XNXX.COM",
-      "url": "https://www.xnxx.com/hits",
-      "summary": "XNXX.COM Most Viewed Sex videos, free sex videos",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "c75d3036fb3c137e",
-      "title": "Most Viewed Sex videos of the week - XNXX.COM",
-      "url": "https://www.xnxx.com/hits/week/",
-      "summary": "XNXX.COM Most Viewed Sex videos of the week, free sex videos",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "98f0e58d028f8466",
-      "title": "The Crème Shop - 63 Products | Ulta Beauty",
-      "url": "https://www.ulta.com/brand/creme-shop",
-      "summary": "Shop The Crème Shop at Ulta Beauty. Free Shipping Offers & Free Store Pickup Available Same Day. Join ULTAmate Rewards To Earn Points.",
-      "discovery_channel": "research",
-      "query": "prescription smart glasses lens research",
-      "source": "Bing web RSS",
-      "source_lane": "research",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "shipping"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "model",
-        "research"
-      ],
-      "primary_type": "model",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "ea18d0e16e0e1480",
-      "title": "Allure 2025 Readers’ Choice Award winners - Ulta Beauty",
-      "url": "https://www.ulta.com/discover/allure-beauty-award-winners",
-      "summary": "Discover the skin care, hair care, makeup & more that earned the ultimate seal of approval as Allure Readers’ Choice Award winners for 2025.",
-      "discovery_channel": "research",
-      "query": "prescription smart glasses lens research",
-      "source": "Bing web RSS",
-      "source_lane": "research",
       "materiality_score": 2,
       "keyword_hits": [],
       "status": "candidate",
@@ -504,9 +222,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "research"
+        "news"
       ],
-      "primary_type": "research",
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
@@ -516,12 +234,342 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "1be4caec0cec0a1c",
-      "title": "Amazon.com: FCX18S FMS 1/18 Chevrolet K10 S RC Truck, Officially ...",
-      "url": "https://www.amazon.com/Chevrolet-Officially-Licensed-Crawler-Off-Road/dp/B0D9N63TF5",
-      "summary": "The rear lights automatically shine when braking or reversing, the indicators flash when turning left or right, and the headlights enable a cool night-driving experience. 【FCX18 Chassis Performance and Control】With the FCX18 K10, FMS has brought a high-level RC crawling performance to one of their most popular scale bodies.",
+      "id": "a80e10e54dcd59e1",
+      "title": "Associate Levels of Development - In-N-Out Burger",
+      "url": "https://www.in-n-out.com/employment/associate-levels-of-development",
+      "summary": "At In-N-Out Burger, we believe strongly in promoting from within and that training is our future. In fact, it’s so important that our dedication to providing excellent training and development for all of our Associates is outlined in our Purpose/Mission Statement.",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "329e9d098fe84c10",
+      "title": "CBS Los Angeles| Local Breaking News, Sports, Weather & Videos",
+      "url": "https://www.cbsnews.com/losangeles/",
+      "summary": "Get the latest Los Angeles news. Find local breaking stories, weather alerts, sports and videos from KCBS-TV and KCAL-TV CBS Los Angeles.",
+      "discovery_channel": "broad_web",
+      "query": "new smart glasses 2026",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6712d1d18b5b76c7",
+      "title": "Coque CARE PanzerGlass® Flagship MagSafe pour iPhone 16 Pro",
+      "url": "https://universdigital.com/products/care-by-panzerglass%C2%AE-case-flagship-magsafe-iphone-16-pro",
+      "summary": "Découvrez la coque CARE par PanzerGlass® pour iPhone 16 Pro, alliant protection optimale et compatibilité MagSafe. Élégance et sécurité assurées !",
+      "discovery_channel": "broad_web+community+research+retail",
+      "query": "smart glasses; smart glasses site:amazon.com; smart glasses site:walmart.com; smart glasses site:aliexpress.com; smart glasses site:alibaba.com; smart glasses site:spectrum.ieee.org; smart glasses site:reddit.com/r/SmartGlasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e6e7aa2a5a90bb72",
+      "title": "Coque CARE PanzerGlass® Urban Combat MagSafe iPhone 16",
+      "url": "https://universdigital.com/products/care-by-panzerglass%C2%AE-case-flagship-urban-combat-black-magsafe-iphone-16",
+      "summary": "Protégez votre iPhone 16 avec le CARE by PanzerGlass® Urban Combat Case en noir. Élégant et résistant, il offre une protection optimale avec MagSafe.",
+      "discovery_channel": "broad_web+community+research+retail",
+      "query": "smart glasses; smart glasses site:amazon.com; smart glasses site:walmart.com; smart glasses site:aliexpress.com; smart glasses site:alibaba.com; smart glasses site:spectrum.ieee.org; smart glasses site:reddit.com/r/SmartGlasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ad8f268ed165f66b",
+      "title": "Evertek is Making a Comeback!",
+      "url": "https://www.evertek.com/Product/KJ377AAR",
+      "summary": "Evertek is Making a Comeback! A New version of Evertek will be launching soon! We will be sending email updates. Please sign up below if you'd like to receive email updates.",
+      "discovery_channel": "broad_web",
+      "query": "AR glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b787af387cae8f36",
+      "title": "Full-Time Benefits - In-N-Out Burger",
+      "url": "https://www.in-n-out.com/employment/corporate/full-time-benefits",
+      "summary": "VACATION & SICK BENEFITS 1 - 5 YEARS 2 weeks of vacation accrual 6 - 10 YEARS 3 weeks of vacation accrual 11+ YEARS 4 weeks of vacation accrual Vacation is earned on an accrual basis and can be taken after 90 calendar days of employment. Full-Time Associates also accrue sick time at the rate of 6 days per year.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "234cb7dd8656f9be",
+      "title": "In-N-Out Burger - Antioch, TN, 4242 Century Farms Terrace.",
+      "url": "https://locations.in-n-out.com/430-Antioch",
+      "summary": "In-N-Out Burger Restaurant located in Antioch, TN. Serving the highest quality burgers, fries and shakes since 1948.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "d15bf06d6734a5c1",
+      "title": "In-N-Out Burger - Indio, CA, 82177 Ave 42.",
+      "url": "https://locations.in-n-out.com/421-Indio",
+      "summary": "In-N-Out Burger Restaurant located in Indio, CA. Serving the highest quality burgers, fries and shakes since 1948.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "49f7c8162e1e382b",
+      "title": "In-N-Out Burger - Waco, TX, 801 South 4th St..",
+      "url": "https://locations.in-n-out.com/307",
+      "summary": "In-N-Out Burger Restaurant located in Waco, TX. Serving the highest quality burgers, fries and shakes since 1948.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e8fa02c56ce90a36",
+      "title": "PanzerGlass PREMIUM Samsung Galaxy S8 – Clear – Univers Digital",
+      "url": "https://universdigital.com/products/panzerglass-premium-samsung-galaxy-s8-clear",
+      "summary": "Protégez votre Samsung Galaxy S8 avec le film de protection PanzerGlass PREMIUM. Résistance supérieure et clarté incroyable pour une expérience optimale.",
+      "discovery_channel": "broad_web+community+research+retail",
+      "query": "smart glasses; smart glasses site:amazon.com; smart glasses site:walmart.com; smart glasses site:aliexpress.com; smart glasses site:alibaba.com; smart glasses site:spectrum.ieee.org; smart glasses site:reddit.com/r/SmartGlasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "d7559418a2110226",
+      "title": "SAFE by PanzerGlass – Protection d'écran Ultra-Wide fit",
+      "url": "https://universdigital.com/products/safe-by-panzerglass-protection-decran-ultra-wide-fit-copie",
+      "summary": "Protégez votre écran avec SAFE by PanzerGlass, une protection Ultra-Wide fit qui allie résistance et clarté pour une expérience visuelle optimale.",
+      "discovery_channel": "broad_web+community+research+retail",
+      "query": "smart glasses; smart glasses site:amazon.com; smart glasses site:walmart.com; smart glasses site:aliexpress.com; smart glasses site:alibaba.com; smart glasses site:spectrum.ieee.org; smart glasses site:reddit.com/r/SmartGlasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "84b0ad9e28e30026",
+      "title": "titan (Ti) – metallisk grunnstoff – Store norske leksikon",
+      "url": "https://snl.no/titan",
+      "summary": "Fire år senere fant den tyske kjemikeren Martin Heinrich Klaproth ut at mineralet rutil inneholdt det samme grunnstoffet, men foreslo navnet titanium, som var uten henvisning til et geografisk sted.",
+      "discovery_channel": "retail",
+      "query": "titanium AI glasses ChatGPT site:walmart.com",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -546,12 +594,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "5021ea28166c8628",
-      "title": "Buy FMS FCX18 Chevy K10 Yellow 1/18 Scale 4WD Crawler - RTR - Motion RC",
-      "url": "https://www.motionrc.com/products/fms-fcx18-chevy-k10-yellow-1-18-scale-4wd-crawler-rtr-fms11851rtryl",
-      "summary": "The officially licensed Chevy K10 1/18 Scale 4WD Crawler RTR from Motion RC takes 1/18 scale performance, durability, and aesthetics to new heights, delivering an unparalleled modeling experience. This iconic replica boasts a range of features that blend functionality with scale realism!",
+      "id": "500781b752da9ff9",
+      "title": "Volkswagen of Boardman: New & Used VW Dealer in Youngstown, OH",
+      "url": "https://www.prestonvw.com/",
+      "summary": "Volkswagen of Boardman is your family-owned VW dealership in Youngstown, OH. Explore our new & used inventory, schedule service, & financing.",
       "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
+      "query": "Volkswagen Smart Glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -576,12 +624,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "3993a4b64c5a155e",
-      "title": "Can You Save Delores the Snake in GTA 6? - Game Rant",
-      "url": "https://gamerant.com/gta-6-delores-snake-location-can-you-save-her/",
-      "summary": "Delores is Jason's pet snake, and you may (or may not) have been feeding it throughout Chapter 1. However, without spoilers, there's a bit of commotion that results in Delores escaping her home.",
+      "id": "7866169503130563",
+      "title": "Vorderman Volkswagen | Volkswagen Dealer in Fort Wayne, IN",
+      "url": "https://www.vordermanvw.com/",
+      "summary": "Shop new Volkswagen vehicles and quality used cars, trucks, and SUVs in Fort Wayne, IN. Explore the Atlas, Atlas Cross Sport, Taos, Tiguan, Jetta, ID.4, Golf GTI, and Golf R. Serving South Bend, Toledo, and Indianapolis with competitive lease, finance, and cash offers.",
       "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
+      "query": "Volkswagen Smart Glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -606,42 +654,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "ec3ea69e21bb7161",
-      "title": "Conscious Beauty | Ulta Beauty",
-      "url": "https://www.ulta.com/discover/conscious-beauty",
-      "summary": "Conscious Beauty, powered by Novi Novi is the technology partner behind Conscious Beauty at Ulta Beauty, helping to ensure that each product meets the elevated standards for human and environmental health.",
-      "discovery_channel": "research",
-      "query": "prescription smart glasses lens research",
-      "source": "Bing web RSS",
-      "source_lane": "research",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "research"
-      ],
-      "primary_type": "research",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "a352e4d06001f501",
-      "title": "Dolores - GTA 6 Wiki",
-      "url": "https://gta.wiki/w/Dolores",
-      "summary": "Dolores is a pet snake appearing in Grand Theft Auto VI. She is kept by Jason Duval in a glass terrarium inside his house in Key Lento, Leonida Keys.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
+      "id": "7d046ccd8904f371",
+      "title": "What's New in Microsoft Teams | August - September 2026",
+      "url": "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+      "summary": "Microsoft Teams Rooms-certified solutions for small, medium, and large meeting spaces. Shure IntelliMix Room Kits include a Windows-based Teams Rooms compute with Shure’s premium audio signal processing, an intuitive touch panel, an all-in-one ceiling array microphone and loudspeaker, and intelligent high-resolution video.",
+      "discovery_channel": "adjacent+broad_web+developer",
+      "query": "ActiveLook smart glasses; ThinkAR AiLENS; ActiveLook API BLE; hearable AI interface",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -654,9 +672,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "teardown"
+        "video"
       ],
-      "primary_type": "teardown",
+      "primary_type": "video",
       "routing_targets": [
         "reject_noise"
       ],
@@ -666,12 +684,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "8bb0f8259de6b202",
-      "title": "FCX18 Chevrolet K10 V2 | 1:18 Off-Road RC | Yellow & Red",
-      "url": "https://www.fmshobby.com/products/fms-1-18-fcx18-chevrolet-k10-rtr",
-      "summary": "Dominate mud and rocks with the FCX18S Chevrolet K10. High-torque motor and metal gears ensure rugged durability. Perfect for fans of vintage Chevy RC trucks.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
+      "id": "02eff5c960bd154e",
+      "title": "Étui CARE PanzerGlass® Blanc MagSafe pour iPhone 16",
+      "url": "https://universdigital.com/products/care-by-panzerglass%C2%AE-case-flagship-white-magsafe-iphone-16",
+      "summary": "Protégez votre iPhone 16 avec le boîtier CARE by PanzerGlass®. Élégant, robuste et compatible MagSafe pour une expérience sans compromis.",
+      "discovery_channel": "broad_web+community+research+retail",
+      "query": "smart glasses; smart glasses site:amazon.com; smart glasses site:walmart.com; smart glasses site:aliexpress.com; smart glasses site:alibaba.com; smart glasses site:spectrum.ieee.org; smart glasses site:reddit.com/r/SmartGlasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -687,548 +705,6 @@
         "news"
       ],
       "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "be7f3b320621be92",
-      "title": "FCX18 FMS 1/18 Chevrolet K10 RC Truck, Officially Licensed 4WD RC ...",
-      "url": "https://www.amazon.com/FCX18-Chevrolet-Officially-Licensed-Off-Road/dp/B0D9N5YBJ4",
-      "summary": "Buy FCX18 FMS 1/18 Chevrolet K10 RC Truck, Officially Licensed 4WD RC Crawler 2 Speeds Switch with LED Lights, Off-Road RC Model for Adults (Red): Crawlers - Amazon.com FREE DELIVERY possible on eligible purchases",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "retail"
-      ],
-      "primary_type": "retail",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "8a7299bca5e7e3d6",
-      "title": "FCX18 Series | Realistic 1:18 RC Trucks for Every Terrain – FMS Hobby",
-      "url": "https://www.fmshobby.com/collections/fcx18-series",
-      "summary": "Professional 1:18 scale RC crawlers with brushless motors & 2-speed transmission. Realistic Land Cruiser, K10 & Hummer models with premium details. Order now!",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "adfc44744b69d905",
-      "title": "FMS 1/18 FCX18S Chevrolet K10 S RTR RC Truck - Fair RC",
-      "url": "https://www.fairrc.com/products/fms-fcx18-1-18-chevrolet-k10-rtr-rc-truck",
-      "summary": "FMS Licensed Chevrolet K10 FCX18 Introducing the FMS Licensed Chevrolet K10 FCX18, a high-performance remote-control simulation model car authorized by General Motors. This 1:18 scale replica combines meticulous detailing with robust engineering to offer an immersive driving experience. Background: The Chevrolet K10, originating from the 1960s, addressed the growing demand for robust pickup ...",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "58b303804f209d94",
-      "title": "FMS 1:18 FCX18S Chevrolet K10 S Rock Crawlers RTR - HOBBY ZONE",
-      "url": "https://www.hobbyzone.com/products/fms-fcx18-chevrolet-k10-rtr-1-18th-scale",
-      "summary": "Overview The FMS FCX18S Chevrolet K10 S is a licensed 1:18-scale RTR crawler offered in black/orange, yellow/white and red/white color variants, with optional decoration-set selections on the same product page. Its detailed pickup body includes an opening hood, opening tailgate, chrome-look trim and transmitter-controlled lighting.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "3a283ae9ec3760e2",
-      "title": "FMS 1:18 FCX18S Chevrolet K10 S V2 RTR - Walmart.com",
-      "url": "https://www.walmart.com/ip/FMS-1-18-FCX18-Chevrolet-K10-V2-RTR/17493905649",
-      "summary": "Experience detailed realism with the FMS Chevrolet K10 S RC truck in yellow, featuring openable tailgate, metal gears, two-speed transmission.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "retail"
-      ],
-      "primary_type": "retail",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "d9b67fad75fec273",
-      "title": "FMS 1:18 FCX18S Chevrolet K10 S V2 RTR RED - Walmart.com",
-      "url": "https://www.walmart.com/ip/FMS-1-18-FCX18-Chevrolet-K10-V2-RTR-RED/17476104612",
-      "summary": "Key item features Licensed Scale Design: This 1:18 scale FMS Chevrolet K10 is a GENERAL MOTORS LLC licensed RC car, featuring an advanced two-tone paintjob and precise replication of the real vehicle's lines and classic American styling. Detailed Functional Exterior: Boasts electroplated parts, including grille and bumpers.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "retail"
-      ],
-      "primary_type": "retail",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "e11652281c7113ad",
-      "title": "FMS FCX18 Chevy K10 1/18 RTR Micro Rock Crawler (Yellow)",
-      "url": "https://www.amainhobbies.com/fms-fcx18-chevy-k10-1-18-rtr-micro-rock-crawler-yellow-fmm11851rtryl/p1548455",
-      "summary": "Mini Chevrolet K10 R/C Trail Truck The FMS FCX18 Chevy K10 1/18 RTR Micro Rock Crawler embodies the essence of off-road adventure with its faithful homage to the iconic Chevrolet K10 pickup truck. Officially licensed by General Motors, this micro crawler captures the rugged spirit and distinctive design of its full-size counterpart, featuring an extremely detailed scale replica body with ...",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "35e459c1a683a6cf",
-      "title": "GTA 6 Dolores: Where Jason’s Snake Lives and How to Feed Her",
-      "url": "https://allthings.how/gta-6-dolores-snake-how-to-feed/",
-      "summary": "Stand by the tank and the interaction prompt shows “FEED DOLORES” beside a [Triangle] icon, which is where her name comes from. Dolores is a red-and-white snake in a planted glass terrarium.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "361ad0b23c980dff",
-      "title": "GTA 6: What Happens to Dolores, Jason’s Snake (SPOILERS)",
-      "url": "https://howtovideogame.com/gta-6-what-happens-to-dolores/",
-      "summary": "Dolores is Jason’s pet snake. She lives in a glass tank at the end of the kitchen counter in his run-down house, the place you spend the early part of the game living in and fixing up.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "9df914f55b66e62d",
-      "title": "Merchandising Product Submissions | Ulta Beauty",
-      "url": "https://www.ulta.com/company/merchandising",
-      "summary": "Product Submissions Thank you for contacting Ulta Beauty, Inc. concerning your interest in having your product sold in our stores and/or online.",
-      "discovery_channel": "research",
-      "query": "prescription smart glasses lens research",
-      "source": "Bing web RSS",
-      "source_lane": "research",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "research"
-      ],
-      "primary_type": "research",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "2424b0d7a80b8fad",
-      "title": "My Apps",
-      "url": "https://myapplications.microsoft.com/",
-      "summary": "Access and manage all your Microsoft apps and services in one place with My Apps.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "6d7733bdaa0d1a27",
-      "title": "NYX Professional Makeup - 131 Products | Ulta Beauty",
-      "url": "https://www.ulta.com/brand/nyx-professional-makeup",
-      "summary": "Yes, Ulta Beauty lets you filter NYX Professional Makeup products by skin type, including combination, dry, normal, oily, and sensitive. Does NYX Professional Makeup offer tools and brushes at Ulta? Yes, there are tools and brushes available from NYX Professional Makeup at Ulta, including eye brushes, face brushes, and more.",
-      "discovery_channel": "research",
-      "query": "prescription smart glasses lens research",
-      "source": "Bing web RSS",
-      "source_lane": "research",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "model",
-        "research"
-      ],
-      "primary_type": "model",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "f03fac39c675f1a7",
-      "title": "Snakes - GTA Wiki",
-      "url": "https://gta.fandom.com/wiki/Snakes",
-      "summary": "In Grand Theft Auto VI, Snakes are appeared different places in State of Leonida, all of species consist are Burmese Python, Red-Tailed Boa, Corn Snake, and Cottonmouth.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "a22d95dad220e042",
-      "title": "Snakes in GTA 6 — Reptile | GTA6 Codes",
-      "url": "https://gta6-codes.com/database/animals/snakes",
-      "summary": "Snakes show up in two very different ways in GTA 6: as large wild snakes in Leonida’s swamps, and as Delores, the pet python Jason keeps at home. You can feed Delores yourself.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "422f82a8b4c015c2",
-      "title": "Sustainable & Eco-Friendly Beauty Products | Ulta Beauty",
-      "url": "https://www.ulta.com/discover/lifestyle/sustainable-beauty",
-      "summary": "Shop sustainable & ecofriendly beauty products including sustainable skincare and makeup brands with recyclable packaging, refillable cosmetics & more.",
-      "discovery_channel": "research",
-      "query": "prescription smart glasses lens research",
-      "source": "Bing web RSS",
-      "source_lane": "research",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "research"
-      ],
-      "primary_type": "research",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "024be9fa351bc41b",
-      "title": "Trending Skin Care Products | Ulta Beauty",
-      "url": "https://www.ulta.com/discover/skin/trending-skincare",
-      "summary": "Discover the latest social media skin care trends at Ulta Beauty. Shop trending & viral skin care products that have been spotted on social's like TikTok.",
-      "discovery_channel": "research",
-      "query": "prescription smart glasses lens research",
-      "source": "Bing web RSS",
-      "source_lane": "research",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "research"
-      ],
-      "primary_type": "research",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "3deca2a822be12d3",
-      "title": "Ulta Beauty | Makeup, Skin Care, Fragrance, Hair Care & Beauty Products",
-      "url": "https://www.ulta.com/",
-      "summary": "Shop top beauty brands & new arrivals at Ulta Beauty. Join Ulta Beauty Rewards. Free store pickup & curbside available.",
-      "discovery_channel": "research",
-      "query": "prescription smart glasses lens research",
-      "source": "Bing web RSS",
-      "source_lane": "research",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "model",
-        "research"
-      ],
-      "primary_type": "model",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "e531fd4e50b2c9be",
-      "title": "Wellness by Ulta Beauty",
-      "url": "https://www.ulta.com/shop/wellness-by-ulta-beauty",
-      "summary": "Explore wellness and self-care at Ulta Beauty, including vitamins, supplements, intimate care, sleep support, stress relief and relaxation essentials. Discover wellness gifts and products for everyday routines.",
-      "discovery_channel": "research",
-      "query": "prescription smart glasses lens research",
-      "source": "Bing web RSS",
-      "source_lane": "research",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "research"
-      ],
-      "primary_type": "research",
       "routing_targets": [
         "reject_noise"
       ],
