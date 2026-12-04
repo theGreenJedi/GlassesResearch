@@ -1,35 +1,74 @@
 {
   "schema": 3,
-  "discovered_utc": "2026-12-04T09:49:16.697936+00:00",
-  "candidate_count": 6,
-  "precision_rejected_count": 173,
+  "discovered_utc": "2026-12-04T15:02:47.297353+00:00",
+  "candidate_count": 5,
+  "precision_rejected_count": 154,
   "relationship_counts": {
-    "direct": 4,
-    "enabling": 0,
+    "direct": 2,
+    "enabling": 1,
     "adjacent": 1,
     "speculative": 1,
     "irrelevant": 0
   },
   "type_counts": {
-    "model": 3,
-    "news": 1,
-    "tool": 2,
-    "sdk": 2,
-    "policy": 1,
-    "community": 2,
+    "model": 1,
+    "review": 2,
+    "optics": 1,
+    "retail": 1,
+    "teardown": 1,
     "rumor": 1
   },
   "routing_counts": {
     "adjacent_radar": 1,
-    "community_evidence_review": 2,
-    "development_hacking": 2,
-    "model_catalog_review": 3,
-    "policy_privacy": 1,
-    "research_news_review": 6,
+    "model_catalog_review": 1,
+    "report_card_evidence": 3,
+    "research_news_review": 5,
+    "research_optics": 1,
+    "retail_rebrand_review": 1,
     "watching": 1
   },
   "publication_policy": "discover broadly, classify, triage, verify, route, then publish; collection never authorizes publication",
   "collector_errors": [
+    {
+      "url": "https://news.google.com/rss/search?q=smartglasses+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=AR%20glasses+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=smart%20glasses%20rumor+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=smart%20glasses%20display%20microLED%20microOLED%20waveguide+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=Oakley%20Meta%20glasses+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=XREAL%20AURA+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=Rokid%20glasses+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=Even%20Realities%20glasses+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=wearable%20human%20computer%20interface+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=wearable%20biosensor%20interface+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
     {
       "url": "https://brilliant.xyz/blog",
       "error": "HTTP Error 404: Not Found"
@@ -37,199 +76,17 @@
   ],
   "candidates": [
     {
-      "id": "61b4732369195b6c",
-      "title": "Mentra 3.5.0-beta.1697",
-      "url": "https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1697",
-      "source": "direct-feed",
-      "source_lane": "research_radar",
-      "published": "2026-12-04T07:49:22Z",
-      "summary": "Mentra 3.5.0-beta.1697 — beta build. Mentra App downloads Android phone APK — install the Mentra App Android App Bundle (AAB) Install on iPhone / share install link macOS ZIP — registered Apple Silicon Macs Glasses and developer downloads Mentra Live glasses APK (ASG) Glasses OTA manifest Glasses OTA bundle Mentra Engine package Mentra Bluetooth SDK for iOS Release manifest and SHA-256 checksums Bluetooth example apps React Native example APK Native Android example APK React Native ElevenLabs audio example APK Native iOS example IPA (unsigned) Source: d1f88e0 . Downloads are hosted on Mentra's artifact CDN.",
-      "materiality_score": 6,
-      "keyword_hits": [
-        "bluetooth",
-        "developer",
-        "release",
-        "sdk"
-      ],
-      "status": "candidate",
-      "evidence_class": "primary_artifact",
-      "delegated_action": "record_attributed_evidence",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "direct",
-      "content_types": [
-        "model",
-        "tool",
-        "sdk",
-        "community"
-      ],
-      "primary_type": "model",
-      "routing_targets": [
-        "research_news_review",
-        "model_catalog_review",
-        "development_hacking",
-        "community_evidence_review"
-      ],
-      "triage_priority": "high",
-      "publication_eligible": true,
-      "publication_gate_reason": "known smart-glasses source",
-      "disposition": "collected",
-      "site_action": "none_pending_editorial_review",
-      "institution_test": "likely durable"
-    },
-    {
-      "id": "03d101c7552218e6",
-      "title": "Mentra 3.6.0-dev.1698",
-      "url": "https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1698",
-      "source": "direct-feed",
-      "source_lane": "research_radar",
-      "published": "2026-12-04T08:12:30Z",
-      "summary": "Mentra 3.6.0-dev.1698 — development build. Mentra App downloads Android phone APK — install the Mentra App Android App Bundle (AAB) Install on iPhone / share install link macOS ZIP — registered Apple Silicon Macs Glasses and developer downloads Mentra Live glasses APK (ASG) Glasses OTA manifest Mentra Engine package Mentra Bluetooth SDK for iOS Release manifest and SHA-256 checksums Bluetooth example apps React Native example APK Native Android example APK React Native ElevenLabs audio example APK Native iOS example IPA (unsigned) Source: 00dde66 . Downloads are hosted on Mentra's artifact CDN.",
-      "materiality_score": 6,
-      "keyword_hits": [
-        "bluetooth",
-        "developer",
-        "release",
-        "sdk"
-      ],
-      "status": "candidate",
-      "evidence_class": "primary_artifact",
-      "delegated_action": "record_attributed_evidence",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "direct",
-      "content_types": [
-        "model",
-        "tool",
-        "sdk",
-        "community"
-      ],
-      "primary_type": "model",
-      "routing_targets": [
-        "research_news_review",
-        "model_catalog_review",
-        "development_hacking",
-        "community_evidence_review"
-      ],
-      "triage_priority": "high",
-      "publication_eligible": true,
-      "publication_gate_reason": "known smart-glasses source",
-      "disposition": "collected",
-      "site_action": "none_pending_editorial_review",
-      "institution_test": "likely durable"
-    },
-    {
-      "id": "9691d75d5c879a99",
-      "title": "SPECS AR Glasses Begin Shipping: A New Kind of Computing Has Arrived - Snap Inc. - Investor Relations",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY3FNRVk5a2dlUURGVktlM3cxbWdFbTRoRGUtRk5qdzhBcXpTeWJXQ2J0TmltTGhaUTcxOGhEOW1hNXN5X3g2UjRqY3NNMG1VV2N4Vi1iUmMxREptYVdhQk4zVVRwT1hYbm1CLS1SVmhFSkJoTFFuLTNkVHJUZHA0S3BlaXdfdG9GU01pLXRNNnFCeFJfYXlyVURxTldCVWprbThfZ2pSaVpXVVJERFh0MTRQYVdMdjMz?oc=5",
-      "source": "Google News: upcoming smart glasses",
-      "source_lane": "core_glasses",
-      "published": "Thu, 03 Dec 2026 14:02:11 GMT",
-      "summary": "SPECS AR Glasses Begin Shipping: A New Kind of Computing Has Arrived Snap Inc. - Investor Relations",
-      "materiality_score": 4,
-      "keyword_hits": [
-        "shipping"
-      ],
-      "status": "candidate",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "direct",
-      "content_types": [
-        "model"
-      ],
-      "primary_type": "model",
-      "routing_targets": [
-        "research_news_review",
-        "model_catalog_review"
-      ],
-      "triage_priority": "high",
-      "publication_eligible": true,
-      "publication_gate_reason": "explicit smart-glasses/eyewear signals: ar glasses",
-      "disposition": "collected",
-      "site_action": "none_pending_editorial_review",
-      "institution_test": "review durability"
-    },
-    {
-      "id": "8575831a1bc2fd6b",
-      "title": "Xiaomi AI Glasses Pro reportedly adds eye tracking and 50MP camera - TechNode",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjJlXy04N29fUlJ0c0FWT01lWUpSVk5YTXNTbEluMzltZlpqeHZOZzVJaU5ZZl8yQ19QWWJ0WjZkcEg4Z09aUU8xc2VNN0kzWWtBTlNWRzIxLW85UnJ1SGFZdmNTUFE2dk1aRHVMYzBjQWk1M2p4bGxnNzFESXdXV2VVaWE5bk9ucGdZQnhoZmlSVTQ5VkhBS2RaTENqQktP?oc=5",
-      "source": "Google News: AI glasses",
-      "source_lane": "core_glasses",
-      "published": "Fri, 04 Dec 2026 07:15:04 GMT",
-      "summary": "Xiaomi AI Glasses Pro reportedly adds eye tracking and 50MP camera TechNode",
-      "materiality_score": 4,
+      "id": "8f3b5da9275341a3",
+      "title": "Ultralife to launch body-worn edge computer for AI applications in 2027 - New Electronics",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX1FNTWZMVnFIeWpEUk1RN1U2Qm5vSDRuTFNzSlFIcnRwVGhLWVF1RExNeWxndEpKSkcyZGhfcU1EM1o2N0k4N1lVSjlLQTZqdjdMc21UOWNRUnRJVU54OHhpX0JyZ1A0NGU0eXlzMzZZNnpDeHBuZktYS0lQU1gyeVhZbGlSdkxEQ1RPSTJ2a1BheElFNzdTUDFLdzNyZkZaSkZmQ1NTQ2s3SzNOSlhZZUowNHVQbVJaZUs0dXlXZ19pTjlOMGN2Mw?oc=5",
+      "source": "Google News: edge AI wearable processor",
+      "source_lane": "adjacent_hci",
+      "published": "Fri, 04 Dec 2026 12:31:39 GMT",
+      "summary": "Ultralife to launch body-worn edge computer for AI applications in 2027 New Electronics",
+      "materiality_score": 5,
       "keyword_hits": [
         "ai",
-        "camera",
-        "eye tracking"
-      ],
-      "status": "candidate",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "speculative",
-      "content_types": [
-        "rumor"
-      ],
-      "primary_type": "rumor",
-      "routing_targets": [
-        "research_news_review",
-        "watching"
-      ],
-      "triage_priority": "normal",
-      "publication_eligible": false,
-      "publication_gate_reason": "future/rumor signals: reportedly",
-      "disposition": "collected",
-      "site_action": "none_pending_editorial_review",
-      "institution_test": "likely durable"
-    },
-    {
-      "id": "34fae5ccf575b772",
-      "title": "Smart glasses to be banned from UK parliament amid security concerns - inkl",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObGFCbkgyTTczTVVtOHQ3aVd1QmprR2JmT09yZm1qTUVwbEJrLTNzb21tUmIteHk3ei01NTlpRFRjZnRuOWZCdTV0R0wwQUZmckFtdXgtQUhhQXdHZkVkdmVDaDlqRDQxWGJBaUxGZGxsRnBzOWFWVHlwTkxteU1qRVV3Zm1DZGQtaFRyamJrRzhHcW9ZT1Z3cEVn?oc=5",
-      "source": "Google News: smart glasses security",
-      "source_lane": "core_glasses",
-      "published": "Wed, 02 Dec 2026 18:03:55 GMT",
-      "summary": "Smart glasses to be banned from UK parliament amid security concerns inkl",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "security"
-      ],
-      "status": "candidate",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "direct",
-      "content_types": [
-        "policy"
-      ],
-      "primary_type": "policy",
-      "routing_targets": [
-        "research_news_review",
-        "policy_privacy"
-      ],
-      "triage_priority": "normal",
-      "publication_eligible": true,
-      "publication_gate_reason": "explicit smart-glasses/eyewear signals: smart glasses",
-      "disposition": "collected",
-      "site_action": "none_pending_editorial_review",
-      "institution_test": "likely durable"
-    },
-    {
-      "id": "ddb4a4f927765b10",
-      "title": "Brain Computer Interface Market to Reach US$3.4 Billion by 2033, - openPR.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWTZObGtnanRHQ0diSGkydm5qdE1QLUFGRUdVZW84V0dMY1Y0aVhsY1JJS2ZqU2xCTG9ObURSdGpoMG8zaEtlY1p5TkhuUzlLcEJYQzdSVmZ0endYZFgxMkZDMWd0M1BJOUZhS1UwUm1uTEU4T1NlQWk2eTk1dERJNkNfNzV5NXpKczZNQ3NtWk9ZVjZUb2JxZVRlTnhNZUJW?oc=5",
-      "source": "Google News: brain computer interface wearable",
-      "source_lane": "adjacent_hci",
-      "published": "Fri, 04 Dec 2026 06:09:21 GMT",
-      "summary": "Brain Computer Interface Market to Reach US$3.4 Billion by 2033, openPR.com",
-      "materiality_score": 2,
-      "keyword_hits": [
-        "brain computer"
+        "launch"
       ],
       "status": "candidate",
       "evidence_class": "secondary",
@@ -238,19 +95,159 @@
       "attribution_required": false,
       "relationship": "adjacent",
       "content_types": [
-        "news"
+        "model"
       ],
-      "primary_type": "news",
+      "primary_type": "model",
       "routing_targets": [
         "research_news_review",
+        "model_catalog_review",
         "adjacent_radar"
       ],
-      "triage_priority": "low",
+      "triage_priority": "normal",
       "publication_eligible": false,
       "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
       "disposition": "collected",
       "site_action": "none_pending_editorial_review",
+      "institution_test": "likely durable"
+    },
+    {
+      "id": "b4e8e3d53e86957b",
+      "title": "Meta AI Glasses Gen 3 review: Worth the clout? - Wareable",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuTnlzS1hoUnNfTFV3VW5xTWcwaUtjWWFtNkZQOFpOeFdZYnFBeHNlSXp6a2ppY1FpYzNfZUl1djRYQmdRcHpXdm9zaUxBUDRLUFBzdVc1NzNYY3M0X2ZV?oc=5",
+      "source": "Google News: smart glasses",
+      "source_lane": "core_glasses",
+      "published": "Fri, 04 Dec 2026 13:41:19 GMT",
+      "summary": "Meta AI Glasses Gen 3 review: Worth the clout? Wareable",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "ai",
+        "review"
+      ],
+      "status": "candidate",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "review"
+      ],
+      "primary_type": "review",
+      "routing_targets": [
+        "research_news_review",
+        "report_card_evidence"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: ai glasses",
+      "disposition": "collected",
+      "site_action": "none_pending_editorial_review",
       "institution_test": "review durability"
+    },
+    {
+      "id": "0632a120f04e2082",
+      "title": "Meta Lab Brings Hands-On AI Glasses and VR Demos to Bellevue Best Buy - Downtown Bellevue Network",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZlkzLU1RZ0R5eHNfRnp5Q1V1NWhEenFmUV91N0ZBYUJPWERIVXc0QnZnSlV1TVBZSm51T1hIVm9vT0dsd1B1ZDU2SkNlREFYV2hQeUxaVVVaQ3hodUlqY250WnhsaVUwZTA5dVhnZW1GY0Q5bU1BNHlKUmhUTGJJU1ZaQ0dIWWNjdGR1WE9seFFBSG9yTExDaDd5eHJyQmc4NGU3NjVkOXJSd1FmeHc?oc=5",
+      "source": "Google News: AI glasses",
+      "source_lane": "core_glasses",
+      "published": "Fri, 04 Dec 2026 12:48:14 GMT",
+      "summary": "Meta Lab Brings Hands-On AI Glasses and VR Demos to Bellevue Best Buy Downtown Bellevue Network",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "ai",
+        "hands-on"
+      ],
+      "status": "candidate",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "review",
+        "retail"
+      ],
+      "primary_type": "review",
+      "routing_targets": [
+        "research_news_review",
+        "report_card_evidence",
+        "retail_rebrand_review"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: ai glasses",
+      "disposition": "collected",
+      "site_action": "none_pending_editorial_review",
+      "institution_test": "review durability"
+    },
+    {
+      "id": "a7e261db1b02a78b",
+      "title": "From the iPhone 20 to AI Glasses: Inside Apple’s Massive 2027 Product Leak - Geeky Gadgets",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORE11Wkh6djRTVm9Rd3NNeUhQSnoweEJybjM4UlFjNktmMUwyNjktdFhUYkFGRjJoc1o2YThjYWllTGJTdGtYN0I4UnpsYk1wV0x0MWdic3l0bFVoS0xvTnQ0ZGN2a1hsTWcxb3doSFZjeFZLYnlSdTZWZWhFRGh2VHdRQzBLdWlMeThsYVhNd1BRZ2RIc1ZyQQ?oc=5",
+      "source": "Google News: wearable display glasses",
+      "source_lane": "core_glasses",
+      "published": "Fri, 04 Dec 2026 13:03:08 GMT",
+      "summary": "From the iPhone 20 to AI Glasses: Inside Apple’s Massive 2027 Product Leak Geeky Gadgets",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "ai",
+        "leak"
+      ],
+      "status": "candidate",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "speculative",
+      "content_types": [
+        "teardown",
+        "rumor"
+      ],
+      "primary_type": "teardown",
+      "routing_targets": [
+        "research_news_review",
+        "watching",
+        "report_card_evidence"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "future/rumor signals: leak",
+      "disposition": "collected",
+      "site_action": "none_pending_editorial_review",
+      "institution_test": "review durability"
+    },
+    {
+      "id": "0df48d619e6c70db",
+      "title": "Retinal diseases: how ‘smart’ glasses help people with visual impairments to live better lives - Il Sole 24 ORE",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdVpoSTBkRXB4YWdFRUJ2VlY1Y04xSFNOc3d4YnRrTF9PYzBISmtZLWNFMWJiNWxCbmRJUGVIVGw2MkRRVGdiWElYYXR5Zm0ycEowd181MGd5S20tYktpbmVVdllGc1p5NEtxeFpiVDJOTkNuSURzcHZmUWZDLVZuYkp2NjdjNk5yT3lNbkdNNGtnU19yNHY0Z3FzTnEtby1qVy10Q1ZQdTlKS01Objh0bVRWbDZvWjkzcktmLQ?oc=5",
+      "source": "Google News: smart glasses",
+      "source_lane": "core_glasses",
+      "published": "Fri, 04 Dec 2026 13:48:39 GMT",
+      "summary": "Retinal diseases: how ‘smart’ glasses help people with visual impairments to live better lives Il Sole 24 ORE",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "retinal"
+      ],
+      "status": "candidate",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "enabling",
+      "content_types": [
+        "optics"
+      ],
+      "primary_type": "optics",
+      "routing_targets": [
+        "research_news_review",
+        "research_optics"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": true,
+      "publication_gate_reason": "enabling technology signals: retinal",
+      "disposition": "collected",
+      "site_action": "none_pending_editorial_review",
+      "institution_test": "likely durable"
     }
   ]
 }
