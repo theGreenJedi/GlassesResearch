@@ -1,21 +1,21 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-04T09:50:31.738899+00:00`
+Generated: `2026-12-04T15:04:02.766915+00:00`
 
-- Intake files inspected: **129**
-- Candidates retained in this review window/history: **5472**
+- Intake files inspected: **128**
+- Candidates retained in this review window/history: **5450**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 902
-- `catalog_review`: 9
+- `adjacent_radar`: 893
+- `catalog_review`: 8
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 463
-- `rejected_noise`: 4043
-- `source_review`: 30
-- `watching`: 21
+- `needs_editorial_verification`: 452
+- `rejected_noise`: 4038
+- `source_review`: 33
+- `watching`: 22
 
 ## Action queue
 
@@ -34,11 +34,6 @@ Generated: `2026-12-04T09:50:31.738899+00:00`
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1694](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1694) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1695](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1695) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1697](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1697) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1489](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1489) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1490](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1490) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1491](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1491) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1492](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1492) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1493](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1493) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1497](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1497) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1498](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1498) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1499](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1499) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
@@ -221,9 +216,7 @@ Generated: `2026-12-04T09:50:31.738899+00:00`
 | normal | needs_editorial_verification | direct | [AI glasses prove more of hindrance than a help when translation is needed, stay in case throughout overseas trip [Review] - 머니투데이](https://news.google.com/rss/articles/CBMia0FVX3lxTE4ybFdiLXM2U0psUkNjZHVCTWpPVGN0UW9UekVBNEdPamlpUW5uVTVrWHlzb2pudW03M2xoaFBRT1JMc2FUd09ZM0FkQjRvR3l5ZTQ5Tzc5UGlPU05CSFlhSVZ4X1RsVHlQZVo0?oc=5) | reachable (200) | research_news_review, report_card_evidence |
 | normal | needs_editorial_verification | direct | [AI glasses with night-vision and pick and pack capabilities debut from Vuzix at CES2027 - Traders Union](https://news.google.com/rss/articles/CBMihAFBVV95cUxORmlUNHhVZkVWSUphVUVnQ3drOHdoR3d4SVJCbnJBMzlyUG1ENWQ2ZjZDVTBhNTJGNU1OeGJhRmNTbHBnYnkyQnZDME8xUnhMVnJna1hRQUdKWnFRbGdNZEx1QTJFNkVCMTUzLThjVTFMejJvaV83czFBYmg4RDg4cHdPZnE?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [AI Smart Glasses with Bluetooth, 165+ Languages Translation ... - Amazon](https://www.amazon.com/Glasses-Bluetooth-Languages-Translation-Assistant/dp/B0HGLZQBB4) | reachable (200) | research_news_review, retail_rebrand_review, deep_research |
-| normal | needs_editorial_verification | direct | [Amazon.com: Ai Glasses](https://www.amazon.com/ai-glasses/s?k=ai+glasses) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Amazon.com: Ai Smart Glasses](https://www.amazon.com/ai-smart-glasses/s?k=ai+smart+glasses) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Amazon.com: Ar Glasses](https://www.amazon.com/ar-glasses/s?k=ar+glasses) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Amazon.com: Video Display Glasses - Video Display Glasses / Televisions ...](https://www.amazon.com/video-glasses/b?node=3213034011) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence, retail_rebrand_review |
 | normal | needs_editorial_verification | direct | [Android XRスマートグラス新システムアプリ「Android Glasses Core」登場 - Jetstream](https://news.google.com/rss/articles/CBMie0FVX3lxTE5SWUx4czVDSDNrbG5FUEdaU2ZaZlQ1Wk96UVZpTXc3VjhBckNibWUzRDNXc2tYWjJNZE9GSWprYXdJUTd1OVlOZWRsbW1fYUFkVFV5bV9paWxHcGp0WW1ZbmVjY0NYbzdpOV96bVRCZWVybWNzTTRvdjl1WQ?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Apelos para proibir óculos inteligentes na Grã-Bretanha: O que isso significa para o próximo projeto da Apple? - آي-فون إسلام](https://news.google.com/rss/articles/CBMihAFBVV95cUxQbUxxd3lTZGdNLWtqWE1xcFR1SmhGYjBjb2plS3Y3T1doQ1FZb1dWc1B5SVhoRGRWd0I4RXl6SDdWbFFuMHh0Rk9BamtKWmVITXc0d2FGdnFFS1poRHQwRXppNGJ6MFUtc2w0NHEyQ0hDSlpGdXNuaDVnOEQzeW50VkUxZEc?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [AR Insider 24d ago Can AI Glasses Fill the Home-Services Skills Gap?](https://arinsider.co/2026/11/09/can-ai-glasses-fill-the-home-services-skills-gap/) | reachable (200) | research_news_review |
@@ -271,6 +264,13 @@ Generated: `2026-12-04T09:50:31.738899+00:00`
 | normal | needs_editorial_verification | direct | [MemoMind One Becomes the First AI Display Glasses to Offer ZEISS Prescription Lenses - The Malaysian Reserve](https://news.google.com/rss/articles/CBMixwFBVV95cUxQV0EyXzhwdkM4QUdxdERlYzk3X083d2YyYzNGcjFsVWc1TDhPdkZLNm5Wa2E4N01VQkt6Wmw2ZzZ0cm5oaU5xdDhuVks2VlBwdG1ybUF6a2ZFLWZPMk4wX0xhLWtTaWJ1REJfVTdjTmg5Q3BoSUhHbG1FWGI4ZUl2R3Z5ekJZdk5hYzlPMGVTd09wa3J6Wm9VMlp3bFE5V05jbkFDUlM2WHYwNmdiZUxwS0l6X29vUV9xb1hUQkRhQnQ5X1NkTU1j?oc=5) | reachable (200) | research_news_review, research_optics |
 | normal | needs_editorial_verification | direct | [MemoMind One Becomes the First AI Display Glasses to Offer ZEISS Prescription Lenses - The Manila Times](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZlNzaE1BSi1mdHNFbmxqNXRkUTRCQVc3N25xNG0tSTFJRVRubDNCSk51MTNqWGdDaU85dWhTUlRodzROcWlVd05DRnhuV3AzLS1nMWU4SU5hOGJMdUpYVk5sWXMxd1UyczFzRmdPVnRLR1FjTy1uRVJzTXZHOVNCLUxJUFIyVGF0RHk0WjFDc2h3Q3VyckszY0F3SkFVNFlRSEZScnVqSkhoOWJGVy1nN2QtOHZnNERiRV9DTVFfT0V3VFFFSmlBa3Fad2VILUJFZS1zcXhlSUMzV2E3Vll2ZE9pdGZrUWtCLXB5TdIB8gFBVV95cUxOTnZWdkJoV0RpQi1VdjFkbDdHVGlvUmNKeEZsSnVHeEk1d2hBX2w0dTU2czlySkhZRVllSlFrNVgxTHNpOFdRQUszeUhKSE5ON1NNZ1pmWGxQMFNIZDhuMXhXN3dXR1pGeFhXZmUyZURHWDM4QkdHV1hBTVk5WWFjYWtwWThtYzNCVy1rY0t0N3hmMk9scTMweU9zRWhuV1pMcFdka0h1Y1UzNURReEs5cHVJX2V1M3F0aGt6UVAtR2xZUUNyWDBPTm1nV0RydEM0VWdCbl9HVVNDM2hLcUJNVm5YMndQb2puZkNBTW1WM0dPQQ?oc=5) | reachable (200) | research_news_review, research_optics |
 | normal | needs_editorial_verification | direct | [MemoMind One Becomes the First AI Display Glasses to Offer ZEISS Prescription Lenses - TMCnet](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrcmlSamJ5dVpxelI2NFFvLTBmSy1KbWZyb2dXVG1xeFBNN3RyUDBLbWVJZnJjWmZqcDRyTEx4V29OMmtyYkI1eHdmenV3U3N1R2Rnb0lPZDFYcVRPU1cxZQ?oc=5) | reachable (200) | research_news_review, research_optics |
+| normal | needs_editorial_verification | direct | [MemoMind One Becomes the First AI Display Glasses to Offer ZEISS Prescription Lenses - TMCnet](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcmN1ejlLa3NLQzBHLVdHVzF0bHJpRFQ5Q3YySF92bEpZejB4Y3NOTDdsck9YZi1MQktfZUNHOHNkVFl0OGtvbC1yc2hxRjlMWUhkU0lCLXluMko2WVIzWVRxWE5QQVQ4eUZSOEFXeVdRNjdJR09aUkNMM3hXYXB3WTRLTVJLb1YzZGg1UFlyNC12VGNDblRWZGRsajNGb0FsTHNpaGR3V3J6dHQz?oc=5) | reachable (200) | research_news_review, research_optics |
+| normal | needs_editorial_verification | direct | [MemoMind One: First AI Display Glasses With ZEISS Prescription Lenses - stupidDOPE](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNDFxZkd1VmUwOUtaZjZhUlg5NE9PbTBWMmdnbW9Vc2UyYzNQQk1TNHZaZWh4czJwZWZhclhwRm5QVWJ0VU55anBWTlRoREt3SGdSSHZ4TUktMkppQVdhMkxGNEJkdGZmOGQwZk9MMlZyQkZVWkQzdUFhejhLTThlNm5yOXMteEx0NE1yUnB4SWw?oc=5) | reachable (200) | research_news_review, research_optics |
+| normal | needs_editorial_verification | direct | [Mercedes is bringing AI glasses into the driving experience, but not every state is on board - TechRadar](https://news.google.com/rss/articles/CBMinwJBVV95cUxQaFRnUVktcHpKS3VGSW43UHJTNTAzbXNPS2ZTSW8zQ1BlZDZud01hNWNWZFNmcUMzVGhVM1Q0YjZvcS04UDlRM0xobUw4VEZFdFJBRVkyeHZLN2pBTG5WS0U1a1F2Z3pJN0Uxd2YxeVFDa1B4TWlReGpoLTRjRzNWemMxdUtkM0t5ZFhyTGJzVEctX1B4RXdXQVpveEgtSGNOc2U4Nnh6MElxOVE4VWNya1ZrTVNuWFQycm5rbFp3TFJqYW8xYXNZZEhDOGZyRDJEMWhRWU1YT3RVcThpWVdFSDhrR2RoMGRDN0p4ekxNV3I1bUUyMmI3ancza0dhVjhDb1RiVWxsb0VkT0JpUXFrOTV1Y1BtX2pRdG1xOXlhTQ?oc=5) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Mercedes-Benz, Meta Integrate AI Glasses Into In-Car Experience 12/02/2026 - MediaPost](https://news.google.com/rss/articles/CBMirAFBVV95cUxPVUhMdHllTHFiOGcxS0VhZm5kal9BdWNWZ2VNc01PUFdaTm1EeHJiU0QtTkF0cnF3N1NpbTdiVDlyMGR6TDFXd1NZcnlFR1FhYzJackNBOC1MS044VGM5b3Qya3ZsVGxxX1E4QWJDNDJzUFZqamNPTHdOaFAzS1FIVlFWRXdKMGQycmZOMC1mUjZpd19oZl9HaHprRkxrcGhzbGJnRlpCakw4MU1S?oc=5) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Meta e Mercedes-Benz celebram parceria com óculos inteligentes - Razão Automóvel](https://news.google.com/rss/articles/CBMihgFBVV95cUxQUFdseGJ2VjVXa2hFamdnWEsteUNTa1VhQThzdVZGX3c5QXM2eFY2SlZ5eXZUOWNNWTMtWnVmeXFJNDY1QU9iWTV4Y0dXSFNFQ19iUlRXTDBFcUtLXzVlYWg1Sng4YTVFcnVtTHVyWjRrOW1vdHdFU1NLVzVQbFlDTXM3a0EzZw?oc=5) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Meta To Bring AI Glasses Compatibility To U.S. Mercedes-Benz Vehicles 12/02/2026 - MediaPost](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNmFKX09OY2pPeXNXaEQzR285c1RZaXhJYU1hSDRRWTB1T2duSE9FaVdrZ3VYVUMyV0JvYkxfZnJ5enYtS3V6YlRwZ2tGR0RtOWx0bUJOa2lKOVN6WEotb3FCcERnWHRzbDFnSnM2SnZDS280QWcwYVdZams4dDZvdkF3Q0loMUZXZTJHeExWanFkbldsRHZwVkJsLWhGN3o4WmhFRlZaR3AzaW8?oc=5) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Noon Business Lunch 12/3/26: Economic resilience, job outlook, ChatGPT jobs impact, holiday wine tips, Snap Specs review - WGN Radio 720](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSEJXSENVLWVwMjRDVnJvRDBycGpyZ2ltNThKakZKeTE0Qm8xdDBHS3h3b2pSMlpDaEdFSm1Jc2hOVl9TQzkxRVBMMjloYVQ1dkI5SW1zVEM3RzdSVkVIS0VJMDNUMUpBV1NyYTRDNjVxSi1FWlBCblYtMzVpWWtGSGdkWW0wUWxPbDk1UjNsZHZHZzM2WVZUdUZIUkdDcmFlelpLcVhKeTNpUGtkekI4ZlRRbzBPQkxqY2FkQWlrdnZNampxeHRHT0pPYWxUazB1MEhPVHlaMXN6dGJINXBoZUdyR2VmWjjSAewBQVVfeXFMTi1RUHV1R1VzeXkwOTJpeERtWl9tVHZVdEVvWGdVdEo2QjJZUi11cDF3TTBPaUEwSllNVjlMc0JNZUhFODZDOTdOM2t1eFNMckUzZm8tdHptS3B0QWl4NXdMSU1Cc3R6UmhBRkxpZk5hUUJnbW1jLWcxeFdNanBBWGRLZ2IxWE9adk83ZS16bmNUeTVPWWJuYm1IX2VDZ1Y2YURmT2U3VzlXOHRoY2VtSUFwdENBOUw1QkpVRF9wR2hGd3VXSl9zQi1NYjJGcmc1OEt4ZWVON2FSMjdZZHNNN1VSRlBqeENrSzZZTDU?oc=5) | reachable (200) | research_news_review |
 
 ## Meaning of states
 
