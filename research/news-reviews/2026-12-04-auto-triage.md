@@ -1,20 +1,20 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-04T18:51:23.854349+00:00`
+Generated: `2026-12-04T22:38:03.500954+00:00`
 
-- Intake files inspected: **130**
-- Candidates retained in this review window/history: **5492**
+- Intake files inspected: **128**
+- Candidates retained in this review window/history: **5426**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 904
+- `adjacent_radar`: 876
 - `catalog_review`: 8
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 452
-- `rejected_noise`: 4071
-- `source_review`: 32
+- `needs_editorial_verification`: 450
+- `rejected_noise`: 4037
+- `source_review`: 30
 - `watching`: 21
 
 ## Action queue
@@ -22,10 +22,7 @@ Generated: `2026-12-04T18:51:23.854349+00:00`
 | Priority | State | Relationship | Candidate | Source check | Routes |
 |---|---|---|---|---|---|
 | high | needs_editorial_verification | direct | [CyanBridge v2.5.0](https://github.com/FerSaiyan/Alternative-HeyCyan-App-and-SDK/releases/tag/v2.5.0-code39) | reachable (200) | research_news_review, model_catalog_review, development_hacking |
-| high | needs_editorial_verification | direct | [CyanBridge v2.4.2](https://github.com/FerSaiyan/Alternative-HeyCyan-App-and-SDK/releases/tag/v2.4.2) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence, development_hacking |
-| high | needs_editorial_verification | direct | [CyanBridge v2.4.1](https://github.com/FerSaiyan/Alternative-HeyCyan-App-and-SDK/releases/tag/v2.4.1) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence, development_hacking |
 | high | needs_editorial_verification | direct | [CyanBridge v2.5.1](https://github.com/FerSaiyan/Alternative-HeyCyan-App-and-SDK/releases/tag/v2.5.1) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence, development_hacking |
-| high | needs_editorial_verification | direct | [CyanBridge v2.4.3](https://github.com/FerSaiyan/Alternative-HeyCyan-App-and-SDK/releases/tag/v2.4.3) | reachable (200) | research_news_review, model_catalog_review, development_hacking |
 | high | needs_editorial_verification | direct | [CyanBridge v2.4.5](https://github.com/FerSaiyan/Alternative-HeyCyan-App-and-SDK/releases/tag/v2.4.5) | reachable (200) | research_news_review, model_catalog_review, development_hacking |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1647](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1647) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1687](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1687) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
@@ -34,6 +31,8 @@ Generated: `2026-12-04T18:51:23.854349+00:00`
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1694](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1694) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1695](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1695) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1697](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1697) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1705](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1705) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1706](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1706) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1497](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1497) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1498](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1498) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1499](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1499) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
@@ -139,6 +138,10 @@ Generated: `2026-12-04T18:51:23.854349+00:00`
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1696](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1696) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1698](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1698) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1699](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1699) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1701](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1701) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1703](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1703) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1704](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1704) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1707](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1707) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Snap begins shipping $2,195 standalone Specs AR glasses with dual Snapdragon chips - MLQ.ai](https://news.google.com/rss/articles/CBMiowFBVV95cUxNbWUxT3I5bjY3NWZvNnZNMmlVaWVSNzY3dzl0OTJNT2xRcWpzUGJFeHJhSk1fNEVxN0F1R1V3TllQSFU1RkIyMHRWNmpySEdJaDlVSXRNSnh4Z0JadlpVQXh4elROSjJFcERaYjZoRlExTnZJY1NvSmUyN054U0VaVHNXVE5zeE5vVENhcGl2Z1A1NVBpNkd5VHRSOExzM0hoRnhr?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Designing Apps for AI Glasses: 6 Checks Developers Should Make Before Shipping - SitePoint](https://news.google.com/rss/articles/CBMipwFBVV95cUxONldNckxNd3dXTVRtWXVwWmdKWk9VZFdMOUpJRVVQcXJFOXg3d0RYNlFrWEFCUTJPWldvalRKZVZvR3lDM1dFTWdlRVg3blltOVVuSEZaX1VENjNGYlY3MzdyblJ4T2tscnV0eFJ1QndjVmFDNTloZWNQY2VZRG9vQzlPZUd2RHZWOFNlSTZkWGdZZVFEcWQ0dzNyYzcySlN4QjI3QjJHWQ?oc=5) | reachable (200) | research_news_review, model_catalog_review, development_hacking |
 | high | needs_editorial_verification | direct | [Gentle Monster AI Glasses: Pre-Reservations Open for Product Experiences Ahead of Launch - 머니투데이](https://news.google.com/rss/articles/CBMia0FVX3lxTE41a29zVkZ6ejA4QVVRSUVVaWJIaWF4OUdrbUw0RFduQWx2QXlUS1NUVU9wWmI4MG9sWnA3eXFWZmY4MWR5NDA4cXVGYWZWSkpaS3lPMlFncFZmVnpkdV9mdXg4a3dNd0ZtWThn?oc=5) | reachable (200) | research_news_review, model_catalog_review |
@@ -268,9 +271,6 @@ Generated: `2026-12-04T18:51:23.854349+00:00`
 | normal | needs_editorial_verification | direct | [Huawei Ai Glasses 2026 Unboxing & Full Review + Camera Test \| Best ...](https://www.youtube.com/watch?v=Dr56567cgQc) | reachable (200) | research_news_review, report_card_evidence |
 | normal | needs_editorial_verification | enabling | [Intraocular Lenses (IOL) for Cataract Surgery](https://www.aao.org/eye-health/diseases/cataracts-iol-implants) | reachable (200) | research_news_review, development_hacking, research_optics |
 | normal | needs_editorial_verification | enabling | [Intraocular Lenses (IOLs) for Cataract Surgery: Complete ...](https://www.clarityeyesurgeons.com.au/iol-cataract-surgery-guide) | reachable (200) | research_news_review, report_card_evidence, development_hacking, research_optics |
-| normal | needs_editorial_verification | direct | [KGOnTech Nov 6, 2026 AR in 2026 Year In Review Presentation (Part 2: Waveguide Trends)](https://kguttag.com/2026/11/05/ar-in-2026-year-in-review-presentation-part-2-waveguide-trends/) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Maverick AI Glasses Review: AR Smart Glasses on Kickstarter](https://www.gizmocrowd.com/post/maverick-ai-glasses-review) | reachable (200) | research_news_review, report_card_evidence, retail_rebrand_review |
-| normal | needs_editorial_verification | direct | [MemoMind One Becomes the First AI Display Glasses to Offer ZEISS Prescription Lenses - Morningstar](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZjZjU2s2bjFkSTNLUVU1bmpPaTNQU1FUZVp6dXctTzd3YVJPQnRvdUpidjZLaVNIUzhkR3g0UzhKYzZBd1RtbFVfU0R3bks2ZU1FUXMyOWFuaGlKaHJXU2Ryb2p4aG5GMzFaOUdmdVB6YVdnR0NvcUsyVWNieW5vWHZaaGdobGl0VzdORHZ3VmdSX3RTVTQ5b3lhM1hINEZwMm1URXRuNURoeU12dzl4aE90TFFFQzhzODVzVEhKdl9vbElXWW8tZTJGLXdKQkk2RF9RNFpxZFlySmxFbVE?oc=5) | reachable (200) | research_news_review, research_optics |
 
 ## Meaning of states
 
