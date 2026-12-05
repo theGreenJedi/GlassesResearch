@@ -1,20 +1,20 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-05T12:42:34.572897+00:00`
+Generated: `2026-12-05T13:53:08.722468+00:00`
 
-- Intake files inspected: **129**
-- Candidates retained in this review window/history: **5355**
+- Intake files inspected: **130**
+- Candidates retained in this review window/history: **5356**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 823
+- `adjacent_radar`: 824
 - `catalog_review`: 8
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 452
+- `needs_editorial_verification`: 453
 - `rejected_noise`: 4018
-- `source_review`: 29
+- `source_review`: 28
 - `watching`: 21
 
 ## Action queue
@@ -158,6 +158,7 @@ Generated: `2026-12-05T12:42:34.572897+00:00`
 | high | needs_editorial_verification | direct | [Android 17 breaks Ray-Ban Meta calls on some phones - Android Authority](https://news.google.com/rss/articles/CBMihwFBVV95cUxPdUQxX2pwWWppbE1qeHZ0ZWlFZDV1cWk5Q3dYQ3BTUnY0OUhwa2dmb3dwX1ZiOEpLQzdMdEo3S1U3bExIcld3dFlWWklxeUlOUFM4dlE1WlpZOEtXOFlWcVJYZXBDS3pYS21fckNJdGtqeDlMdVlaUjZVbHhIUGUyRFk0Nzc1N0E?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Android 17 update breaks calls on Ray-Ban Meta glasses - KarloBag.eu](https://news.google.com/rss/articles/CBMivgFBVV95cUxObUR3a3dwa0tkNVlMYXlYLUtRdHZRTzZBVkMtNlZva0lmTk9sbUdkd1VRTHNaWlBsbmp2eXpnTGVha3JuZUhWZjM4TnkwQlZ5Ti1ZTUtMbVYtWWJKa2xfOE5NYmNEZktGakZYLUtST0Z1aXF6VkRCbGlXZDlxVG85el9aRWthd2lGQ1d1VFJ5aWtNZllEMnJDS0NNUUJsV1FOd2dQUEU0dEpRQ2s0eDlVMEJzaEwweGkzWWZuSHdn?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Android 17 Update Breaks Ray-Ban Meta Calls - Wisevoter](https://news.google.com/rss/articles/CBMiigFBVV95cUxPZ0JvTWk4eUFVY3ZKTmVSVHZJc3N3OFJBcHN3QmVmODAtVG5SQzgtTFZKMGpPLXdWdWZLYXYyNFQzeV9KTVo4alpWWmNDcGNQWWdIZkxaRnIzWVRGd1JHYzFDZjJPVm54MGFRWS1kaTlubXRaUE15dXdmb19JSUJqMVh3MTcwaGZBR1E?oc=5) | reachable (200) | research_news_review, policy_privacy |
+| high | needs_editorial_verification | direct | [Android Authority 20h ago Android 17 breaks Ray-Ban Meta calls on some phones Coverage Meta](https://www.androidauthority.com/ray-ban-meta-android-17-calling-issues-3743027/) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Apple smart glasses 2027: Siri has to carry the launch - Gadget Flow](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RQzctc2dEVVNSb29hMXl3Wko3S1hWMndpOVUzVWRfdmE2MEs2RXJFVE54ZkY1aVJvYXJ4dTVLUzdodzcwRXlIRzQ4UV9rLTV2OGlWQ3p6SHZ3TnhyOS1rYUpnOFJxWjQ?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Auganix 1d ago Snap Begins Shipping SPECS AR Glasses to Customers Coverage Snap](https://www.auganix.org/ar-news-snap-specs-ar-glasses-shipping/) | reachable (200) | research_news_review |
 | high | needs_editorial_verification | direct | [Britain Bans Smart Glasses from Parliament Over Privacy and Security Concerns - https://newsalert.com.pk/](https://news.google.com/rss/articles/CBMihwFBVV95cUxQbVZ0WFk3YVRvUm44QTJycjNnUEJlcmNSdnQ2aGd1ZjEtXzJSd2ZZOV9KX3plWmpHUm01UnJ1SXY4dUVEdGdNUF9mZmlDYUdvSnhqcU5sWVBmQ19XczNUTVQyRk9vVTRyanpDdkFWR0p4eWFUQUZSQ0pCZGVyY3RZSTVHbXpYSlU?oc=5) | reachable (200) | research_news_review, policy_privacy |
@@ -232,6 +233,7 @@ Generated: `2026-12-05T12:42:34.572897+00:00`
 | normal | needs_editorial_verification | direct | [9to5Google 17h ago Phone calls on my Meta glasses haven’t been working, and apparently, it’s a known bug Coverage Meta](https://9to5google.com/2026/12/04/phone-calls-on-my-meta-glasses-havent-been-working-and-apparently-its-a-known-bug/) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [[기획] AI 안경·초소형 카메라 쏟아지는데…첨단기업 정보 유출 방어 어쩌나 - 서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTE84SHhaTU1RbTVSaGtZcjd4eHh3aFR6SlZ1emVzMERXY09jOTF0Yi01Rk1tYUNHZHM2aXBLc2hkR01PbHhTbnVWaFRnZzFKMk05ZFJDbkJpN2JVdG43eUdpQnBNSFc?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [AI glasses prove more of hindrance than a help when translation is needed, stay in case throughout overseas trip [Review] - 머니투데이](https://news.google.com/rss/articles/CBMia0FVX3lxTE4ybFdiLXM2U0psUkNjZHVCTWpPVGN0UW9UekVBNEdPamlpUW5uVTVrWHlzb2pudW03M2xoaFBRT1JMc2FUd09ZM0FkQjRvR3l5ZTQ5Tzc5UGlPU05CSFlhSVZ4X1RsVHlQZVo0?oc=5) | reachable (200) | research_news_review, report_card_evidence |
+| normal | needs_editorial_verification | direct | [AI Smart Glasses with Bluetooth, 165+ Languages Translation ... - Amazon](https://www.amazon.com/Glasses-Bluetooth-Languages-Translation-Assistant/dp/B0HGLZQBB4) | reachable (200) | research_news_review, retail_rebrand_review, deep_research |
 | normal | needs_editorial_verification | direct | [AIグラス用IMUの世界市場（2026年～2032年）、市場規模（6軸、9軸、10軸以上）・分析レポートを発表 - アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE54QXNnbEo5dmpPOU5xOUFHcm41cHNZQ2tjRmRLTk13dVVnUkxPbFhndXJtbkVqUGlfSFFrVGRDU0hRLXFkVnkxRjBMcklYV00?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Amazon.com: Video Display Glasses - Video Display Glasses / Televisions ...](https://www.amazon.com/video-glasses/b?node=3213034011) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence, retail_rebrand_review |
 | normal | needs_editorial_verification | direct | [Android 17 Bluetooth bug breaks Meta glasses phone calls - Yahoo Tech](https://news.google.com/rss/articles/CBMijAFBVV95cUxNb2RBQ0lTMHhUQkU3d2lQaUFJZ0JWZU5mOXVEdzhuNERLeXJaYjIzSlNkWlp3VzhNRFhIRnAtTG0tWW9OcWRpVE0tS1p5dUI5SmlYNHNsS3YyUkdZRktKOUh4NjZjZGVkOVpkeTE0MENyNUt4Tjd6Sl81UFQwTGRPMGZ6eld3RS1qazJ4Yw?oc=5) | reachable (200) | research_news_review |
@@ -269,8 +271,6 @@ Generated: `2026-12-05T12:42:34.572897+00:00`
 | normal | needs_editorial_verification | direct | [HTC Vive Eagle smart glasses are finally ready to go global](https://www.wareable.com/wearable-tech/htc-vive-eagle-smart-glasses-global-availability-ifa-2026-pricing) | reachable (200) | research_news_review, model_catalog_review |
 | normal | needs_editorial_verification | direct | [Huawei Ai Glasses 2026 Unboxing & Full Review + Camera Test \| Best ...](https://www.youtube.com/watch?v=Dr56567cgQc) | reachable (200) | research_news_review, report_card_evidence |
 | normal | needs_editorial_verification | direct | [INMO GO 3 AR glasses for creators](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13dde4e339469b8a47ba86e2acf8af&url=https%3a%2f%2fwww.msn.com%2fen-us%2ftechnology%2fconsumer-electronics%2finmo-go-3-ar-glasses-for-creators%2fvi-AA2aazdE&c=9592844608164807837&mkt=en-us) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [INMO GO 3 review: AI and AR smart glasses](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13dde4e339469b8a47ba86e2acf8af&url=https%3a%2f%2fwww.msn.com%2fen-us%2ftechnology%2fhardware-and-devices%2finmo-go-3-review-ai-and-ar-smart-glasses%2fvi-AA2fZVfG&c=16786716719981496404&mkt=en-us) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [KGOnTech Nov 6, 2026 AR in 2026 Year In Review Presentation (Part 2: Waveguide Trends)](https://kguttag.com/2026/11/05/ar-in-2026-year-in-review-presentation-part-2-waveguide-trends/) | reachable (200) | research_news_review |
 
 ## Meaning of states
 
