@@ -1,41 +1,39 @@
 {
   "schema": 3,
-  "discovered_utc": "2026-12-05T14:30:27.720661+00:00",
-  "candidate_count": 57,
+  "discovered_utc": "2026-12-05T18:42:10.682804+00:00",
+  "candidate_count": 63,
   "classifier_irrelevant_count": 55,
   "precision_rejected_count": 0,
   "channel_counts": {
-    "broad_web": 47,
-    "community": 7,
-    "developer": 11,
-    "research": 1,
-    "retail": 7
+    "adjacent": 6,
+    "broad_web": 39,
+    "developer": 19
   },
   "relationship_counts": {
-    "direct": 2,
-    "enabling": 0,
-    "adjacent": 0,
+    "direct": 0,
+    "enabling": 2,
+    "adjacent": 6,
     "speculative": 0,
     "irrelevant": 55
   },
   "type_counts": {
-    "model": 3,
-    "review": 4,
-    "video": 1,
-    "news": 32,
-    "tool": 18,
-    "sdk": 11,
-    "optics": 1,
-    "policy": 1,
-    "community": 5,
-    "rumor": 1
+    "model": 4,
+    "video": 4,
+    "news": 17,
+    "research": 1,
+    "tool": 19,
+    "sdk": 18,
+    "optics": 2,
+    "retail": 9,
+    "community": 20
   },
   "routing_counts": {
-    "policy_privacy": 1,
+    "adjacent_radar": 6,
+    "community_evidence_review": 4,
+    "model_catalog_review": 1,
     "reject_noise": 55,
-    "report_card_evidence": 2,
-    "research_news_review": 2,
-    "research_optics": 1
+    "research_news_review": 8,
+    "research_optics": 2
   },
   "policy": {
     "collection": "high recall across ordinary search surfaces",
@@ -49,12 +47,45 @@
   "collector_errors": [],
   "candidates": [
     {
-      "id": "e9e0060be48e6333",
-      "title": "I Ranked The Top 13 NEW Smart Glasses You Can Buy in 2026!",
-      "url": "https://www.youtube.com/watch?v=_ltgXINK-Nw",
-      "summary": "From lightweight audio frames like the Solos AirGo 3 and Meta Ray-Ban Gen 2 to micro-OLED heads-up displays including the Brilliant Labs Halo, Halliday, and Even Realities G2, this ranking covers...",
-      "discovery_channel": "broad_web+developer",
-      "query": "smart glasses review; display smart glasses; AR glasses SDK developer",
+      "id": "230c1e8686507298",
+      "title": "The Original LaserCap for Hair Regrowth | Restore Your Hair",
+      "url": "https://lasercap.com/",
+      "summary": "Our customers choose this laser cap for hair growth because the routine is simple and consistent. Now you can treat your hair loss with prescription-strength laser therapy in the comfort of your own home, thanks to The Original LaserCap!",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "prescription"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "enabling",
+      "content_types": [
+        "optics"
+      ],
+      "primary_type": "optics",
+      "routing_targets": [
+        "research_news_review",
+        "research_optics"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "enabling technology signals: prescription",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6eb47d8cb277edd1",
+      "title": "Homepage | Modern Art Museum of Fort Worth",
+      "url": "https://www.themodern.org/",
+      "summary": "Modern Art Museum of Fort Worth In the Making: Stories from the Collection On view through August 15, 2027 Exploring modern and contemporary art through the lens of the Modern’s collection. The Modern's trees are sparkling with brilliant lights to celebrate the holiday season.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -65,34 +96,509 @@
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "direct",
+      "relationship": "enabling",
+      "content_types": [
+        "optics"
+      ],
+      "primary_type": "optics",
+      "routing_targets": [
+        "research_news_review",
+        "research_optics"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": true,
+      "publication_gate_reason": "enabling technology signals: lens",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "db21b25a84ed21e9",
+      "title": "Getbig.com: American Bodybuilding, Fitness and Figure",
+      "url": "https://www.getbig.com/",
+      "summary": "Getbig.com: #1 Source of Bodybuilding & Fitness Info Getbig.com - American Bodybuilding's Original Online Community Friday, December 04, 2026",
+      "discovery_channel": "adjacent",
+      "query": "near-eye display optics",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "research_news_review",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1f0a838f8c2ebd1b",
+      "title": "Gossip & Opinions - Getbig.com",
+      "url": "https://www.getbig.com/boards/index.php?board=1.300",
+      "summary": "Gossip & Opinions Getbig.com: American Bodybuilding, Fitness and Figure » Getbig Main Boards » Gossip & Opinions (Moderators: Princess L, Ron, Mr. Zimbabwe, OneMoreRep, chaos)",
+      "discovery_channel": "adjacent",
+      "query": "near-eye display optics",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "7a746c30b8a20ce9",
+      "title": "Issues with accessing Yahoo Mail Account : r/yahoo - Reddit",
+      "url": "https://www.reddit.com/r/yahoo/comments/17ew2yn/issues_with_accessing_yahoo_mail_account/",
+      "summary": "Yahoo makes the world's daily habits inspiring and entertaining! If you need help accessing your account, or have customer service questions, please visit: help.yahoo.com, or message u/Yahoo-CustomerCare directly :) For premium phone support, where available, please visit: http://bit.ly/YahooAccountSupport Welcome to r/Coinbase!",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "adjacent",
+      "content_types": [
+        "model",
+        "community"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a1e84788b62093bc",
+      "title": "My Yahoo Mail is not showing my e-mails : r/yahoo - Reddit",
+      "url": "https://www.reddit.com/r/yahoo/comments/14b9dq9/my_yahoo_mail_is_not_showing_my_emails/",
+      "summary": "Basic Yahoo Mail allows you to use a simpler version of Yahoo Mail when you can't use or don’t want to use the full-featured experience. Switch to basic Yahoo Mail Click the Settings icon | select More settings. Near the bottom left, click Switch to basic Mail.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "adjacent",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "research_news_review",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ca2a9da03fc1a06b",
+      "title": "NetFlix",
+      "url": "https://www.netflix.com/Login",
+      "summary": "Netflix member sign in. Email. Password. Remember me on this computer. What's this? Not a member? Click here. Need help signing in? Click here.",
+      "discovery_channel": "adjacent",
+      "query": "near-eye display optics",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c5d829fdf2ba03de",
+      "title": "Yahoo Mail 'sort' dropdown options reduced for one email ... - Reddit",
+      "url": "https://www.reddit.com/r/yahoo/comments/180e4jx/yahoo_mail_sort_dropdown_options_reduced_for_one/",
+      "summary": "Yahoo makes the world's daily habits inspiring and entertaining! Yahoo was created at Stanford University by Jerry Yang and David Filo while they were both still students.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "adjacent",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "research_news_review",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a3dbb0ab83a713cc",
+      "title": "Can't Log Into Account on Website — Spectrum Community",
+      "url": "https://community.spectrum.net/discussion/169164/cant-log-into-account-on-website",
+      "summary": "I was always able to log into my account on the website, now I can only log into my account on the app.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
+        "community"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a7b3fdb474244496",
+      "title": "Cell phone Call log - Spectrum Community",
+      "url": "https://community.spectrum.net/discussion/172334/cell-phone-call-log",
+      "summary": "I need to get my cell phone incoming call log for July 24 to 27, 2023. How do I do that?",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
+        "community"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f6a267bb3df6f985",
+      "title": "How can I see the incoming call log? — Spectrum Community",
+      "url": "https://community.spectrum.net/discussion/171150/how-can-i-see-the-incoming-call-log",
+      "summary": "I only see outgoing calls in the log when viewed on the Spectrum website and when I download a copy of the call log I still only see outgoing calls, not both. How can I migrate to the new phone management system?",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
+        "community"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4cd2781059c5f32c",
+      "title": "How to fix error (ALP1301) asking to change my password when I log in ...",
+      "url": "https://community.spectrum.net/discussion/173501/how-to-fix-error-alp1301-asking-to-change-my-password-when-i-log-in-on-multiple-devices-solved",
+      "summary": "One alternative is to create additional profiles by logging into your Spectrum account, selecting \"More\" -> Settings ->People and adding additional profiles to use for any location out the home by creating unique username and password credentials for each profile. This will prevent the additional log ins from being flagged.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
+        "community"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1b89b8709468a619",
+      "title": "How to Watch UConn vs. Illinois Tonight: Channel, Live Stream ... - NESN",
+      "url": "https://nesn.com/more-sports/news/watch-uconn-vs-illinois-channel-stream-time-college-basketball/eae67e948304df5ba119b16c",
+      "summary": "Here is everything you need to know about UConn vs. Illinois, including TV and streaming options for the game.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
       "content_types": [
         "video",
-        "optics",
-        "policy"
+        "tool",
+        "sdk"
       ],
       "primary_type": "video",
       "routing_targets": [
-        "research_news_review",
-        "report_card_evidence",
-        "research_optics",
-        "policy_privacy"
+        "reject_noise"
       ],
-      "triage_priority": "normal",
-      "publication_eligible": true,
-      "publication_gate_reason": "explicit smart-glasses/eyewear signals: brilliant labs, even realities, halliday, smart glasses",
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "267bd6227374fed5",
-      "title": "The Best Smart Glasses for 2026 - PCMag Australia",
-      "url": "https://au.pcmag.com/smart-glasses/103127/the-best-smart-glasses",
-      "summary": "Read on for details of all of the best smart glasses we've tested, followed by everything you need to know to find the right pair for you.",
+      "id": "9a3d2108ef6fd284",
+      "title": "I am getting an error \"We're sorry, something didn't quite work right ...",
+      "url": "https://community.spectrum.net/discussion/169946/i-am-getting-an-error-were-sorry-something-didnt-quite-work-right-please-try-again-later",
+      "summary": "The first thing I would recommend trying is to reboot your modem and router as it will usually clear any authentication errors and allow you to log in. If that doesn't work, please let us know!",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
+        "community"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "2d61dea9c62803d9",
+      "title": "Illinois 90-68 UConn (Dec 4, 2026) Final Score - ESPN",
+      "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401913532/uconn-illinois",
+      "summary": "Game summary of the Illinois Fighting Illini vs. UConn Huskies NCAAM game, final score 90-68, from December 4, 2026 on ESPN.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f9043664a5ef7231",
+      "title": "Illinois routs UConn at United Center in David Mirković's return",
+      "url": "https://www.chicagotribune.com/2026/12/04/illinois-uconn-david-mirkovic-united-center/",
+      "summary": "No. 4 Illinois beat UConn for the first time since 1938, avenging its Final Four loss with a dominant 90-68 rout of the No. 16 Huskies on Friday.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a3ffc12209ba285b",
+      "title": "Laser Cap for sale | eBay",
+      "url": "https://www.ebay.com/sch/i.html?_nkw=laser+cap&_sop=12",
+      "summary": "Get the best deals for Laser Cap at eBay.com. We have a great online selection at the lowest prices with Fast & Free shipping on many items!",
       "discovery_channel": "broad_web",
-      "query": "smart glasses review",
+      "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 2,
+      "materiality_score": 3,
+      "keyword_hits": [
+        "shipping"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model",
+        "retail"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "35ee470344aacf78",
+      "title": "Last-minute thoughts on Illinois basketball vs. UConn - MSN",
+      "url": "https://www.msn.com/en-us/sports/basketball/last-minute-thoughts-on-illinois-basketball-vs-uconn/ar-AA2iT3io",
+      "summary": "Illinois basketball vs. UConn: final thoughts on top-20 showdown Nov 20, 2026; Champaign, Illinois, USA; The Orange Krush fans cheered on during the first half against the Eastern Illinois ...",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -100,25 +606,89 @@
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "direct",
+      "relationship": "irrelevant",
       "content_types": [
-        "review"
+        "tool",
+        "sdk"
       ],
-      "primary_type": "review",
+      "primary_type": "tool",
       "routing_targets": [
-        "research_news_review",
-        "report_card_evidence"
+        "reject_noise"
       ],
-      "triage_priority": "normal",
-      "publication_eligible": true,
-      "publication_gate_reason": "explicit smart-glasses/eyewear signals: smart glasses",
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "78cfc96da5500b4b",
-      "title": "10 Best Dark Chocolate Assortment (November 2026) Honest Reviews",
-      "url": "https://www.chefsresource.com/best-dark-chocolate-assortment/",
-      "summary": "Discover the best dark chocolate assortment for your next event or gift. We evaluate premium Belgian, gourmet, and bulk options to find the perfect match.",
+      "id": "25d29d5276b2a825",
+      "title": "Modern Art Museum of Fort Worth",
+      "url": "https://www.artsfortworth.org/modern-art-museum-of-fort-worth/",
+      "summary": "Dedicated to collecting, presenting, and interpreting international developments in post–World War II art in all media, and creating a welcoming environment for its public appreciation through curatorial research and publications, and a variety of educational programs, including lectures, guided tours, classes, and workshops.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "research"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "research"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8bf8227974fdb5e1",
+      "title": "Show me my current bill - Spectrum Community",
+      "url": "https://community.spectrum.net/discussion/174924/show-me-my-current-bill",
+      "summary": "The following information will help you learn how to view and pay your bill on Spectrum.net or the My Spectrum App. Having trouble with your Spectrum billing statement?",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
+        "community"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "d7b833b87ad0dcac",
+      "title": "Spectrum.net",
+      "url": "https://mail3.spectrum.net/",
+      "summary": "Access your Spectrum webmail account for managing emails and staying connected anytime, anywhere.",
       "discovery_channel": "developer",
       "query": "Everysight Maverick SDK",
       "source": "Bing web RSS",
@@ -146,10 +716,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "b49d83052afe8bd6",
-      "title": "12 Store-Bought Boxed Chocolates, Ranked Worst To Best",
-      "url": "https://www.tastingtable.com/1775066/store-bought-boxed-chocolates-ranked/",
-      "summary": "Here's our ranking of common store-bought boxed chocolates, rated worst to best.",
+      "id": "3a44c1c3d06739c6",
+      "title": "Spectrum: Webmail",
+      "url": "https://mail3.spectrum.net/user/canary",
+      "summary": "Web site created using create-react-app",
       "discovery_channel": "developer",
       "query": "Everysight Maverick SDK",
       "source": "Bing web RSS",
@@ -177,10 +747,166 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "50845ecfccf68354",
-      "title": "7 Best Chocolate Subscription Boxes in 2026",
-      "url": "https://www.mysubscriptionaddiction.com/best-chocolate-of-the-month-clubs",
-      "summary": "We’ve collected our choices for the best chocolate subscription boxes available online. Wherever possible, we’ve also included coupon codes and promo links to help you save while you explore — along with detailed descriptions to help you decide whether a certain box is right for you.",
+      "id": "403595c0e14ffdcd",
+      "title": "UConn 71-62 Illinois (Apr 4, 2026) Final Score - ESPN",
+      "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401856598/illinois-uconn",
+      "summary": "Game summary of the UConn Huskies vs. Illinois Fighting Illini NCAAM game, final score 71-62, from April 4, 2026 on ESPN.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5d8ba95faead6e8b",
+      "title": "UConn men overpowered by Illinois, 90-68, in Chicago",
+      "url": "https://www.courant.com/2026/12/04/windy-city-blowout-uconn-mens-basketball-overpowered-by-no-4-illinois-90-68/",
+      "summary": "The UConn men didn’t have enough firepower to overtake the nation’s most efficient offense, falling to No. 4 Illinois, 90-68, at the United Center Friday night.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "216b3d0d91867fc7",
+      "title": "UConn men’s basketball clobbered by Illinois: Score, analysis",
+      "url": "https://sports.yahoo.com/mens-college-basketball/articles/uconn-mens-basketball-vs-illinois-220046054.html",
+      "summary": "UConn men’s basketball couldn’t stop Illinois’ high-powered offense in a lopsided loss. Here are the highlights.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c3e9b53912ba5314",
+      "title": "UConn vs Illinois - University of Connecticut Athletics",
+      "url": "https://uconnhuskies.com/sports/mens-basketball/stats/2026-27/university-of-illinois/boxscore/25607",
+      "summary": "UConn vs Illinois View PDF , Opens in new window Box Score Play-by-play Team Stats UConn 5-3,0-0 Big East",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c4ae6d6d40d80ce2",
+      "title": "UConn vs. Illinois - Final Four NCAA tournament extended highlights ...",
+      "url": "https://m.youtube.com/watch?v=rB9KGU2UI2A",
+      "summary": "Watch the highlights from No. 2 UConn and No. 3 Illinois’ matchup in the Final Four of the 2026 men’s NCAA tournament.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video",
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "7177791b2e2b56a8",
+      "title": "Watch Sports on ESPN | Spectrum On Demand",
+      "url": "https://ondemand.spectrum.net/networks/espn/",
+      "summary": "On Demand service available to residential customers only who subscribe to Spectrum TV™ in Digital, TV Select or above. On Demand programming varies by level of service; pricing, ratings and scheduling are subject to change.",
       "discovery_channel": "developer",
       "query": "Everysight Maverick SDK",
       "source": "Bing web RSS",
@@ -196,6 +922,7 @@
       "relationship": "irrelevant",
       "content_types": [
         "model",
+        "video",
         "tool",
         "sdk"
       ],
@@ -209,73 +936,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "f89f6fa9ee7f40b2",
-      "title": "7 Best Gourmet Chocolates of 2026, Tested and Ranked",
-      "url": "https://oakandrowan.com/best-gourmet-chocolates/",
-      "summary": "We tested boxed assortments, truffles and bars to find the gourmet chocolates worth buying, for gifting or keeping to yourself.",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "review",
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "review",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "9415c9bec36e0e2a",
-      "title": "9 Best Artisan Chocolate | Bars That Actually Taste Like Cacao",
-      "url": "https://gadgetsfeed.com/best-artisan-chocolate/",
-      "summary": "Whether you crave a 100% unsweetened bar or a gift box with 36 flavors, the best artisan chocolate depends on how dark you like it and how you plan to share it.",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "50edad1ee51776a0",
-      "title": "EPFO 3.0 Rollout Big Update: Modi government likely to ... - India.Com",
-      "url": "https://www.india.com/business/epfo-3-0-rollout-provident-fund-organisation-provident-fund-artificial-intelligence-labour-codes-bhashini-banking-services-software-update-upi-narendra-modi-ashwini-vaishnaw-8275865/",
-      "summary": "EPFO 3.0 Rollout Big Update: Modi government likely to launch EPFO 3.0 by…, UPI withdrawals, new portal and easier services | Explained The role of EPFO is set to expand after the implementation ...",
+      "id": "b9fb01d14b46ee2d",
+      "title": "What is the actual URL for the Firefox search page? I use multiple ...",
+      "url": "https://support.mozilla.org/en-US/questions/1114011",
+      "summary": "I use multiple browsers and want to list the Firefox/Mozilla Search as one of three Home pages that will automatically each start on their own tab in Chrome. I use Firefox as my default browser, and there I have the Firefox search, the Google search, and my Facebook all open together when I launch Firefox.",
       "discovery_channel": "broad_web",
       "query": "ENGO smart glasses",
       "source": "Bing web RSS",
@@ -304,15 +968,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "683dd0f5e8b8d010",
-      "title": "The 10 Best Chocolate Gift Baskets for 2026 | Free Buyers Guide",
-      "url": "https://www.topconsumerreviews.com/best-chocolate-gift-baskets/detailed-reviews.php",
-      "summary": "The experts at Top Consumer Reviews have researched the best places to purchase a chocolate gift basket online. We've gone above and beyond to give you a comprehensive overview of all your options.",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
+      "id": "ddc515ae267d6b0b",
+      "title": "'No video with supported format and MIME type found' issue",
+      "url": "https://support.mozilla.org/en-US/questions/1048378",
+      "summary": "I found yesterday that this problem occurs ONLY when I am actively logged onto Facebook. When I have disconnected and access the page where the video is found, the video plays correctly using Flash Player. Kindly refer to the attached screenshot which illustrates this using a random video.",
+      "discovery_channel": "broad_web",
+      "query": "ENGO smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 3,
+      "materiality_score": 2,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -322,10 +986,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "tool",
-        "sdk"
+        "video"
       ],
-      "primary_type": "tool",
+      "primary_type": "video",
       "routing_targets": [
         "reject_noise"
       ],
@@ -335,15 +998,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "01651f65d8159a13",
-      "title": "The 10 Best Chocolate Gift Boxes for 2026 | Free Buyers Guide",
-      "url": "https://www.topconsumerreviews.com/best-chocolate-gift-boxes/detailed-reviews.php",
-      "summary": "To help you find the best chocolatier to satisfy your cravings, Top Consumer Reviews has researched and ranked the top chocolate gift boxes out there today. Now, crack open those sweets and pick one.",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
+      "id": "c34e276b9452ea43",
+      "title": "200 Diodes Laser Cap - Red Light Therapy for Hair Growth",
+      "url": "https://www.alibaba.com/showroom/200-diodes-laser-cap.html",
+      "summary": "These wearable caps are widely used in the treatment of androgenetic alopecia (male and female pattern baldness) and other forms of hair thinning. With 200 medical-grade diodes, these devices offer broad scalp coverage and consistent light delivery for optimal results.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 3,
+      "materiality_score": 2,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -353,10 +1016,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "tool",
-        "sdk"
+        "retail"
       ],
-      "primary_type": "tool",
+      "primary_type": "retail",
       "routing_targets": [
         "reject_noise"
       ],
@@ -366,105 +1028,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "eeabf616a342f6e2",
-      "title": "The 5 Best Chocolate Gifts - Dec 2026 Rankings | The Kitchn",
-      "url": "https://www.thekitchn.com/best-boxed-chocolates-23856090",
-      "summary": "We certainly love chocolate — eating it, drinking it, and gifting it — so we gathered a group to taste 10 different boxed chocolates and figure out which are the best.",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "79d179958b4eb7d6",
-      "title": "The Best Boxed Chocolates You Can Order Online, Tested [2026]",
-      "url": "https://www.tasteofhome.com/collection/best-box-of-chocolates/",
-      "summary": "Our favorite boxes for gifting are Ethel M’s Classic Collection and Hotel Chocolat’s show stopping Grand Wreath Box. Other mouthwatering options include the Vosges truffle collection, Dandelion caramel collection and Andre’s classic assortment.",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "review",
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "review",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "fd39ebc734776a10",
-      "title": "The Best Chocolates - Business Insider",
-      "url": "https://www.businessinsider.com/guides/kitchen/best-chocolate",
-      "summary": "A professional chocolatier tested over 100 chocolates from 45 brands to find the best boxed options for gifts, everyday treats, and special occasions.",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "review",
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "review",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "03d03cb3f2a52d59",
-      "title": "2 liters to cups. How many cups in 2 liters? - Saving.org",
-      "url": "https://www.saving.org/volume-calculator/l/2/c",
-      "summary": "Calculate between liters and cups. This is very useful for cooking, such as a liquid, flour, sugar, oil, etc.",
+      "id": "c412fa07b905d72b",
+      "title": "All Events - Modern Art Museum of Fort Worth",
+      "url": "https://www.themodern.org/calendar",
+      "summary": "Drawing from the Collection for Adults and Teens Drawing from the Collection for Children Bitter Christmas Modern Members’ Children’s Holiday Party Straight Talk In the Moment at the Modern Modern Contemporaries Studio Art Workshop",
       "discovery_channel": "broad_web",
       "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
@@ -491,12 +1058,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "1d688895103a020f",
-      "title": "2 Liters to Ounces: Simple Tips for Tracking Hydration",
-      "url": "https://owalalife.com/blogs/water-cooler/2-liters-to-ounces",
-      "summary": "How much water should I drink each day? The general recommendation is about 2 liters (or 8 cups) daily, but individual needs can vary based on factors like age, activity level, and climate.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
+      "id": "90a66e0fde01ff1b",
+      "title": "Amazon Prime Benefits: What do you get with your Prime membership",
+      "url": "https://www.aboutamazon.com/news/retail/amazon-prime-benefits",
+      "summary": "Prime provides the best value because it bundles savings, convenience, and entertainment, all in a single membership, offering a variety of benefits and perks for members. Here’s a complete list of everything you get as a Prime member:",
+      "discovery_channel": "broad_web+developer",
+      "query": "ActiveLook smart glasses; AR glasses SDK developer",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -509,9 +1076,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "news"
+        "retail"
       ],
-      "primary_type": "news",
+      "primary_type": "retail",
       "routing_targets": [
         "reject_noise"
       ],
@@ -521,12 +1088,72 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "4d24bb87da53f045",
-      "title": "[PC Chrome] Google chrome keeps changing to yahoo : r/chrome - Reddit",
-      "url": "https://www.reddit.com/r/chrome/comments/15kyyrl/pc_chrome_google_chrome_keeps_changing_to_yahoo/",
-      "summary": "I'm not sure if this is the right place to post this. Every time I search search something on chrome, it switches to yahoo. Google is my default browser. I've tried resetting my browser settings and my PC. I've also removed yahoo from my browsers, but it still switches. Any solutions?",
+      "id": "e0c641eea4f2212a",
+      "title": "Amazon.com: Laser Cap",
+      "url": "https://www.amazon.com/laser-cap/s?k=laser+cap",
+      "summary": "Wearable laser cap with 272 medical-grade laser diodes, 30-minute sessions, lightweight design, and carrying case. Contains at least 50% recycled material.",
       "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "2648cf275f9b02d0",
+      "title": "Amazon.com: Laser Cap For Hair Growth",
+      "url": "https://www.amazon.com/laser-cap-hair-growth/s?k=laser+cap+for+hair+growth",
+      "summary": "Explore laser hair growth caps with clinical-strength technology. Find effective solutions for hair thinning and regrowth today.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1d6559ca4ad9cf0d",
+      "title": "Any reason to keep Wells Fargo? : r/Banking - Reddit",
+      "url": "https://www.reddit.com/r/Banking/comments/18spwnd/any_reason_to_keep_wells_fargo/",
+      "summary": "I set my paycheck up so it’s split between the two banks. I use Wells Fargo to pay bills, since it is the account that is linked to my gas, Internet, cell phone bill, etc., and I use SoFi for disposable income, savings, and investing.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -551,133 +1178,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "675232eb0bfc25e9",
-      "title": "Additional User Access for SimpliSafe®",
-      "url": "https://support.simplisafe.com/articles/app-features/additional-user-access-for-simplisafe",
-      "summary": "Additional User access is a great way to provide another user with access to your SimpliSafe® System, without having to share your password. This feature is available to all subscribers of a paid residential SimpliSafe® Monitoring Plan, however, the person you add to the system does not need a paid plan. Only the Account Owner needs to subscribe their system location to access this feature ...",
+      "id": "a110ddb11d5f8142",
+      "title": "Are you people still applying for Wells Fargo's credit cards?",
+      "url": "https://www.reddit.com/r/CreditCards/comments/16aiooh/are_you_people_still_applying_for_wells_fargos/",
+      "summary": "Why is wells fargo hated so much here? Old Post How are you all's views of applying for Wells Fargo's credit card line [Active Cash, Autograph…",
       "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "model",
-        "tool"
-      ],
-      "primary_type": "model",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "3ea58455eff0a7e7",
-      "title": "BABYLISS SARL - 360.ro",
-      "url": "https://www.cuisinart.360.ro/assets/files/products/fdb_1707209839_cuisinart-ech4pe-manual-ro.pdf",
-      "summary": "1. PRECAUȚII DE SIGURANȚĂ (TRADUCEREA INSTRUCȚIUNILOR ORIGINALE) Citiți cu atenție toate instrucțiunile înainte de a utiliza aparatul și păstrați-l într-un loc sigur pentru consultare ulterioară. Respectați întotdeauna aceste avertismente de siguranță atunci când utilizați acest aparat pentru a evita rănirea personală sau deteriorarea aparatului. Acest aparat trebuie ...",
-      "discovery_channel": "broad_web+community+retail",
-      "query": "smart glasses; smart glasses site:amazon.com; smart glasses site:walmart.com; smart glasses site:aliexpress.com; smart glasses site:alibaba.com; smart glasses site:reddit.com/r/SmartGlasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "ea8f00fe3ec31e9d",
-      "title": "Biometric Authentication for SimpliSafe® Accounts",
-      "url": "https://support.simplisafe.com/articles/app-support/biometric-authentication-for-simplisafe-accounts",
-      "summary": "For other devices or when using your SimpliSafe® Online Account, you will still need to enter your password and may be prompted for 2FA or MFA authentication. You can manage Biometric Authentication at any time on the SimpliSafe® App.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "c9a2f49acd40b665",
-      "title": "China's Huawei convicted in sprawling US criminal trial over ...",
-      "url": "https://www.yahoo.com/news/us/articles/chinas-huawei-convicted-us-criminal-201624138.html",
-      "summary": "NEW YORK, Nov 25 (Reuters) - Chinese telecoms equipment maker Huawei was convicted by a jury in New York City on Tuesday in a sprawling US criminal case on charges that it deceived banks about...",
-      "discovery_channel": "broad_web",
-      "query": "Huawei AI Glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "8cdaa73f3e76bea2",
-      "title": "Considering leaving Yahoo Mail forever : r/yahoo - Reddit",
-      "url": "https://www.reddit.com/r/yahoo/comments/wqu0ik/considering_leaving_yahoo_mail_forever/",
-      "summary": "Suddenly, my Yahoo email account is being bombarded with phishing Spam. I have the enhanced version of Yahoo email, but no amount of blocking or marking spam has any affect at all on the amount of phishing Spam I'm receiving. In comparison, life is blissful in other email accounts. I'm leaving this here in the hopes that Yahoo gets a clue.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
+      "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -702,371 +1208,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "78e33356adcd00c6",
-      "title": "Convert 2 Liters to Cups - CalculateMe.com",
-      "url": "https://www.calculateme.com/volume/liters/to-cups/2",
-      "summary": "How big is 2 liters? How many cups are in 2 liters? This simple calculator will allow you to easily convert 2 L to cups.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "5c126b121af03f30",
-      "title": "Convert 2 liters to gallons, cups, milliliters, ounces, pints, quarts ...",
-      "url": "https://www.saving.org/volume-calculator/l/2",
-      "summary": "What is 2 liters in gallons, cups, milliliters, ounces, pints, quarts, tablespoons, teaspoons, etc? Convert gallons, l, ml, oz, pints, quarts, tbsp, tsp. How much is 2 liters in gallons? How many pints in 2 liters? What is 2 liters in tablespoons?",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "5e8a91e87ae2cae5",
-      "title": "Convert 2 Liters to Ounces - CalculateMe.com",
-      "url": "https://www.calculateme.com/volume/liters/to-fluid-ounces/2",
-      "summary": "How big is 2 liters? How many ounces are in 2 liters? This simple calculator will allow you to easily convert 2 L to fl oz.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "9a93c03ed2a1de58",
-      "title": "DUPLICAT - dyson.360.ro",
-      "url": "https://dyson.360.ro/assets/files/campaigns/Regulamentul%20_concursului%20_O_cas%C4%83_impecabil%C4%83_de_Pa%C8%99te_cu_Dyson.pdf",
-      "summary": "Acesti termeni si conditii reglementeaza modul in care aveti dreptul sa accesati si sa utilizati serviciile asociate concursului \"O casă impecabilă de Paște cu Dyson\" denumit in continuare \"Concursul\". Pentru a utiliza acest concurs trebuie sa cititi si sa acceptati toti termenii si toate conditiile descrise in prezentul document, inclusiv politica privind datele personale.",
-      "discovery_channel": "broad_web+community+retail",
-      "query": "smart glasses; smart glasses site:amazon.com; smart glasses site:walmart.com; smart glasses site:aliexpress.com; smart glasses site:alibaba.com; smart glasses site:reddit.com/r/SmartGlasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "619300f4853aa13d",
-      "title": "Electrocasnice și electronice de top de la 9 branduri ...",
-      "url": "https://360.ro/search/filter?q=7",
-      "summary": "Airfryer Double Stack XL Smart SL451, 2470W, 9.5L, 6 funcții de gătit, termometru digital, gri 1.899,99 lei -900 lei 999,99 lei Detalii Economisiti 100 lei",
-      "discovery_channel": "broad_web+community+retail",
-      "query": "smart glasses; smart glasses site:amazon.com; smart glasses site:walmart.com; smart glasses site:aliexpress.com; smart glasses site:alibaba.com; smart glasses site:reddit.com/r/SmartGlasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "55aeff32e34b4105",
-      "title": "EPF Log In: How To Register, Sign In, Check Balance, Passbook On EPFO ...",
-      "url": "https://www.india.com/business/epf-log-in-how-to-register-sign-in-check-balance-passbook-on-epfo-portal-using-uan-top-details-4587259/",
-      "summary": "EPF Log In, Passbook, Registration for Member at EPFO Portal: To log in to the EPFO Unified Portal, an employee must register first.",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "40c9b9764f91fbdd",
-      "title": "EPFO big relief: How to withdraw EPF advance for marriage online; Check ...",
-      "url": "https://www.india.com/news/india/epfo-big-relief-how-to-withdraw-epf-advance-for-marriage-online-check-step-by-step-guide-8472122/",
-      "summary": "EPFO has eased the rules for marriage-related PF withdrawals, bringing big relief to account holders. After completing 12 months of service, eligible members can withdraw up to 75 per cent of ...",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "1473a84be91a1460",
-      "title": "EPFO BIG Update: Holi gift for private and government employees as ...",
-      "url": "https://www.india.com/business/epfo-big-update-holi-gift-private-government-employees-new-interest-rate-pf-deposits-mansukh-mandaviya-epf-investment-portfolio-8328156/",
-      "summary": "EPFO BIG Update: In a massive relief for lakhs of private and government employees who have a Provident Fund account, the Employees’ Provident Fund Organisation (EPFO) approved an interest rate ...",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "e59f255708f6bb3f",
-      "title": "EPFO Big Update: Now claim settlements in auto mode, not in ... - India.Com",
-      "url": "https://www.india.com/business/epfo-big-update-now-claim-settlements-in-auto-mode-not-in-20-days-but-in-just-through-epfo-3-0-platform-check-details-here-8305155/",
-      "summary": "Centre said the much-awaited EPFO 3.0 platform is expected to cut claim settlement time from 20 days to just three days. Processing will be done automatically and without manual intervention.",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "rumor"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "808443f595136a0c",
-      "title": "EPFO new rule: Withdraw PF instantly via UPI, ATM from May this year ...",
-      "url": "https://www.india.com/business/epfo-new-rule-withdraw-pf-instantly-using-upi-atm-may-2026-limitations-medical-emergeny-8393228/",
-      "summary": "The new system will come into effect from May this year, which will allow EPFO members to withdraw their Provident Fund (PF) money directly through UPI apps, removing the need for lengthy forms or ...",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "75c4b630022f072c",
-      "title": "EPFO News: How to transfer PF account after switching jobs? Here's a ...",
-      "url": "https://www.india.com/business/epfo-news-how-to-transfer-pf-account-after-switching-jobs-heres-what-you-need-to-do-transfer-pf-account-online-job-change-8060401/",
-      "summary": "EPFO news (How to transfer PF account online): The Employees’ Provident Fund Organisation (EPFO) provides a financial security cover to private and public sector employees by managing their ...",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "d8c27947bd79e092",
-      "title": "EPFO: Free Insurance Up To Rs 7 Lakh To EPF Members ... - India.Com",
-      "url": "https://www.india.com/business/epfo-free-insurance-up-to-rs-7-lakh-to-epf-members-without-any-premium-check-scheme-details-7152714/",
-      "summary": "EPFO has no premium insurance scheme to EPF members, check how much benefits you can get & who can avail it.",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "4468d58d3fbbc269",
-      "title": "How do I Activate Monitoring? | SimpliSafe Support",
-      "url": "https://support.simplisafe.com/articles/alarm-event-monitoring/how-do-i-activate-monitoring",
-      "summary": "If you have been using your SimpliSafe® system without subscribing to a paid plan, please follow the instructions in the How do I Change My Monitoring Plan article to set up monitoring. How to Activate Monitoring on a New System If you have just set up your SimpliSafe® system and are ready to activate monitoring, please follow the steps below.",
+      "id": "5b7f93894736dda4",
+      "title": "Capillus202 - Capillus Laser Cap For Hair Regrowth",
+      "url": "https://www.hairrecovery.studio/store/p182/Capillus202_-_Capillus_Laser_Cap_For_Hair_Regrowth.html",
+      "summary": "The Capillus202 model is our mid-range device and features 202 laser diodes (2.5x more lasers than the Capillus82) for better scalp coverage that is powerful yet affordable. Wear for just 6 minutes every day under a sports cap. Its ease of use encourages compliance for maximize results.",
       "discovery_channel": "broad_web",
       "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
@@ -1093,28 +1238,27 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "44d2106469fa9777",
-      "title": "How has yahoo survived all these years? : r/NoStupidQuestions",
-      "url": "https://www.reddit.com/r/NoStupidQuestions/comments/1b3rvfo/how_has_yahoo_survived_all_these_years/",
-      "summary": "Still have a yahoo mail account because I don’t want to change it and update contacts. The fantasy football is the best platform. I actually like the way yahoo presents the news, it’s easy to navigate but it’s also late. The big drop off point for yahoo was when they ended discussion. They brought it back but I never returned. Reply reply BlankCartographer53 •",
+      "id": "49aff20864585a8c",
+      "title": "Copy/Paste not working | Firefox Support Forum | Mozilla Support",
+      "url": "https://support.mozilla.org/en-US/questions/1282628",
+      "summary": "Facebook and Google Drive are the most annoying examples. The issue recently started with Firefox on my Mac as well. Between this and a few other obnoxious bugs I am seriously considering going back to Chrome.",
       "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
+      "query": "ENGO smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
-      "attribution_required": true,
+      "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "tool",
         "community"
       ],
-      "primary_type": "tool",
+      "primary_type": "community",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1124,10 +1268,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "f85daae9377d79a0",
-      "title": "How Many Cups Are In 2 Liters Of Water? - Chef's Resource",
-      "url": "https://www.chefsresource.com/how-many-cups-is-2-liters-of-water/",
-      "summary": "Approximately 8.45 US cups are contained within 2 liters of water. This calculation stems from the standard conversion that 1 liter is equivalent to roughly 4.23 US cups.",
+      "id": "6495c8cf75a3f295",
+      "title": "Current and Upcoming Exhibitions - Modern Art Museum of Fort Worth",
+      "url": "https://www.themodern.org/exhibitions/current",
+      "summary": "Current and Upcoming Exhibitions Wangechi Mutu, The Seated III, 2019 Bronze 82 7/8 × 37 3/4 × 33 3/4 inches Collection of the Modern Art Museum of Fort Worth, The Friends of Art Endowment Fund and Museum purchase © Wangechi Mutu",
       "discovery_channel": "broad_web",
       "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
@@ -1154,12 +1298,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "6c7d14ff260cd20d",
-      "title": "How Much Is 2 Liters of Water in Cups? - Chef's Resource",
-      "url": "https://www.chefsresource.com/how-much-is-2-liters-of-water-in-cups/",
-      "summary": "Two liters of water is equivalent to approximately 8.45 US cups. This simple conversion is essential for cooking, baking, hydration tracking, and countless other applications in daily life.",
+      "id": "9c4169db9c317280",
+      "title": "facebook display is on left side of page, on top of the left menu",
+      "url": "https://support.mozilla.org/en-US/questions/1157684",
+      "summary": "when load facebook home page, the news loads on the left side of the page, hiding the menu on the left. Facebook loads correctly on my page on Firefox, on Chrome, on my phone, and on my ipad. Have tried disabling add-ons, updated firefox, cleared cache and cookies, but nothing helps. what to do now?",
       "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
+      "query": "ENGO smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1184,70 +1328,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "57ecac52a35a3b08",
-      "title": "How Much Is 2 Liters of Water? Oz, Cups and Bottles (2026)",
-      "url": "https://www.watergoose.app/blog/how-much-is-2-liters-of-water",
-      "summary": "2 liters of water is 67.6 US fluid ounces, or 2,000 ml. That is about 8.5 US cups or standard 8 oz glasses, exactly 8 metric cups of 250 ml, four 500 ml (16.9 oz) bottles, and a little more than half a US gallon, which is 64 oz.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "1425563df115bfd0",
-      "title": "How much is 2 litres of water? - Drlogy",
-      "url": "https://www.drlogy.com/calculator/faq/how-much-is-2-litres-of-water",
-      "summary": "How much is 2 litres of water? Two liters of water is equivalent to approximately 67.6 fluid ounces or about 8.5 cups of water. This measurement is commonly used to refer to the daily recommended water intake for adults.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "9bfde557e6cc4a5a",
-      "title": "How to Change your Wi-Fi for your SimpliSafe® System",
-      "url": "https://support.simplisafe.com/articles/cameras/how-to-change-your-wifi-for-your-simplisafe-system",
-      "summary": "If you change your Wi-Fi network name and/or password for any reason (such as moving into a new home, or receiving a new router), you’ll need to update your SimpliSafe® System with the new credentials. You will always want to update the Base Station Wi-Fi first before proceeding to the camera steps.",
+      "id": "b38435dff9cbe074",
+      "title": "FDA Cleared Medical Grade Laser Cap for Hair Growth | Grow Laser Cap",
+      "url": "https://www.growlasercap.com/",
+      "summary": "FDA cleared medical-grade LLLT laser cap for hair growth, clinically studied, Australian owned and operated and backed by a 12-month satisfaction guarantee.",
       "discovery_channel": "broad_web",
       "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
@@ -1274,102 +1358,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "89fdd3c2ace94162",
-      "title": "How to Create a SimpliSafe® Account",
-      "url": "https://support.simplisafe.com/articles/account-billing/how-to-create-a-simplisafe-account",
-      "summary": "Get help with How to Create a SimpliSafe® Account on SimpliSafe Support.",
+      "id": "0faad939c174051e",
+      "title": "For Those Aroused By Sound - Reddit",
+      "url": "https://www.reddit.com/r/gonewildaudio/wiki/index/",
+      "summary": "Gonewildaudio is a place to submit naughty recordings of yourself alone or with your consenting partner(s). We only accept submissions of audio.",
       "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "0eb3f2b1a43cdf9d",
-      "title": "How To Update Your Payment Method | SimpliSafe Support",
-      "url": "https://support.simplisafe.com/articles/account-billing/how-to-update-your-payment-method",
-      "summary": "Update your payment method and account information by visiting the SimpliSafe Mobile or WebApp.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "11110dae255c3185",
-      "title": "InstantPot - 360.ro",
-      "url": "https://360.ro/instantpot",
-      "summary": "Descoperă arta gătitului cu brandul InstantPot! Conditii comerciale si legislatie Termeni și condiții de vânzare Politica de confidențialitate Politica de utilizare a cookie-urilor Soluționarea online a litigiilor ANPC info Consumator 0219551",
-      "discovery_channel": "broad_web+community+retail",
-      "query": "smart glasses; smart glasses site:amazon.com; smart glasses site:walmart.com; smart glasses site:aliexpress.com; smart glasses site:alibaba.com; smart glasses site:reddit.com/r/SmartGlasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "a0ed3a260e1438ee",
-      "title": "Is there a way to export / save multiple emails, with ... - Reddit",
-      "url": "https://www.reddit.com/r/techsupport/comments/tjm2ex/is_there_a_way_to_export_save_multiple_emails/",
-      "summary": "I am looking to download around 100 email threads with a specific sender from my Yahoo Mail to my computer so I can zip them up and send them via Box to aid an investigation. Is there any way to export email via Yahoo? All the third party tools I see look like malware.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
+      "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1394,70 +1388,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "ece7c2ec0f8d6036",
-      "title": "Meta for Developers",
-      "url": "https://developers.meta.com/",
-      "summary": "Developers can build successfully for their future and grow their business globally with Meta by leveraging its industry-leading and open technologies, and a vast ecosystem of tools and tailored...",
-      "discovery_channel": "broad_web+research",
-      "query": "Meta NameTag smart glasses; Meta NameTag biometrics",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "sdk"
-      ],
-      "primary_type": "sdk",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "7e165baddd475e6f",
-      "title": "MINI CUPTOR/ FRITEUZĂ CU AER CALD - 360.ro",
-      "url": "https://www.cuisinart.360.ro/assets/files/products/fdb_1707201954_cuisinart-toa60e-manual-ro.pdf",
-      "summary": "BABYLISS SARL ZI du Val de Calvigny 59141 Iwuy France",
-      "discovery_channel": "broad_web+community+retail",
-      "query": "smart glasses; smart glasses site:amazon.com; smart glasses site:walmart.com; smart glasses site:aliexpress.com; smart glasses site:alibaba.com; smart glasses site:reddit.com/r/SmartGlasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "7504b973de9dcda1",
-      "title": "Moving into a Home with SimpliSafe® Already Installed",
-      "url": "https://support.simplisafe.com/articles/moving-support/i-just-moved-into-a-home-with-simplisafe-already-installed",
-      "summary": "The SimpliSafe® System has three arming states for system status; Off, Home, and Away (opens in new tab). You can arm or disarm your system (opens in new tab) at any time using the SimpliSafe® App, Online Account, or Keypad.",
+      "id": "9cec845155628562",
+      "title": "Hair Growth Laser Cap - Walmart.com",
+      "url": "https://www.walmart.com/c/kp/hair-growth-laser-cap",
+      "summary": "Choosing the right laser hair growth cap depends on your needs and preferences. Look for FDA-cleared devices for added peace of mind. Consider features like adjustable intensity, timer settings, and rechargeable batteries. Some caps offer more lasers or LEDs, which may cover larger areas of the scalp.",
       "discovery_channel": "broad_web",
       "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
@@ -1472,9 +1406,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "tool"
+        "retail"
       ],
-      "primary_type": "tool",
+      "primary_type": "retail",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1484,10 +1418,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "645f4febc8eed0e2",
-      "title": "Multi-Factor Authentication (MFA) for SimpliSafe® Accounts",
-      "url": "https://support.simplisafe.com/articles/account-billing/multifactor-authentication-mfa-for-simplisafe-accounts",
-      "summary": "At SimpliSafe®, security is our top priority, which is why your account is secure with Multi-Factor Authentication (MFA) to add an additional layer of protection upon signing in. When logging into your SimpliSafe® account, we will ask you to verify your identity through a registered phone number, or through Biometric Authentication.",
+      "id": "3a02fb2d96ce049c",
+      "title": "Hair Growth Laser Cap | LaserCap HD | Shop LaserCap",
+      "url": "https://lasercap.com/product/lasercap-hd/",
+      "summary": "Portable and discreet, use this hair growth laser cap for just 30 minutes every other day for thicker, healthier hair. One of the most powerful laser hair therapy systems on the market today. The LaserCap HD is nearly 200% stronger than comparable devices.",
       "discovery_channel": "broad_web",
       "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
@@ -1514,72 +1448,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "3a2721f9382f83e4",
-      "title": "Purificator de aer Dyson Purifier Cool TP07 - 360.ro",
-      "url": "https://dyson.360.ro/produse/purificator-de-aer-dyson-purifier-cool-tp07",
-      "summary": "ACCESORII OPTIONALE Filtru Combinat HEPA Glass & Carbon compatibil cu PH04, HP10, TP09, TP10, HP04, HP09, PH3A, TP04, TP11, HP11 Dyson (4) • Livrare din 25.11",
-      "discovery_channel": "broad_web+community+retail",
-      "query": "smart glasses; smart glasses site:amazon.com; smart glasses site:walmart.com; smart glasses site:aliexpress.com; smart glasses site:alibaba.com; smart glasses site:reddit.com/r/SmartGlasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "d07ab2cba8746678",
-      "title": "Retete la Espressor de cafea automat cu râșniță Cuisinart EM550E",
-      "url": "https://www.ninja.360.ro/recipe/list/id/1262/product/4654",
-      "summary": "Airfryer Double Stack XL Smart SL451, 2470W, 9.5L, 6 funcții de gătit, termometru digital, gri Ninja Grătar electric de EXTERIOR cu funcție de afumare Woodfire Pro Connect XL 7 în 1 OG901, 40°C - 260°C, 1700W Ninja Airfryer Foodi FlexDrawer DualZone AF500, 2470W, 10.4L, 7 funcții de gătit, negru Ninja",
-      "discovery_channel": "broad_web+community+retail",
-      "query": "smart glasses; smart glasses site:amazon.com; smart glasses site:walmart.com; smart glasses site:aliexpress.com; smart glasses site:alibaba.com; smart glasses site:reddit.com/r/SmartGlasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "4eaea0a3f9dec3d5",
-      "title": "SimpliSafe Control Panel",
-      "url": "https://webapp.simplisafe.com/",
-      "summary": "Scan the QR code to open this link in the app.",
+      "id": "cb6a2d50d74a188c",
+      "title": "how to unblock websites that are blocked - Mozilla Support",
+      "url": "https://support.mozilla.org/en-US/questions/738577",
+      "summary": "Hey, my son out-of-spite for removing computer privileges decided to block my Adult Entertainment website. I would like to find out how I can unblock it and have access again.",
       "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
+      "query": "ENGO smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1592,9 +1466,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "tool"
+        "news"
       ],
-      "primary_type": "tool",
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1604,10 +1478,70 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "338df6ffa23bf43d",
-      "title": "What Is 2 Liters Of Water In Cups - Kitchen Tastes",
-      "url": "https://kitchentastes.com/what-is-2-liters-of-water-in-cups/",
-      "summary": "Two liters equal about 8.45 U.S. cups, which is twice the volume of 1 liter, or roughly one-quarter of 8 liters. This clear relationship helps you scale recipes or understand container sizes quickly.",
+      "id": "d2a9687fd151cc17",
+      "title": "Modern Art Museum of Fort Worth",
+      "url": "https://www.fortworth.com/listing/modern-art-museum-of-fort-worth/4178/",
+      "summary": "Experience the world-renowned architect Tadao Ando’s “Arbor for Art” in Fort Worth. The Modern Art Museum of Fort Worth maintains one of the foremost collections of international modern and contemporary art in the country. See the work of Andy Warhol, Jackson Pollock, and Mark Rothko.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "902c835dbd73cfef",
+      "title": "Modern Art Museum of Fort Worth",
+      "url": "https://www.fortworth.com/listing/modern-art-museum-of-fort-worth/4436/",
+      "summary": "Description The Modern Art Museum of Fort Worth is dedicated to collecting, presenting, and interpreting international developments in post–World War II art in all media and creating a welcoming environment for its public appreciation.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "44a79440eb52aaa9",
+      "title": "Modern Art Museum of Fort Worth - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Modern_Art_Museum_of_Fort_Worth",
+      "summary": "The Modern Art Museum of Fort Worth (widely referred to as The Modern) is an art museum of post-World War II art in Fort Worth, Texas with a collection of international modern and contemporary art.",
       "discovery_channel": "broad_web",
       "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
@@ -1634,10 +1568,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "e53232afb1e58a6b",
-      "title": "When and how will private sector employees get lifetime pension?",
-      "url": "https://www.india.com/business/when-and-how-will-private-sector-employees-get-lifetime-pension-epfo-pension-scheme-eps-employment-passbook-fixed-salary-pension-lifetime-pension-8299798/",
-      "summary": "New Delhi: The EPFO pension scheme, or EPS, is extremely important for millions of employees working in the private sector.",
+      "id": "dcd2a1468f7a0598",
+      "title": "Multi-Account Containers | Firefox Help - Mozilla Support",
+      "url": "https://support.mozilla.org/en-US/kb/containers",
+      "summary": "Facebook Container isolates Facebook and Facebook-owned sites automatically. The Firefox Multi-Account Containers is a more general extension that allows you to create containers and determine which sites open in each container.",
       "discovery_channel": "broad_web",
       "query": "ENGO smart glasses",
       "source": "Bing web RSS",
@@ -1664,40 +1598,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "7bef648459967914",
-      "title": "Where is the address list in Yahoo Mail? - Answers",
-      "url": "https://www.answers.com/computers/Where_is_the_address_list_in_Yahoo_Mail",
-      "summary": "In Yahoo Mail, you can find your address list by clicking on the \"Contacts\" icon, which looks like a small address book or silhouette, usually located on the left sidebar. This will open your ...",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "3b98d602a6f4a84d",
-      "title": "Why some companies manage PF themselves, not under EPFO ... - India.Com",
-      "url": "https://www.india.com/business/why-some-companies-manage-pf-themselves-not-under-epfo-know-benefits-risks-for-employees-exempt-firms-are-required-to-pay-same-interest-exempted-establishments-7967920/",
-      "summary": "Some firms, officially known as Exempted Establishments, are exempted from the EPFO, and manage the PF of their employees through their in-house trust.",
+      "id": "d136522216ea0257",
+      "title": "My Facebook page menu bar is missing icons. - Mozilla Support",
+      "url": "https://support.mozilla.org/en-US/questions/954768",
+      "summary": "My Facebook page is missing the graphics/icons on the menu bar at top. Other browsers act ok. I did a virus and malware check. I uninstalled and reinstalled Firefox. What is causing this problem?",
       "discovery_channel": "broad_web",
       "query": "ENGO smart glasses",
       "source": "Bing web RSS",
@@ -1724,42 +1628,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "b229d86bda591569",
-      "title": "Wi-Fi Troubleshooting | SimpliSafe Support",
-      "url": "https://support.simplisafe.com/categories/wifi-troubleshooting",
-      "summary": "Wi-Fi Troubleshooting A strong Wi-Fi connection is needed between your router and SimpliSafe devices. Here you can learn more about troubleshooting your network connection.",
+      "id": "afd69c8fdddb61ac",
+      "title": "Received this email from Wells Fargo just now. I logged in to ... - Reddit",
+      "url": "https://www.reddit.com/r/smallbusiness/comments/g6aw48/received_this_email_from_wells_fargo_just_now_i/",
+      "summary": "Received this email from Wells Fargo just now. I logged in to the app and don't see any messages there. Anyone else get one of these emails with the app # in the subject line? : r/smallbusiness Go to smallbusiness r/smallbusiness r/smallbusiness",
       "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "cf9a2b5772432544",
-      "title": "Yahoo rejecting emails sent from outlook : r/Outlook - Reddit",
-      "url": "https://www.reddit.com/r/Outlook/comments/17vyo1l/yahoo_rejecting_emails_sent_from_outlook/",
-      "summary": "For the past two days, my attempts to send emails to Yahoo users on both the web browser and phone app versions of Outlook have been returning with Postmaster messages that say the following: Your message wasn't delivered. Despite repeated attempts to deliver your message, a connection to the remote server was closed abruptly.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
+      "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1776,6 +1650,336 @@
         "community"
       ],
       "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8d9257179d7064cf",
+      "title": "Salary reveal please : r/BPOinPH - Reddit",
+      "url": "https://www.reddit.com/r/BPOinPH/comments/14p8oen/salary_reveal_please/",
+      "summary": "Ganun ka taas na basic is usually mga inhouse. Like Wellsfargo, JP, ganun. Reply reply tentaihentacle •",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "d39f64497ff949ad",
+      "title": "The Best Laser Caps for Hair Loss in 2026 - Innerbody",
+      "url": "https://www.innerbody.com/best-laser-cap-for-hair-loss",
+      "summary": "We help you find the best laser cap for your hair loss based on price, efficacy, comfort, and more.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "63a3dfb2df44a2bb",
+      "title": "The Modern Art Museum of Fort Worth | Fort Worth TX - Facebook",
+      "url": "https://www.facebook.com/themodernfw/",
+      "summary": "Visitors can experiment with materials, explore ideas, and construct their own sculptures with guidance from the Modern’s education team.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6c15bf23bc2d1551",
+      "title": "The Modern Shop",
+      "url": "https://shop.themodern.org/",
+      "summary": "We thank you for being a patron. Every purchase you make supports the programing you love at the Modern Art Museum of Fort Worth. Explore upcoming exhibitions and events.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6ef218c2296ef887",
+      "title": "Visitor Information | Modern Art Museum of Fort Worth",
+      "url": "https://www.themodern.org/visit/hours-and-admission",
+      "summary": "The Modern Art Museum of Fort Worth is located at 3200 Darnell Street in Fort Worth’s Cultural District, approximately 2 miles west of downtown Fort Worth and 3 miles north of Texas Christian University.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4328d174fac1e338",
+      "title": "weathfront cash uses wellsfargo!!! : r/wealthfront - Reddit",
+      "url": "https://www.reddit.com/r/wealthfront/comments/c6130u/weathfront_cash_uses_wellsfargo/",
+      "summary": "weathfront cash uses wellsfargo!!! Wells fargo is not listed as one of its partner banks so I think its even more shady that they aren't publicizing it. I looked up my routing number and it belonged to wells fargo. You can look up your routing number by clicking deposit cash and then same day wire.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "fbbea033b49e8b43",
+      "title": "Wells Fargo card won't work with Japan ATM solution",
+      "url": "https://www.reddit.com/r/JapanTravel/comments/148s9sz/wells_fargo_card_wont_work_with_japan_atm_solution/",
+      "summary": "I used my WellsFargo, PayPal and Chase cards with 7/11 and different banks without issue between 2009 all the way up to last year. Sounds like something is wrong with your account.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f86ceb3a2c582597",
+      "title": "Wells Fargo Fraud Detection Email : r/Scams - Reddit",
+      "url": "https://www.reddit.com/r/Scams/comments/w6lre7/wells_fargo_fraud_detection_email/",
+      "summary": "I've been getting these emails from \"Wells Fargo\" but I am not sure if it's a scam or actually Wells Fargo. They have sent me emails telling me that someone has been trying to use my card and shows my bank statement with some of my purchases and a \"fraud\" transaction. Everything about the email looks pretty legit but when I call the number they provide, it asks me to put in my card number and ...",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "87aba73a0cd284db",
+      "title": "Wells Fargo social sec direct deposit : r/SocialSecurity - Reddit",
+      "url": "https://www.reddit.com/r/SocialSecurity/comments/139qzlm/wells_fargo_social_sec_direct_deposit/",
+      "summary": "It’s because Wells Fargo offers early payday to direct deposit people",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ec8c64cec7425b3b",
+      "title": "Where are my logins stored? | Firefox Help - Mozilla Support",
+      "url": "https://support.mozilla.org/en-US/kb/where-are-my-logins-stored",
+      "summary": "An advantage of using cookies is that they can keep you logged in a website so that you can skip the login page and quickly get to where you want. Facebook and Twitter's cookies will let you do this, for instance. One disadvantage of using cookies is that they will lose your login information whenever you clear your computer's cookies and cache.",
+      "discovery_channel": "broad_web",
+      "query": "ENGO smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6ab4ef2bcfaf0011",
+      "title": "why is Facebook so small and takes up about 25% of the screen?",
+      "url": "https://support.mozilla.org/en-US/questions/980864",
+      "summary": "all other websites are normal but facebook is tinjy and only takes up the center 25% of my screen. it works fine under Internet explorer. I do not have problems with any other website on Firefox.",
+      "discovery_channel": "broad_web",
+      "query": "ENGO smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
