@@ -1,20 +1,20 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-05T18:42:44.429295+00:00`
+Generated: `2026-12-05T22:24:08.913914+00:00`
 
 - Intake files inspected: **132**
-- Candidates retained in this review window/history: **5401**
+- Candidates retained in this review window/history: **5399**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 816
+- `adjacent_radar`: 820
 - `catalog_review`: 8
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 452
-- `rejected_noise`: 4071
-- `source_review`: 29
+- `needs_editorial_verification`: 449
+- `rejected_noise`: 4065
+- `source_review`: 32
 - `watching`: 21
 
 ## Action queue
@@ -236,10 +236,8 @@ Generated: `2026-12-05T18:42:44.429295+00:00`
 | normal | needs_editorial_verification | direct | [AI glasses prove more of hindrance than a help when translation is needed, stay in case throughout overseas trip [Review] - 머니투데이](https://news.google.com/rss/articles/CBMia0FVX3lxTE4ybFdiLXM2U0psUkNjZHVCTWpPVGN0UW9UekVBNEdPamlpUW5uVTVrWHlzb2pudW03M2xoaFBRT1JMc2FUd09ZM0FkQjRvR3l5ZTQ5Tzc5UGlPU05CSFlhSVZ4X1RsVHlQZVo0?oc=5) | reachable (200) | research_news_review, report_card_evidence |
 | normal | needs_editorial_verification | direct | [AI Smart Glasses with Bluetooth, 165+ Languages Translation ... - Amazon](https://www.amazon.com/Glasses-Bluetooth-Languages-Translation-Assistant/dp/B0HGLZQBB4) | reachable (200) | research_news_review, retail_rebrand_review, deep_research |
 | normal | needs_editorial_verification | direct | [AIグラス用IMUの世界市場（2026年～2032年）、市場規模（6軸、9軸、10軸以上）・分析レポートを発表 - Newscast.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9UVmVDb09pZDJnUmhHZ2N6d1ZhZXkwNm16cGE5bGlXNXpBWmlWbGx0TUJBX2xHdXU2dXlhcnR3Q3BQV3lySWQyOGsxcUlmSlU?oc=5) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Amazon.com: Ai Glasses](https://www.amazon.com/ai-glasses/s?k=ai+glasses) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Amazon.com: Ai Smart Glasses](https://www.amazon.com/ai-smart-glasses/s?k=ai+smart+glasses) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Amazon.com: Ar Glasses](https://www.amazon.com/ar-glasses/s?k=ar+glasses) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Amazon.com: Smart Glasses](https://www.amazon.com/Smart-Glasses/s?k=Smart+Glasses) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Amazon.com: Video Display Glasses - Video Display Glasses / Televisions ...](https://www.amazon.com/video-glasses/b?node=3213034011) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence, retail_rebrand_review |
+| normal | needs_editorial_verification | direct | [Amazon.com: Wearable Tech Glasses - Wearable Tech Glasses / Wearable ...](https://www.amazon.com/Smart-Glasses/b?node=10048708011) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Android 17 Bluetooth bug breaks Meta glasses phone calls - Yahoo Tech](https://news.google.com/rss/articles/CBMijAFBVV95cUxNb2RBQ0lTMHhUQkU3d2lQaUFJZ0JWZU5mOXVEdzhuNERLeXJaYjIzSlNkWlp3VzhNRFhIRnAtTG0tWW9OcWRpVE0tS1p5dUI5SmlYNHNsS3YyUkdZRktKOUh4NjZjZGVkOVpkeTE0MENyNUt4Tjd6Sl81UFQwTGRPMGZ6eld3RS1qazJ4Yw?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Apple's 2026 Roadmap: 18 New Products from the Foldable iPhone to Augmented Reality Glasses - آي-فون إسلام](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTE9ENFVjbUVNUDR0RTBQR1d4THROWkFwNWhrZkEyWkMwZEZKQTFfcHZTXzY3V0lfTHJ0YVE2bzNta0tDUVZuSWJCZ190VlZIV0xMZ0NXaXlNY0RpeVpkWTBJS3JXeDJ1YjF5SFhtZWFuNHhNUllaZW16NlpGYk5YOWtvWUtfbDZ1NTN0b3R1MV9oLUhvWE52ME9ocjRoWXJqT054TlgyQ2t2RWVlREZYbmZ0MXVjNWNRbUlUZ0w4VGtncGZuYjlSSHNTYU51YWNXWjJJb0h1cw?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [AR Insider 26d ago Can AI Glasses Fill the Home-Services Skills Gap?](https://arinsider.co/2026/11/09/can-ai-glasses-fill-the-home-services-skills-gap/) | reachable (200) | research_news_review |
@@ -271,6 +269,8 @@ Generated: `2026-12-05T18:42:44.429295+00:00`
 | normal | needs_editorial_verification | direct | [Huawei Ai Glasses 2026 Unboxing & Full Review + Camera Test \| Best ...](https://www.youtube.com/watch?v=Dr56567cgQc) | reachable (200) | research_news_review, report_card_evidence |
 | normal | needs_editorial_verification | direct | [INMO GO 3 AR glasses for creators](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b145a95843d4bf593ff7c27bb2b5601&url=https%3a%2f%2fwww.msn.com%2fen-us%2ftechnology%2fconsumer-electronics%2finmo-go-3-ar-glasses-for-creators%2fvi-AA2aazdE&c=9592844608164807837&mkt=en-us) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [INMO GO 3 review: AI and AR smart glasses](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b145a95843d4bf593ff7c27bb2b5601&url=https%3a%2f%2fwww.msn.com%2fen-us%2ftechnology%2fhardware-and-devices%2finmo-go-3-review-ai-and-ar-smart-glasses%2fvi-AA2fZVfG&c=16786716719981496404&mkt=en-us) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [I’ve worn smart glasses for over 5 years — here’s the best AR and AI glasses in 2026 - Tom's Guide](https://news.google.com/rss/articles/CBMibEFVX3lxTE4xazdBUXhYWEsxNTdSNXBzNndZNkJkcHpiT2didXNZd0kzYjE3empJWVRZNktqMWlYMFBpMktSTERWUlBtR0F5STB3SkoxSnVHbkNEb3VXVWV1M2dlVjVRSVp0Z2xaUFd6RXl0cQ?oc=5) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [KiWear Ring: the ring that turns your fingers into a mouse for smart glasses - Foro3D](https://news.google.com/rss/articles/CBMisgFBVV95cUxORkJZNThiak9UMVU2V0JGUXZWdXpleDB0UDVGYjlHRF9VNGt3b1Z0cDFfZ05VX0N0Q1NYRUlCa21NM21NM2JMRFVVVnFtcV9zWU03WTB2Y191VzhGZGdqb202dWFjQkN5d0Jrd2RVYmhsUlZXZC1XOFh3elpGUXZMSEl3cHdqYzQtSUhGMmRBaTdab2lFeVY0cENEWFBEYUNHMHAxTll4YWpIeUp0b3BTUXln?oc=5) | reachable (200) | research_news_review |
 
 ## Meaning of states
 
