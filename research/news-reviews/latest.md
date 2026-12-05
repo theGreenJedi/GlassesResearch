@@ -1,20 +1,20 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-05T01:39:29.330444+00:00`
+Generated: `2026-12-05T04:29:43.647638+00:00`
 
-- Intake files inspected: **130**
-- Candidates retained in this review window/history: **5498**
+- Intake files inspected: **129**
+- Candidates retained in this review window/history: **5404**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 891
+- `adjacent_radar`: 845
 - `catalog_review`: 8
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 451
-- `rejected_noise`: 4090
-- `source_review`: 33
+- `needs_editorial_verification`: 453
+- `rejected_noise`: 4041
+- `source_review`: 32
 - `watching`: 21
 
 ## Action queue
@@ -23,6 +23,7 @@ Generated: `2026-12-05T01:39:29.330444+00:00`
 |---|---|---|---|---|---|
 | high | needs_editorial_verification | direct | [CyanBridge v2.5.0](https://github.com/FerSaiyan/Alternative-HeyCyan-App-and-SDK/releases/tag/v2.5.0-code39) | reachable (200) | research_news_review, model_catalog_review, development_hacking |
 | high | needs_editorial_verification | direct | [CyanBridge v2.5.1](https://github.com/FerSaiyan/Alternative-HeyCyan-App-and-SDK/releases/tag/v2.5.1) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence, development_hacking |
+| high | needs_editorial_verification | direct | [CyanBridge v2.6.0](https://github.com/FerSaiyan/Alternative-HeyCyan-App-and-SDK/releases/tag/v2.6.0) | reachable (200) | research_news_review, model_catalog_review, development_hacking |
 | high | needs_editorial_verification | direct | [CyanBridge v2.4.5](https://github.com/FerSaiyan/Alternative-HeyCyan-App-and-SDK/releases/tag/v2.4.5) | reachable (200) | research_news_review, model_catalog_review, development_hacking |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1647](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1647) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1687](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1687) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
@@ -33,6 +34,7 @@ Generated: `2026-12-05T01:39:29.330444+00:00`
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1697](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1697) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1705](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1705) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1706](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1706) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1718](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1718) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1497](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1497) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1498](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1498) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1499](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1499) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
@@ -171,6 +173,7 @@ Generated: `2026-12-05T01:39:29.330444+00:00`
 | high | needs_editorial_verification | direct | [Meta debuts no-camera smart glasses and virtual reality spectacles](https://www.theguardian.com/technology/2026/sep/23/meta-smart-vr-glasses) | reachable (200) | research_news_review, model_catalog_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Meta knocks £115 off bestselling Ray-Ban smart glasses ahead of Christmas - The Sun](https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZWThKR1loOTBPQTNRSm9na1p1WVRCR0I3NjV3ckRXZjRjZFZGTWU1TjFPNVFGTk5QVzhzY2dlWkZOSVFuSUNsZThaRjJ2dnMzMk5UUl9EaG1CTXJ4a2lqVWRoeUZXUEQtVDNiekhSN19lcWx4T1Q4TA?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Meta’s smart glasses finally get an official South African launch, starting at R8,399 - Stuff South Africa](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRFVadmltRGROc3A0bk1KdXUyV001UktFa19zR3JheGUxdTgwRTF3blNXdHJ4TENnU3NfRTE2Ri13VzBHNzFRR1hiYTgyQ2hZZVh1WVR3QldJSmJzT0FRZk1FdUQtYlYyX1JPN1ExUDdJdFdUcUhILUJTakVRY0Y1NmpyZk5tOEFuUUJn?oc=5) | reachable (200) | research_news_review, model_catalog_review |
+| high | needs_editorial_verification | direct | [Nothing announces December fix for Ray-Ban Meta audio Bluetooth bug](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b136ab7fd3747b5a82db05a99dc08ed&url=https%3a%2f%2fwww.newsbytesapp.com%2fnews%2fscience%2fnothing-announces-december-fix-for-ray-ban-meta-audio-bluetooth-bug%2ftldr&c=5445889954957741410&mkt=en-us) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Phuwin Is Coming to NEX to Launch 13 PUCKY Eyewear Designs - DANAMIC](https://news.google.com/rss/articles/CBMimAFBVV95cUxPYUdpM2pPTHNRcUJ1VF94WWd6ckJIVFZuQ05wdEc2WlVqcThEZy16emFaMDkzR21udFAwWVNBV1JFSEpYbDZSQUJHMWdiM0dmY1EzeGhUTVgtYTB5Um51MEhCR1Nwajh3djNvRFJZclBnc2RYa3N3QWFUMEhNNTJrMkoxVFl3dEd6QlhmWnl0N2UzR0JZZlFFWA?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [PrismXR launches wearable battery pod for Ray-Ban Meta - IT Brief Australia](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcTVma2pYaE1saHNHcTJkY1k5N21IZlAyWm5tMDU3SUpPT3B5QzBPV0hPbkxIV3JkYnFmTzNjZXVORWo2Q0FhRGt1T3VHVXk0WkVKREY4dncySGk4YTU1NTI3TFdVZFpaamRPNHNrVko0VFAxUkRZaGhmMmRibjNQQWV6WTZwX2tqYmMw?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Ray-Ban Meta Audio Review: The Best Smart Glasses \| WIRED](https://www.wired.com/review/ray-ban-meta-audio/) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence, policy_privacy |
@@ -268,9 +271,6 @@ Generated: `2026-12-05T01:39:29.330444+00:00`
 | normal | needs_editorial_verification | direct | [HTC Vive Eagle smart glasses are finally ready to go global](https://www.wareable.com/wearable-tech/htc-vive-eagle-smart-glasses-global-availability-ifa-2026-pricing) | reachable (200) | research_news_review, model_catalog_review |
 | normal | needs_editorial_verification | direct | [Huawei Ai Glasses 2026 Unboxing & Full Review + Camera Test \| Best ...](https://www.youtube.com/watch?v=Dr56567cgQc) | reachable (200) | research_news_review, report_card_evidence |
 | normal | needs_editorial_verification | direct | [INMO GO 3 AR glasses for creators](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b136aba49f74c9192a6573b96d9ffdd&url=https%3a%2f%2fwww.msn.com%2fen-us%2ftechnology%2fconsumer-electronics%2finmo-go-3-ar-glasses-for-creators%2fvi-AA2aazdE&c=9592844608164807837&mkt=en-us) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [INMO GO 3 review: AI and AR smart glasses](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b136ab73787465c93fa9357fcae1c5d&url=https%3a%2f%2fwww.msn.com%2fen-us%2ftechnology%2fhardware-and-devices%2finmo-go-3-review-ai-and-ar-smart-glasses%2fvi-AA2fZVfG&c=16786716719981496404&mkt=en-us) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | enabling | [Intraocular Lenses (IOL) for Cataract Surgery](https://www.aao.org/eye-health/diseases/cataracts-iol-implants) | reachable (200) | research_news_review, development_hacking, research_optics |
-| normal | needs_editorial_verification | enabling | [Intraocular Lenses (IOLs) for Cataract Surgery: Complete ...](https://www.clarityeyesurgeons.com.au/iol-cataract-surgery-guide) | reachable (200) | research_news_review, report_card_evidence, development_hacking, research_optics |
 
 ## Meaning of states
 
