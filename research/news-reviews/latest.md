@@ -1,21 +1,21 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-06T12:41:40.118068+00:00`
+Generated: `2026-12-06T13:43:22.845075+00:00`
 
-- Intake files inspected: **131**
-- Candidates retained in this review window/history: **5227**
+- Intake files inspected: **133**
+- Candidates retained in this review window/history: **5312**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 757
+- `adjacent_radar`: 802
 - `catalog_review`: 8
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 449
-- `rejected_noise`: 3959
+- `needs_editorial_verification`: 450
+- `rejected_noise`: 3997
 - `source_review`: 29
-- `watching`: 21
+- `watching`: 22
 
 ## Action queue
 
@@ -150,6 +150,7 @@ Generated: `2026-12-06T12:41:40.118068+00:00`
 | high | needs_editorial_verification | direct | [Designing Apps for AI Glasses: 6 Checks Developers Should Make Before Shipping - SitePoint](https://news.google.com/rss/articles/CBMipwFBVV95cUxONldNckxNd3dXTVRtWXVwWmdKWk9VZFdMOUpJRVVQcXJFOXg3d0RYNlFrWEFCUTJPWldvalRKZVZvR3lDM1dFTWdlRVg3blltOVVuSEZaX1VENjNGYlY3MzdyblJ4T2tscnV0eFJ1QndjVmFDNTloZWNQY2VZRG9vQzlPZUd2RHZWOFNlSTZkWGdZZVFEcWQ0dzNyYzcySlN4QjI3QjJHWQ?oc=5) | reachable (200) | research_news_review, model_catalog_review, development_hacking |
 | high | needs_editorial_verification | direct | [Gentle Monster AI Glasses: Pre-Reservations Open for Product Experiences Ahead of Launch - 머니투데이](https://news.google.com/rss/articles/CBMia0FVX3lxTE41a29zVkZ6ejA4QVVRSUVVaWJIaWF4OUdrbUw0RFduQWx2QXlUS1NUVU9wWmI4MG9sWnA3eXFWZmY4MWR5NDA4cXVGYWZWSkpaS3lPMlFncFZmVnpkdV9mdXg4a3dNd0ZtWThn?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Google rolls out faster voice and translation models ahead of smart glasses launch - Yahoo Finance](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNFQxdDJiRDMtR1JvOEJ6eTQ5TWtXQ0hlem5UaWJENDVsR1Jfa2FneDhTOG5nSG9kaHZWekl0SjBNaE5xRFpZbGJuNDJNU3hncm5ZRFRzNmZ6SGZoM09Mc1g3SXhaUGhSUlJMSEVleVQ4Vl9wVGRIWkdOV1FnYUkyQ3NRU3ItRWNEa1dvWnBfM083UVRKMFZxb3hQYzBvNlV2bmJIMVZoREVtbDFFZ3pza00wekhubEszSzZNSkl6X2FvbUJ4ekNMSWJkMmtWMElZczc5NjhZUGN2QQ?oc=5) | reachable (200) | research_news_review, model_catalog_review |
+| high | needs_editorial_verification | direct | [Google-Samsung AI Glasses 'Gentle Monster' Launch in US, Korea on the 10th — Smartphone Compatibility a Bottleneck - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE80OFhYVUxEVDBIdTlyUGlzVmZuV0NOZ0d5azQxTnh0VkgwaXo4TmdjWTZvczBXY3YwbDJNLXlBLUFLd2NXOXNZbEZfMzZUdUZmUm1zM21vVmRPUDZQRkZoanJSMl9QUEtlcEwtdkRYYnVTVGswYnc?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Meta Smart Glasses Privacy Update: What You Need to Know - Security Boulevard](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZWNTWElCbmtQdmY5MUR3TEpLWjRaR1pEalo3UTR5N2NuVHlDVHczbDVGS2hjU1BrYkhHNWZ5WVp2YzdhM2psT0RNZXIzWldjQWk1T3BfWS1pVWVGSDhsUjNveVFlbC1VamEtZUNCdVd1ajJCcFZtTTlqdkNrcGYtanpTd3NuNnhxTWVWOXRoWm9URy1ic3FkN2VR?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [onnxruntime-c 1.18.0 (CocoaPods mirror)](https://github.com/Mentra-Community/MentraOS/releases/tag/onnxruntime-c-1.18.0) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Samsung AI Glasses Sell Out Before Launch as Cheating Concerns Grow - 매일경제](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NYUlHb0tzb1BKR3BzVXM1VkJ0UVlSTG5aUThZUVJiOEFuT1pxYS0tand4elF1ZW02TGpBT21qcjh0c1p6UGNmMTdUZG92NE5FejZZ?oc=5) | reachable (200) | research_news_review, model_catalog_review |
@@ -270,7 +271,6 @@ Generated: `2026-12-06T12:41:40.118068+00:00`
 | normal | needs_editorial_verification | direct | [MemoMind One Becomes the First AI Display Glasses to Offer ZEISS Prescription Lenses - Morningstar](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZjZjU2s2bjFkSTNLUVU1bmpPaTNQU1FUZVp6dXctTzd3YVJPQnRvdUpidjZLaVNIUzhkR3g0UzhKYzZBd1RtbFVfU0R3bks2ZU1FUXMyOWFuaGlKaHJXU2Ryb2p4aG5GMzFaOUdmdVB6YVdnR0NvcUsyVWNieW5vWHZaaGdobGl0VzdORHZ3VmdSX3RTVTQ5b3lhM1hINEZwMm1URXRuNURoeU12dzl4aE90TFFFQzhzODVzVEhKdl9vbElXWW8tZTJGLXdKQkk2RF9RNFpxZFlySmxFbVE?oc=5) | reachable (200) | research_news_review, research_optics |
 | normal | needs_editorial_verification | direct | [MemoMind One Becomes the First AI Display Glasses to Offer ZEISS Prescription Lenses - Plataforma Media](https://news.google.com/rss/articles/CBMiywFBVV95cUxNREgwZ09LSU9vU0FFNmlHRktLY3VkVTAyT3JFYlhITmFqN0Y3aDdmV3pBQzl0LWZUX1RUYXBoYU1GWlY3LUZSd2Y3dmNpb3lLS3phQURycW1iZi1rTlJjakVQZ3VBcUJzUExRVThOM3F4TWhZRjZpcEdyTGFMMF95TjRrLVlqSENmZXNDMW9zVDZsMmxONjRSeUg5T3l2TXplVlA1MjIzM3l5c1ZISGNRRS1oSUZaSDA0ZmNoSFo4eXI4V3RSeFplOGloRQ?oc=5) | reachable (200) | research_news_review, research_optics |
 | normal | needs_editorial_verification | direct | [MemoMind One Becomes the First AI Display Glasses to Offer ZEISS Prescription Lenses - PR Newswire](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMWo3ZFFpUk5ocDMtaFZyc0V4ZDJTd2dBUE9yMmZKSDdCckhVRTRJR0lxLW5Wend6RmlRV2xqbzNMNGxRVEN2YWJHS0dVZ1NjQmZqcjZsMUJQaVoxWmsycldUaWo5RHAxZURUMlkySkk0bEQtdmZDeURxNk02VkJvVlB0cmtrYkNJOGQ0MjJQVVhXZXpvdnhtWGFxWTNYZm41RUE5NGFRdzJHWTJxazRhR3ctajJEMC1OejdiNEJpUUNuYjVjNEVTaUFrQ3NXUThLU01CdkhiVQ?oc=5) | reachable (200) | research_news_review, research_optics |
-| normal | needs_editorial_verification | direct | [MemoMind One Becomes the First AI Display Glasses to Offer ZEISS Prescription Lenses - StreetInsider](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMjVscC1CNk9nZWEzQjNjQ1JlTVdseUpSY0lZR0tnNElEd0lDdFgydmlnZUdJWUNWb1VoRkV4UHdpOVR2RmZ4djZSQnNtejJ5M0J5NmZXT1NYUVNsQ0xnUnRkRFJCdHJKSXdaa2tpOUtLYmdOTkNBTHNnOTlsZE9vbDFWeHE0aWdsRllDMFZoM3hWN3pLV3lCaW0tVTEybElVNkFYQlRaRk9aZGRaS1VaZjVFOGJscl9pcktSTktKM0FVN1EwRWhVX29PcTNLSGZuX3hzWFJ4LVA1RjQ?oc=5) | reachable (200) | research_news_review, research_optics |
 
 ## Meaning of states
 
