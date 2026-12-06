@@ -1,20 +1,20 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-06T08:16:47.053504+00:00`
+Generated: `2026-12-06T12:41:40.118068+00:00`
 
-- Intake files inspected: **132**
-- Candidates retained in this review window/history: **5287**
+- Intake files inspected: **131**
+- Candidates retained in this review window/history: **5227**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 776
+- `adjacent_radar`: 757
 - `catalog_review`: 8
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 452
-- `rejected_noise`: 4000
-- `source_review`: 26
+- `needs_editorial_verification`: 449
+- `rejected_noise`: 3959
+- `source_review`: 29
 - `watching`: 21
 
 ## Action queue
@@ -232,8 +232,7 @@ Generated: `2026-12-06T08:16:47.053504+00:00`
 | normal | needs_editorial_verification | direct | [AI 안경·초소형 카메라 원천 차단…‘방재전문인력 인증시험’ 보안 점검 - 아시아경제](https://news.google.com/rss/articles/CBMiYEFVX3lxTE01TktONUFFWTY2cWdyQ1FOc1ZLZ2FPUktkX1ZhdnVsRzgyeGY1VVpuRFBYS3RrZ0hJMW1HS0xUM2ZLQk9zVzBsOEtGZ3JmamZ5WGFDVU5wU01kZVNQeGhIYQ?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [AIグラス用IMUの世界市場（2026年～2032年）、市場規模（6軸、9軸、10軸以上）・分析レポートを発表 - アットプレス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE54QXNnbEo5dmpPOU5xOUFHcm41cHNZQ2tjRmRLTk13dVVnUkxPbFhndXJtbkVqUGlfSFFrVGRDU0hRLXFkVnkxRjBMcklYV00?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [AI眼镜：如何从极客玩具变成千亿赛道丨黄金眼 - 证券时报网](https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2UGJUbVczSF9DM2F2aEdSN1NjLWFSQUIzMXRIaDdmZFJrbnFrbXRNWFNEaFZ0TlkwQ3QxQW5mSE53RmJjS1U4VnpYYTZLSmlPMk0wN2g2NEhiYm5q?oc=5) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Amazon.com: Ar Glasses](https://www.amazon.com/ar-glasses/s?k=ar+glasses) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Amazon.com: Smart Glasses](https://www.amazon.com/Smart-Glasses/s?k=Smart+Glasses) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Amazon.com: Video Display Glasses - Video Display Glasses / Televisions ...](https://www.amazon.com/video-glasses/b?node=3213034011) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence, retail_rebrand_review |
 | normal | needs_editorial_verification | direct | [Amazon.com: Wearable Tech Glasses - Wearable Tech Glasses / Wearable ...](https://www.amazon.com/Smart-Glasses/b?node=10048708011) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Android 17 Bluetooth bug breaks Meta glasses phone calls - Yahoo Tech](https://news.google.com/rss/articles/CBMijAFBVV95cUxNb2RBQ0lTMHhUQkU3d2lQaUFJZ0JWZU5mOXVEdzhuNERLeXJaYjIzSlNkWlp3VzhNRFhIRnAtTG0tWW9OcWRpVE0tS1p5dUI5SmlYNHNsS3YyUkdZRktKOUh4NjZjZGVkOVpkeTE0MENyNUt4Tjd6Sl81UFQwTGRPMGZ6eld3RS1qazJ4Yw?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [AR Insider 26d ago Can AI Glasses Fill the Home-Services Skills Gap?](https://arinsider.co/2026/11/09/can-ai-glasses-fill-the-home-services-skills-gap/) | reachable (200) | research_news_review |
@@ -271,6 +270,7 @@ Generated: `2026-12-06T08:16:47.053504+00:00`
 | normal | needs_editorial_verification | direct | [MemoMind One Becomes the First AI Display Glasses to Offer ZEISS Prescription Lenses - Morningstar](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZjZjU2s2bjFkSTNLUVU1bmpPaTNQU1FUZVp6dXctTzd3YVJPQnRvdUpidjZLaVNIUzhkR3g0UzhKYzZBd1RtbFVfU0R3bks2ZU1FUXMyOWFuaGlKaHJXU2Ryb2p4aG5GMzFaOUdmdVB6YVdnR0NvcUsyVWNieW5vWHZaaGdobGl0VzdORHZ3VmdSX3RTVTQ5b3lhM1hINEZwMm1URXRuNURoeU12dzl4aE90TFFFQzhzODVzVEhKdl9vbElXWW8tZTJGLXdKQkk2RF9RNFpxZFlySmxFbVE?oc=5) | reachable (200) | research_news_review, research_optics |
 | normal | needs_editorial_verification | direct | [MemoMind One Becomes the First AI Display Glasses to Offer ZEISS Prescription Lenses - Plataforma Media](https://news.google.com/rss/articles/CBMiywFBVV95cUxNREgwZ09LSU9vU0FFNmlHRktLY3VkVTAyT3JFYlhITmFqN0Y3aDdmV3pBQzl0LWZUX1RUYXBoYU1GWlY3LUZSd2Y3dmNpb3lLS3phQURycW1iZi1rTlJjakVQZ3VBcUJzUExRVThOM3F4TWhZRjZpcEdyTGFMMF95TjRrLVlqSENmZXNDMW9zVDZsMmxONjRSeUg5T3l2TXplVlA1MjIzM3l5c1ZISGNRRS1oSUZaSDA0ZmNoSFo4eXI4V3RSeFplOGloRQ?oc=5) | reachable (200) | research_news_review, research_optics |
 | normal | needs_editorial_verification | direct | [MemoMind One Becomes the First AI Display Glasses to Offer ZEISS Prescription Lenses - PR Newswire](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMWo3ZFFpUk5ocDMtaFZyc0V4ZDJTd2dBUE9yMmZKSDdCckhVRTRJR0lxLW5Wend6RmlRV2xqbzNMNGxRVEN2YWJHS0dVZ1NjQmZqcjZsMUJQaVoxWmsycldUaWo5RHAxZURUMlkySkk0bEQtdmZDeURxNk02VkJvVlB0cmtrYkNJOGQ0MjJQVVhXZXpvdnhtWGFxWTNYZm41RUE5NGFRdzJHWTJxazRhR3ctajJEMC1OejdiNEJpUUNuYjVjNEVTaUFrQ3NXUThLU01CdkhiVQ?oc=5) | reachable (200) | research_news_review, research_optics |
+| normal | needs_editorial_verification | direct | [MemoMind One Becomes the First AI Display Glasses to Offer ZEISS Prescription Lenses - StreetInsider](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMjVscC1CNk9nZWEzQjNjQ1JlTVdseUpSY0lZR0tnNElEd0lDdFgydmlnZUdJWUNWb1VoRkV4UHdpOVR2RmZ4djZSQnNtejJ5M0J5NmZXT1NYUVNsQ0xnUnRkRFJCdHJKSXdaa2tpOUtLYmdOTkNBTHNnOTlsZE9vbDFWeHE0aWdsRllDMFZoM3hWN3pLV3lCaW0tVTEybElVNkFYQlRaRk9aZGRaS1VaZjVFOGJscl9pcktSTktKM0FVN1EwRWhVX29PcTNLSGZuX3hzWFJ4LVA1RjQ?oc=5) | reachable (200) | research_news_review, research_optics |
 
 ## Meaning of states
 
