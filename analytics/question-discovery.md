@@ -1,17 +1,17 @@
 # Question Discovery — Latest
 
-Generated: **2026-12-05T18:48:45+00:00**
+Generated: **2026-12-06T18:45:30+00:00**
 
 - Published evidence-backed answers: **232** (minimum **1000**, no ceiling)
 - Remaining to minimum: **768**
 - Canonical registry size: **416** (not the published count)
 - Unanswered research candidates: **122**
-- Observations this run: **59**
-- New distinct questions: **4**
+- Observations this run: **58**
+- New distinct questions: **0**
 
 ## Source health
 
-- github_issues: ok — 20 observations
+- github_issues: ok — 19 observations
 - stackexchange: ok — 20 observations
 - reddit_rss: unavailable — all Reddit RSS feeds failed: https://www.reddit.com/r/smartglasses/new/.rss?limit=100: 404 Client Error: Not Found for url: https://www.reddit.com/r/smartglasses/new/.rss?limit=100
 - google_search_console: ok — 19 observations
@@ -19,10 +19,7 @@ Generated: **2026-12-05T18:48:45+00:00**
 
 ## New questions
 
-- **Q-000413** — Is it possible to port it to normal Android phone and play with AR glasses?
-- **Q-000414** — Just wondering if it's possible to port it to normal Android phone and play with AR glasses?
-- **Q-000415** — How to get the firmware image for my Even Realities G2?
-- **Q-000416** — RV101 bricked (bootloader-mismatch, fastboot-stuck) — any known EDL test point or 9008 trigger?
+_No new materially distinct questions in this run._
 
 ## Research queue (first 20)
 
