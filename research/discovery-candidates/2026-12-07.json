@@ -1,36 +1,45 @@
 {
   "schema": 3,
-  "discovered_utc": "2026-12-07T04:30:02.509373+00:00",
-  "candidate_count": 46,
-  "classifier_irrelevant_count": 45,
+  "discovered_utc": "2026-12-07T15:42:34.241865+00:00",
+  "candidate_count": 84,
+  "classifier_irrelevant_count": 61,
   "precision_rejected_count": 0,
   "channel_counts": {
-    "adjacent": 1,
-    "broad_web": 38,
-    "developer": 7
+    "adjacent": 22,
+    "broad_web": 61,
+    "community": 1,
+    "developer": 4,
+    "manufacturer_catalog": 1,
+    "research": 3
   },
   "relationship_counts": {
-    "direct": 0,
-    "enabling": 0,
-    "adjacent": 1,
+    "direct": 3,
+    "enabling": 1,
+    "adjacent": 19,
     "speculative": 0,
-    "irrelevant": 45
+    "irrelevant": 61
   },
   "type_counts": {
-    "model": 3,
-    "video": 5,
-    "news": 29,
-    "research": 1,
-    "tool": 10,
-    "sdk": 8,
-    "policy": 1,
-    "teardown": 1,
+    "model": 4,
+    "video": 7,
+    "news": 53,
+    "research": 4,
+    "tool": 8,
+    "sdk": 4,
+    "optics": 2,
+    "policy": 2,
+    "retail": 10,
     "community": 1
   },
   "routing_counts": {
-    "adjacent_radar": 1,
-    "reject_noise": 45,
-    "research_news_review": 1
+    "adjacent_radar": 19,
+    "deep_research": 2,
+    "development_hacking": 1,
+    "model_catalog_review": 3,
+    "reject_noise": 61,
+    "research_news_review": 23,
+    "research_optics": 2,
+    "retail_rebrand_review": 4
   },
   "policy": {
     "collection": "high recall across ordinary search surfaces",
@@ -44,10 +53,208 @@
   "collector_errors": [],
   "candidates": [
     {
-      "id": "d55a8b9b6202fd70",
-      "title": "Support - near.com",
-      "url": "https://near.com/support",
-      "summary": "Get help with near.com and NEAR Intents. Submit a support request and our team will get back to you by email.",
+      "id": "614bceb50597a3a0",
+      "title": "XREAL AURA price and preorder in Canada: what buyers need to know",
+      "url": "https://ca.shop.xreal.com/blogs/guides/xreal-aura-price-preorder-ca",
+      "summary": "XREAL AURA starts at CA$1,829 in Canada. Understand configurations, reservation eligibility and shipping expectations before ordering.",
+      "discovery_channel": "broad_web",
+      "query": "XREAL AURA",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 4,
+      "keyword_hits": [
+        "preorder",
+        "shipping"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "model",
+        "retail"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review",
+        "retail_rebrand_review"
+      ],
+      "triage_priority": "high",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: xreal",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "0074c8eaf97abaf6",
+      "title": "Manufacturer catalog lead: save up to 318 on inmo go3 bundles this christmas",
+      "url": "https://www.inmoxr.com/blogs/news/save-up-to-318-on-inmo-go3-bundles-this-christmas",
+      "summary": "Same-domain catalog/developer link discovered from https://www.inmoxr.com/",
+      "discovery_channel": "manufacturer_catalog",
+      "query": "",
+      "source": "https://www.inmoxr.com/",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "model",
+        "sdk"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review",
+        "development_hacking"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "known smart-glasses source",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "2e38cc6210af0455",
+      "title": "The Prescription Drug List: Access the list and notices",
+      "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/prescription-drug-list/access-list-notices.html",
+      "summary": "Guide explaining the federal Prescription Drug List, prescription status decisions, and processes for list amendments and switches.",
+      "discovery_channel": "adjacent+broad_web+research",
+      "query": "prescription smart glasses; prescription smart glasses lens research; prescription lens technology eyewear",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "prescription"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "enabling",
+      "content_types": [
+        "optics"
+      ],
+      "primary_type": "optics",
+      "routing_targets": [
+        "research_news_review",
+        "research_optics"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "enabling technology signals: prescription",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "0500804b8c590b96",
+      "title": "XREAL xbx a01+ AR Glasses, 147'' Big-Screen Display for Movies & Gaming",
+      "url": "https://www.amazon.ca/XREAL-Glasses-Big-Screen-Ultralight-1600-nit/dp/B0H44Y6F33",
+      "summary": "Your Private 147” Big Screen, Anywhere — Plug the a01+ into your phone, tablet, handheld, or laptop and a giant 147” screen appears in front of you—for movies, gaming, or getting work done on the couch, on a flight, or in bed. A true portable display you wear, in a soda-can-sized 210g case that drops in your pocket.",
+      "discovery_channel": "broad_web",
+      "query": "XREAL xbx a01+",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "research_news_review",
+        "retail_rebrand_review"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: ar glasses, xreal",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "40de1b422c7e8e20",
+      "title": "Clouds: What are the Different Types of Clouds? - ClearIAS",
+      "url": "https://www.clearias.com/clouds/",
+      "summary": "Can you distinguish the different types of clouds you see in the sky? When we prepare notes of ClearIAS – we always keep one important thing in mind. Our study materials should help our readers learn faster! (See Major Ocean Currents: How to learn faster?)",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "study"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "research"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "research_news_review",
+        "deep_research",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a22fb0ec6e46eb25",
+      "title": "10 Types of Clouds Explained by Shape & Altitude (With Chart)",
+      "url": "https://the-weather.com/types-of-clouds/",
+      "summary": "What are the 10 types of clouds? See pictures, altitude levels, and an easy identification chart to quickly recognize cirrus, cumulus, stratus and storm clouds.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b6fe89cb78155359",
+      "title": "Auctions in Hamilton, ON, Canada | Maxsold",
+      "url": "https://maxsold.com/canada/ontario/hamilton",
+      "summary": "Find online auctions near you!",
       "discovery_channel": "adjacent",
       "query": "near-eye display optics",
       "source": "Bing web RSS",
@@ -75,182 +282,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "afe15edcc8e97f15",
-      "title": "ChatGPT for Legacy iOS - GitHub",
-      "url": "https://github.com/bag-xml/ChatGPT-for-Legacy-iOS",
-      "summary": "ChatGPT for Legacy iOS is a client for older versions of iOS that allow you to interact with the OpenAI API in many ways. ChatGPT for Legacy iOS supports most things that you already know from modern chatbot apps, such as thorough text conversations with context, image analysis by ChatGPT and image generation.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
+      "id": "1da45a7c0a028585",
+      "title": "Available jobs near Hamilton (ON) - Search - Job Bank",
+      "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=hamilton+on",
+      "summary": "View 3,902 job postings near various occupations on Job Bank, Canada’s one-stop job board.",
+      "discovery_channel": "adjacent",
+      "query": "near-eye display optics",
       "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 4,
-      "keyword_hits": [
-        "api",
-        "github"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "primary_artifact",
-      "delegated_action": "record_attributed_evidence",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "70e976a375015039",
-      "title": "FAQ · yt-dlp/yt-dlp Wiki · GitHub",
-      "url": "https://github.com/yt-dlp/yt-dlp/wiki/FAQ",
-      "summary": "If you put yt-dlp and ffmpeg in the same directory that you're running the command from, it will work, but that's rather cumbersome. To make a different directory work - either for ffmpeg, or for yt-dlp, or for both - simply create the directory (say, C:\\Users\\ \\bin), put all the executables directly in there, and then set your PATH ...",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 4,
-      "keyword_hits": [
-        "github"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "primary_artifact",
-      "delegated_action": "record_attributed_evidence",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "f9448d8f90aebf0b",
-      "title": "GitHub - Chlience/yt-dlp-tauri: A minimal Windows desktop downloader ...",
-      "url": "https://github.com/Chlience/yt-dlp-tauri",
-      "summary": "What is yt-dlp-tauri? yt-dlp-tauri is a small desktop app for downloading videos with yt-dlp without writing command-line options by hand. Paste a video URL from a site supported by yt-dlp, preview the metadata, choose a quality, and download an MP4-friendly file from a focused desktop UI. The project is desktop-first and local-first.",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 4,
-      "keyword_hits": [
-        "github"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "primary_artifact",
-      "delegated_action": "record_attributed_evidence",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "video",
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "video",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "e5308a722e95ce1d",
-      "title": "GitHub - Pelski/ytzero: YT Zero - own rules, own algorithm, no login ...",
-      "url": "https://github.com/Pelski/ytzero",
-      "summary": "YT Zero - own rules, own algorithm, no login required. Every video from every channel you follow, and nothing else - Pelski/ytzero",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 4,
-      "keyword_hits": [
-        "github"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "primary_artifact",
-      "delegated_action": "record_attributed_evidence",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "video",
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "video",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "7a3a04cfe0525d04",
-      "title": "[YouTube] immediate HTTP Error 403 with stable@2025.08.22",
-      "url": "https://github.com/yt-dlp/yt-dlp/issues/14138",
-      "summary": "Checklist I'm reporting that yt-dlp is broken on a supported site I've verified that I have updated yt-dlp to nightly or master (update instructions) I've checked that all provided URLs are playable in a browser with the same IP and same...",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "primary_artifact",
-      "delegated_action": "record_attributed_evidence",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "video",
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "video",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "83ca7ffdf264b0ea",
-      "title": "Carica video di YouTube",
-      "url": "https://support.google.com/youtube/answer/57407?hl=it&co=GENIE.Platform=Android",
-      "summary": "Carica video Puoi caricare i video con l'app YouTube per Android tramite la registrazione di un nuovo video o la selezione di un video esistente. Utilizza l'app YouTube Apri l'app YouTube . Tocca Crea Video. Seleziona il file che vuoi caricare e tocca AVANTI. Se il tuo video ha una durata massima di 3 minuti e proporzioni quadrate o verticali, sarà caricato come Short. Scopri di più ...",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -258,94 +298,31 @@
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "irrelevant",
+      "relationship": "adjacent",
       "content_types": [
-        "video",
-        "tool",
-        "sdk"
+        "model"
       ],
-      "primary_type": "video",
+      "primary_type": "model",
       "routing_targets": [
-        "reject_noise"
+        "research_news_review",
+        "model_catalog_review",
+        "adjacent_radar"
       ],
       "triage_priority": "low",
       "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "4ac08664f5d3576e",
-      "title": "ChatGPT Conversation Toolkit - GitHub",
-      "url": "https://github.com/bujue3709/GPT-Conversation-Toolkit",
-      "summary": "A power-user toolkit for ChatGPT Web — full and selective conversation export, PNG long-image export, deep-history search, timeline navigation, prompt management, folders, and LaTeX copy. - bujue37...",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
+      "id": "f67ccf99b351241d",
+      "title": "Best Gas Prices & Local Gas Stations in Hamilton, ON",
+      "url": "https://www.gasbuddy.com/gasprices/ontario/hamilton",
+      "summary": "Today's best 10 gas stations with the cheapest prices near you, in Hamilton, ON. GasBuddy provides the most ways to save money on fuel.",
+      "discovery_channel": "adjacent",
+      "query": "near-eye display optics",
       "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "github"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "primary_artifact",
-      "delegated_action": "record_attributed_evidence",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "29048028d422b955",
-      "title": "Forza Motorsport & Horizon on PC - Setup Guide for Xenia.md",
-      "url": "https://gist.github.com/DustinEdenYT/5ec0e3f13a68fd848715a1f1821da9d7",
-      "summary": "Requirements Basic Setup Forza Motorsport 2 Setup Forza Motorsport 4 Setup Forza Horizon Setup FAQ This guide will go over how to set up Forza Motorsport 2, Forza Motorsport 4 and Forza Horizon on Xenia Canary, the Xbox 360 emulator.",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "primary_artifact",
-      "delegated_action": "record_attributed_evidence",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "d0853b27b9cc6036",
-      "title": "Membuat Channel YouTube",
-      "url": "https://support.google.com/youtube/answer/1646861?hl=id",
-      "summary": "Membuat channel pribadi Ikuti petunjuk berikut untuk membuat channel yang hanya dapat dikelola oleh Anda. Login ke YouTube di komputer atau situs seluler. Klik foto profil Anda Setelan . Buka bagian Akun lalu pilih Tambahkan atau kelola channel. Klik Buat channel . Pilih foto profil, ketik nama dan Nama sebutan channel Anda. Klik Buat channel. Membuat channel dengan nama bisnis atau nama lain",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -353,33 +330,566 @@
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "irrelevant",
+      "relationship": "adjacent",
       "content_types": [
-        "video",
-        "tool",
-        "sdk"
+        "news"
       ],
-      "primary_type": "video",
+      "primary_type": "news",
       "routing_targets": [
-        "reject_noise"
+        "research_news_review",
+        "adjacent_radar"
       ],
       "triage_priority": "low",
       "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "a103596ee46a6cd6",
-      "title": "Vetcove: Veterinary Supply Starts Here",
-      "url": "https://www.vetcove.com/careers/",
-      "summary": "Don't see the job you are looking for? Vetcove is the single source for veterinarians to research and buy supplies, pharmaceuticals, equipment, diagnostics, biologics for dogs, cats, equine & more!",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
+      "id": "633fd08f01b49de5",
+      "title": "Buy and Sell in Hamilton, Ontario | Facebook Marketplace",
+      "url": "https://www.facebook.com/marketplace/hamilton/",
+      "summary": "Shop electronics, cars, furniture, clothing, and more for sale in Hamilton on Facebook Marketplace. Find great deals from local sellers or list your...",
+      "discovery_channel": "adjacent",
+      "query": "near-eye display optics",
       "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "adjacent",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "research_news_review",
+        "retail_rebrand_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c88998eda4257119",
+      "title": "Clouds formation & Types of clouds UPSC (Geography)",
+      "url": "https://lotusarise.com/types-of-clouds-upsc/",
+      "summary": "Lenticular (lens-shaped) clouds form over mountain waves; mammatus pouches hang beneath anvils. Nacreous (mother-of-pearl) clouds form in the polar stratosphere at about 15–25 km, and noctilucent clouds in the mesosphere at about 80–85 km, the highest clouds of all.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "optics"
+      ],
+      "primary_type": "optics",
+      "routing_targets": [
+        "research_news_review",
+        "research_optics",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6d70d02423f675d3",
+      "title": "Clouds Notes for UPSC: Types, Formation and Weather",
+      "url": "https://www.upsceducation.in/notes/world-geography/clouds-types-formation-and-weather-notes-for-upsc",
+      "summary": "Clouds are classified by height into high clouds (cirrus, cirrocumulus, cirrostratus), middle clouds (altocumulus, altostratus) and low clouds (stratus, stratocumulus, nimbostratus), and the vertically developed clouds (cumulus and cumulonimbus).",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "9db4c94980497b0f",
+      "title": "Google",
+      "url": "https://www.google.ca/",
+      "summary": "Search the world's information, including webpages, images, videos and more. Google has many special features to help you find exactly what you're looking for.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8c729a36ebc80dd3",
+      "title": "Google",
+      "url": "https://www.google.ca/intl/en_ca/",
+      "summary": "We would like to show you a description here but the site won’t allow us.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "79022378bf6d655d",
+      "title": "List of cloud types - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_cloud_types",
+      "summary": "The list of cloud types groups all genera as high (cirro-, cirrus), middle (alto-), multi-level (nimbo-, cumulo-, cumulus), and low (strato-, stratus). These groupings are determined by the altitude level or levels in the troposphere at which each of the various cloud types are normally found.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f3ddea7d7d886a1e",
+      "title": "Near North Aviation - Flight School",
+      "url": "https://nearnorthaviation.com/",
+      "summary": "Our dual locations combine the beauty of Ontario’s treasured landscapes with the practicality of training in diverse airspace environments. Students benefit from the calm focus of low-traffic skies while also gaining valuable experience in controlled, high-density airspace only minutes away.",
+      "discovery_channel": "adjacent",
+      "query": "near-eye display optics",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ac73b1ede6dadd30",
+      "title": "Types Of Clouds : UPSC Note on Types Of Clouds by Unacademy",
+      "url": "https://unacademy.com/content/upsc/study-material/physical-geography/types-of-clouds/",
+      "summary": "This article discusses the different types of clouds and their properties. The discussion includes topics like High Clouds, Middle Clouds, Low Clouds, and other types of clouds.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
         "research"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "research_news_review",
+        "deep_research",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "fc6ce9e7b3cf1bb2",
+      "title": "Types of Clouds for UPSC Preparation",
+      "url": "https://www.scribd.com/document/898926101/Types-of-Clouds-UPSC",
+      "summary": "The document outlines the classification of clouds based on altitude and appearance, categorizing them into high-level, mid-level, low-level, and vertical development clouds.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "d243307d6f22224f",
+      "title": "Types of Clouds, Classification Based on Height and Shape",
+      "url": "https://vajiramandravi.com/current-affairs/types-of-clouds/",
+      "summary": "Clouds types, formation and role in weather and climate explained with cirrus, cumulus, stratus and nimbus classification, rainfall process and forecasting insights.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "168a8770ffde1485",
+      "title": "Types of Clouds, Importance, Classifications, Diagram",
+      "url": "https://www.studyiq.com/articles/types-of-clouds/",
+      "summary": "Types of Clouds, Importance, Classifications, Diagram A cloud is an accumulation of ice crystals and microscopic water droplets suspended in the earth's atmosphere. Read more about Different Types of Clouds & its Importance for the UPSC exam preparation.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "fb487e3804df21e4",
+      "title": "Used Auto Parts | Auto Wreckers | Auto Recycling | Pic N Save",
+      "url": "https://picnsave.ca/",
+      "summary": "Pic N Save specializes in selling high-quality recycled automobile parts at discounted rates in Hamilton Ontario. We aim to provide our customers with a helpful and enjoyable shopping experience that cannot be found anywhere else.",
+      "discovery_channel": "adjacent",
+      "query": "near-eye display optics",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f162d3ea3a43d800",
+      "title": "Wearables & Wearable Technology | Walmart Canada",
+      "url": "https://www.walmart.ca/en/cp/electronics/wearable-technology/6000188524394",
+      "summary": "Wearable technology is a big category that includes smart watches and footstep meters, motion sensing technology and some heads-up display units. People use wearable tech for all sorts of purposes, from fitness and exercise to distance tracking and personal communications.",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface; wearable gesture control interface; wearable eye tracking; wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "research_news_review",
+        "retail_rebrand_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ce0e4c81a34a6fc5",
+      "title": "What Are the Different Types of Clouds? A Complete Guide",
+      "url": "https://www.sciencenewstoday.org/what-are-the-different-types-of-clouds-a-complete-guide",
+      "summary": "Clouds are visible evidence of the processes that govern the atmosphere. Their shapes reveal how air rises, cools, mixes, and moves. Their altitude and composition reflect temperature and moisture, while their thickness and vertical development influence precipitation and the transfer of energy through the climate system.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "493418783d24fe74",
+      "title": "ProjectLibre Desktop",
+      "url": "https://www.projectlibre.com/projectlibre-desktop/",
+      "summary": "Plan and manage projects with Gantt charts, critical path, resource management, baselines, earned value, and Microsoft Project compatibility — free and open source. A worldwide footprint that validates the claim.",
+      "discovery_channel": "developer+research",
+      "query": "Project Aria developer smart glasses; Project Aria smart glasses research",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 4,
+      "keyword_hits": [
+        "open source"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "9f5fa585954aec94",
+      "title": "Microsoft Community",
+      "url": "https://www.answers.microsoft.com/ja-jp/outlook_com/forum/all/ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â«ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¦ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â³ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¹ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚Â /ecef7562-12cc-401e-9c6d-bff974de0411",
+      "summary": "Microsoft Community",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
+        "community"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "be5e88a600100831",
+      "title": "Taxonomy Home Page",
+      "url": "https://taxonomy.ppe.docs.microsoft.com/",
+      "summary": "User login is required to access the content Sign In",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "515911c05ac4a91e",
+      "title": "Videotron: Internet, Mobile, Television and Home Phone provider",
+      "url": "https://www.videotron.com/en",
+      "summary": "According to a Leger study conducted from July 22 to August 5, 2026, Videotron is considered the telecommunications company that is: 1) the most trustworthy in Québec; 2) offering the best customer service quality in Québec; and 3) the most chosen in Québec.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "study"
       ],
       "status": "candidate",
       "disposition": "collected",
@@ -401,12 +911,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "b5e6a66f82a82a65",
-      "title": "Beach Map · Partner Portal - Indiana",
-      "url": "https://portal.idem.in.gov/BeachAlert/",
-      "summary": "This portal contains information about Indiana’s coastal and inland beaches. IDEM Beach Alert provides information about beach advisories, closures, sampling schedules, E. coli testing results, beach signage, and various beach amenities.",
+      "id": "ca2cabb1ef7d4315",
+      "title": "Amazon.ca: Digital Signage Display Screen",
+      "url": "https://www.amazon.ca/digital-signage-display-screen/s?k=digital+signage+display+screen",
+      "summary": "Interactive digital displays in various sizes. Programmable LED signs and Android-based players for business.",
       "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
+      "query": "display smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -419,9 +929,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "news"
+        "retail"
       ],
-      "primary_type": "news",
+      "primary_type": "retail",
       "routing_targets": [
         "reject_noise"
       ],
@@ -431,12 +941,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "9e87725eb7e3c280",
-      "title": "Buy Dead by Daylight Windows | XBOX",
-      "url": "https://www.xbox.com/en-us/games/store/Dead-by-Daylight-Windows/9NMS4SFNBGBH",
-      "summary": "Trapped forever in a realm of eldritch evil where even death is not an escape, four determined Survivors face a bloodthirsty Killer in a vicious game of nerve and wits. Pick a side and step into a world of tension and terror with horror gaming's best asymmetrical multiplayer.",
+      "id": "27011c35a9f2c089",
+      "title": "Best Buy Regent In Winnipeg, MB | Best Buy Canada",
+      "url": "https://stores.bestbuy.ca/en-ca/mb/winnipeg/1580-regent-ave-w-unit-10",
+      "summary": "At Best Buy Regent, we specialize in helping you find and discover the best technology to transform the way you live. From great deals to the knowledge of our in-store experts, we’ll connect you with the latest tech and show you how to get the most out of your devices.",
       "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
+      "query": "best smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -449,9 +959,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "news"
+        "retail"
       ],
-      "primary_type": "news",
+      "primary_type": "retail",
       "routing_targets": [
         "reject_noise"
       ],
@@ -461,10 +971,41 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "628a6a49c07e4ab6",
-      "title": "Bypassing ChatGPT’s Ethical Guidelines: A Step-By-Step Guide",
-      "url": "https://www.reddit.com/r/ChatGPT/comments/112z1dv/bypassing_chatgpts_ethical_guidelines_a/",
-      "summary": "214 votes, 37 comments. 4.9M subscribers in the ChatGPT community. Subreddit to discuss about ChatGPT and AI. Not affiliated with OpenAI. Hi Nat!",
+      "id": "76e20e0aa9fd5384",
+      "title": "Best Buy Store Locations In Winnipeg, MB | Best Buy Canada",
+      "url": "https://stores.bestbuy.ca/en-ca/mb/winnipeg",
+      "summary": "Browse all Best Buy store locations in Winnipeg, MB for computers, TVs, appliances, cell phones, video games, smart home tech, and Geek Squad services. Reserve online, pickup in-store.",
+      "discovery_channel": "broad_web",
+      "query": "best smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video",
+        "retail"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8e93547e5a2f9089",
+      "title": "Bubble CoCo - Bubble Coco has moved to a NEW WEBSITE ... - Facebook",
+      "url": "https://www.facebook.com/playbubblecoco/posts/-bubble-coco-has-moved-to-a-new-website-as-many-of-you-know-facebook-has-shut-do/1427398316206139/",
+      "summary": "🚨 Bubble Coco has moved to a NEW WEBSITE! As many of you know, Facebook has shut down its Web Games platform. But don’t worry - Bubble Coco has a new home!",
       "discovery_channel": "broad_web",
       "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
@@ -479,9 +1020,9 @@
       "attribution_required": true,
       "relationship": "irrelevant",
       "content_types": [
-        "community"
+        "tool"
       ],
-      "primary_type": "community",
+      "primary_type": "tool",
       "routing_targets": [
         "reject_noise"
       ],
@@ -491,22 +1032,22 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "8d609433cb43819f",
-      "title": "Can I carry a handgun while visiting an Indiana State Park?",
-      "url": "https://faqs.in.gov/hc/en-us/articles/115005241668-Can-I-carry-a-handgun-while-visiting-an-Indiana-State-Park",
-      "summary": "A person may possess a handgun at DNR State Parks & Reservoir properties with the exceptions of properties that have land leased from the U.S. Army Corps of Engineers (e.g., Mississinewa, Salamonie, Patoka, Brookville, Cagles Mill, Cecil M. Harden and Monroe lakes) or at Falls of the Ohio State Park.",
+      "id": "7b857dee6cd02efe",
+      "title": "Bubble CoCo - Facebook",
+      "url": "https://www.facebook.com/playbubblecoco/",
+      "summary": "But don’t worry - Bubble Coco has a new home! Coco and the chicks miss you! 🐔🐥 Come back and pick up your bubble-shooting adventure where you left off. 🫧 👉 PLAY NOW: https://bubblecoco.cookappsgames. com/ ⭐ Don’t forget to bookmark the new website so you can easily return to the game anytime!",
       "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
+      "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
       "gr_conclusion_authorized": false,
-      "attribution_required": false,
+      "attribution_required": true,
       "relationship": "irrelevant",
       "content_types": [
         "news"
@@ -521,40 +1062,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "e1519d863225fd08",
-      "title": "Careers At Vetcove Jobs in United States (10,000+ Open Roles) - LinkedIn",
-      "url": "https://www.linkedin.com/jobs/careers-at-vetcove-jobs",
-      "summary": "Today’s top 10,000+ Careers At Vetcove jobs in United States. Leverage your professional network, and get hired. New Careers At Vetcove jobs added daily.",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "49ad130b732c1e01",
-      "title": "ChatGPT 马上要合并chat和agent的额度，日常重度依赖chat的plus用户该怎么办？",
-      "url": "https://www.zhihu.com/question/2100261640252006984",
-      "summary": "ChatGPT plus 用户，今天听说12月Chatgpt马上要合并chat和codex的额度后感觉很焦虑，日常无论是办公还是…",
+      "id": "e370759a15ce6b31",
+      "title": "Bubble CoCo - World's best bubble shooter",
+      "url": "https://bubblecoco.cookappsgames.com/bubblecoco/",
+      "summary": "World's best bubble shooter",
       "discovery_channel": "broad_web",
       "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
@@ -581,12 +1092,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "24caf2c9ecad7d58",
-      "title": "Complete The State Park Hiking Challenges - visitindiana.in.gov",
-      "url": "https://visitindiana.in.gov/blog/post/complete-the-state-park-hiking-challenges/",
-      "summary": "3 Dune Challenge at Indiana Dunes State Park Challenge yourself, your friends, and your family to climb the three tallest sand dunes in the park any day of the year. This 1.5-mile self-guided challenge trail begins at the nature center and is the toughest trail in the park, with 552 vertical feet to climb.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
+      "id": "c9af0e8b7230e045",
+      "title": "Bubble CoCo : Bubble Shooter - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.cookapps.bubblecoco&hl=en-US",
+      "summary": "Take aim, match 3, and burst same color bubble with cute pink hen CoCo’s ball shooter. Be wary of greedy Mr.Fox, shoot & blast bubbles to bring ripe vegetables and fruits to the CoCo family...",
+      "discovery_channel": "adjacent+broad_web",
+      "query": "ActiveLook smart glasses; ThinkAR AiLENS; wearable AI interface; wearable gesture control interface; wearable eye tracking; wearable haptics interface",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -611,10 +1122,550 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "1f0f77c140e8a615",
-      "title": "Dead by Daylight - Download",
-      "url": "https://dead-by-daylight.en.softonic.com/",
-      "summary": "In Dead by Daylight, one player is the killer and the rest are the potential victims in this survival horror, which features both co-op and PvP. This survival game is comparable to other titles like Dead Island. This creepy and thrilling game is available on PC and consoles.",
+      "id": "c006b90b4ad3cce4",
+      "title": "Bubble CoCo APK Download for Android - Latest Version",
+      "url": "https://apkpure.net/bubble-coco-bubble-shooter/com.cookapps.bubblecoco",
+      "summary": "Take aim, match 3, and burst same color bubble with cute pink hen CoCo’s ball shooter. Be wary of greedy Mr.Fox, shoot & blast bubbles to bring ripe vegetables and fruits to the CoCo family for their harvest festival.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e073ed1112d72bb3",
+      "title": "Bubble CoCo APK for Android Download - APKPure.com",
+      "url": "https://apkpure.com/bubble-coco-bubble-shooter/com.cookapps.bubblecoco",
+      "summary": "Take aim, match 3, and burst same color bubble with cute pink hen CoCo’s ball shooter. Be wary of greedy Mr.Fox, shoot & blast bubbles to bring ripe vegetables and fruits to the CoCo family for their harvest festival.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c41197ea18663be5",
+      "title": "Buggle",
+      "url": "https://buggle.cookappsgames.com/",
+      "summary": "Buggle ... Buggle",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c90876a458150a31",
+      "title": "Buggle 2",
+      "url": "https://buggle2.cookappsgames.com/play/",
+      "summary": "Buggle 2 ... Buggle 2",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1ffaf2a1ec37a3f5",
+      "title": "Burlington Volkswagen Dealership | Flow Volkswagen of Burlington",
+      "url": "https://www.flowvolkswagenburlington.com/",
+      "summary": "Visit Flow Volkswagen of Burlington, NC for great deals on vehicles and service. Browse new models like the Volkswagen Atlas and Volkswagen Tiguan.",
+      "discovery_channel": "broad_web",
+      "query": "Volkswagen Smart Glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e9a6dd6cd99f4231",
+      "title": "Cappadocia Hot Air Balloon - Cappadocia Balloon Tour",
+      "url": "https://cappadociaairballoons.com/",
+      "summary": "Hot air ballooning is a popular activity in Cappadocia Cappadocia Hot Air Balloon Booking Officall Cappadocia’s Ultimate Adventure Hub Experience the very best of Cappadocia with Turkey Balloons. Book unforgettable hot air balloon flights, guided daily tours, ATV adventures, and airport transfers with instant confirmation and dedicated local ...",
+      "discovery_channel": "broad_web",
+      "query": "upcoming smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "61a15cb7d2535f45",
+      "title": "Cappadocia Hot Air Balloon Flights, Tours & Transfers",
+      "url": "https://cappadociahotairballoon.com/",
+      "summary": "Book Cappadocia balloon flights, airport transfers, and guided Turkey tours with clear pricing, practical pickup details, and responsive support.",
+      "discovery_channel": "broad_web",
+      "query": "upcoming smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a459c6b2081c919c",
+      "title": "Cappadocia Hot Air Balloon Guide: Prices, Safety & Tips",
+      "url": "https://triptocappadocia.com/en/plan-your-trip/cappadocia-hot-air-balloon-guide/",
+      "summary": "Plan your Cappadocia balloon flight: prices, safety, when to book, cancellations, what to wear, winter flights and the best watching spots.",
+      "discovery_channel": "broad_web",
+      "query": "upcoming smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "97b4d40ff10cd371",
+      "title": "Cappadocia Hot Air Balloon Ride",
+      "url": "https://cappadociaadventures.com/tour/cappadocia-hot-air-balloon-ride/",
+      "summary": "Experience the magic of Cappadocia from above. Float over fairy chimneys, valleys, and unique rock formations as the sun rises.",
+      "discovery_channel": "broad_web",
+      "query": "upcoming smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "322ea590796661d4",
+      "title": "Cappadocia Hot Air Balloon Ride 2026: Prices From €50 + Tips",
+      "url": "https://turkeytravelhq.com/cappadocia-hot-air-balloons/",
+      "summary": "This guide covers what a Cappadocia hot air balloon ride costs in 2026, how booking works, how to read the cancellation rules and plan around them, and how to choose a safe and reputable operator, along with a few practical tips from my own flight.",
+      "discovery_channel": "broad_web",
+      "query": "upcoming smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a32d25d8032bc34d",
+      "title": "Cappadocia Hot Air Balloon Rides",
+      "url": "https://visitcappadocia.com/cappadocia-hot-air-balloons/",
+      "summary": "The complete guide to hot air balloon rides in Cappadocia: when to book, how to choose a company, what to expect at dawn, what happens if weather cancels, and why it is worth it.",
+      "discovery_channel": "broad_web",
+      "query": "upcoming smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "d480654c4e7924af",
+      "title": "Cappadocia Hot Air Balloon Tours | Turkey Balloons",
+      "url": "https://www.turkeyballoonscappadocia.com/en/",
+      "summary": "Book Cappadocia hot air balloon tours, daily tours, activities and airport transfers with local support, secure planning and live flight-status information.",
+      "discovery_channel": "broad_web",
+      "query": "upcoming smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6c58ee19eb9abc43",
+      "title": "Cappadocia Hot Air Balloons: Tours, Prices + FAQs Answered",
+      "url": "https://theturkeytraveler.com/cappadocia-hot-air-balloons/",
+      "summary": "That is why we have decided to write this comprehensive guide to answer ALL questions you might have about the Cappadocia hot air balloons. From prices to tours, safety, and what the experience is like, we’re here to share everything about this Turkey bucket list item!",
+      "discovery_channel": "broad_web",
+      "query": "upcoming smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "76baf17076866f6d",
+      "title": "Convergence - Videotron",
+      "url": "https://courrielweb.videotron.com/iwc_static/layout/main.html?lang=fr&3.0.2.2.0_20010958",
+      "summary": "Erreur Unable to load https://courrielweb.videotron.com/iwc/svc/iwcp/get_allprefs.iwc?token=badvalue&fmt-out=text%2Fjson&dojo.preventCache=1796484501698 status:403 OK Erreur",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "acb6a954309f3509",
+      "title": "CookApps - Bubble CoCo",
+      "url": "https://bubblecoco.cookappsgames.com/",
+      "summary": "Bubble CoCo is a fun and engaging bubble shooter game offering hours of entertainment.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4103622e05224abe",
+      "title": "Courriel de Vidéotron | Soutien | Vidéotron",
+      "url": "https://www.videotron.com/fr/soutien/internet/courriel",
+      "summary": "Retrouvez toutes les informations pour savoir comment configurer et utiliser votre adresse de courriel Vidéotron ou encore pour régler facilement vos problèmes.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "013e7b4b66e47d83",
+      "title": "Courriel Web Vidéotron - Videotron WebMail",
+      "url": "https://courrielweb.videotron.com/iwc_static/c11n/allDomain/layout/calendar.html",
+      "summary": "Calendar Agenda Invitations Tasks Day Week Next 7 Month Today",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "bb4eff97f2b9fe99",
+      "title": "Digital Cameras & Camcorders - Walmart Canada",
+      "url": "https://www.walmart.ca/en/browse/electronics/cameras-camcorders/10003_20037",
+      "summary": "Shoot memorable photos and videos with a digital camera or camcorder from brands like Sony, Nikon and Canon. Shop our everyday great prices today!",
+      "discovery_channel": "broad_web",
+      "query": "camera smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "028b3c7ff0d69bf2",
+      "title": "Doing What the Law Requires by Breaking Mandatory Laws",
+      "url": "https://www.cambridge.org/core/journals/canadian-journal-of-law-and-jurisprudence/article/doing-what-the-law-requires-by-breaking-mandatory-laws/94085F1B28D93A3845491A6B8925E792",
+      "summary": "In fact, history provides plenty of examples of law so described, and in these cases an argument can be made that we are not only justified in resisting the law (consistent with pondered principles of critical morality), but we even have a duty to do so.",
       "discovery_channel": "broad_web",
       "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
@@ -629,7 +1680,38 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "model"
+        "research"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ef705d6c2403129f",
+      "title": "Download Bubble CoCo : Bubble Shooter 2.6.13 Android APK File",
+      "url": "https://apkpure.com/bubble-coco-bubble-shooter/com.cookapps.bubblecoco/download",
+      "summary": "The latest version of Bubble CoCo : Bubble Shooter requires Android 6.0+ or later. If your device runs an earlier Android version, check whether a compatible older version of the app is available.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model",
+        "tool"
       ],
       "primary_type": "model",
       "routing_targets": [
@@ -641,552 +1723,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "ca8de935bf7a4d69",
-      "title": "Dead by Daylight - Epic Games Store",
-      "url": "https://store.epicgames.com/p/dead-by-daylight",
-      "summary": "Dead by Daylight is a multiplayer (4vs1) horror game where one player takes on the role of the savage Killer, and the other four players play as Survivors, trying to escape the Killer and avoid being caught, tortured and killed.",
+      "id": "1c3d026dbfe01574",
+      "title": "Ethical Considerations in the Moral Right to Break the Law",
+      "url": "https://studycorgi.com/moral-right-to-breaking-the-law/",
+      "summary": "Explore the moral right to break the law, focusing on ethical considerations, legal theories, and historical perspectives on civil disobedience.",
       "discovery_channel": "broad_web",
       "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "64f54e1e9c149b91",
-      "title": "Dead by Daylight for Windows - Free download and software reviews ...",
-      "url": "https://download.cnet.com/dead-by-daylight/3000-windows-dead-by-daylight.html",
-      "summary": "Download Dead by Daylight latest version for Windows. Dead by Daylight latest update: October 15, 2025.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "2cdc523311289ec4",
-      "title": "Dead by Daylight: 10th Anniversary Edition Windows",
-      "url": "https://apps.microsoft.com/detail/9n6n9g7278rm",
-      "summary": "Dead by Daylight’s 10th Anniversary Edition is here, and there’s no better time to kick off another decade of horror, action, and multiplayer thrills. Featuring 5 Killers and 5 Survivors, this packed edition is the perfect place to begin your journey into The Fog.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "35c699f5646991a6",
-      "title": "Dead by Daylight: Terrifier Edition Windows - Download and play on ...",
-      "url": "https://apps.microsoft.com/detail/9np17cblf7m0",
-      "summary": "Dead by Daylight: Terrifier Edition includes the base game and the Terrifier Chapter which brings modern horror icon Art the Clown and final girl Sienna Shaw into The Fog.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "00548df615ed5276",
-      "title": "Dead by Daylight: The Asymmetrical Multiplayer Horror Game | Dead by ...",
-      "url": "https://deadbydaylight.com/",
-      "summary": "Discover Dead by Daylight, the iconic 1v4 asymmetrical horror game where four Survivors outwit one relentless Killer. Download and survive the Trial.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "bb1693e05574c2a5",
-      "title": "Download & Play Dead by Daylight Mobile on PC & Mac (Emulator)",
-      "url": "https://www.bluestacks.com/apps/action/dead-by-daylight-on-pc.html",
-      "summary": "Make your friends laugh or scream in this 4v1 asymmetrical survivor horror game. Can you survive the gruesome deaths of iconic killers? It’s time to find out! Download Dead by Daylight Mobile on PC to play an intense strategy and action game!",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "e466b932db812d9c",
-      "title": "Download Dead by Daylight for Windows | Gizmodo",
-      "url": "https://gizmodo.com/download/dead-by-daylight",
-      "summary": "Download Dead by Daylight if you want tension that comes from human decisions instead of scripted set pieces. You can choose a side and get a different skill ceiling.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "5ef2c32b3e2aa69e",
-      "title": "Dunes 101: Where to Go Camping at the Indiana Dunes",
-      "url": "https://visitindiana.in.gov/blog/post/camping-at-indiana-dunes/",
-      "summary": "The Indiana Dunes State Park Nature Center is also located near the campsites. It's a great place to learn about the ecology and history of the area or find out what park events are happening during your stay. You can make your State Park camping reservations by visiting indianastateparks.reserveamerica.com or by calling 1 (866) 6 - CAMPIN.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "4ef28997f58d2394",
-      "title": "Halloween in the Dunes!, Indiana Dunes State Park",
-      "url": "https://events.in.gov/event/halloween-in-the-dunes-indiana-dunes-state-park-98",
-      "summary": "Mark your calendar to get spooked and thrilled this Halloween at Indiana Dunes State Park. Join us for our ever-popular Halloween events. More details will be forthcoming. There will be events all day including pumpkin decorating, trick-or-treating, campsite decorating contests, owl prowl and more!",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "4e0b694ab7ee1e1c",
-      "title": "Invest in Your Health (State Employee Wellness Program): Run the State ...",
-      "url": "https://www.in.gov/investinyourhealth/live-healthy/run-the-state-series/",
-      "summary": "What is the Run the State Series? The Run the State Series began in 2016 and offers State employees and their families an opportunity to get outdoors and get moving. Each year the Invest In Your Health State employee wellness program coordinates with our partners such as Anthem and the Department of Natural Resources to host various 5K walk/runs and hikes at Indiana's state parks on select ...",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "c4dea2f773a9f34b",
-      "title": "Jobs",
-      "url": "https://jobs.ashbyhq.com/Vetcove/daa4212f-4853-486d-b163-5d9fcdf9529a",
-      "summary": "Jobs ... Jobs",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "0e6b0b12cce5d655",
-      "title": "Save 60% on Dead by Daylight on Steam",
-      "url": "https://store.steampowered.com/app/381210/Dead_by_Daylight/",
-      "summary": "Embrace terror with Dead by Daylight's Gold Edition, which includes 11 original Killers, 12 original Survivors, additional outfits, and exclusive items from the base game and beyond.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "c595568969da3917",
-      "title": "State Parks: Indiana Dunes State Park - IN.gov",
-      "url": "https://www.in.gov/dnr/state-parks/parks-lakes/indiana-dunes-state-park/",
-      "summary": "Indiana Dunes consists of 2,182 acres of primitive, beautiful, historic, and unique Hoosier landscape. It lies at the north end of State Road 49 in Porter County and includes more than three miles of beautiful beach along Lake Michigan’s southern shore.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "ca0e24d8f69a9018",
-      "title": "Things to do at Indiana Dunes State Park",
-      "url": "https://events.in.gov/indiana_dunes_state_park_867/calendar",
-      "summary": "Saturday, December 5 Happy OWL-idays!, Indiana Dunes State Park Sat, Dec 5 10am PST Indiana Dunes State Park, Nature Center Events 1",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "69fbbfbcc9b93337",
-      "title": "Vetcove Careers and Employment | Indeed.com",
-      "url": "https://www.indeed.com/cmp/Vetcove",
-      "summary": "Find out what works well at Vetcove from the people who know best. Get the inside scoop on jobs, salaries, top office locations, and CEO insights. Compare pay for popular roles and read about the team’s work-life balance. Uncover why Vetcove is the best company for you.",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "teardown"
-      ],
-      "primary_type": "teardown",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "d16983fe8c9d2558",
-      "title": "Vetcove Careers: 28 Open Jobs & Hiring Trends (2026) | Hirebase",
-      "url": "https://www.hirebase.org/company/vetcove",
-      "summary": "Vetcove careers and hiring trends: 28 open roles in Tech, Software & IT Services. Remote work, locations, tech stack signals, and hiring velocity from live job postings.",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "cbb748f276fffdae",
-      "title": "Vetcove Jobs & Careers - 14 Open Positions | Glassdoor",
-      "url": "https://www.glassdoor.com/Jobs/Vetcove-Jobs-E4456059.htm",
-      "summary": "Search job openings at Vetcove. 14 Vetcove jobs including salaries, ratings, and reviews, posted by Vetcove employees.",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "5b1d18ea298d4f0d",
-      "title": "Vetcove Jobs + Careers | Built In",
-      "url": "https://builtin.com/company/vetcove/jobs",
-      "summary": "Explore jobs and careers at Vetcove. Vetcove is currently hiring for a range of positions.",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "7bdb0cb207f6d820",
-      "title": "Vetcove Jobs - ashbyhq.com",
-      "url": "https://jobs.ashbyhq.com/Vetcove",
-      "summary": "Vetcove Jobs Growth and Marketing • Remote • Full time • Remote Legal",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1211,70 +1753,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "9ae19c17dccba4e4",
-      "title": "Vetcove Jobs and Careers | Indeed.com",
-      "url": "https://www.indeed.com/cmp/Vetcove/jobs",
-      "summary": "14 Vetcove jobs. Apply to the latest jobs near you. Learn about salary, employee reviews, interviews, benefits, and work-life balance",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "d07824afc1f45aa2",
-      "title": "Veterinary Jobs | Veterinarians, Technicians, Assistants",
-      "url": "https://www.vetcor.com/careers/",
-      "summary": "Join one of our many collaboration groups for Hospital Managers, Techs, and Vets! Plus, we love supporting growth in your teams' desired career paths. Gain access to mentorship at all levels, continuing education, wellness resources, and more!",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "d237e39f339d8e1a",
-      "title": "Volkswagen Dealer in Lockport NY | Basil Volkswagen",
-      "url": "https://www.basilvw.com/",
-      "summary": "Explore new and used Volkswagen vehicles at Basil Volkswagen in Lockport, NY. Find inventory, financing and service near South Lockport.",
+      "id": "d0f0c2a628bbaa0b",
+      "title": "Find a VW dealer near you | Volkswagen Canada",
+      "url": "https://www.vw.ca/en/find-a-dealer.html",
+      "summary": "Find a Volkswagen dealer near you. Visit vw.ca to locate a dealership and explore our latest models.",
       "discovery_channel": "broad_web",
       "query": "Volkswagen Smart Glasses",
       "source": "Bing web RSS",
@@ -1301,10 +1783,371 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "e6a91f50a0c59cb7",
-      "title": "Volkswagen Dealership near Buffalo, NY - Northtown VW",
-      "url": "https://www.northtownvw.com/buffalo-ny/volkswagen-dealership.htm",
-      "summary": "At Northtown Volkswagen near Buffalo, NY, we offer a wide selection of new and used Volkswagen cars, wagons, and SUVs. Stop by for a test drive today!",
+      "id": "e5b82df3219f689d",
+      "title": "Fiók létrehozása a YouTube-on - Számítógép - YouTube Súgó",
+      "url": "https://support.google.com/youtube/answer/161805?hl=hu&co=GENIE.Platform%3DDesktop",
+      "summary": "A YouTube-ra való bejelentkezéshez létre kell hoznod egy Google-fiókot. Google-fiókkal számos YouTube-funkciót elérhetsz: például lájkolás, feliratkozás, megnézendő videók és megtekintési előzmények.",
+      "discovery_channel": "broad_web",
+      "query": "smartglasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video",
+        "tool"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "fa44ebae43d8d752",
+      "title": "Hamilton Volkswagen | Volkswagen Dealership in Hamilton",
+      "url": "https://www.hamiltonvw.com/",
+      "summary": "Volkswagen dealer in Hamilton. Come see our Volkswagen rebates and promotions in Hamilton! New and pre-owned Volkswagen vehicles for sale.",
+      "discovery_channel": "broad_web",
+      "query": "Volkswagen Smart Glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6d99fb1618ccc437",
+      "title": "Home - Smart Start Canada",
+      "url": "https://www.smartstartcanada.ca/",
+      "summary": "Choose Smart Start for a client-focused Ignition Interlock solution. Whether you’re familiar with the process or new to it, our team is here to support you every step of the way.",
+      "discovery_channel": "adjacent+broad_web+community+developer+research",
+      "query": "smart glasses review; smart glasses hands-on; smart glasses YouTube; smart glasses rumors; smart glasses patents; smart glasses lenses optics; smart glasses waveguide microLED; smart glasses teardown; smart glasses optics teardown; smart glasses microdisplay waveguide projection engine; smart glasses repair; smart glasses tools; smart glasses SDK; smart glasses developer; smart glasses firmware; smart glasses OEM ODM rebrand; smart glasses biometric lawsuit; smart glasses facial recognition privacy lawsuit; smart glasses SDK GitHub; smart glasses app GitHub; smart glasses BLE GitHub; smart glasses ADB Android; smart glasses firmware GitHub; smart glasses developer API; smart eyewear research university; smart glasses HCI research; smart glasses privacy research; smart glasses health research; smart glasses sensing research; smart glasses optics research; smart glasses waveguide research; smart glasses microdisplay optical engine research; smart glasses LCoS projection engine; smart eyewear site:media.mit.edu; smart glasses biometric privacy litigation; smart glasses owner review forum; smart glasses hack forum; smart glasses community database; smart contact lens research",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "0a95dcb6883be2dd",
+      "title": "Hot Air Balloon Cappadocia",
+      "url": "https://hotairballooncappadocia.net/en",
+      "summary": "Book sunrise hot air balloon rides, day tours, activities and airport transfers in Cappadocia with a TÜRSAB-licensed local agency in Göreme.",
+      "discovery_channel": "broad_web",
+      "query": "upcoming smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "00f8f96d53283f1a",
+      "title": "Hot-air balloons in Cappadocia: the honest guide",
+      "url": "https://askcappadocia.com/guide/hot-air-balloons",
+      "summary": "Hot-air balloons in Cappadocia: the honest guide Everything that actually matters about a Cappadocia balloon flight: when they fly, what they cost by season, why they get cancelled, and how to give yourself the best chance of flying.",
+      "discovery_channel": "broad_web",
+      "query": "upcoming smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "39f6e7b28e885dc4",
+      "title": "How the WebMail works | Videotron",
+      "url": "https://www.videotron.com/en/support/internet/email/videotron-webmail",
+      "summary": "Learn how to log in to secure, easy-to-use WebMail to access your email, contacts and files, or manage your schedule.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "2bbc344e0504ff2b",
+      "title": "Is it ever right to break the law? - LegalKnowledgeBase.com",
+      "url": "https://legalknowledgebase.com/is-it-ever-right-to-break-the-law",
+      "summary": "It is both morally, and legally, defensible to break the law if following it leads to direct danger or threat to your life or the lives of others. It is not ok to violate the law because you find it disagreeable or unethical.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8cf76d9a1e84ce78",
+      "title": "Is It Justifiable to Break the Law for a Cause?",
+      "url": "https://schwartzcohenlaw.com/is-it-justifiable-to-break-the-law-for-a-cause/",
+      "summary": "In conclusion, whether breaking the law for a cause is justifiable depends on various factors, including intentions, consequences, and societal impact. It invites us to reflect on our values and how far we are willing to go for what we believe is right.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "9b7d1af23d56b270",
+      "title": "Moral Dilemmas: When And Why Breaking The Law Can Be Justified",
+      "url": "https://lawshun.com/article/when-is-it-ok-to-bend-the-law-and-why",
+      "summary": "Bending the law is a contentious issue that raises questions about morality, justice, and societal norms. While laws are designed to maintain order and protect rights, there are instances where rigid adherence may lead to unintended harm or injustice.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "307e19de147057b7",
+      "title": "Moral justification for law breaking | The Logical Place",
+      "url": "https://yandoo.wordpress.com/2025/07/22/moral-justification-for-law-breaking/",
+      "summary": "In summary, breaking the law is morally justified when compliance would cause greater injustice, violate basic human rights, prevent urgent humanitarian action, or perpetuate unethical systems.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ca71a4a4f29223fe",
+      "title": "Oakville Volkswagen | Volkswagen Dealership in Oakville",
+      "url": "https://www.oakvillevolkswagen.com/",
+      "summary": "Volkswagen dealer in Oakville. Come see our Volkswagen rebates and promotions in Oakville! New and pre-owned Volkswagen vehicles for sale.",
+      "discovery_channel": "broad_web",
+      "query": "Volkswagen Smart Glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c878b505b2012389",
+      "title": "Prêmios para Criadores do YouTube - Ajuda do YouTube",
+      "url": "https://support.google.com/youtube/answer/7682560?hl=pt-BR",
+      "summary": "O programa Prêmios para Criadores do YouTube é a maneira que encontramos para reconhecer todo o esforço que os YouTubers dedicam aos próprios canais, além de ajudar a criar comunidades bem-sucedidas com responsabilidade. Para receber um prêmio, é preciso cumprir os critérios de qualificação e seguir nossas políticas.",
+      "discovery_channel": "broad_web",
+      "query": "smartglasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6b92e3c11ead861c",
+      "title": "Roseland Volkswagen | Volkswagen Dealership in Burlington",
+      "url": "https://www.roselandvw.com/",
+      "summary": "Roseland Motors Limited is your Volkswagen dealership in Burlington, Ontario. We provide all the necessary services for your Volkswagen to be in good shape: roadside assistance, maintenance, corrosion inspection and so on.",
       "discovery_channel": "broad_web",
       "query": "Volkswagen Smart Glasses",
       "source": "Bing web RSS",
@@ -1331,72 +2174,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "37dc2616f830a541",
-      "title": "Where can I buy an annual pass to state parks and reservoirs?",
-      "url": "https://faqs.in.gov/hc/en-us/articles/115005070007-Where-can-I-buy-an-annual-pass-to-state-parks-and-reservoirs",
-      "summary": "Annual entrance passes are available for purchase at state parks and reservoirs at property offices and entrance gates when staffed and through the online store.",
+      "id": "206935d33be64f2a",
+      "title": "Sign In - Vidéotron",
+      "url": "https://adfsint.videotron.com/adfs/ls/?wa=wsignin1.0&wtrealm=urn%3afederation%3aMicrosoftOnline",
+      "summary": "JavaScript required JavaScript is required. This web browser does not support JavaScript or JavaScript in this web browser is not enabled. To find out if your web browser supports JavaScript or to enable JavaScript, see web browser help. Sign in with your organizational account User Account",
       "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "model"
-      ],
-      "primary_type": "model",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "2641a2872baf87c3",
-      "title": "Wilson Park Shelter House - bedford.in.gov",
-      "url": "https://bedford.in.gov/wilson-park-shelter-house/",
-      "summary": "The Wilson Park Shelter House, located in Bedford, Indiana, is available to rent! This shelter house has a full kitchen equipped with a stove, refrigerator, and sink; 2 restrooms, and a large open seating area. Wilson Park also has a large open grassy area and a playground.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "model"
-      ],
-      "primary_type": "model",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "2d828e855c28a172",
-      "title": "如何评价GPT-5.6Luna免费不限量，后续基础大模型都会走向免费吗？",
-      "url": "https://www.zhihu.com/question/2068986574256312589",
-      "summary": "实际开销只相当于稠密模型的 5B 左右。 再配上 32K 都不到的上下文窗口，低精度量化，免费和 Go 版 ChatGPT 还会主动拒绝写长代码、长文档（这特性应该是写死在 System Prompt 里的），成本相当低。",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
+      "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1421,12 +2204,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "feff054eb9d04861",
-      "title": "据传 ChatGPT 开始大规模封号，是真的吗？原因可能是什么？",
-      "url": "https://www.zhihu.com/question/2102508937723565758",
-      "summary": "ChatGPT Plus 一个月 20 美元、基本不限量，这个模式能成立，完全依赖的是人的使用量是有上限的，因为打字、读回答都需要时间，人还得吃饭睡觉上班吧，再重度的用户，一天也就聊几个小时。",
+      "id": "346d42503a1e0fcc",
+      "title": "The Justification of Breaking the Law - Free Essay Example - 752 Words ...",
+      "url": "https://hub.papersowl.com/examples/right-or-wrong-to-break-the-law/",
+      "summary": "Real-life cases like Francine Hughes demonstrate that in certain extreme circumstances, breaking the law may be a necessary catalyst for change and justice. Ultimately, the justification for breaking the law hinges on the intent and the broader impact of such actions.",
       "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
+      "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1442,6 +2225,398 @@
         "news"
       ],
       "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8160d34c3d2e65a6",
+      "title": "Traffic camera locations | City of Ottawa",
+      "url": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations",
+      "summary": "Cameras have full pan, tilt, & zoom capabilties controlled by operators, and the field of view may change dynamically. Images are reloaded every five (5) seconds. However, due to system configuration the actual image may not change for 5-15 seconds.",
+      "discovery_channel": "broad_web",
+      "query": "camera smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "7c8f024ca251097e",
+      "title": "Videotron - Connexion",
+      "url": "https://helix.videotron.com/apps/ondemand/5986415981433120170",
+      "summary": "Connectez-vous à l’Espace client (Mobilité, illico Télé, Internet, Téléphonie) ou à Mon compte (Helix) pour gérer vos services, factures, chaînes et plus.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "377f392b8502ade6",
+      "title": "Videotron email | Support | Videotron",
+      "url": "https://www.videotron.com/en/support/internet/email",
+      "summary": "Find all the information you need to know about how to configure and use your Videotron email address or to easily solve your issues.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6a982de0c646e657",
+      "title": "Vidéotron - WSC UI",
+      "url": "http://moncompte.videotron.com/",
+      "summary": "Manage your Vidéotron account, services, bills, and options conveniently online with secure access using your username and password.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6bf9f446c0682b59",
+      "title": "WebMail - Videotron",
+      "url": "https://courrielweb.videotron.com/iwc_static/layout/login.html?lang=en-ca",
+      "summary": "Connectez-vous à votre Courriel Web Vidéotron. Messagerie sécuritaire et simple d'utilisation.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5587613b0849690b",
+      "title": "What is an IFA? An Overview for Canadians - Taxevity",
+      "url": "https://taxevity.com/what-is-an-ifa-overview/",
+      "summary": "What is an Immediate Financing Arrangement (IFA)? In plain language, an IFA is a strategy where you use the cash surrender value (CSV) in a permanent life insurance policy as collateral to secure a loan from a third-party lender. You then use those loan proceeds to invest.",
+      "discovery_channel": "broad_web",
+      "query": "IFA 2026 smart glasses; IFA smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "policy"
+      ],
+      "primary_type": "policy",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1ccbfba85281ae99",
+      "title": "When Is It Right to Break the Law? - Daily Philosophy",
+      "url": "https://daily-philosophy.com/can-it-be-right-to-break-the-law/",
+      "summary": "Actions can be morally right but illegal, and vice versa. It’s crucial to question and critically examine laws as they can be influenced by various factors and are not necessarily morally right. Individuals are called to make their own moral decisions, which is a fundamental part of being human.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "0ddb9c7d29b0cfe4",
+      "title": "When it's okay to break the law - Newsroom",
+      "url": "https://newsroom.co.nz/2022/10/24/how-violent-forms-of-civil-disobedience-may-become-justified/",
+      "summary": "If, for whatever reason, their message doesn’t penetrate, the communicative intentions of their law-breaking are undermined. On the other hand, breaking the law can be justified because it disrupts the status quo.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4dc69385d5a652fa",
+      "title": "You Have a Right to Break the Law - 3 Quarks Daily",
+      "url": "https://3quarksdaily.com/3quarksdaily/2026/04/you-have-a-right-to-break-the-law.html",
+      "summary": "Surprisingly, most philosophers are “Philosophical Anarchists.” They say that you have no obligation to obey the law over and above your moral or pragmatic reasons for doing so. I assume, nonetheless, that at least sometimes, especially in a reasonably just society, it is wrong to break the law.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "d807bcf2e863fc49",
+      "title": "YouTube へのログインとログアウト",
+      "url": "https://support.google.com/youtube/answer/3802431?hl=ja&co=GENIE.Platform%3DAndroid",
+      "summary": "YouTube にログインすると、登録チャンネル、再生リスト、購入したコンテンツ、履歴などの機能にアクセスできます。 注: YouTube にログインするには、Google アカウントが必要です。Google アカウントの作成方法をご確認ください。",
+      "discovery_channel": "broad_web",
+      "query": "smartglasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video",
+        "tool"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "9cf73af32a207279",
+      "title": "YouTube公司 - 知乎",
+      "url": "https://www.zhihu.com/topic/19550532/hot",
+      "summary": "YouTube，全球最大的视频分享网站，早期公司总部位于加利福尼亚州的圣布里诺。公司由华裔美籍华人陈士骏等人创立并于2005年2月15日注册，网站的口号为“Broadcast Yourself”（表现你自己），网站的名称和标志皆是自早期电视所使用的阴极射线管发想而成。2006年11月，Google公司以16.5亿美元收购了 ...",
+      "discovery_channel": "broad_web",
+      "query": "smartglasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f667c3f598097ef5",
+      "title": "使用 Google 账号登录 YouTube",
+      "url": "https://support.google.com/youtube/answer/69961?hl=zh-Hans",
+      "summary": "如需登录 YouTube，请输入您的 Google 账号的电子邮件地址和密码。 注册 YouTube 后，如果您在其他 Google 服务中登录了自己的 Google 账号，那么在访问 YouTube 时您会自动登录。 删除您的 Google 账号会同时删除您的 YouTube 数据，包括所有视频、评论和订阅。",
+      "discovery_channel": "broad_web",
+      "query": "smartglasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "af54bde202f12e23",
+      "title": "在 YouTube 上循环播放视频或播放列表 - 计算机 - YouTube帮助",
+      "url": "https://support.google.com/youtube/answer/10788593?hl=zh-Hans&co=GENIE.Platform%3DDesktop",
+      "summary": "观看 YouTube 视频时，您可以循环播放视频或播放列表。 在电脑或移动设备上循环播放视频或播放列表 如需重复播放视频，请执行以下操作： 进入视频的观看画面。 在视频播放器中点击右键。 点击循环播放",
+      "discovery_channel": "broad_web",
+      "query": "smartglasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video",
+        "tool"
+      ],
+      "primary_type": "video",
       "routing_targets": [
         "reject_noise"
       ],
