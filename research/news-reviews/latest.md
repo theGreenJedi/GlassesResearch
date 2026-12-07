@@ -1,6 +1,6 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-07T04:30:39.837379+00:00`
+Generated: `2026-12-07T14:18:52.556898+00:00`
 
 - Intake files inspected: **131**
 - Candidates retained in this review window/history: **4730**
@@ -12,9 +12,9 @@ Generated: `2026-12-07T04:30:39.837379+00:00`
 - `catalog_review`: 7
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 458
+- `needs_editorial_verification`: 462
 - `rejected_noise`: 3498
-- `source_review`: 29
+- `source_review`: 25
 - `watching`: 22
 
 ## Action queue
@@ -244,8 +244,8 @@ Generated: `2026-12-07T04:30:39.837379+00:00`
 | normal | needs_editorial_verification | direct | [AIグラスのカンニングを風刺するタイクーンゲーム「つかまえろ！カンニングニャー」リリース - 게임메카](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ualc5Zi0yX2pyeWlMR1FEckZKektwQ0NOOHFncFV2UEFDbTRyWFozUGVROGVlWVRlUWROcnl1WG9ESHppMU5NdnhTSlVRMkcwWGJQRk90bDVRU05o?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [AI眼镜卖爆了，二手市场卖崩了 - 网易新闻客户端](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yZmQtWTN5TG02ZVZ1UVJHWHZUaENvSWY4LUYyWTRMOXhuUVFuRWI4d2VlNkFYdVhfRmhsZ3UyTG4wbm1jWGZWVFFBRUdqZnR3LWxvMkpKMVh5cFFYUE5pSWg2TmEtRUk?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Amazon.com: Ai Glasses](https://www.amazon.com/ai-glasses/s?k=ai+glasses) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Amazon.com: Ar Glasses](https://www.amazon.com/ar-glasses/s?k=ar+glasses) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Amazon.com: Smart Glasses](https://www.amazon.com/Smart-Glasses/s?k=Smart+Glasses) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Amazon.com: Video Display Glasses - Video Display Glasses / Televisions ...](https://www.amazon.com/video-glasses/b?node=3213034011) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence, retail_rebrand_review |
 | normal | needs_editorial_verification | direct | [Amazon.com: Wearable Tech Glasses - Wearable Tech Glasses / Wearable ...](https://www.amazon.com/Smart-Glasses/b?node=10048708011) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Amazonブラックフライデー 20％オフ！ Rokid スマートAIグラスの魅力と注意点を紹介。（てず/Tezlog） - エキスパート - Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUFM0SzE3R1lOQndmRjczcVl5NHFxNFA4V2otTlJPbk9RTU85d19WeDZ3eWhxTG1mS1NDcTdVLVB1eXZ3YWZrVEpPbWpadFR2Ynp5NWVXTlktRTdMWWtpeExWaUlqSk9iaHpzQ2pJZnR2LXByeFJOUU0yVC1NY2tIVWxBWm1NanRS?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [AR Insider 27d ago Can AI Glasses Fill the Home-Services Skills Gap?](https://arinsider.co/2026/11/09/can-ai-glasses-fill-the-home-services-skills-gap/) | reachable (200) | research_news_review |
