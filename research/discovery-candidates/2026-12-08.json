@@ -1,33 +1,39 @@
 {
   "schema": 3,
-  "discovered_utc": "2026-12-08T05:10:27.839354+00:00",
-  "candidate_count": 45,
-  "classifier_irrelevant_count": 44,
+  "discovered_utc": "2026-12-08T16:46:59.562329+00:00",
+  "candidate_count": 68,
+  "classifier_irrelevant_count": 55,
   "precision_rejected_count": 0,
   "channel_counts": {
-    "broad_web": 38,
+    "adjacent": 11,
+    "broad_web": 50,
     "developer": 7
   },
   "relationship_counts": {
-    "direct": 0,
-    "enabling": 1,
-    "adjacent": 0,
+    "direct": 2,
+    "enabling": 0,
+    "adjacent": 11,
     "speculative": 0,
-    "irrelevant": 44
+    "irrelevant": 55
   },
   "type_counts": {
-    "model": 1,
-    "news": 34,
-    "tool": 7,
+    "model": 4,
+    "news": 31,
+    "tool": 8,
     "sdk": 7,
-    "optics": 1,
-    "teardown": 1,
-    "community": 2
+    "optics": 2,
+    "policy": 2,
+    "retail": 4,
+    "community": 20,
+    "rumor": 1
   },
   "routing_counts": {
-    "reject_noise": 44,
-    "research_news_review": 1,
-    "research_optics": 1
+    "adjacent_radar": 11,
+    "policy_privacy": 1,
+    "reject_noise": 55,
+    "research_news_review": 13,
+    "research_optics": 2,
+    "retail_rebrand_review": 2
   },
   "policy": {
     "collection": "high recall across ordinary search surfaces",
@@ -41,12 +47,12 @@
   "collector_errors": [],
   "candidates": [
     {
-      "id": "72002a3487ad3333",
-      "title": "MORGAN ELISE KAEGY DNP - Prescription History & Costs",
-      "url": "https://npiprofile.com/npi/1972193639/prescriptions",
-      "summary": "Explore the verified Medicare Part D prescription history, volume metrics, and calculated drug costs for MORGAN ELISE KAEGY DNP, an active Nurse Practitioner specialist practicing in Saint Louis, MO.",
+      "id": "1b8543c938517cc4",
+      "title": "AI glasses with prescription lenses | Meta Store",
+      "url": "https://www.meta.com/ai-glasses/prescription-lenses/",
+      "summary": "Explore AI glasses with prescription lenses designed for clear vision, all-day comfort and hands-free features for work, travel and everyday life.",
       "discovery_channel": "broad_web",
-      "query": "smart glasses tools",
+      "query": "prescription smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 3,
@@ -59,7 +65,7 @@
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "enabling",
+      "relationship": "direct",
       "content_types": [
         "optics"
       ],
@@ -70,19 +76,56 @@
       ],
       "triage_priority": "normal",
       "publication_eligible": true,
-      "publication_gate_reason": "enabling technology signals: prescription",
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: ai glasses",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "a9e66f3d6aafec5a",
-      "title": "Best Pizza in Downtown Austin",
-      "url": "https://desanopizza.com/downtown-austin",
-      "summary": "Experience the visual story of authentic Neapolitan pizza, captured in every frame. Freshly prepared, professionally organized, and ready to serve—so your event feels effortless and memorable from start to finish. Let us handle the food while you focus on your guests.",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
+      "id": "0d55bd814f9706ef",
+      "title": "Best Smart Glasses 2026: AI Glasses Ranked, Ray-Ban Meta Gen ...",
+      "url": "https://vr.org/best-smart-glasses",
+      "summary": "Smart glasses here means glasses you talk to and take photos with, without a display in the lens. Below we rank the pairs you can buy today on price, camera, battery, weight and prescription range, with every price checked at the maker's own store on November 20, 2026.",
+      "discovery_channel": "broad_web",
+      "query": "best smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 3,
+      "keyword_hits": [
+        "prescription"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "optics",
+        "policy",
+        "retail"
+      ],
+      "primary_type": "optics",
+      "routing_targets": [
+        "research_news_review",
+        "research_optics",
+        "policy_privacy",
+        "retail_rebrand_review"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: ai glasses, smart glasses",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "160740697260b727",
+      "title": "All Wearable Technology Deals - Best Buy",
+      "url": "https://www.bestbuy.com/site/all-electronics-on-sale/all-wearable-technology-on-sale/pcmcat1690897435393.c?id=pcmcat1690897435393",
+      "summary": "Save on wearable technology products including smartwatches, fitness trackers and more with sales and special offers from Best Buy.",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface; wearable gesture control interface; wearable eye tracking; wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -90,6 +133,382 @@
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "research_news_review",
+        "retail_rebrand_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "63c708e57755a7fb",
+      "title": "Ilta-Sanomat - IS - Suomen suurin uutismedia",
+      "url": "https://www.is.fi/",
+      "summary": "Lue uutisia Suomesta ja maailmalta heti tuoreeltaan. IS seuraa uutistilannetta ympäri vuorokauden.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "7290483b4b1a1d8f",
+      "title": "Kalle Lassila ulos Yleltä - Ilta-Sanomat",
+      "url": "https://www.is.fi/maastohiihto/art-2000012329490.html",
+      "summary": "Entinen huippuhiihtäjä Kalle Lassila kertoo Instagramissa, ettei ole mukana Ylen Talvistudiossa alkavalla kaudella. Lassila ehti toimia Ylen hiihtoasiantuntijana kymmenen vuoden ajan ja nousi koko kansan tuntemaksi ruutukasvoksi. – Pääsin tekemään tätä työtä paljon pidempään kuin ...",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "9d53e165fb33e6de",
+      "title": "Perinteikäs leipomo hakeutuu konkurssiin - Ilta-Sanomat",
+      "url": "https://www.is.fi/taloussanomat/art-2000012373077.html",
+      "summary": "106-vuotias leipomo J.W.Virtanen Oy on hakeutunut konkurssiin. Asia selviää Oikeusrekisterikeskuksen ylläpitämästä maksukyvyttömyysrekisteristä. Sen mukaan konkurssihakemus on jätetty Länsi-Uudenmaan käräjäoikeuteen keskiviikkona. Leipomo sijaitsee Lohjalla, josta tuotteita toimitetaan ...",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4a536c40eacdf832",
+      "title": "Sveitsiläismissiltä raju syytös: Trump raiskasi - Ilta-Sanomat",
+      "url": "https://www.is.fi/ulkomaat/art-2000012368772.html",
+      "summary": "Peoplen mukaan raportissa kerrotaan, että Epstein, Trump ja muut käyttivät Trumpin 16–22-vuotiaille naisille järjestämää kauneuskilpailua ”metsästysmaana”, jossa he saalistivat haavoittuvassa asemassa olevia nuoria naisia ja tyttöjä.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "db784f34bc389af9",
+      "title": "Tilaa IS Extra - Ilta-Sanomat",
+      "url": "https://kampanjat.is.fi/tilaa/",
+      "summary": "Kaikki IS Extran tilausvaihtoehdot: IS Extra 6,99 €/kk, IS Extra+ 9,99 €/kk, IS Extra+ ja Ruutu+ 15,99 €/kk tai IS Extra+ ja Ruutu+ Urheilu 20,99 €/kk.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5340d5c779f21aa2",
+      "title": "Tuoreimmat - Ilta-Sanomat",
+      "url": "https://www.is.fi/tuoreimmat/",
+      "summary": "Tuoreimmat uutiset vuorokauden ympäri.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "546df2dbbdf919e3",
+      "title": "Tuoreimmat - Uutiset - Ilta-Sanomat",
+      "url": "https://www.is.fi/tuoreimmat/uutiset/",
+      "summary": "Ilta-Sanomien tuoreimmat uutiset kotimaasta ja ulkomailta vuorokauden ympäri.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "75a8cb1e467eaf0d",
+      "title": "Urheilu - Ilta-Sanomat",
+      "url": "https://www.is.fi/urheilu/",
+      "summary": "Tuoreimmat urheilu-uutiset ja -tulokset. KooKoon superkausi ja samalla liigataival alkaa olla ohi. Puheenjohtaja myöntää, että pelaajamyynnit saattavat tulla pian ajankohtaisiksi. Muut seurat ovat alkaneet jo kerääntyä haaskalle.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "9c1bbee7f6dc8b91",
+      "title": "Uutiset - Ilta-Sanomat",
+      "url": "https://www.is.fi/uutiset/",
+      "summary": "Kotimaan ja ulkomaan uutiset aina tuoreeltaan.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "88cbb59b8285f93a",
+      "title": "Viihde - Ilta-Sanomat",
+      "url": "https://www.is.fi/viihde/",
+      "summary": "Viihdeuutisia: VIP-kortti viihteen kulisseihin. Mitä kuuluu suomalaisille julkkiksille ja kovan luokan maailmantähdille.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8fd5ef46faf90db9",
+      "title": "Privacy Policy - Bowline Loler",
+      "url": "https://bowlineloler.uk/privacy-policy/",
+      "summary": "Details about the right to object to processing Where Personal Data is processed for a public interest, in the exercise of an official authority vested in the Owner or for the purposes of the legitimate interests pursued by the Owner, Users may object to such processing by providing a ground related to their particular situation to justify the objection. Users must know that, however, should ...",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 4,
+      "keyword_hits": [
+        "privacy"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
+        "policy"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "47c22f100b9120dd",
+      "title": "Bowline - Facebook",
+      "url": "https://www.facebook.com/Bowlineloler/about/",
+      "summary": "Bowline. 454 followers · 3 talking about this. Based in Oxfordshire ,working through out the UK ,Bowline offers LOLER examination to the arb trade.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
       "relationship": "irrelevant",
       "content_types": [
         "tool",
@@ -105,28 +524,30 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "4c3e6ce1a90669a4",
-      "title": "DeSano Pizza - Best Pizza in Town | Pizza near me",
-      "url": "https://desanopizza.com/",
-      "summary": "Experience the visual story of authentic Neapolitan pizza, captured in every frame. Freshly prepared, professionally organized, and ready to serve—so your event feels effortless and memorable from start to finish. Let us handle the food while you focus on your guests.",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
+      "id": "414d2dd087db92bd",
+      "title": "Can someone explain to me the Rodrigues Family please?",
+      "url": "https://www.reddit.com/r/FundieSnarkUncensored/comments/p2pity/can_someone_explain_to_me_the_rodrigues_family/",
+      "summary": "My favorite snark topic. Jill and David Rodrigues met when Jill was 14! They have 13 children, all very thin. The parents may not feed them properly - it is a huge debate on this sub. They run a printing press and travel in an RV across the country on occasion to grift on-location. When they’re not traveling, they currently live in Ohio. Rumor has it that they left West Virginia because the ...",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 3,
-      "keyword_hits": [],
+      "keyword_hits": [
+        "rumor"
+      ],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
       "gr_conclusion_authorized": false,
-      "attribution_required": false,
+      "attribution_required": true,
       "relationship": "irrelevant",
       "content_types": [
-        "tool",
-        "sdk"
+        "community",
+        "rumor"
       ],
-      "primary_type": "tool",
+      "primary_type": "community",
       "routing_targets": [
         "reject_noise"
       ],
@@ -136,10 +557,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "50517e805555118e",
-      "title": "How to Open the Control Panel in All Windows Versions",
-      "url": "https://www.wikihow.com/Open-Control-Panel",
-      "summary": "In this article, we'll teach you how to open the Control Panel in Windows 7, 8, 10, and 11. We also cover troubleshooting tips for getting the Control Panel working if it won't open.",
+      "id": "9b2d8e8b819698d6",
+      "title": "Instagram",
+      "url": "https://www.instagram.com/p/Cp3J9QVoOkA/",
+      "summary": "23 likes, 3 comments - bowline_loler on March 16, 2023: \"Bowline has a new website! https://bowlineloler.uk/\".",
       "discovery_channel": "developer",
       "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
@@ -167,12 +588,43 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "a99e0fb9016a99eb",
-      "title": "PIZZA DELIVERY & CARRYOUT IN Austin, TX",
-      "url": "https://locations.pizzahut.com/tx/austin",
-      "summary": "Looking for Pizza Delivery or Carryout? Browse all Pizza Hut locations in Austin, TX to find hot and fresh pizza, wings, pasta and more! Order online for quick service.",
+      "id": "78ae80165e04e1fe",
+      "title": "Lifting Operations and Lifting Equipment Regulations (LOLER)",
+      "url": "https://www.hse.gov.uk/work-equipment-machinery/loler.htm",
+      "summary": "Includes LOLER overview, safe lifting by machines, planning and organising lift operations, lifting persons and examination of lifting equipment.",
       "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "regulatory",
+      "delegated_action": "record_attributed_evidence",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e76533f2e4fed0dd",
+      "title": "LOLER examinations in Oxfordshire - Bowline Loler",
+      "url": "https://bowlineloler.uk/loler-examinations-in-oxfordshire/",
+      "summary": "LOLER examinations in oxfordshire directly to you, wherever you're based in Oxfordshire or the rest of the UK. From Oxford city centre to Banbury to Witney.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 3,
@@ -198,12 +650,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "54a0ea11307e659e",
-      "title": "Pizza in Austin, Texas | Marco’s Pizza Locations",
-      "url": "https://www.marcos.com/our-locations/restaurants/tx/austin/",
-      "summary": "Explore Marco's Pizza locations in Austin, TX. Find your nearest restaurant and enjoy a variety of delicious pizza options for delivery or takeout.",
+      "id": "dbac4a1f9730c7d7",
+      "title": "LOLER inspection - Employment - Arbtalk | The Social Network ...",
+      "url": "https://arbtalk.co.uk/forums/topic/107809-loler-inspection/",
+      "summary": "LOLER inspection based in the West Country, I cover into to the midlands and across to London. My aim is to inspect your kits with minimum down time and maximum ...",
       "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
+      "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 3,
@@ -229,16 +681,18 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "c1929110ab192821",
-      "title": "THE BEST 10 PIZZA PLACES IN AUSTIN, TX - (2026 GUIDE) - VERIFIED ... - Yelp",
-      "url": "https://www.yelp.com/search?cflt=pizza&find_loc=Austin%2C+TX",
-      "summary": "\"This by far is the BEST pizza place in Austin. It's most definitely the most delicious pizza I've...\" more. 2. Loudmouth. \"I've walked inside as well and the interior is cute too. Great appetizers, delicious pizzas, good...\" more. 3. Big Al's Pizza.",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
+      "id": "946c626bbf3c0076",
+      "title": "New & Used Volkswagen Dealer in Auburn | Rowe VW Auburn",
+      "url": "https://www.rowevwauburn.com/",
+      "summary": "Keep your vehicle running at its best with expert care from our Volkswagen service center in Auburn, ME. Our factory-trained technicians provide professional maintenance, repairs, and diagnostics using genuine OEM Volkswagen parts.",
+      "discovery_channel": "broad_web",
+      "query": "Volkswagen Smart Glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 3,
-      "keyword_hits": [],
+      "keyword_hits": [
+        "oem"
+      ],
       "status": "candidate",
       "disposition": "collected",
       "evidence_class": "secondary",
@@ -247,11 +701,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "tool",
-        "sdk",
-        "teardown"
+        "news"
       ],
-      "primary_type": "tool",
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
@@ -261,22 +713,22 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "f58df75cf4df2223",
-      "title": "The Best Pizza Places In Austin",
-      "url": "https://www.theinfatuation.com/austin/guides/best-pizza-austin",
-      "summary": "The top pizza places in Austin, from wood-fired Neapolitan pies to New York-style slices, according to us.",
+      "id": "8ce2938f98ee3669",
+      "title": "The Lifting Operations and Lifting Equipment Regulations 1998",
+      "url": "https://www.legislation.gov.uk/uksi/1998/2307/contents",
+      "summary": "Collapse all - Introductory Text 1. Citation and commencement 2. Interpretation 3. Application 4. Strength and stability 5. Lifting equipment for lifting persons 6. Positioning and installation 7. Marking of lifting equipment 8. Organisation of lifting operations 9. Thorough examination and inspection 10. Reports and defects 11. Keeping of information 12. Exemption for the armed forces 13 ...",
       "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
+      "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 3,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
+      "evidence_class": "regulatory",
+      "delegated_action": "record_attributed_evidence",
       "gr_conclusion_authorized": false,
-      "attribution_required": false,
+      "attribution_required": true,
       "relationship": "irrelevant",
       "content_types": [
         "tool",
@@ -292,10 +744,42 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "e85a7fd0a84e2bc5",
-      "title": "Aritzia公司的營銷策略是怎樣的，他成功的因素有什麼呢？",
-      "url": "https://www.zhihu.com/question/62723394",
-      "summary": "Aritzia的一家门店就位于纽约曼哈顿第五大道上，可见Brian是将这一原则贯彻到底了。 品牌门店每平方公尺的销售达到1600美金，直逼零售界楷模Lululemon，由此可见独到的布局策略确实起到了它的作用。 而Aritzia也将这一原则延伸到了网红营销上。 头部网红撬动流量",
+      "id": "bcb02706f3e5bc0f",
+      "title": "Uncommon Goods Help Center",
+      "url": "https://support.uncommongoods.com/hc/en-us",
+      "summary": "Orders & Tracking Shipping & Returns Placing an Order Gift Options & Packaging Uncommon Perks Your Account & Preferences International Orders Classes & Experiences ...",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "shipping"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5a0d181a35dd1a1b",
+      "title": "[Serious] Why you should consider UrologyResidency",
+      "url": "https://www.reddit.com/r/medicalschool/comments/19cdzps/serious_why_you_should_consider_urologyresidency/",
+      "summary": "Urology is super cool, and definitely slept on by many students. That being said it’s still hella competitive since there are so few spots. Also, just looking at your post history. Did you apply nsgy and match uro as a backup? Legend move if true Reply reply EternityWhispers •",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
@@ -304,40 +788,10 @@
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
       "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "a45d8ed8f40ed6b1",
-      "title": "Contact Us - Network Health",
-      "url": "https://networkhealth.com/contact-us/index",
-      "summary": "Network Health is your Wisconsin health plan. We listen and let you talk to real people. Learn about ways to connect including customer service, sales, community engagement and more.",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
+      "attribution_required": true,
       "relationship": "irrelevant",
       "content_types": [
         "community"
@@ -352,160 +806,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "79732da51818e999",
-      "title": "Dr. Morgan Elise Kaegy - Nurse Practitioner, Saint Louis MO",
-      "url": "https://www.healthcare4ppl.com/physician/missouri/saint-louis/morgan-elise-kaegy-1972193639.html",
-      "summary": "Detailed profile of Morgan Elise Kaegy, a Nurse Practitioner specialist in Saint Louis MO, providing phone numbers, practice locations, specialties and more",
-      "discovery_channel": "broad_web",
-      "query": "smart glasses tools",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "0f6143c63e880df1",
-      "title": "Find a Doctor in the Network Health Network",
-      "url": "https://networkhealth.com/find-a-doctor/index",
-      "summary": "See if your preferred doctors and health care providers are covered under your Network Health plan.",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "7ca401b5803272ef",
-      "title": "Find and Compare Medicare Advantage Plans | Network Health",
-      "url": "https://networkhealth.com/medicare/find-and-compare-plans",
-      "summary": "No matter which Medicare plan you choose with Network Health, we go above and beyond—quality coverage, exclusive member extras and person-to-person service, right here in Wisconsin.",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "0cd7a8784535559c",
-      "title": "FreeCell - Play Online",
-      "url": "https://www.free-freecell-solitaire.com/",
-      "summary": "Play online a beautiful FreeCell solitaire game. Includes 4 different FreeCell favorites! Play now for free, no download or registration required.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "bf8b8dfedfb183c6",
-      "title": "FreeCell - Play Online & 100% Free | Solitaired.com",
-      "url": "https://solitaired.com/freecell",
-      "summary": "FreeCell is a variation of Solitaire where the goal is to move all 52 face-up cards to the foundation. You do this by freeing up cards in the tableau by sequencing them and using four open cells where any playable card can be placed.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "27a268d1de829dd9",
-      "title": "Freecell Solitaire - Green Felt",
-      "url": "https://greenfelt.net/freecell",
-      "summary": "Play Freecell Solitaire online, right in your browser. Green Felt solitaire games feature innovative game-play features and a friendly, competitive community.",
+      "id": "d62be15a783ec8f2",
+      "title": "Accès impossible à mon compte Bon Coin - CommentCaMarche",
+      "url": "https://forums.commentcamarche.net/forum/affich-37703308-acces-impossible-a-mon-compte-bon-coin",
+      "summary": "Bonjour Je ne parviens pas à me connecter à mon compte sur le Bon Coin. La phrase suivante s'affiche : \" a client-side exception has occured \". Que puis-je faire Merci...",
       "discovery_channel": "broad_web",
       "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
@@ -532,10 +836,70 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "2b7c3f450c8d1ada",
-      "title": "FreeCell Solitaire | Play it online for free - CardGames.io",
-      "url": "https://cardgames.io/freecell/",
-      "summary": "FreeCell is a classic solitaire game with all 52 cards visible from the start. Use the four free cells to rearrange the tableau, build descending sequences in alternating colors, and move each suit to its foundation from Ace to King.",
+      "id": "31a73d9c921d2de6",
+      "title": "Amazon Best Sellers: Best Digital Cameras",
+      "url": "https://www.amazon.com/Best-Sellers-Digital-Cameras/zgbs/electronics/281052",
+      "summary": "Discover the best Digital Cameras in Best Sellers. Find the top 100 most popular items in Amazon Electronics Best Sellers.",
+      "discovery_channel": "broad_web",
+      "query": "camera smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c3bead859d03fc4a",
+      "title": "Barron Read-Along, 1: \"Old Virginia\" : r/LairdBarron - Reddit",
+      "url": "https://www.reddit.com/r/LairdBarron/comments/190og6l/barron_readalong_1_old_virginia/",
+      "summary": "Great notes on the story and prompts for discussion. I first read Old Virginia over a decade ago and it’s one of those stories that disturbingly (or delightfully!) hangs around in your head - as the best horror stories do. Especially the nightmarish last sentence. Lots of Barron’s stories are like that and have genuinely affected the way I look at the world around me. It seems to me that ...",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "653d75d8ae850216",
+      "title": "Comment avoir deux comptes Leboncoin, un seul téléphone...?",
+      "url": "https://forums.commentcamarche.net/forum/affich-37914398-comment-avoir-deux-comptes-leboncoin-un-seul-telephone",
+      "summary": "Oui mais je suis aussi utilisateur du bon coin, et quand je me connecte on me demande un numéro de téléphone, sur lequel on m'envoie un code Je viens de vérifier, chapitre mon compte, sécurité, J'ai activé l'option recevoir un code à chaque connexion",
       "discovery_channel": "broad_web",
       "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
@@ -550,9 +914,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "news"
+        "community"
       ],
-      "primary_type": "news",
+      "primary_type": "community",
       "routing_targets": [
         "reject_noise"
       ],
@@ -562,10 +926,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "a28b25ebc899bb66",
-      "title": "Freecell Solitaire | Play Online",
-      "url": "https://solitaires-online.com/freecell/",
-      "summary": "The name of the game, FreeCell, comes from the four free cells in the top-left corner of the game board which can be used to temporarily store cards. The game was invented by Paul Alfille as a modification of an older game.",
+      "id": "885c97b941c6e65a",
+      "title": "Comment savoir qui nous suit sur le bon coin? - CommentCaMarche",
+      "url": "https://forums.commentcamarche.net/forum/affich-38048369-comment-savoir-qui-nous-suit-sur-le-bon-coin",
+      "summary": "Bonjour, comment savoir qui nous a paramétré \"vendeur suivi\" sur le bon coin? Pas ceux que nous suivons, pas ceux qui visualisent nos annonces, mais ceux qui sont alertés à chaque fois que nous mettons/modifions nos annonces? merci.",
       "discovery_channel": "broad_web",
       "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
@@ -580,9 +944,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "news"
+        "community"
       ],
-      "primary_type": "news",
+      "primary_type": "community",
       "routing_targets": [
         "reject_noise"
       ],
@@ -592,10 +956,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "b42f9f9ebd695ec8",
-      "title": "FreeCell Solitaire! Play this Game Now for Free - AARP Games",
-      "url": "https://games.aarp.org/games/freecell-solitaire",
-      "summary": "FreeCell Solitaire is one of the most popular Solitaire games and is perfect for beginners! A different approach to the game, but still very easy to follow. All the cards are flipped at the start and there is extra space to move the cards that are in your way. The solitaire game, where every round is solvable! Have Questions? Contact Arkadium ...",
+      "id": "50b820cc6a8fa81f",
+      "title": "Compte le bon coin BLOQUE [Résolu] - Réseaux sociaux",
+      "url": "https://forums.commentcamarche.net/forum/affich-36882439-compte-le-bon-coin-bloque",
+      "summary": "Bonsoir, mon compte le bon coin a été également bloqué et je n’arrive pas à avoir d’explication malgré plusieurs demandes auprès de l’assistance du Bon coin. Je ne reçois que des réponses types qui ne m’explique pas la raison.",
       "discovery_channel": "broad_web",
       "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
@@ -610,9 +974,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "news"
+        "community"
       ],
-      "primary_type": "news",
+      "primary_type": "community",
       "routing_targets": [
         "reject_noise"
       ],
@@ -622,12 +986,42 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "06e1028bb0b0c2dc",
-      "title": "Health Plans Trusted by Wisconsin | Network Health",
-      "url": "https://networkhealth.com/",
-      "summary": "As a locally based Wisconsin health plan, Network Health offers employer group health coverage options that reflect your needs and support your employees’ health and well-being.",
+      "id": "701969ae3d6c670b",
+      "title": "Contacter le bon coin - Réseaux sociaux - CommentCaMarche",
+      "url": "https://forums.commentcamarche.net/forum/affich-38040511-contacter-le-bon-coin",
+      "summary": "Meilleure réponse: Bonjour. Envoie une demande à Leboncoin via ce formulaire, si tu n'es pas connecté pour accéder au formulaire clique sur \"Je n’ai pas de compte ou mon compte est bloqué\"....",
       "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c463f4110f76c870",
+      "title": "Create a game – Kahoot! Help & Resource Center",
+      "url": "https://support.kahoot.com/hc/en-us/sections/15463378967571-Create-a-game",
+      "summary": "How to make a kahoot - Updated December 7, 2026 Learning how to make a kahoot is the first step to creating engaging, interactive learning experiences for your audie...",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -652,12 +1046,672 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "02630f0a93834d8b",
-      "title": "Individual and Family Health Plans in Wisconsin - Network Health",
-      "url": "https://networkhealth.com/individual/available-plans",
-      "summary": "Network Health offers plans available on the health insurance exchange. These plans are HMO (Health Maintenance Organization) which means you’ll have to use our high-quality network of doctors, hospitals, clinics and specialists for services to be covered.",
+      "id": "15de0188c771073d",
+      "title": "Custom Pet Embroidered Sweatshirt - Uncommon Goods",
+      "url": "https://www.uncommongoods.com/product/custom-pet-embroidered-sweatshirt",
+      "summary": "Get up to two portraits of your pets embroidered on a comfy sweatshirt. Several sweatshirt color options.",
       "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "0d4b235f7f240477",
+      "title": "Dedicated Volkswagen Dealership in ME | Morong Falmouth Volkswagen",
+      "url": "https://www.morongvw.com/",
+      "summary": "Our full-service Volkswagen Dealership in Maine offers a well-stocked inventory of Genuine VW auto parts and accessories designed to optimally fit your exact model.",
+      "discovery_channel": "broad_web",
+      "query": "Volkswagen Smart Glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "680e7601fa082b05",
+      "title": "Hidden Gems Programs by Specialty : r/medicalschool - Reddit",
+      "url": "https://www.reddit.com/r/medicalschool/comments/10hd791/hidden_gems_programs_by_specialty/",
+      "summary": "Virginia Mason and UVA get thrown on the list every year, and from what I hear they are awesome programs. I have friends at UPMC and OHSU and they love their programs. Super supportive faculty, phenomenal clinical training (particularly if you like critical care), cool co-residents.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "310ecad71e870a5d",
+      "title": "Home [social.uncommongoods.com]",
+      "url": "https://social.uncommongoods.com/",
+      "summary": "FREE UK delivery on orders over £25 12- Months Premier Delivery - Only £9.90! Promo code exclusions apply",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "42631d5436c0afaf",
+      "title": "How to make a kahoot – Kahoot! Help & Resource Center",
+      "url": "https://support.kahoot.com/hc/en-us/articles/115002884788-How-to-make-a-kahoot",
+      "summary": "Whether you want to build a quiz from scratch, import existing slides, or generate questions automatically, this guide will walk you through exactly how to create a kahoot on our web platform.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c38cb16fb34c929a",
+      "title": "Kahoot Discover | Ready-to-Use Quizzes & Templates",
+      "url": "https://create.kahoot.it/discover",
+      "summary": "Discover ready-to-use quizzes and templates from verified creators and Kahoot’s official partners to boost engagement in classrooms, meetings, and trainings.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b88c8af20052d6ec",
+      "title": "Kahoot!",
+      "url": "https://create.kahoot.it/",
+      "summary": "Create interactive quizzes, polls, presentations, and more to engage your audience.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "82ff63c26720195e",
+      "title": "Kahoot!",
+      "url": "https://kahoot.it/",
+      "summary": "Join a game of kahoot – answer questions in an interactive quiz, compete with others, and experience awesome learning.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "2af8557c61acd6ed",
+      "title": "Kahoot!",
+      "url": "https://play.kahoot.it/%23/",
+      "summary": "Host a game of kahoot – put on your game show host hat and make learning awesome.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "83b8138d66c04b8b",
+      "title": "Kahoot!",
+      "url": "https://play.kahoot.it/",
+      "summary": "Play and learn with Kahoot! Join interactive quizzes, compete with others, and make learning fun for everyone.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6d56bcfccced3d8c",
+      "title": "Kahoot! | Learning games | Make learning awesome!",
+      "url": "https://kahoot.com/",
+      "summary": "Kahoot! for every occasion Whether you’re teaching, presenting, or having fun with family and friends, Kahoot! makes it easy to create and share interactive experiences.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "7eed0ec200320d02",
+      "title": "Le bon coin, pas de bouton \"acheter\" mais \"faire une offre\"",
+      "url": "https://forums.commentcamarche.net/forum/affich-36827710-le-bon-coin-pas-de-bouton-acheter-mais-faire-une-offre",
+      "summary": "Le manque de bon sens partout me fait halluciner mais je décerne le pompon au bon coin, franchement pourquoi faire simple quand on peut faire compliqué ????. Le vendeur ne répond pas à mon message ni à mon offre, impossible pour moi de voir si il a lu ou pas mon message car contrairement à vinted, on ne voit pas le jour et l'heure de ...",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "01249ea1fdf17842",
+      "title": "Leboncoin mode vacances : mettre en pause toutes ses annonce",
+      "url": "https://forums.commentcamarche.net/forum/affich-38044742-le-bon-coin-comment-mettre-en-pause-toutes-ses-annonces",
+      "summary": "mais le lien n'est valable que pour une annonce pas pour toutes à la fois. Faux, c'est si compliqué que ça de lire une page? Il faut lire les pages jusqu'au bout au lieu de les survoler, si tu l'avais fait tu aurais trouvé cette réponse. Cliquez sur le bouton Mettre en pause mes annonces en haut de page.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "d70175964866a991",
+      "title": "Leica Camera – Official | USA",
+      "url": "https://leica-camera.com/en-US",
+      "summary": "Leica brings your personal vision to life with over 100 years of craftsmanship, precision engineering and timeless design. This lets you transform a single moment into an expression of your unique perspective on the world.",
+      "discovery_channel": "broad_web",
+      "query": "camera smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8bc14eca74317549",
+      "title": "Literature Every Day Interactive QR Mug - Uncommon Goods",
+      "url": "https://www.uncommongoods.com/product/literature-every-day-interactive-qr-mug",
+      "summary": "Hidden in this mug's wraparound bookshelf artwork is a QR code that delivers daily quotes from the world's most renowned works of literature.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ccfd91126169f218",
+      "title": "Make - Kahoot!",
+      "url": "https://create.kahoot.it/page/en/make",
+      "summary": "Make - Kahoot! ... Make Make",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "651dccfd6999d193",
+      "title": "Mettre son vrai nom et adresse sur le site le bon coin",
+      "url": "https://forums.commentcamarche.net/forum/affich-29295613-mettre-son-vrai-nom-et-adresse-sur-le-site-le-bon-coin",
+      "summary": "Je voulais m'inscrire sur le site le bon coin pour vendre des bouquins d'occasion, ils me demandent de mettre un nom, une adresse et tel, est ce que ces infos personnelles seront bien masquées au public ?",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4871bc13d65fe8a7",
+      "title": "Modification de localisation d'une annonce sur le bon coin",
+      "url": "https://forums.commentcamarche.net/forum/affich-34420939-modification-de-localisation-d-une-annonce-sur-le-bon-coin",
+      "summary": "Bonjour, j'ai déposé une annonce de location sur leboncoin en faisant l'erreur de mettre ma ville de résidence alors que le bien se trouve dans un autre département. Je voudrai modifier donc la localisation de la location mais je n'y arrive pas. Comment puis je faire ? Cordialement",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e6008f816f2ca598",
+      "title": "New Volkswagens for Sale in Augusta, ME | O'Connor Volkswagen",
+      "url": "https://oconnorvw.com/inventory/new",
+      "summary": "Experience top-notch service and browse the latest Volkswagen vehicles, including new cars, SUVs, and vans at O'Connor Volkswagen in Augusta, ME.",
+      "discovery_channel": "broad_web",
+      "query": "Volkswagen Smart Glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "126023edcd71de8f",
+      "title": "Official ERAS Megathread - January/February 2024",
+      "url": "https://www.reddit.com/r/medicalschool/comments/191rtab/official_eras_megathread_januaryfebruary_2024/",
+      "summary": "Here is the latest edition of the ERAS Megathread for the 2023-2024 application cycle. Check out these resources and feel free to drop your questions, anxieties, and vents in the comments below.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "eef974da40ab04e1",
+      "title": "Orlando Jobs - Reddit",
+      "url": "https://www.reddit.com/r/OrlandoJobs/",
+      "summary": "Metro Orlando's only recruitment board. Job postings as well as personnel postings.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "032a1c51af4ba25a",
+      "title": "PSA if you're considering VCOM : r/premed - Reddit",
+      "url": "https://www.reddit.com/r/premed/comments/11at4wg/psa_if_youre_considering_vcom/",
+      "summary": "Primary care isnt pushed. You can go into whatever you want. People match Ortho, optho, urology, surgery, etc without issue. They link you up with people to help you match into these competitive specialties. The VCOM match list really is impressive. Students who try really hard can go into whatever they want.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "0e6daf9a12f905ae",
+      "title": "Spotted Wellies Garden Ducks - Uncommon Goods",
+      "url": "https://www.uncommongoods.com/product/spotted-wellies-garden-ducks",
+      "summary": "This trio of darling handmade wooden birds are right at home in their polka dotted puddle boots. Available in duckling (small), ducky (medium), and duck (large)",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -682,370 +1736,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "4f6356c921f4fe70",
-      "title": "Kaegy Morgan E FNP - BJC Medical Group - Yahoo",
-      "url": "https://local.yahoo.com/info-240192487-kaegy-morgan-e-fnp-bjc-medical-group-st-louis/",
-      "summary": "Morgan Kaegy, DNP, is a certified nurse practitioner specializing in neurology. Morgan treats patients of all ages for a variety of neurological conditions, including migraines, headaches,...",
-      "discovery_channel": "broad_web",
-      "query": "smart glasses tools",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "4dac49676a6bf29d",
-      "title": "MORGAN E KAEGY, DNP, Nurse Practitioner SAINT LOUIS, MO - Profile",
-      "url": "https://npidb.org/doctors/physician_assistants/nurse-practitioner_363l00000x/1972193639.aspx",
-      "summary": "(1) A registered nurse provider with a graduate degree in nursing prepared for advanced practice involving independent and interdependent decision making and direct accountability for clinical judgment across the health care continuum or in a certified specialty.",
-      "discovery_channel": "broad_web",
-      "query": "smart glasses tools",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "20525fc7df0eacf8",
-      "title": "Morgan E. Kaegy - Nurse Practitioner in Creve Coeur, MO",
-      "url": "https://ourhealthnetwork.com/doctor/morgan-kaegy-1972193639",
-      "summary": "Morgan E. Kaegy is a nurse practitioner with over 7 years of clinical experience serving patients in the Creve Coeur, MO area. She completed her medical training at Other and has been in practice since 2019.",
-      "discovery_channel": "broad_web",
-      "query": "smart glasses tools",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "a5ac7d01e8043868",
-      "title": "MORGAN E. KAEGY DNP – NPI #1972193639 Nurse Practitioner",
-      "url": "https://npir.org/providers/pa-apn/363l00000x/wm6ycn",
-      "summary": "MORGAN KAEGY is a nurse practitioner located in SAINT LOUIS, MO. NPPES has assigned the NPI number 1972193639 to MORGAN KAEGY on January 26, 2021. It is a Type-1 NPI, indicating this NPI number is associated with an individual. She is also known by her former name MORGAN LIPPERT.",
-      "discovery_channel": "broad_web",
-      "query": "smart glasses tools",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "3548b7a377627348",
-      "title": "MORGAN ELISE KAEGY DNP - NPI 1972193639 - Saint Louis, MO",
-      "url": "https://npiprofile.com/npi/1972193639",
-      "summary": "MORGAN ELISE KAEGY DNP (NPI 1972193639) is an individual nurse practitioner in Saint Louis, Missouri, licensed in Missouri (2022027522) and active in the NPI registry since January 2021.",
-      "discovery_channel": "broad_web",
-      "query": "smart glasses tools",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "58078f30697d6c1c",
-      "title": "MORGAN ELISE KAEGY DNP NPI 1972193639 - healthprovidersdata.com",
-      "url": "https://healthprovidersdata.com/hipaa/codes/NPI-1972193639-morgan-elise-kaegy-dnp/npi-record",
-      "summary": "Morgan Elise Kaegy, Dnp is a nurse practitioner in Saint Louis, MO 63131 with taxonomy code 363L00000X.",
-      "discovery_channel": "broad_web",
-      "query": "smart glasses tools",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "bcf2990b0657ebb5",
-      "title": "Morgan Elise Kaegy, Nurse Practitioner in Saint Louis - NPI No.",
-      "url": "https://npino.com/nurse/1972193639-morgan-elise-kaegy/",
-      "summary": "Morgan Elise Kaegy is a Nurse Practitioner based out of Saint Louis, Missouri and her medical specialization is Nurse Practitioner. She practices in Saint Louis, Missouri and has the professional credentials of DNP.",
-      "discovery_channel": "broad_web",
-      "query": "smart glasses tools",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "2d669f251cbd8bab",
-      "title": "Morgan Kaegy | BJC",
-      "url": "https://www.bjc.org/provider/morgan-kaegy-1972193639",
-      "summary": "Originally from Illinois, Morgan enjoys spending time with her family and pets. She also loves traveling, hiking, boating, and cooking. Morgan earned her Doctor of Nursing Practice degree from Southern Illinois University - Edwardsville. This practice is part of BJC Medical Group Missouri.",
-      "discovery_channel": "broad_web",
-      "query": "smart glasses tools",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "e0d9d871e4632cf9",
-      "title": "Network Health - My Login",
-      "url": "https://login.networkhealth.com/",
-      "summary": "Login Password Remember me Create an Account Froedtert Thedacare Health Inc Login Forgot Email (Member) Forgot Password Family Savings Plan Login",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "82e0abadfbdc5c9b",
-      "title": "Network Health | ETF",
-      "url": "https://etf.wi.gov/insurance/2026/network-health",
-      "summary": "As a State of Wisconsin member of Network Health, you can see most in-network doctors without a referral. Prior authorization (or prior approval) is required for certain services, procedures, and for out-of-network providers before you receive care.",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "6bff9f3b7dbe6f6f",
-      "title": "Network Health | Froedtert & MCW",
-      "url": "https://www.froedtert.com/network-health",
-      "summary": "Network Health is a Wisconsin-based health plan owned by Froedtert ThedaCare that provides a patient-centric, fully integrated approach to health care and health insurance services. Network Health is also the largest provider-owned Medicare Advantage plan in Wisconsin.",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "4e1fd744874a40fa",
-      "title": "Network Health | ThedaCare",
-      "url": "https://thedacare.org/about-us/network-health/",
-      "summary": "Network Health is a Wisconsin-based health plan owned by Froedtert ThedaCare. As a health system-owned health plan, Network Health provides a patient-centric, fully integrated approach to healthcare and health insurance services.",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "315408020d1acc08",
-      "title": "Play Freecell Solitaire Online for Free",
-      "url": "https://www.freesolitaire.com/freecell",
-      "summary": "Play Freecell Solitaire online for free! Enjoy full-screen gameplay, easy-to-follow rules, and endless strategic challenges for hours of puzzle-solving fun!",
+      "id": "26b7188cccf96b05",
+      "title": "Séléctionner la ville sur le bon coin. - Système - CommentCaMarche",
+      "url": "https://forums.commentcamarche.net/forum/affich-32335691-selectionner-la-ville-sur-le-bon-coin",
+      "summary": "Bonjour, Je n'arrive pas a sélectionné ma ville sur le bon coin. Je sélectionné la Région et le département je met le code postal mais contrairement a la normalités les ville qui corresponde au code postal ne s'affiche pas et le rectangle ou l'on met...",
       "discovery_channel": "broad_web",
       "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
@@ -1060,9 +1754,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "news"
+        "community"
       ],
-      "primary_type": "news",
+      "primary_type": "community",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1072,12 +1766,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "9cbf036caec26012",
-      "title": "Play Freecell Solitaire Online for Free!",
-      "url": "https://www.247solitaire.com/freecellSolitaire.php",
-      "summary": "Play Freecell Solitaire online for free at 247Solitaire! Train your brain and have fun along the way with Freecell for free online!",
+      "id": "6c12a91ed5800fe0",
+      "title": "The best way to learn and play - Kahoot!",
+      "url": "https://kahoot.com/home/",
+      "summary": "Discover our collection of ready-made games designed for every occasion, or create your own kahoot in seconds using AI. Whether you want to host a quiz night, enjoy family game time, help your kids build essential skills, or simply keep learning, there's something for everyone.",
       "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
+      "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1102,12 +1796,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "b0d4c23ceffbc031",
-      "title": "Provider Resources | Network Health",
-      "url": "https://networkhealth.com/provider-resources/index",
-      "summary": "Network Health reviews and updates commercial, Medicare and general medical policies regularly. Find information related to Network Health's payment, credentialing, general and medical policies.",
+      "id": "79ae7b850ea0cbb2",
+      "title": "Uncommon Goods | 2177 Cool & Unique Gift Ideas for Women 2026 ...",
+      "url": "https://www.uncommongoods.com/gifts/by-recipient/gifts-for-women",
+      "summary": "Cool women deserve unique gifts. Give something unpredictable, powerful, and unforgettable (like her!!) with these gift ideas.",
       "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
+      "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1132,12 +1826,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "29855ab2c2ce4980",
-      "title": "yandex.com该网站怎么上不去了？ - 知乎",
-      "url": "https://www.zhihu.com/question/1941303559984490297",
-      "summary": "Yandex 被炸了三个机房之后，主站基本半残，国内想打开全靠碰运气。看电影、吃瓜之类的，别死磕 yandex.com 了：",
+      "id": "398d50273d2187f1",
+      "title": "Uncommon Goods | 329 Cool & Unique Home Decor Gift Ideas 2026 ...",
+      "url": "https://www.uncommongoods.com/home-garden/home-decor",
+      "summary": "Cool & unique home decor gifts for new apartments, dorm rooms, and any house that needs to be a little homier.",
       "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
+      "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1162,12 +1856,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "5bf312c5c74998e5",
-      "title": "唐飞虎是谁？ - 知乎",
-      "url": "https://www.zhihu.com/question/21066187",
-      "summary": "欢聚时代产品总监 | 前微信PM、阿里高级产品专家 实用派产品经理，偶尔写点代码。喜欢弹琴、潜水、听故事，若你恰好有故事要说，我很愿意一听。曾搭建手Q游戏中心、微信表情开放平台、微信Mac 2.0等产品。",
+      "id": "492f8a9fffc79d85",
+      "title": "Uncommon Goods | 4040 Gift Ideas for Cool & Unique Gift Ideas 2026 ...",
+      "url": "https://www.uncommongoods.com/gifts",
+      "summary": "Unexpected finds for family, friends, and everyone on your list—for any reason.",
       "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
+      "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1192,12 +1886,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "1bca7a2d1ca77af7",
-      "title": "怎么在aritzia官网上买衣服？ - 知乎",
-      "url": "https://www.zhihu.com/question/310101762",
-      "summary": "加拿大品牌Aritzia官网购物指南，帮助用户了解如何在官网上购买衣服的步骤和注意事项。",
+      "id": "76570d58a92ca0fa",
+      "title": "Uncommon Goods | Cool, Unique & Unusual Gifts",
+      "url": "https://www.uncommongoods.com/",
+      "summary": "Discover unique gifts created by independent makers at Uncommon Goods. You'll find something for everyone you love—including you.",
       "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
+      "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1222,12 +1916,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "cc22e9943995cc36",
-      "title": "有什么能跟massimo dutti 比肩的牌子？ - 知乎",
-      "url": "https://www.zhihu.com/question/40489752",
-      "summary": "2， Babaton for aritzia 加拿大的j crew,是个超级大品牌，旗下有很多定位系列，而babaton偏年轻化，二三十岁都能穿，。 比j crew要时髦一些，而且裁剪更适合亚洲人，派克大衣做得很不错，成分放心。",
+      "id": "0e02b3856e97a6cc",
+      "title": "Uncommon Goods | Stocking stuffers 2026 | Recommended Gifts",
+      "url": "https://www.uncommongoods.com/gifts/christmas/stocking-stuffers",
+      "summary": "Stuff those stockings the uncommon way with little surprises that will bring big smiles.",
       "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
+      "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1252,40 +1946,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "ee61a91405eeea55",
-      "title": "有哪些极简风格的服装品牌？ - 知乎",
-      "url": "https://www.zhihu.com/question/22918289?sort=created",
-      "summary": "2.Aritzia Aritzia ，是加拿大温哥华的一个服装品牌，由加拿大西海岸的设计师精心打造的，专门针对年轻又迷人的时尚女性。 适合各个人群，不用担心会太成熟，反而Aritzia给人一种运动感和俏皮感。",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "5e80a7684611bcb1",
-      "title": "盐选会员 - 知乎",
-      "url": "https://www.zhihu.com/topic/20747574/hot",
-      "summary": "盐选会员是知乎提供的优质内容订阅服务，涵盖小说、音频和精选内容等，满足用户多样化阅读需求。",
+      "id": "b147e0bd9b5191b2",
+      "title": "UW Medicine too busy to schedule specialist referrals?",
+      "url": "https://www.reddit.com/r/Seattle/comments/199289h/uw_medicine_too_busy_to_schedule_specialist/",
+      "summary": "Generally urology does most/all of the procedural work including bladder and kidney, as it's technically a surgical specialty. Likely she needs a biopsy of the lesion so it would go to urology. If it was to discuss kidney failure then it would go to nephrology, a medical specialty. Some urologists will even do kidney transplants!",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
@@ -1294,15 +1958,15 @@
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
       "gr_conclusion_authorized": false,
-      "attribution_required": false,
+      "attribution_required": true,
       "relationship": "irrelevant",
       "content_types": [
-        "news"
+        "community"
       ],
-      "primary_type": "news",
+      "primary_type": "community",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1312,12 +1976,72 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "8cbd61f83815162b",
-      "title": "知乎",
-      "url": "https://www.zhihu.com/tardis/jm/art/1992753953201472559",
-      "summary": "知乎，有趣、有料、有态度的内容社区。开放、真实、专业的社区氛围，汇集各行各业亲历者、内行人、领域专家。上知乎，找答案、杀时间、追热点、找同好，发现更大的世界。",
+      "id": "5058725a1d8ae000",
+      "title": "Vasectomy in RVA? : r/rva - Reddit",
+      "url": "https://www.reddit.com/r/rva/comments/xqdmvh/vasectomy_in_rva/",
+      "summary": "VA urology is pretty crap in my experience, and if you compare their rates for a vasectomy to the national average, it’s clear they’re way overpriced for what they’re doing. The thing is in central VA, they’re the only “in network” Urology provider for several insurance networks, so they get away with charging way too much.",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "986214dbf1ea9243",
+      "title": "Volkswagen Dealer in Augusta, ME | New and Used Cars",
+      "url": "https://oconnorvw.com/",
+      "summary": "Whether you are commuting through Augusta or heading out for a trip across Maine, these vehicles are built to deliver comfort, performance, and confidence. Our new inventory is constantly updated so you can explore the newest features, trims, and innovations available from Volkswagen.",
+      "discovery_channel": "broad_web",
+      "query": "Volkswagen Smart Glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "cb785b870bbfb68f",
+      "title": "Volkswagen Dealership | New & Used Car Dealer | Darling's Volkswagen",
+      "url": "https://www.darlingsvw.com/",
+      "summary": "Q: Where can I find a Volkswagen dealer near me in Hampden, ME? Darling's Volkswagen is a straightforward drive from Hampden with new and pre-owned VW inventory, on-site financing, and a full service center ready to help.",
+      "discovery_channel": "broad_web",
+      "query": "Volkswagen Smart Glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1342,12 +2066,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "9a321af782d982aa",
-      "title": "请问lululemon和aritzia的羽绒服哪个更好一点？ - 知乎",
-      "url": "https://www.zhihu.com/question/559994328",
-      "summary": "知乎，中文互联网高质量的问答社区和创作者聚集的原创内容平台，于 2011 年 1 月正式上线，以「让人们更好的分享知识、经验和见解，找到自己的解答」为品牌使命。知乎凭借认真、专业、友善的社区氛围、独特的产品机制以及结构化和易获得的优质内容，聚集了中文互联网科技、商业、影视 ...",
+      "id": "9a37301d27d5de87",
+      "title": "WCTI - New Bern News, Weather, Sports, Breaking News",
+      "url": "https://wcti12.com/",
+      "summary": "President Donald Trump’s administration backs the Republican National Committee’s challenge. Democrats and Republicans are making efforts to avoid a shutdown. The announcement comes days after...",
       "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
+      "query": "new smart glasses 2026",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1360,9 +2084,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "news"
+        "model"
       ],
-      "primary_type": "news",
+      "primary_type": "model",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1372,10 +2096,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "4a1e2aedcf731c73",
-      "title": "马天宇的身世有多难？ - 知乎",
-      "url": "https://www.zhihu.com/question/362341458",
-      "summary": "你还记得那首《该死的温柔》嘛。 对于马天宇来说，他的身世与经历才是娱乐圈最难的明星。 用2019年度的热门网络语来说就是： “他太难了”。 每当听到那首《该死的温柔》都会想起那句话来形容他： “生命以痛吻我，我却报之以歌”。",
+      "id": "3782690612a544a5",
+      "title": "What do people think about Virginia Mason's quality after the ... - Reddit",
+      "url": "https://www.reddit.com/r/SeattleWA/comments/wlb6es/what_do_people_think_about_virginia_masons/",
+      "summary": "Tbh every hospital and health care system is books weeks to months in advanced. Many hospitals don't help with abortions. I think only UW and dedicated clinics will be able to actually do so. It's all out sourced. Many doctors that I work with came from Virginia Mason and now are with Swedish. Some doctors are more against things than others.",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
@@ -1384,15 +2108,15 @@
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
       "gr_conclusion_authorized": false,
-      "attribution_required": false,
+      "attribution_required": true,
       "relationship": "irrelevant",
       "content_types": [
-        "news"
+        "community"
       ],
-      "primary_type": "news",
+      "primary_type": "community",
       "routing_targets": [
         "reject_noise"
       ],
