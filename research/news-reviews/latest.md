@@ -1,9 +1,9 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-08T05:05:32.442993+00:00`
+Generated: `2026-12-08T05:11:17.526044+00:00`
 
-- Intake files inspected: **129**
-- Candidates retained in this review window/history: **4255**
+- Intake files inspected: **130**
+- Candidates retained in this review window/history: **4300**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
@@ -12,9 +12,9 @@ Generated: `2026-12-08T05:05:32.442993+00:00`
 - `catalog_review`: 8
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 481
-- `rejected_noise`: 3043
-- `source_review`: 29
+- `needs_editorial_verification`: 482
+- `rejected_noise`: 3088
+- `source_review`: 28
 - `watching`: 19
 
 ## Action queue
@@ -264,7 +264,7 @@ Generated: `2026-12-08T05:05:32.442993+00:00`
 | normal | needs_editorial_verification | direct | [AI glasses battle ushers in new device opportunities, smartphone business models - digitimes](https://news.google.com/rss/articles/CBMikgFBVV95cUxQRy1NbmVORUtwc2V3NkZ6b3B5YkM4aGFuSW42Wkl6TTZqZ2hOQmhGbWRyX09BWGE0ZDMxRllhYy1PMEVnejVBc28tTzBsZFBIaG5uRDRXNHMtamsxeVBpanc3cmxSZ1ZoVWtKYmloS3IzeVlYQ3ByNTN6Wk1hOHhrUklQQkNqQklDbGgtZkQtcWcwZw?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [AI Smart Glasses with Bluetooth, 165+ Languages Translation ... - Amazon](https://www.amazon.com/Glasses-Bluetooth-Languages-Translation-Assistant/dp/B0HGLZQBB4) | reachable (200) | research_news_review, retail_rebrand_review, deep_research |
 | normal | needs_editorial_verification | direct | [AI眼镜再添10亿美金独角兽，雷鸟刷新全彩光机最小尺寸｜独家 - 潮起网](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yRXdEeXJoLVppWWE2M0t6ZERhb1k5aHJXaWllcjRUZXhsN1VTcFpPa2o0dFdtRTcyNXQyeHhzOTNkY1BpSzY3RjF0bUFOSHplcHdvNU9hRFVHRjhoYl9RcjF2VQ?oc=5) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Amazon.com: Ai Smart Glasses](https://www.amazon.com/ai-smart-glasses/s?k=ai+smart+glasses) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Amazon.com: Smart Glasses](https://www.amazon.com/Smart-Glasses/s?k=Smart+Glasses) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Amazon.com: Video Display Glasses - Video Display Glasses / Televisions ...](https://www.amazon.com/video-glasses/b?node=3213034011) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence, retail_rebrand_review |
 | normal | needs_editorial_verification | direct | [Amazon.com: Wearable Tech Glasses - Wearable Tech Glasses / Wearable ...](https://www.amazon.com/Smart-Glasses/b?node=10048708011) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [AR Insider Nov 9, 2026 Can AI Glasses Fill the Home-Services Skills Gap?](https://arinsider.co/2026/11/09/can-ai-glasses-fill-the-home-services-skills-gap/) | reachable (200) | research_news_review |
