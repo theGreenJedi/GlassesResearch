@@ -1,21 +1,21 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-08T05:11:17.526044+00:00`
+Generated: `2026-12-08T14:57:51.202354+00:00`
 
-- Intake files inspected: **130**
-- Candidates retained in this review window/history: **4300**
+- Intake files inspected: **126**
+- Candidates retained in this review window/history: **4175**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 671
+- `adjacent_radar`: 643
 - `catalog_review`: 8
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 482
-- `rejected_noise`: 3088
-- `source_review`: 28
-- `watching`: 19
+- `needs_editorial_verification`: 469
+- `rejected_noise`: 3012
+- `source_review`: 21
+- `watching`: 18
 
 ## Action queue
 
@@ -47,11 +47,6 @@ Generated: `2026-12-08T05:11:17.526044+00:00`
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1758](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1758) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1759](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1759) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1761](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1761) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1502](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1502) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1503](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1503) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1504](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1504) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1505](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1505) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1506](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1506) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1507](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1507) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1508](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1508) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1509](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1509) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
@@ -255,7 +250,6 @@ Generated: `2026-12-08T05:11:17.526044+00:00`
 | normal | needs_editorial_verification | direct | [Korean biotech firms tighten security amid AI glasses spying concerns - Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZGpVNUJwclZ3Z3ZwUlYzMUh6Q040WTQ4el9jdDFfbUNINVAyWkFVYWs5Z2h3NVE3Tk11c3ppUFp6bzBiNTlSNUlzR1NVNThCenRmU3NMWV8waF9mektqZXYwaEdkSjR6Tk9BSnlPRF9SX0o4YmY1N1ZPSHNEdGRqQ9IBlAFBVV95cUxPTFNOMHd3TEV4UDYyYmNFcmplYlRNRERmZ05CdXpLSVFrRHdXLWt6VVVVQlgwQWoydFZPSkxpMkJodVhlSV9qcEZJYVhBV1FMdzNWTlBlMnJPcDB4RGktdW5jd0ptRVpPZTFmNGlCaFQxNkFRc3ZPUGpZUmFaUGZfclBqMWo4VE1Hc29JQXIyQkJyNWJr?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Korean biotech firms tighten security amid AI glasses spying concerns - Chosunbiz](https://news.google.com/rss/articles/CBMilAFBVV95cUxPTFNOMHd3TEV4UDYyYmNFcmplYlRNRERmZ05CdXpLSVFrRHdXLWt6VVVVQlgwQWoydFZPSkxpMkJodVhlSV9qcEZJYVhBV1FMdzNWTlBlMnJPcDB4RGktdW5jd0ptRVpPZTFmNGlCaFQxNkFRc3ZPUGpZUmFaUGZfclBqMWo4VE1Hc29JQXIyQkJyNWJr0gGUAUFVX3lxTE9MU04wd3dMRXhQNjJiY0VyamViVE1ERGZnTkJ1ektJUWtEd1cta3pVVVVCWDBBajJ0Vk9KTGkyQmh1WGVJX2pwRklhWEFXUUx3M1ZOUGUyck9wMHhEaS11bmN3Sm1FWk9lMWY0aUJoVDE2QVFzdk9QallSYVpQZl9yUGoxajhUTUdzb0lBcjJCQnI1Yms?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Xiaomi AI Glasses Pro launching this week, brings 4K vlogging, eye tracking, and bigger camera sensor - Gizmochina](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN29UOGZZTnphejZHX1VDZHJHYi1ZZEMwYkVsQ3BpR3dhbXRnOVJicW4zUlcwd2U3LXRqNXJmLXRvSVNiU0ZGZVRhcjNRX2M2MU9DUFB4cG5lejRQT29pVlM3UHV2U1d5cWdsZUctQWNhRTVtMlU0TlVsaU5PMTB1c2M4RVdSSVVYRmlKRTc3MUt5NXFfMzlYUTkwSlJYVHRoYmFaeU1PVmU?oc=5) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [“Smart Glasses and AI Cheating, You’re on Notice”: FOCUS AI Ramps Up Exam Security Business - 파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE51eHRKemxDV2xpVVQ4WmVBZktPRW5EUFdiZHZnNHRJcl9SWlFBcG9nSDZXUkZzYW80YTRyblp1N2dIUGRqM1lGc1RvcE44OEd0YU9UemtVRjQ?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | ["스마트 안경으로 실시간 통역"...반도건설, 외국인 근로자 소통 강화 - 파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KenRVNmFCTG44R2FnT0pJZkRrbzBXeXE1MmVIcUJBUjFsY2p5QkpiQTF3T2Z5TFFzSXpUWGRzR0kwWlFSdVVVeE1OaGY4TlQ0T2ZGSkc4SnRJZw?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [11点聊电商：雷鸟创新完成数亿元C轮融资智能眼镜全球出货量突破100万台- 栏目 - 亿邦动力](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxNVVHamtINjJuRlB5VHg1Smwxc0lCbTZaajc3RGtDWG9xaVVmWDdBVHdhaEhsWVhWTVl0Nm14dVFrbFJUUmI2VFFkREZnaGcxNDFBaUhn?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [6 Smart Glasses Arrivals In 2026 That Upend Wearables - Here’s What ...](https://glassalmanac.com/6-smart-glasses-arrivals-in-2026-that-upend-wearables-heres-what-changes/) | reachable (200) | research_news_review, development_hacking, policy_privacy |
@@ -264,13 +258,19 @@ Generated: `2026-12-08T05:11:17.526044+00:00`
 | normal | needs_editorial_verification | direct | [AI glasses battle ushers in new device opportunities, smartphone business models - digitimes](https://news.google.com/rss/articles/CBMikgFBVV95cUxQRy1NbmVORUtwc2V3NkZ6b3B5YkM4aGFuSW42Wkl6TTZqZ2hOQmhGbWRyX09BWGE0ZDMxRllhYy1PMEVnejVBc28tTzBsZFBIaG5uRDRXNHMtamsxeVBpanc3cmxSZ1ZoVWtKYmloS3IzeVlYQ3ByNTN6Wk1hOHhrUklQQkNqQklDbGgtZkQtcWcwZw?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [AI Smart Glasses with Bluetooth, 165+ Languages Translation ... - Amazon](https://www.amazon.com/Glasses-Bluetooth-Languages-Translation-Assistant/dp/B0HGLZQBB4) | reachable (200) | research_news_review, retail_rebrand_review, deep_research |
 | normal | needs_editorial_verification | direct | [AI眼镜再添10亿美金独角兽，雷鸟刷新全彩光机最小尺寸｜独家 - 潮起网](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yRXdEeXJoLVppWWE2M0t6ZERhb1k5aHJXaWllcjRUZXhsN1VTcFpPa2o0dFdtRTcyNXQyeHhzOTNkY1BpSzY3RjF0bUFOSHplcHdvNU9hRFVHRjhoYl9RcjF2VQ?oc=5) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Amazon.com: Smart Glasses](https://www.amazon.com/Smart-Glasses/s?k=Smart+Glasses) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Amazon.com: Ar Glasses](https://www.amazon.com/ar-glasses/s?k=ar+glasses) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Amazon.com: Video Display Glasses - Video Display Glasses / Televisions ...](https://www.amazon.com/video-glasses/b?node=3213034011) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence, retail_rebrand_review |
 | normal | needs_editorial_verification | direct | [Amazon.com: Wearable Tech Glasses - Wearable Tech Glasses / Wearable ...](https://www.amazon.com/Smart-Glasses/b?node=10048708011) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [AR Insider Nov 9, 2026 Can AI Glasses Fill the Home-Services Skills Gap?](https://arinsider.co/2026/11/09/can-ai-glasses-fill-the-home-services-skills-gap/) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Audio-First AI Glasses in 2026: When a Camera and Display Are More Than You Need - Root-Nation.com](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTmVSRlE1c0lvRkVyV2l3dGpxVldHenRxclpoRTRoTFlZUWhmd29HOHBXWWJuN3A0bk1JckI1d0d2dUxReGFfb05FY2dZZ29YOEJBbm5LdUFzeHdHbnJleWdKcl9ZTUIxNEVROHlmVERGelNXVnUtV3JoWDNleEt6dDh3TU9HVFpTQmpvdFNGdUdSSmdQOHUtaUVlREN6NEEwU1FnUjRVWmZneFI5dzczcmYtSTJaX1EzRkk4aW9uVHpDX1lVWUFjVmt2Umt3ckxp?oc=5) | reachable (200) | research_news_review, development_hacking |
 | normal | needs_editorial_verification | direct | [Auganix 12d ago Miru and Biel Partner to Develop Electrochromic Lenses for AR Glasses](https://www.auganix.org/ar-news-miru-biel-electrochromic-lenses-ar-glasses/) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Best Smart Glasses 2026: AI Glasses Ranked, Ray-Ban Meta Gen 3 Wins ...](https://vr.org/best-smart-glasses) | reachable (200) | research_news_review, research_optics, policy_privacy, retail_rebrand_review |
+| normal | needs_editorial_verification | direct | [Best smart glasses in 2026, ranked by published specs](https://www.framesandfeatures.com/best/smart-glasses/) | reachable (200) | research_news_review, research_optics, retail_rebrand_review |
+| normal | needs_editorial_verification | direct | [China and Japan Take the Lead in AR Glasses Panels ... Samsung Display and LG Display Play Catch-Up With Next-Generation Technology - 파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wTV9DU3RYSjQyZlExTWhBVzhtaUFUZW45aVMtNVdaQlhYcXA3WnFLVWZKYmU0a0tvVUNiMHJxWTNQVGY3Um9lV053Ujk3cUxhYWVEcU5HY2c?oc=5) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Cyberpunk 2077 анонсировал коллаборацию с VITURE и очки дополненной реальности Kiroshi Optics - PlayGround.ru](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbkxDM19oTkxqMmRMR0FhWTIzY01oOGRnS2hLU3pXT1RRdHFkc0xsU1MyQ2ZqeWtpOU1jTU1mVEZpNjlRb01OUkdoNzFZcEVYRE05WGhVN2U5MjN5MXU2NGdCVGxhTFhSanVpd1dOeDh1MndWYTdWUUpHM3JlNXhTTHZmeHZxMnZrQWdPQ2ZFNl9GR0VpTGFZME10NzBkTUM3UEtxbXlfM2hvRTVnaWFPaE1RSzVGS3VpZjVBZUU3aDRMWDI4X2FfNUcwZ2dYcTJTeWhyVnRyUUc0NHZ5cm5vQ1ctRQ?oc=5) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Digital Trends 13d ago AR glasses are bulky and an eyesore. New material could slim them dramatically and save you from looking dorky](https://www.digitaltrends.com/cool-tech/new-material-could-make-ar-glasses-thinner/) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Digital Trends 17d ago 6 Black Friday Deals on Creator Gear, Smart Glasses, and Home Fitness You Can’t Be Missing Out on](https://www.digitaltrends.com/brc/6-black-friday-deals-on-creator-gear-smart-glasses-and-home-fitness-you-should-not-miss/) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Digital Trends 4d ago No More Smart Glasses in Parliament: Westminster cracks Down on Covert Filming](https://www.digitaltrends.com/uk/no-more-smart-glasses-in-parliament-westminster-cracks-down-on-covert-filming/) | reachable (200) | research_news_review |
 
 ## Meaning of states
 
