@@ -120,3 +120,20 @@ Near-eye displays add optical considerations. [Peer-reviewed research on stereos
 **Try a controlled fit-and-use check:** confirm the correct prescription and display position, lower excessive brightness, increase legibility where controls allow, take frequent distance-looking breaks, and blink fully. Compare short caption sessions with similar reading tasks without the glasses; note whether discomfort tracks duration, text placement, one eye versus both, or a specific frame. Stop use if symptoms arise rather than trying to push through. Persistent pain, double vision, headaches or blurred vision warrant an eye-care professional's assessment. Do not assume blue-light filtering is a cure: [AAO guidance](https://www.aao.org/eye-health/tips-prevention/should-you-be-worried-about-blue-light) does not establish screen blue light as the cause of eye strain.
 
 **Observed question:** [Original community discussion](https://www.reddit.com/r/SmartGlasses/comments/1xrqjc2/why_do_caption_glasses_cause_so_much_eye_strain/) (observed November 9, 2026). This is a general evidence-based troubleshooting answer, **not** a verified diagnosis, a device-specific optical measurement, or a GlassesResearch wearer trial. **Reviewed November 13, 2026.**
+
+## Which AI glasses are best for small faces?
+
+**If a pair that fits you measures about 132 mm hinge to hinge, start by trying the Even G2 A or B (display glasses) or the Ray-Ban Meta Gen 2 Wayfarer Standard (camera/audio glasses).** Use your own well-fitting pair as a reference, not 132 mm as a cutoff. Match hinge-to-hinge width to hinge-to-hinge width and check temple length separately. A size stamp like 50–22 gives lens width and bridge width, not the distance between the hinges.
+
+| Frame | Hinge to hinge | Temple length |
+| --- | ---: | ---: |
+| [Even G2 A](https://support.evenrealities.com/hc/en-us/articles/13499229138959-Specifications) | 132 mm | 138.9 mm |
+| [Even G2 B](https://support.evenrealities.com/hc/en-us/articles/13499229138959-Specifications) | 132.8 mm | 138.9 mm |
+| [Ray-Ban Meta Gen 2 Wayfarer Standard](https://www.meta.com/ai-glasses/ray-ban-meta-wayfarer-matte-black-polarized-graphite-gradient-gen-2/) | 131 mm | 150 mm |
+| [Ray-Ban Meta Gen 2 Wayfarer Large](https://www.meta.com/ai-glasses/ray-ban-meta-wayfarer-matte-black-polarized-graphite-gradient-gen-2/) | 137 mm | 155 mm |
+
+These are manufacturer-reported measurements, not GlassesResearch fit tests. Small differences in listed width are not enough to predict comfort. If your glasses tend to slide down your nose or sit on your cheeks, the [Gen 2 Headliner low-bridge option](https://www.ray-ban.com/usa/electronics/RW4013Fray-ban%20meta%20gen%202%20headliner-black/8056262720011) is a separate fit option to try, not a narrow-frame recommendation.
+
+When trying them on, look down to check for slipping, smile to check for cheek contact, and check for pressure behind your ears. For display glasses, make sure the whole image stays visible at your normal head position with your prescription; [Even's G2 fitting guide](https://support.evenrealities.com/hc/en-us/articles/14809845980815-G2-Display-Screen-Incomplete-Adjustment) shows how frame position can affect display visibility. If ordering remotely, confirm the exact size and return terms before paying for custom lenses. GlassesResearch has not run a comparative fit test on small faces and cannot name a verified winner.
+
+Observed question: Google Search Console, first recorded November 14, 2026. Search observations identify the question; they do not establish fit. Reviewed December 9, 2026.
