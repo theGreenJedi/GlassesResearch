@@ -123,9 +123,16 @@ Near-eye displays add optical considerations. [Peer-reviewed research on stereos
 
 ## Which AI glasses are best for small faces?
 
-**Start with measurements from a pair that already fits you, then try on the exact frame.** Compare hinge-to-hinge width and temple length, not just lens width. A low-bridge option changes how the frame sits on your nose; it does not necessarily make the frame narrower.
+**If a pair that fits you measures about 132 mm hinge to hinge, start by trying the Even G2 A or B (display glasses) or the Ray-Ban Meta Gen 2 Wayfarer Standard (camera/audio glasses).** Use your own well-fitting pair as a reference, not 132 mm as a cutoff. Match hinge-to-hinge width to hinge-to-hinge width and check temple length separately. A size stamp like 50–22 gives lens width and bridge width, not the distance between the hinges.
 
-[Even Realities lists](https://support.evenrealities.com/hc/en-us/articles/13499229138959-Specifications) the G2 A and B at 132 mm and 132.8 mm between hinges, respectively, with 138.9 mm temples on both. [Ray-Ban's Gen 2 Wayfarer listings](https://www.ray-ban.com/usa/electronics/RW4012RAY-BAN%20META%20%20GEN%202%20%20WAYFARER-Black/8056262721377) show [50–22 and 53–22 options](https://www.ray-ban.com/usa/electronics/RW4012-ray-ban%20meta%20wayfarer%20-%20gen%202-black/8056262721384). Those two numbers are lens and bridge measurements, not hinge-to-hinge widths. Ray-Ban also lists a [Gen 2 Headliner in low-bridge fit](https://www.ray-ban.com/usa/electronics/RW4013Fray-ban%20meta%20gen%202%20headliner-black/8056262720011). These are manufacturer specifications, not comparative fit results.
+| Frame | Hinge to hinge | Temple length |
+| --- | ---: | ---: |
+| [Even G2 A](https://support.evenrealities.com/hc/en-us/articles/13499229138959-Specifications) | 132 mm | 138.9 mm |
+| [Even G2 B](https://support.evenrealities.com/hc/en-us/articles/13499229138959-Specifications) | 132.8 mm | 138.9 mm |
+| [Ray-Ban Meta Gen 2 Wayfarer Standard](https://www.meta.com/ai-glasses/ray-ban-meta-wayfarer-matte-black-polarized-graphite-gradient-gen-2/) | 131 mm | 150 mm |
+| [Ray-Ban Meta Gen 2 Wayfarer Large](https://www.meta.com/ai-glasses/ray-ban-meta-wayfarer-matte-black-polarized-graphite-gradient-gen-2/) | 137 mm | 155 mm |
+
+These are manufacturer-reported measurements, not GlassesResearch fit tests. Small differences in listed width are not enough to predict comfort. If your glasses tend to slide down your nose or sit on your cheeks, the [Gen 2 Headliner low-bridge option](https://www.ray-ban.com/usa/electronics/RW4013Fray-ban%20meta%20gen%202%20headliner-black/8056262720011) is a separate fit option to try, not a narrow-frame recommendation.
 
 When trying them on, look down to check for slipping, smile to check for cheek contact, and check for pressure behind your ears. For display glasses, make sure the whole image stays visible at your normal head position with your prescription; [Even's G2 fitting guide](https://support.evenrealities.com/hc/en-us/articles/14809845980815-G2-Display-Screen-Incomplete-Adjustment) shows how frame position can affect display visibility. If ordering remotely, confirm the exact size and return terms before paying for custom lenses. GlassesResearch has not run a comparative fit test on small faces and cannot name a verified winner.
 
