@@ -1,6 +1,6 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-10T20:21:32.592901+00:00`
+Generated: `2026-12-10T20:28:21.469012+00:00`
 
 - Intake files inspected: **122**
 - Candidates retained in this review window/history: **4132**
@@ -12,9 +12,9 @@ Generated: `2026-12-10T20:21:32.592901+00:00`
 - `catalog_review`: 5
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 491
+- `needs_editorial_verification`: 495
 - `rejected_noise`: 2917
-- `source_review`: 21
+- `source_review`: 17
 - `watching`: 20
 
 ## Action queue
@@ -252,7 +252,6 @@ Generated: `2026-12-10T20:21:32.592901+00:00`
 | high | needs_editorial_verification | direct | [SPECS AR Glasses Begin Shipping: A New Kind of Computing Has Arrived - Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMihwFBVV95cUxPMVlXSnF5emYwQ1hjWThiOVlfM25qSGZ1OGFPcURVMjBPX2h1dE9jWmsyd3l2a0JDRm9HQlY3Vms1TnA1cHo5eVhVbDBhTUZPLW14NDB5b0NrNzVjOUQ3ZnlyNmZ4WkVLcFo5NVdnMFhJTFR6MDNOcHVORVRCaTkxQ21UYk1zR00?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [SPECS AR Glasses Now Shipping in the US, New Orders Expected in Early 2027 - Road to VR](https://news.google.com/rss/articles/CBMiekFVX3lxTE91cEpjUlktSkJJQ2hnbk5BbnFodk53ZWtfMTB4ckFEQ1BidTFjbHJRT05rU1Z4VFRzbVAwWl9lbnlNWTB0MHpoWi0taUJ0OExfX0xBMlpNNnhZQWNhM0htSmplbExrbVBFYnpSdFI2M2VfcnY3NkZTODZR?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [SPECS \| AR Glasses \| Pre-Order Today](https://www.specs.com/smart-glasses/specs-27) | reachable (200) | research_news_review |
-| high | needs_editorial_verification | direct | [The Mercury News 1d ago After Zuckerberg’s team wore Meta AI glasses into courtroom, judge bans AI spectacles Coverage Meta](https://www.mercurynews.com/2026/12/08/zuckerberg-meta-ai-glasses-courtroom-judge-bans-ai-spectacles/) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [These New Smart Glasses From Solos Come With a Privacy Shield ... - WIRED](https://www.wired.com/story/these-new-smart-glasses-from-solos-come-with-a-privacy-shield-for-the-cameras/) | reachable (200) | research_news_review, model_catalog_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Three Latest AI News Stories: AI Glasses Released Today, Gemini for Work, and Claude's Encryption Restrictions](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a39a222f249a2a020db5b52ea3f3a&url=https%3a%2f%2fnote.com%2fai_robo_note%2fn%2fnd2500d91ce69%3fhl%3den&c=2061224485994721169&mkt=en-us) | reachable (200) | research_news_review |
 | high | needs_editorial_verification | direct | [U.S. workplaces restrict smart glasses over privacy and security concerns - Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQVRGeHdNaW8wODdyaWFRTXZVTkdwUDRPR051a3YzbV9GYlJPemVhZmlIT1FGek9fdWp5alJaSTJpZ0NDcmVDdEJXMDlNdDhORWctN3JqMll2X19tYU1jUkNjX0VuenI0cWVPdDlfOEI0Q1ZBTG1qc1JkbFZuVzlodHZReHpVa2JD0gGcAUFVX3lxTE1pdlN4YWdYdXlSUTRsU2xfcTBoTkgxNVF4clk0d0VoNG9wMEtHWXZUdllDM09mNlBrNHlmWklzaUU0OVE3X2dBOW8wLXNraDZWaU9LRnA4YWwzcnJUbDVLaVBManJWcWdZVEtvN095VlVRNDF6RzJVU3hzS1hFQWdqQkc5ME9VODhIOWJpTXdaUzFhZEl0SDNVM2k1OQ?oc=5) | reachable (200) | research_news_review, policy_privacy |
@@ -271,6 +270,7 @@ Generated: `2026-12-10T20:21:32.592901+00:00`
 | normal | needs_editorial_verification | direct | [Korean biotech firms tighten security amid AI glasses spying concerns - Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZGpVNUJwclZ3Z3ZwUlYzMUh6Q040WTQ4el9jdDFfbUNINVAyWkFVYWs5Z2h3NVE3Tk11c3ppUFp6bzBiNTlSNUlzR1NVNThCenRmU3NMWV8waF9mektqZXYwaEdkSjR6Tk9BSnlPRF9SX0o4YmY1N1ZPSHNEdGRqQ9IBlAFBVV95cUxPTFNOMHd3TEV4UDYyYmNFcmplYlRNRERmZ05CdXpLSVFrRHdXLWt6VVVVQlgwQWoydFZPSkxpMkJodVhlSV9qcEZJYVhBV1FMdzNWTlBlMnJPcDB4RGktdW5jd0ptRVpPZTFmNGlCaFQxNkFRc3ZPUGpZUmFaUGZfclBqMWo4VE1Hc29JQXIyQkJyNWJr?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Korean biotech firms tighten security amid AI glasses spying concerns - Chosunbiz](https://news.google.com/rss/articles/CBMilAFBVV95cUxPTFNOMHd3TEV4UDYyYmNFcmplYlRNRERmZ05CdXpLSVFrRHdXLWt6VVVVQlgwQWoydFZPSkxpMkJodVhlSV9qcEZJYVhBV1FMdzNWTlBlMnJPcDB4RGktdW5jd0ptRVpPZTFmNGlCaFQxNkFRc3ZPUGpZUmFaUGZfclBqMWo4VE1Hc29JQXIyQkJyNWJr0gGUAUFVX3lxTE9MU04wd3dMRXhQNjJiY0VyamViVE1ERGZnTkJ1ektJUWtEd1cta3pVVVVCWDBBajJ0Vk9KTGkyQmh1WGVJX2pwRklhWEFXUUx3M1ZOUGUyck9wMHhEaS11bmN3Sm1FWk9lMWY0aUJoVDE2QVFzdk9QallSYVpQZl9yUGoxajhUTUdzb0lBcjJCQnI1Yms?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Xiaomi AI Glasses Pro Eye Tracking, 4K Camera and Features - Igeekphone.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMVhJZi1oa0FXTkVDMWtPSWk5UVpvbUJuVlBBVHlJS29MNDdKSDR3Z3VUUE9yMmlETzBHR2hqajlrVW9fcUZyOFNjVDBPalctR1dwWGo2djBIXy02dFBoSmxyUHhHZ2wxaW9tX1VvSkR5X3RQb0RERDlvc3dwSGVoSEdUbzR4dklGMV9fTGE2ODNFaVFpYkdWUWcxUFVjUGRMcTA4OVJZWlI3MllfZ1VXRFV1dWxHTmZlNHpF?oc=5) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Xiaomi AI Glasses Pro launching this week, brings 4K vlogging, eye tracking, and bigger camera sensor - Gizmochina](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN29UOGZZTnphejZHX1VDZHJHYi1ZZEMwYkVsQ3BpR3dhbXRnOVJicW4zUlcwd2U3LXRqNXJmLXRvSVNiU0ZGZVRhcjNRX2M2MU9DUFB4cG5lejRQT29pVlM3UHV2U1d5cWdsZUctQWNhRTVtMlU0TlVsaU5PMTB1c2M4RVdSSVVYRmlKRTc3MUt5NXFfMzlYUTkwSlJYVHRoYmFaeU1PVmU?oc=5) | reachable (200) | research_news_review |
 
 ## Meaning of states
 
