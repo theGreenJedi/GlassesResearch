@@ -74,6 +74,10 @@ GlassesResearch covers the **entire smart-glasses ecosystem**. This is a link-fi
 - [r/SmartGlasses](https://www.reddit.com/r/SmartGlasses/) — independent cross-vendor discussion including extensive Meta/Ray-Ban ownership, privacy, buying, and comparison threads.
 
 
+### Meta DAT iOS distribution boundary
+
+- [Meta maintainer discussion #313](https://github.com/meta/meta-wearables-dat-ios/discussions/313) — on December 3, 2026, a Meta maintainer reaffirmed that App Store distribution is unsupported for the current integration, citing ExternalAccessory, MFi and privacy-manifest restrictions. The maintainer explicitly withdrew earlier TestFlight guidance and directed developers to invited testers via [release channels](https://wearables.developer.meta.com/docs/develop/dat/set-up-release-channels/). See the [iOS integration prerequisites](https://wearables.developer.meta.com/docs/develop/dat/build-integration-ios). No general publishing date or early-authorization program was announced in that reply. Source reviewed December 10; this is attributed upstream guidance, not a GlassesResearch submission test.
+
 ## Independent Meta-compatible development and interoperability
 
 - [OpenVision — GitHub](https://github.com/rayl15/OpenVision) — independent open-source **iOS** companion for Meta Ray-Ban glasses with documented phone-hosted SmolVLM2 still-image and live-frame interpretation, plus optional cloud backends. [v2.14.0 release](https://github.com/rayl15/OpenVision/releases/tag/v2.14.0) documents account-based integration with an explicitly **unstable, undocumented** interface; hardware performance and offline behavior are **not independently verified** by GlassesResearch. No MYVU/XGA010C compatibility implied.
