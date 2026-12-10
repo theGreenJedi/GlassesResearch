@@ -1,25 +1,25 @@
 # Question Discovery — Latest
 
-Generated: **2026-12-08T21:58:34+00:00**
+Generated: **2026-12-10T00:56:37+00:00**
 
-- Published evidence-backed answers: **232** (minimum **1000**, no ceiling)
-- Remaining to minimum: **768**
+- Published evidence-backed answers: **233** (minimum **1000**, no ceiling)
+- Remaining to minimum: **767**
 - Canonical registry size: **417** (not the published count)
-- Unanswered research candidates: **123**
-- Observations this run: **58**
-- New distinct questions: **1**
+- Unanswered research candidates: **122**
+- Observations this run: **57**
+- New distinct questions: **0**
 
 ## Source health
 
 - github_issues: ok — 20 observations
 - stackexchange: ok — 20 observations
 - reddit_rss: unavailable — all Reddit RSS feeds failed: https://www.reddit.com/r/smartglasses/new/.rss?limit=100: 404 Client Error: Not Found for url: https://www.reddit.com/r/smartglasses/new/.rss?limit=100
-- google_search_console: ok — 18 observations
+- google_search_console: ok — 17 observations
 - approved_feed: ok — 0 observations
 
 ## New questions
 
-- **Q-000417** — Could you review VFR Glass HUD for the RokidBrew Navigation category?
+_No new materially distinct questions in this run._
 
 ## Research queue (first 20)
 
