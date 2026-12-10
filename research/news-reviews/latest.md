@@ -1,21 +1,21 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-10T06:58:56.450815+00:00`
+Generated: `2026-12-10T18:59:36.676510+00:00`
 
-- Intake files inspected: **124**
-- Candidates retained in this review window/history: **4180**
+- Intake files inspected: **121**
+- Candidates retained in this review window/history: **4103**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 692
+- `adjacent_radar`: 672
 - `catalog_review`: 5
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 471
-- `rejected_noise`: 2967
-- `source_review`: 20
-- `watching`: 21
+- `needs_editorial_verification`: 467
+- `rejected_noise`: 2917
+- `source_review`: 18
+- `watching`: 20
 
 ## Action queue
 
@@ -60,9 +60,6 @@ Generated: `2026-12-10T06:58:56.450815+00:00`
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1844](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1844) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1845](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1845) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1850](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1850) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1541](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1541) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1542](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1542) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1543](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1543) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1546](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1546) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1547](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1547) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1548](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1548) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
@@ -211,6 +208,7 @@ Generated: `2026-12-10T06:58:56.450815+00:00`
 | high | needs_editorial_verification | direct | [LiteRT-LM 0.20.0 + CyanBridge patches](https://github.com/FerSaiyan/Alternative-HeyCyan-App-and-SDK/releases/tag/litertlm-0.20.0-cyanbridge.1) | reachable (200) | research_news_review, report_card_evidence, development_hacking |
 | high | needs_editorial_verification | direct | [Meta Smart Glasses Banned In England, Wales Courtrooms 08/12/2026 - MediaPost](https://news.google.com/rss/articles/CBMirAFBVV95cUxQLWVMdWk2YXNsTmd2bmJlbk5NMG1fcEczcHYza3pEU2cyeF9YZzd2Nm9NaDFGZzhyaVVtV25QM1hiR25fdDB2bTZoS19HM096VGxCMlZPM3hyQzNYQ205UF82bm0tLVZJcFAyazh0ZzVBaVBRRjdaUW5PVk9PRDJvX2NCQjBEenVUbmFWNW1GbDQ4bGtGLXdOMEY3Vko2ZFZSNnMyRnRPY3ViQUEy?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [New South Wales bans smart glasses in public schools from 2027 - PPC Land](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSkJRT2k3SmQzQ3ViRG0tNEJ2eksyTDNvcUdNd0xfSmpUWEpLTEstU1Y5VjJLai10X09kM1BNU1c4V1NIbkpSNDEzdFFLeHZ4WE9iRXM1Y3ZzSjNWMERrcl9LRU1NQ08wT2VMRzIzLS1Hc3NIVEJqbjF5dmQ2NGVrTENJNDZwbzA?oc=5) | reachable (200) | research_news_review, policy_privacy |
+| high | needs_editorial_verification | direct | [No ban on smart glasses for the Bass Coast this summer - Sentinel-Times](https://news.google.com/rss/articles/CBMihgFBVV95cUxPYzB3dmdIeHozTTFvN0ZnMjd4aEo1eUJHNU1jR0FwN3Rod0xaTWpEZXkzLUpDRzlGUVFCTGNhOXpaNE1Dcno4NlhBTFNhbXFJYVZoeU5uNWQ1NlkwamZRdVl2R2U1dmZTeUJ2Y2tEZFE0elJPbG9Ka09FUktWQmlQSTVIM044UQ?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Phuwin Is Coming to NEX to Launch 13 PUCKY Eyewear Designs - DANAMIC](https://news.google.com/rss/articles/CBMimAFBVV95cUxPYUdpM2pPTHNRcUJ1VF94WWd6ckJIVFZuQ05wdEc2WlVqcThEZy16emFaMDkzR21udFAwWVNBV1JFSEpYbDZSQUJHMWdiM0dmY1EzeGhUTVgtYTB5Um51MEhCR1Nwajh3djNvRFJZclBnc2RYa3N3QWFUMEhNNTJrMkoxVFl3dEd6QlhmWnl0N2UzR0JZZlFFWA?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Prescription Smart Glasses \| Add Your Rx – LUCYD EYEWEAR](https://lucyd.co/pages/all-prescription) | reachable (200) | research_news_review, model_catalog_review, research_optics |
 | high | needs_editorial_verification | direct | [Ray-Ban and Oakley Meta glasses land in South Africa](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a39a29e25451abbd7e9253928341e&url=https%3a%2f%2fwww.msn.com%2fen-za%2flifestyle%2fother%2fray-ban-and-oakley-meta-glasses-land-in-south-africa%2far-AA2jfnHr&c=18008593092644982996&mkt=en-us) | reachable (200) | research_news_review, policy_privacy |
@@ -235,6 +233,7 @@ Generated: `2026-12-10T06:58:56.450815+00:00`
 | high | needs_editorial_verification | direct | [SPECS AR Glasses Begin Shipping: A New Kind of Computing Has Arrived - Snap Inc. - Investor Relations](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY3FNRVk5a2dlUURGVktlM3cxbWdFbTRoRGUtRk5qdzhBcXpTeWJXQ2J0TmltTGhaUTcxOGhEOW1hNXN5X3g2UjRqY3NNMG1VV2N4Vi1iUmMxREptYVdhQk4zVVRwT1hYbm1CLS1SVmhFSkJoTFFuLTNkVHJUZHA0S3BlaXdfdG9GU01pLXRNNnFCeFJfYXlyVURxTldCVWprbThfZ2pSaVpXVVJERFh0MTRQYVdMdjMz?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [SPECS AR Glasses Begin Shipping: A New Kind of Computing Has Arrived - Snap Newsroom](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tb3pST2I5NUltYVk3T2I4eEt4Y294dk8ya0lfcUFjckdtczBmd2RLSkpQZzlRYnhWd3FfeVd0LVlHeHFhTDBTbzhPSjhDaExoYlVZTzg3SG9mUUVibDRsaXpB?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [SPECS AR Glasses Begin Shipping: A New Kind of Computing Has Arrived - The Joplin Globe](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPcFEzSWFsMW1XOUlURmRfcVR5dW93cGRZTHJDZ21faWdnZW9JNEdNTHV0Qmx6bWlRbmVkc2V6RzlBZFJDYlV4dC02amhzNVdDb0ZwWkVqNXZOQ2hVZ05HQ3lLblhQbFpqRFl4a2ZBN3ZFU0JqR0UyaGdTaVpPdUduOS1VOHlpSTkzWWNmX3dBcEFOZlJzc0ZDOWdQZGxjdkJIcVoxRVNfWFpGQ0FFb29Bak5WVFRhdjlqdzVCc19tRmZva2VIVnpaNzMyVG1sRHEyakJRQmtUT0VGamxrcGFEUm9ldjhoMDA1OGNzMUIyTURTZExaeksxeWYwdlNwZG8?oc=5) | reachable (200) | research_news_review, model_catalog_review |
+| high | needs_editorial_verification | direct | [SPECS AR Glasses Begin Shipping: A New Kind of Computing Has Arrived - Yahoo Finance](https://news.google.com/rss/articles/CBMilwFBVV95cUxPRHYzVzllVnM0eTE0ZFEtRTdsWkVYbTVBeWI2UFBPZlhqVDJyaHlwTE4wU3pPNGhNcFVNaHhHcW1pYm94Zlc0ZGxPQVp5UE1acEpRazdLOGRNdW1HQU00MXV4OWQwd3VFaXAtMEh5dFhVdDRwQm1LbjFGUjFSUjhRbkN5djB1WHd1S2FvMmw3WGdsV3JUa1JF?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [SPECS AR Glasses Begin Shipping: A New Kind of Computing Has Arrived - Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMihwFBVV95cUxPMVlXSnF5emYwQ1hjWThiOVlfM25qSGZ1OGFPcURVMjBPX2h1dE9jWmsyd3l2a0JDRm9HQlY3Vms1TnA1cHo5eVhVbDBhTUZPLW14NDB5b0NrNzVjOUQ3ZnlyNmZ4WkVLcFo5NVdnMFhJTFR6MDNOcHVORVRCaTkxQ21UYk1zR00?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [SPECS AR Glasses Now Shipping in the US, New Orders Expected in Early 2027 - Road to VR](https://news.google.com/rss/articles/CBMiekFVX3lxTE91cEpjUlktSkJJQ2hnbk5BbnFodk53ZWtfMTB4ckFEQ1BidTFjbHJRT05rU1Z4VFRzbVAwWl9lbnlNWTB0MHpoWi0taUJ0OExfX0xBMlpNNnhZQWNhM0htSmplbExrbVBFYnpSdFI2M2VfcnY3NkZTODZR?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [SPECS \| AR Glasses \| Pre-Order Today](https://www.specs.com/smart-glasses/specs-27) | reachable (200) | research_news_review |
@@ -271,6 +270,7 @@ Generated: `2026-12-10T06:58:56.450815+00:00`
 | normal | needs_editorial_verification | direct | [[특징주] 자이언트스텝, 삼성전자 AI 안경 출시.. 28%대 '급등' - 글로벌이코노믹](https://news.google.com/rss/articles/CBMigwFBVV95cUxOZXZ3NnltR3p4Mld2X0NJa1lOYnA0TWNYaXRtVXI3SzhXeVFJWk8ycWtJRDNhU2RHNHRadFAtUUNSb21ESjNUUzJ4UkdIODlyQk1IVXcyd0hibEdublRDZG5RM2FEZlNIbXJmSHY2RXIxemhqVm0yQzZFVzFmbWxudkZyMA?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [[포토] 젠틀몬스터 AI 안경 출시 오픈런 - 서울신문](https://news.google.com/rss/articles/CBMie0FVX3lxTE9KR1VxU2tpUmhnWXJPVEc4UGc2cElWUHY4aDJrZDAyWEQ1RU82UU0tanlGM2hLM0hjeEo4ZU9rMm03eFU1bDZuRERTTHBtQTFJa1FQVXVPVFFLeEdua3JjT3hsYlZnaC0zWVZYVHBKQnd1X3lmQ2VmQ3hNMA?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [AI glasses with prescription lenses \| Meta Store](https://www.meta.com/ai-glasses/prescription-lenses/) | reachable (200) | research_news_review, research_optics |
+| normal | needs_editorial_verification | direct | [AI Smart Glasses with Bluetooth, 165+ Languages Translation ... - Amazon](https://www.amazon.com/Glasses-Bluetooth-Languages-Translation-Assistant/dp/B0HGLZQBB4) | reachable (200) | research_news_review, retail_rebrand_review, deep_research |
 
 ## Meaning of states
 
