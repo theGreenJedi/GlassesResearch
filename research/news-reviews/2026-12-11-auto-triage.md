@@ -1,27 +1,28 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-11T11:05:33.886357+00:00`
+Generated: `2026-12-11T16:33:24.382185+00:00`
 
 - Intake files inspected: **121**
-- Candidates retained in this review window/history: **4071**
+- Candidates retained in this review window/history: **4059**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 701
+- `adjacent_radar`: 711
 - `catalog_review`: 6
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 502
-- `rejected_noise`: 2809
-- `source_review`: 30
-- `watching`: 19
+- `needs_editorial_verification`: 518
+- `rejected_noise`: 2783
+- `source_review`: 20
+- `watching`: 17
 
 ## Action queue
 
 | Priority | State | Relationship | Candidate | Source check | Routes |
 |---|---|---|---|---|---|
 | high | needs_editorial_verification | direct | [CyanBridge v2.6.0](https://github.com/FerSaiyan/Alternative-HeyCyan-App-and-SDK/releases/tag/v2.6.0) | reachable (200) | research_news_review, model_catalog_review, development_hacking |
+| high | needs_editorial_verification | direct | [Xiaomi AI Glasses Pro Launch With 4K Video And Eye Tracking, But India Is Still Waiting - Smartprix](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMFdwdWJpb1pLUWppY1oyUFdCWjFyWC1Udzg2Nnd2QldXRWdYZ1lySDR2clZTTTZWalZ1bENFY1EwbjdmQW9nRU9ZSlN3NWllek9nc0h5Z29qYmlZT2x4ZmV3MnEybVJHRnhXWWdkbWZxSnJnWG52U1MyRG02SXZvOXZhSWFFUklWTGV5em1pdXU2cDZtWXJsdGJfeE9wWURfM294dW9zakpkQVZMRDJGMTdzcXVrSDhUNENv?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence |
 | high | needs_editorial_verification | direct | [Xiaomi AI Glasses Pro Set to Launch on December 10 With 4K Video Recording and Eye Tracking - Techgenyz](https://news.google.com/rss/articles/CBMibkFVX3lxTE9TY3VaNWo2WEJ0TFVDTktPUVNUbk1jQXZSc1MwQ1NGVFptOEFESGcyNEhxNW1YR0hzeVV2UXFWc0VncTQxclk1TWFEOURZQ0FSVlZVZG95aU9hTDJXSVhoclN4dDJSTkxzYTVZck9R?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence |
 | high | needs_editorial_verification | direct | [Xiaomi's AI Glasses Pro Brings 4K Video and Eye Tracking, Outpacing Meta's Specs Ahead of Dec. 10 Launch - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE4xd0g1NlBJdzVVY2hCYkRTUy1aaXkyZXA0bE9oMHQtX3I2YzZYdEhUUzdhNENNVE0zdnBDRzluUmZ6X3d0dGF4LW9qUHQwaGw2QUZ3cU9USVFMOTcwbVlqc25KSG12OElETGJrR0FDbTRpLVlaN0E?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence |
 | high | needs_editorial_verification | direct | [[After Using It] Samsung AI Glasses Launch in 10 Days …From interpretation and translation to filming, we handle it all - 뉴스웍스](https://news.google.com/rss/articles/CBMibEFVX3lxTFBXVFRIU0hpbHZfSlZlNW5Xd2h1NUFvaG1BVFgwdTBIS0lkdC1WMHZPQ081NkQyYlRQcTRDVnJicWJqeERXWk5fdGRodVBacWNRYmRyVkk4dU4tUEp3aUNDUG5lTjBTQndfTEhFSA?oc=5) | reachable (200) | research_news_review, model_catalog_review |
@@ -270,7 +271,6 @@ Generated: `2026-12-11T11:05:33.886357+00:00`
 | high | needs_editorial_verification | direct | [XREAL AURA price and preorder in Canada: what buyers need to know](https://ca.shop.xreal.com/blogs/guides/xreal-aura-price-preorder-ca) | reachable (200) | research_news_review, model_catalog_review, retail_rebrand_review |
 | normal | needs_editorial_verification | direct | [AI in cyber security and materials development, geological hydrogen, smart glasses – new ITA report published for Parliament - Österreichisc](https://news.google.com/rss/articles/CBMilAJBVV95cUxQR2Z5MlpFbjhlT2htSEgzV1JQX2p6Mk14V2pGZmpQb1RqakE2dHFGbzdHd2N2b0RTdDRhT1JYWmJXbFZqeUhacFY0NkNPOFR1QktXaHV6S0NvOFp4NFRRUTluOU0wbmY1WkVnZTFndm90dFhOSnNiLVNIc1IwQUpyOUUyZTZ2R3RVTmgtQmk5OXFick9jOGd1bE1UN1lHVDZSdWM3ZEdZQlVzYU1nVllBSW1ZSE9OMjFXbWVJaWs0bVhjUUw4RUJRelR2VWlSYWJIcDZqVl9DQy1tT1E1WElEb0RvUHVjUnl5dVoyNENsNmNoTGZCQnhmQXJtZHhwSm5HR1JlVm5lWXFmOVFQZWRsb2gwbDY?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Korean biotech firms tighten security amid AI glasses spying concerns - Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZGpVNUJwclZ3Z3ZwUlYzMUh6Q040WTQ4el9jdDFfbUNINVAyWkFVYWs5Z2h3NVE3Tk11c3ppUFp6bzBiNTlSNUlzR1NVNThCenRmU3NMWV8waF9mektqZXYwaEdkSjR6Tk9BSnlPRF9SX0o4YmY1N1ZPSHNEdGRqQ9IBlAFBVV95cUxPTFNOMHd3TEV4UDYyYmNFcmplYlRNRERmZ05CdXpLSVFrRHdXLWt6VVVVQlgwQWoydFZPSkxpMkJodVhlSV9qcEZJYVhBV1FMdzNWTlBlMnJPcDB4RGktdW5jd0ptRVpPZTFmNGlCaFQxNkFRc3ZPUGpZUmFaUGZfclBqMWo4VE1Hc29JQXIyQkJyNWJr?oc=5) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Korean biotech firms tighten security amid AI glasses spying concerns - Chosunbiz](https://news.google.com/rss/articles/CBMilAFBVV95cUxPTFNOMHd3TEV4UDYyYmNFcmplYlRNRERmZ05CdXpLSVFrRHdXLWt6VVVVQlgwQWoydFZPSkxpMkJodVhlSV9qcEZJYVhBV1FMdzNWTlBlMnJPcDB4RGktdW5jd0ptRVpPZTFmNGlCaFQxNkFRc3ZPUGpZUmFaUGZfclBqMWo4VE1Hc29JQXIyQkJyNWJr0gGUAUFVX3lxTE9MU04wd3dMRXhQNjJiY0VyamViVE1ERGZnTkJ1ektJUWtEd1cta3pVVVVCWDBBajJ0Vk9KTGkyQmh1WGVJX2pwRklhWEFXUUx3M1ZOUGUyck9wMHhEaS11bmN3Sm1FWk9lMWY0aUJoVDE2QVFzdk9QallSYVpQZl9yUGoxajhUTUdzb0lBcjJCQnI1Yms?oc=5) | reachable (200) | research_news_review |
 
 ## Meaning of states
 
