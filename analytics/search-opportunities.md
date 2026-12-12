@@ -1,6 +1,6 @@
 # GlassesResearch Search Opportunities
 
-Google Search Console page/query pairs for **2026-11-11 → 2026-12-08**.
+Google Search Console page/query pairs for **2026-11-12 → 2026-12-09**.
 
 > This is an evidence tool, not a keyword-chasing list. Improve a page only when the query genuinely matches the research the page should contain.
 
@@ -8,28 +8,27 @@ Google Search Console page/query pairs for **2026-11-11 → 2026-12-08**.
 
 | Page | Query | Impressions | Clicks | CTR | Position |
 |---|---|---:|---:|---:|---:|
-| https://glassesresearch.org/guides/smart-glasses-for-developers/ | best smart glass developers? | 71 | 0 | 0.00% | 9.2 |
+| https://glassesresearch.org/guides/smart-glasses-for-developers/ | best smart glass developers? | 60 | 0 | 0.00% | 9.3 |
 | https://glassesresearch.org/models/catalog/ | best prescription glasses platform | 37 | 0 | 0.00% | 2.9 |
-| https://glassesresearch.org/docs/SDK_API_MATRIX/ | what sdks or apis are available for spectacles development? | 25 | 0 | 0.00% | 7.3 |
-| https://glassesresearch.org/guides/smart-glasses-for-developers/ | best smart glasses developers | 23 | 0 | 0.00% | 8.8 |
+| https://glassesresearch.org/guides/smart-glasses-for-developers/ | best smart glasses developers | 22 | 0 | 0.00% | 8.7 |
 | https://glassesresearch.org/guides/bluetooth-smart-glasses/ | best wireless sunglasses | 18 | 0 | 0.00% | 6.4 |
-| https://glassesresearch.org/guides/prescription-smart-glasses/ | best prescription glasses platform | 13 | 0 | 0.00% | 9.2 |
+| https://glassesresearch.org/docs/SDK_API_MATRIX/ | what sdks or apis are available for spectacles development? | 14 | 0 | 0.00% | 6.6 |
 | https://glassesresearch.org/research/populated/LENOVO_THINKREALITY_A3/ | thinkreality | 12 | 0 | 0.00% | 5.8 |
 | https://glassesresearch.org/models/catalog/ | which ai glasses are best for small faces? | 10 | 0 | 0.00% | 4.2 |
 | https://glassesresearch.org/ | smart glasses for documentation | 8 | 0 | 0.00% | 3.9 |
 | https://glassesresearch.org/research/ | smart glasses for documentation | 7 | 0 | 0.00% | 2.7 |
-| https://glassesresearch.org/models/PROFILES_2026_09_03_MYVU_STARV/ | xga010c | 7 | 0 | 0.00% | 4.0 |
 | https://glassesresearch.org/guides/prescription-smart-glasses/ | do ray-ban meta glasses work with a prescription? | 7 | 0 | 0.00% | 5.4 |
 | https://glassesresearch.org/research/populated/HOLOLENS/ | microsoft hololens | 7 | 0 | 0.00% | 6.3 |
+| https://glassesresearch.org/guides/prescription-smart-glasses/ | best prescription glasses platform | 7 | 0 | 0.00% | 9.4 |
 | https://glassesresearch.org/research/populated/BOSE_FRAMES/ | bose frames | 6 | 0 | 0.00% | 3.7 |
 | https://glassesresearch.org/models/BoseFrames/ | frames bose | 6 | 0 | 0.00% | 6.8 |
+| https://glassesresearch.org/models/PROFILES_2026_09_03_MYVU_STARV/ | xga010c | 5 | 0 | 0.00% | 4.2 |
 | https://glassesresearch.org/models/catalog/ | find me ai glasses options with top device and software compatibility. | 5 | 0 | 0.00% | 5.0 |
 | https://glassesresearch.org/models/PROFILES_LEGACY_DISPLAY/ | how do snapchat spectacles handle syncing and storage? | 5 | 0 | 0.00% | 5.6 |
 | https://glassesresearch.org/research/populated/VUZIX/ | vzux | 5 | 0 | 0.00% | 6.2 |
 | https://glassesresearch.org/ | waveguide display | 4 | 0 | 0.00% | 2.2 |
 | https://glassesresearch.org/research/state-of-smart-glasses/ | smart glasses for documentation | 4 | 0 | 0.00% | 3.0 |
 | https://glassesresearch.org/models/W610/resources/search-starting-points/ | ai68610 | 4 | 0 | 0.00% | 3.8 |
-| https://glassesresearch.org/docs/SDK_API_MATRIX/ | what sdks or apis are available for spectacles development? comparison | 4 | 0 | 0.00% | 4.0 |
 | https://glassesresearch.org/research/ | manufacturing challenges for smart glasses review | 4 | 0 | 0.00% | 4.5 |
 | https://glassesresearch.org/research/ | best sunglasses for developers | 4 | 0 | 0.00% | 6.8 |
 | https://glassesresearch.org/models/catalog/gls-0063/ | rokid rv203 | 4 | 0 | 0.00% | 7.5 |
@@ -40,6 +39,7 @@ Google Search Console page/query pairs for **2026-11-11 → 2026-12-08**.
 | https://glassesresearch.org/models/catalog/ | lunettes connectées | 3 | 0 | 0.00% | 7.3 |
 | https://glassesresearch.org/docs/SDK_API_MATRIX/ | what sdks or apis are available for spectacles development? recommendations | 3 | 0 | 0.00% | 7.7 |
 | https://glassesresearch.org/docs/community-research/cyanbridge/ | cyanbridge | 3 | 0 | 0.00% | 9.3 |
+| https://glassesresearch.org/guides/smart-glasses-for-developers/ | top smart glasses developers | 3 | 0 | 0.00% | 10.0 |
 | https://glassesresearch.org/models/catalog/gls-0043/ | google glass explorer edition | 2 | 0 | 0.00% | 1.5 |
 | https://glassesresearch.org/research/ | smart glasses for manufacturing companies | 2 | 0 | 0.00% | 1.5 |
 | https://glassesresearch.org/models/catalog/ | best glasses with ai? | 2 | 0 | 0.00% | 2.0 |
@@ -48,6 +48,7 @@ Google Search Console page/query pairs for **2026-11-11 → 2026-12-08**.
 | https://glassesresearch.org/models/catalog/ | sunglasses+scan | 2 | 0 | 0.00% | 3.5 |
 | https://glassesresearch.org/research/ | evaluate the lens studio company snap ar on smart glasses | 2 | 0 | 0.00% | 3.5 |
 | https://glassesresearch.org/ | x ray ar glasses | 2 | 0 | 0.00% | 4.0 |
+| https://glassesresearch.org/docs/SDK_API_MATRIX/ | what sdks or apis are available for spectacles development? comparison | 2 | 0 | 0.00% | 4.0 |
 | https://glassesresearch.org/guides/smart-glasses-with-displays/ | vision pro led display alternatives | 2 | 0 | 0.00% | 5.0 |
 | https://glassesresearch.org/models/PROFILES_OPEN_CAMERA/ | which systems provide frameless views when open? | 2 | 0 | 0.00% | 5.5 |
 | https://glassesresearch.org/research/populated/BOSE_FRAMES/ | frames bose | 2 | 0 | 0.00% | 5.5 |
@@ -57,7 +58,6 @@ Google Search Console page/query pairs for **2026-11-11 → 2026-12-08**.
 | https://glassesresearch.org/guides/bluetooth-smart-glasses/ | are ai glasses bluetooth enabled? | 2 | 0 | 0.00% | 7.0 |
 | https://glassesresearch.org/models/catalog/gls-0119/ | iristick g3 | 2 | 0 | 0.00% | 7.0 |
 | https://glassesresearch.org/models/catalog/gls-0184/ | rokid glass 3 | 2 | 0 | 0.00% | 7.0 |
-| https://glassesresearch.org/models/catalog/ | ai glasses | 2 | 0 | 0.00% | 7.5 |
 
 ## How to use this report
 
