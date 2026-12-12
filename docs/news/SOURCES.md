@@ -34,6 +34,10 @@ The weekly sweep starts here and expands outward. Primary sources establish what
 - [NVIDIA newsroom](https://nvidianews.nvidia.com/)
 - [Google Play](https://play.google.com/store/apps) and [Apple App Store](https://www.apple.com/app-store/) for companion-app versions and operators
 
+- [UHD World Association](https://www.theuwa.com/) — association standards publisher; its [November 23 AI-eyewear standards notice](https://www.theuwa.com/new-detail/972) links the issued general requirements and testing document.
+- [China Quality News](https://www.cqn.com.cn/) — secondary reporting on Chinese standards and regulatory developments; distinguish research roadmaps from adopted standards.
+- [VeriSilicon announcements](https://verisilicon.com/en/PressRelease/wearablesubsystem) — November 18, 2026 Nano-XR wearable subsystem announcement describes licensable camera, infrared sensing, display and graphics processing IP. Vendor architectural claims are not independently measured silicon performance or proof of a shipping glasses product.
+
 ## Research
 
 - [arXiv search: smart glasses](https://arxiv.org/search/?query=smart+glasses&searchtype=all)
