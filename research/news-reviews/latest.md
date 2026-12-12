@@ -1,21 +1,21 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-12T04:16:19.839361+00:00`
+Generated: `2026-12-12T08:51:36.631407+00:00`
 
 - Intake files inspected: **118**
-- Candidates retained in this review window/history: **3980**
+- Candidates retained in this review window/history: **3934**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 717
+- `adjacent_radar`: 705
 - `catalog_review`: 6
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 506
-- `rejected_noise`: 2704
-- `source_review`: 25
-- `watching`: 18
+- `needs_editorial_verification`: 504
+- `rejected_noise`: 2666
+- `source_review`: 30
+- `watching`: 19
 
 ## Action queue
 
@@ -65,12 +65,6 @@ Generated: `2026-12-12T04:16:19.839361+00:00`
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1850](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1850) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1895](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1895) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1899](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1899) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1562](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1562) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1563](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1563) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1565](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1565) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1566](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1566) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1567](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1567) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1568](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1568) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1569](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1569) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1570](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1570) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-dev.1571](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-dev.1571) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
@@ -271,6 +265,12 @@ Generated: `2026-12-12T04:16:19.839361+00:00`
 | high | needs_editorial_verification | direct | [SPECS \| AR Glasses \| Pre-Order Today](https://www.specs.com/smart-glasses/specs-27) | reachable (200) | research_news_review |
 | high | needs_editorial_verification | direct | [These New Smart Glasses From Solos Come With a Privacy Shield ... - WIRED](https://www.wired.com/story/these-new-smart-glasses-from-solos-come-with-a-privacy-shield-for-the-cameras/) | reachable (200) | research_news_review, model_catalog_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Ticket resale rules and a smart glasses ban in Parliament - Fun Kids Radio](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbG10cy1IYzdyNmRqTHJ0SEpfdkdoUXZ5ME9mVmJlVnIxZU0tVTJuR3M2b0JpNVJqX0EtWDdXUWM2dldwYXgyU0FUUkFpdlZGTlJ2VFQ1cFpCblhvX0h4Rm1PVHBLNmUtc3ZSSWUweGdxaG94U2tOUi0wMFdIaGY2UjFOeFdzQk9UbmlObE96aXBtV0g2V0QxZDJ5ODk1MjltTVM0bjhIWHNqQjZjeTluOEJfdk1GSVFtMWsyT1VkRkw?oc=5) | reachable (200) | research_news_review, policy_privacy |
+| high | needs_editorial_verification | direct | [U.S. workplaces restrict smart glasses over privacy and security concerns - Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQVRGeHdNaW8wODdyaWFRTXZVTkdwUDRPR051a3YzbV9GYlJPemVhZmlIT1FGek9fdWp5alJaSTJpZ0NDcmVDdEJXMDlNdDhORWctN3JqMll2X19tYU1jUkNjX0VuenI0cWVPdDlfOEI0Q1ZBTG1qc1JkbFZuVzlodHZReHpVa2JD0gGcAUFVX3lxTE1pdlN4YWdYdXlSUTRsU2xfcTBoTkgxNVF4clk0d0VoNG9wMEtHWXZUdllDM09mNlBrNHlmWklzaUU0OVE3X2dBOW8wLXNraDZWaU9LRnA4YWwzcnJUbDVLaVBManJWcWdZVEtvN095VlVRNDF6RzJVU3hzS1hFQWdqQkc5ME9VODhIOWJpTXdaUzFhZEl0SDNVM2k1OQ?oc=5) | reachable (200) | research_news_review, policy_privacy |
+| high | needs_editorial_verification | direct | [UK Faces Calls to Ban Smart Glasses Ahead of Apple’s 2027 Launch - The Mac Observer](https://news.google.com/rss/articles/CBMingFBVV95cUxNMlpzT1ZFcVFQZkFHYlkxQTdBUTZaakN1ajRReFZDWHlxLWdlMlJCd0xlNjdjSG82S2VTNDlWTlNNdHZTbTJjQWdyNGZPZ2ViZVVMektkU3VxMGd0TmNWOXBSazI3ZjF4OEpKRTI3ZzdkWEIta2dubGdwQUFiYWpRUEZTRWs2cFNtVngwTlF1YzNGNGlLS2VVcXpTbEN2QQ?oc=5) | reachable (200) | research_news_review, model_catalog_review, policy_privacy |
+| high | needs_editorial_verification | direct | [UK may ban smart glasses as worldwide backlash continues ahead of Apple’s launch - 9to5Mac](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdzBIakIxQ2ZLM1k4MU9wQm11YV9oRE5wUXNDQklpdDFlSUFnU3ItVC1vS0tBd3labWw5TGtCeWw2eVd5X1ZMMjBOSlVKTmZnb1NidzVTLS1lbE9rMnAtalphSDBDeXZhTDhTcVlWem5ydHg2UHN4dk5FNEV0UWRER1pfTlQzcko1MVhCTThLNmxTRTRVVHg1d0VrS2Z2X2daVC03cnZQV3dXMHQxeVA1Wg?oc=5) | reachable (200) | research_news_review, model_catalog_review, policy_privacy |
+| high | needs_editorial_verification | direct | [UK Parliament Bans Smart Glasses Over Privacy, Security Concerns - Brand Icon Image](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc2d1cXd0TVRVRWFmdVp1NjZGNW9BSkd6d0llb1B0VXRMNnZPU3g1TENUclhQaXAybi1KQjg0UUgyZW0xOUNwUDRmcFllcnVud0lDUlYwSHY4THloNk1BNlBKTzdWSG9RSXB1Mkh2ZDh0M2dPMVhRSnMxTmR4cTB2NUNPRGRlS0Ro?oc=5) | reachable (200) | research_news_review, policy_privacy |
+| high | needs_editorial_verification | direct | [UK Parliament Bans Smart Glasses Over Security And Privacy Concerns - WE News English](https://news.google.com/rss/articles/CBMimgFBVV95cUxPV1RYdkZaRU4wVEdyRE5oaUJ0MVFJYWZlel9vem9nMWdTck5uWnpfV1BWWVpUYkxXNWhkeFpORnh0dFpaeU5xZ2FrZ0ZqSTQwOFhNckVZc2dOZjRfa0pjTUlOV0RZS1BhMjBHWXh3WEFCSlJTOXNvTnRfekJ1d0gxczJ2QmN1bGlCbzY4Z2Jmd3lXZW9reXlXaUx3?oc=5) | reachable (200) | research_news_review, policy_privacy |
+| high | needs_editorial_verification | direct | [Up to 25% off Ray-Ban, Oakley, and Meta smart glasses, but these deals end soon - TechRadar](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeGp0bGNhVGJRUHNWcGxyWkF4RExwenZ5SGRoUGVaOWZNQnBwaDVPLThOYnhJa25RSnVxcUlXNHlXVzhDVFUxNlYySk1qLU5RV2RybzVQM09Hb3R0RkxDY21DVUlScEdOOUE5TnFVTFZqZlZqRXRRMHlFMXdISVRxdlpvazc0SVBwNmc0Q1g1Rkd3SjRlS2dKRXBDampEYUlINXEyT1RXdU1rSHlvY0NPRk9FMEt6N0FsWDZRaU1RYnFoa0V6UGd1NHNXaS1fdHVG?oc=5) | reachable (200) | research_news_review, policy_privacy |
 
 ## Meaning of states
 
