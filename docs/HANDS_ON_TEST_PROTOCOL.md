@@ -4,6 +4,14 @@ The report card is only as useful as the evidence beneath it. This protocol defi
 
 The protocol is designed to separate **manufacturer claims**, **independent observations**, and **hands-on verified results**.
 
+## External standards reference (documentary evidence)
+
+The UHD World Association (UWA) published **T/UWA 054.2-1-2026**, a consumer AI-eyewear general requirements and test-methods association standard, on November 23, 2026. See the [issuer notice](https://www.theuwa.com/new-detail/972) and [standard PDF](https://www.theuwa.com/upload/ueditor/file/20261123/1795414624199330/69d8002399da1379349f6647c29265f3.pdf) (cover, scope and §5.2 reviewed December 10).
+
+For future method alignment, compare its camera requirements (§5.2.1) with section 7 below, and its near-eye display requirements (§5.2.2) with section 9. The camera table distinguishes recommended stabilization from mandatory requirements; do not treat that recommendation as an automatic failure. Optical measurements such as angular pixel density, field of view, luminance and uniformity require suitable instruments and documented conditions. Map the remaining clauses and test procedures before claiming method equivalence. This is a reference, not an adoption of the standard, a legal determination, a certification, or a measured device result. Our existing hands-on scores are unchanged.
+
+Separately, [China Quality News reported a Shenzhen standards-system research roadmap on November 27](https://www.cqn.com.cn/cj/content/2026-11/27/content_9182754.htm). Its proposed common battery, thermal, weight, AI and interaction test conditions are relevant to comparability. The underlying roadmap was not retrieved; do not confuse proposed work with the published UWA document or an enacted requirement.
+
 ## 1. Identify the exact device
 
 Record:
