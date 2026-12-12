@@ -1,6 +1,6 @@
 # Question Discovery — Latest
 
-Generated: **2026-12-11T03:33:45+00:00**
+Generated: **2026-12-12T03:26:01+00:00**
 
 - Published evidence-backed answers: **233** (minimum **1000**, no ceiling)
 - Remaining to minimum: **767**
