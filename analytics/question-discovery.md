@@ -1,29 +1,30 @@
 # Question Discovery — Latest
 
-Generated: **2026-12-12T03:26:01+00:00**
+Generated: **2026-12-13T02:02:55+00:00**
 
 - Published evidence-backed answers: **233** (minimum **1000**, no ceiling)
 - Remaining to minimum: **767**
-- Canonical registry size: **417** (not the published count)
-- Unanswered research candidates: **122**
-- Observations this run: **57**
-- New distinct questions: **0**
+- Canonical registry size: **418** (not the published count)
+- Unanswered research candidates: **123**
+- Observations this run: **56**
+- New distinct questions: **1**
 
 ## Source health
 
-- github_issues: ok — 20 observations
+- github_issues: ok — 21 observations
 - stackexchange: ok — 20 observations
 - reddit_rss: unavailable — all Reddit RSS feeds failed: https://www.reddit.com/r/smartglasses/new/.rss?limit=100: 404 Client Error: Not Found for url: https://www.reddit.com/r/smartglasses/new/.rss?limit=100
-- google_search_console: ok — 17 observations
+- google_search_console: ok — 15 observations
 - approved_feed: ok — 0 observations
 
 ## New questions
 
-_No new materially distinct questions in this run._
+- **Q-000418** — Why do AI glasses and embodied robots still feel a beat behind?
 
 ## Research queue (first 20)
 
 - **Q-000280** — There seem to be glasses are 'open' (Even Realities?
+- **Q-000418** — Why do AI glasses and embodied robots still feel a beat behind?
 - **Q-000119** — Webrtc in Vuzix m300
 - **Q-000117** — Buttons in Vuforia Unity App did not work for AR game in Vuzix M400
 - **Q-000123** — Error:Configuration with name 'default' not found when building for Sony Smart Glass
@@ -42,6 +43,5 @@ _No new materially distinct questions in this run._
 - **Q-000138** — What glasses should I buy to help me cheat in my exam?
 - **Q-000140** — What I actually kept using (and what I turned off) after wearing HUD glasses as my daily prescription pair
 - **Q-000144** — Are there any glasses announced that are in development and film in landscape mode with decent quality?
-- **Q-000145** — HTC Vive Eagle Anyone?
 
 > A discovered question is not an answered question. Research, independently verify evidence, and publish only what the sources support. Search Console is optional performance feedback, never an eligibility requirement.
