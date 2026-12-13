@@ -1,9 +1,9 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-13T18:33:12.596681+00:00`
+Generated: `2026-12-13T19:35:31.475805+00:00`
 
-- Intake files inspected: **112**
-- Candidates retained in this review window/history: **3663**
+- Intake files inspected: **113**
+- Candidates retained in this review window/history: **3664**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
@@ -12,10 +12,10 @@ Generated: `2026-12-13T18:33:12.596681+00:00`
 - `catalog_review`: 6
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 501
+- `needs_editorial_verification`: 503
 - `rejected_noise`: 2417
-- `source_review`: 32
-- `watching`: 19
+- `source_review`: 30
+- `watching`: 20
 
 ## Action queue
 
@@ -211,6 +211,7 @@ Generated: `2026-12-13T18:33:12.596681+00:00`
 | high | needs_editorial_verification | direct | [Amazon to launch Alexa-powered mobile devices in 2027, also hints at new smart glasses - Digit](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd0hiYm9ELTFqZmNfZ0stWW8yZW9DZ2wzcUUwRy1tVFRkZ09lZElXVkZ3czNFSHBuRzhySGg0OUI3Q2RLX2VFSTlRSGRZamhZRlAwVWlDQ1hKc2tqa1RkX3NuNGZfa2czYmNJWGlZa3RXT0FVOFhPSS0wZVFfNjhEZExtU084a0l6MGFkcGNKQWx6VXhSWGdEMXQxclNXYVJpVUU0OF9uOEkycFNrUjVRYThqOWJXUkRFdGZpNjBHa2xUZ9IByAFBVV95cUxPbjZZMzViSGE0UGNxWDVUOVdoYVQ1UVVXZ0V3c3FaYUJOV2c4VTdJa1ZPdjNmM29Vb09KU1IyUDJmaGt2NksyeWFlVUdDYlRmZmFLTzNsTTc5TEdNN1RRN1JIR2lTR2N2bzVLRGVSWjZCTFdFaTZ3MHA3ZVJIVTU4Q0trRHdYR3Zvc1pTTEFfZ2tpOWlRZDZSdy1tYl9nS1hqVjVuWjZUSFA2bUJ0QnBmOFJkLUU0eXlHNm43RXA5S1dBVlp5N0NSVg?oc=5) | reachable (200) | research_news_review, model_catalog_review, retail_rebrand_review |
 | high | needs_editorial_verification | direct | [Apple smart glasses 2027: Siri has to carry the launch - Gadget Flow](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RQzctc2dEVVNSb29hMXl3Wko3S1hWMndpOVUzVWRfdmE2MEs2RXJFVE54ZkY1aVJvYXJ4dTVLUzdodzcwRXlIRzQ4UV9rLTV2OGlWQ3p6SHZ3TnhyOS1rYUpnOFJxWjQ?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [AR Glasses – XREAL US Shop](https://us.shop.xreal.com/collections/ar-glasses) | reachable (200) | research_news_review |
+| high | needs_editorial_verification | direct | [BAN ON SMART GLASSES: The government’s concerns about the misuse of camera-enabled smart glasses for covert recording and invasion of privac](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e53c3c7b74c11b608be4140649ee6&url=https%3a%2f%2fepaper.dawn.com%2fDetailImage.php%3fStoryImage%3d13_12_2026_007_011&c=2951923262072830890&mkt=en-us) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Blind Veterans in El Paso Receive Free Ray-Ban Meta AI Glasses at Warrior Allegiance Event - Wisevoter](https://news.google.com/rss/articles/CBMilgFBVV95cUxNbnlmdUM3UVlHRlN5bGxLTG9MTkpvd2NzRVpaRjhDd0tYcjZndHRDYng1YnBFbFpkM3VWOTBoRGlXa1BvSlRZVldINC1SUi1wTXgzUUJBZ0ROcVhFRFotd284Ti1xTVBNVWVkbkJFcUdoemIzeVdoY2F3T0ZnVEY4NUxuZGdpT0w2ZGU5TW9vS1RfZmVWdWc?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Britain Bans Smart Glasses from Parliament Over Privacy and Security Concerns - https://newsalert.com.pk/](https://news.google.com/rss/articles/CBMihwFBVV95cUxQbVZ0WFk3YVRvUm44QTJycjNnUEJlcmNSdnQ2aGd1ZjEtXzJSd2ZZOV9KX3plWmpHUm01UnJ1SXY4dUVEdGdNUF9mZmlDYUdvSnhqcU5sWVBmQ19XczNUTVQyRk9vVTRyanpDdkFWR0p4eWFUQUZSQ0pCZGVyY3RZSTVHbXpYSlU?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Digital Trends 3d ago From courtrooms to classrooms, the movement to ban smart glasses keeps spreading](https://www.digitaltrends.com/wearables/from-courtrooms-to-classrooms-the-movement-to-ban-smart-glasses-keeps-spreading/) | reachable (200) | research_news_review, policy_privacy |
@@ -270,7 +271,6 @@ Generated: `2026-12-13T18:33:12.596681+00:00`
 | normal | needs_editorial_verification | direct | [Xiaomi AI Glasses Pro launching this week, brings 4K vlogging, eye tracking, and bigger camera sensor - Gizmochina](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN29UOGZZTnphejZHX1VDZHJHYi1ZZEMwYkVsQ3BpR3dhbXRnOVJicW4zUlcwd2U3LXRqNXJmLXRvSVNiU0ZGZVRhcjNRX2M2MU9DUFB4cG5lejRQT29pVlM3UHV2U1d5cWdsZUctQWNhRTVtMlU0TlVsaU5PMTB1c2M4RVdSSVVYRmlKRTc3MUt5NXFfMzlYUTkwSlJYVHRoYmFaeU1PVmU?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Xiaomi launches AI Glasses Pro with 50MP camera, 4K video and eye tracking - TechNode](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMTluRFQ0WFFwWGdmQmhsN3hmWG85alFwVGllbEF1THdfVVZHeVgwWDRMUlBFRGJWSW1UcDVpamxfc1lFU0VFeV9zWExSSENEdkM0VVJ0Wld0LWwxZUpJanBLbEY4UHVWblNYR3dVV1BQU1A1dy04SkZ5ZnR1OFp0SExQNE1QSVViODNEbTBpbmN0emFuc3ZZdDVtY1ZPWC1hMkh0cXNkSWZGZw?oc=5) | reachable (200) | research_news_review, report_card_evidence |
 | normal | needs_editorial_verification | direct | ['이대 출신' 이현이, AI 안경 사용 후 황당⋯"어떻게 커닝 하는 거냐" - 이투데이](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JdHlNN0dlOUNDa3JjT3Y2S1plQ2R4Q3BCMDFhUVBUZ0FWMUUweDJfSzB0WjFqRDNWdjM1R25EOXBmRWx3NzhIWVAySUVvMmNUeHRscw?oc=5) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [6 Smart Glasses Arrivals In 2026 That Upend Wearables - Here’s What ...](https://glassalmanac.com/6-smart-glasses-arrivals-in-2026-that-upend-wearables-heres-what-changes/) | reachable (200) | research_news_review, development_hacking, policy_privacy |
 
 ## Meaning of states
 
