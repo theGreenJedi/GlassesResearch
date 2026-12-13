@@ -1,40 +1,42 @@
 {
   "schema": 3,
-  "discovered_utc": "2026-12-13T01:19:03.065954+00:00",
-  "candidate_count": 57,
-  "classifier_irrelevant_count": 41,
+  "discovered_utc": "2026-12-13T08:15:42.823519+00:00",
+  "candidate_count": 59,
+  "classifier_irrelevant_count": 42,
   "precision_rejected_count": 0,
   "channel_counts": {
     "adjacent": 16,
-    "broad_web": 32,
+    "broad_web": 36,
     "community": 1,
     "developer": 9,
-    "research": 2,
-    "retail": 2
+    "retail": 1
   },
   "relationship_counts": {
-    "direct": 1,
+    "direct": 2,
     "enabling": 0,
     "adjacent": 15,
     "speculative": 0,
-    "irrelevant": 41
+    "irrelevant": 42
   },
   "type_counts": {
-    "video": 7,
-    "news": 39,
-    "research": 2,
-    "tool": 12,
-    "sdk": 10,
+    "model": 6,
+    "video": 3,
+    "news": 22,
+    "research": 1,
+    "tool": 8,
+    "sdk": 9,
     "policy": 1,
     "retail": 2,
-    "rumor": 1
+    "teardown": 2,
+    "community": 22
   },
   "routing_counts": {
     "adjacent_radar": 15,
-    "deep_research": 1,
-    "development_hacking": 2,
-    "reject_noise": 41,
-    "research_news_review": 16
+    "development_hacking": 1,
+    "model_catalog_review": 5,
+    "reject_noise": 42,
+    "research_news_review": 17,
+    "retail_rebrand_review": 1
   },
   "policy": {
     "collection": "high recall across ordinary search surfaces",
@@ -48,17 +50,19 @@
   "collector_errors": [],
   "candidates": [
     {
-      "id": "a251041372a9adce",
-      "title": "META AI ASSISTANT",
-      "url": "https://ai.meta.com/meta-ai/assistant/",
-      "summary": "Meta AI is your free personal AI chatbot and assistant. Ask questions, do research, shop, and complete tasks in app, on the web, in AI glasses & in Meta apps.",
-      "discovery_channel": "broad_web+research",
-      "query": "Meta NameTag smart glasses; Meta NameTag biometrics",
+      "id": "0ae917d2f1b75dda",
+      "title": "Open Source Smart Glasses With a Display (2026)",
+      "url": "https://www.arcompare.com/best/open-source/",
+      "summary": "Open source smart glasses with a display is a short, honest list in 2026: one pair in this catalog ships today with genuinely open hardware and code — the Brilliant Labs Halo, whose maker publishes its design files and source on GitHub — and its discontinued predecessor, the Frame, remains the best-documented open SDK story in the category ...",
+      "discovery_channel": "broad_web",
+      "query": "open source smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 3,
+      "materiality_score": 5,
       "keyword_hits": [
-        "research"
+        "github",
+        "open source",
+        "sdk"
       ],
       "status": "candidate",
       "disposition": "collected",
@@ -68,31 +72,64 @@
       "attribution_required": false,
       "relationship": "direct",
       "content_types": [
-        "research",
-        "tool"
+        "model",
+        "tool",
+        "sdk"
       ],
-      "primary_type": "research",
+      "primary_type": "model",
       "routing_targets": [
         "research_news_review",
-        "development_hacking",
-        "deep_research"
+        "model_catalog_review",
+        "development_hacking"
+      ],
+      "triage_priority": "high",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: brilliant labs, smart glasses",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "2c590789c3189fe2",
+      "title": "MIRA: AI Smart Glasses & Ring | Welcome to Your Second Brain",
+      "url": "https://trymira.com/",
+      "summary": "MIRA smart glasses and ring: live captions, translation in 60+ languages, instant answers and searchable memory of your conversations. No camera, audio never saved.",
+      "discovery_channel": "broad_web+retail",
+      "query": "AI glasses; AI glasses site:targetoptical.com; AI glasses site:visionexpress.com",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review"
       ],
       "triage_priority": "normal",
       "publication_eligible": true,
-      "publication_gate_reason": "explicit smart-glasses/eyewear signals: ai glasses",
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: smart glasses",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "e734cf41159fbadb",
-      "title": "Allergic Emergency Medications | AAAAI",
-      "url": "https://www.aaaai.org/tools-for-the-public/drug-guide/allergic-emergency-medications",
-      "summary": "AAAAI experts offer information on medications used to treat anaphylaxis.",
+      "id": "710bbb22f59588cc",
+      "title": "Goldsmith Oversize Faux Leather Bomber Jacket - Nordstrom",
+      "url": "https://www.nordstrom.com/s/princess-polly-goldsmith-oversize-faux-leather-bomber-jacket/7913244",
+      "summary": "Free shipping and returns on Goldsmith Oversize Faux Leather Bomber Jacket at Nordstrom.com. Go for an edgy look in this faux-leather bomber jacket sporting a glossy texture, an oversized fit and casual-cool ribbed trim.",
       "discovery_channel": "adjacent",
       "query": "hearable AI interface",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
+      "materiality_score": 2,
+      "keyword_hits": [
+        "shipping"
+      ],
       "status": "candidate",
       "disposition": "collected",
       "evidence_class": "secondary",
@@ -101,11 +138,12 @@
       "attribution_required": false,
       "relationship": "adjacent",
       "content_types": [
-        "news"
+        "model"
       ],
-      "primary_type": "news",
+      "primary_type": "model",
       "routing_targets": [
         "research_news_review",
+        "model_catalog_review",
         "adjacent_radar"
       ],
       "triage_priority": "low",
@@ -114,16 +152,18 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "f325c7aa283144ae",
-      "title": "Anaphylaxis - Diagnosis and treatment - Mayo Clinic",
-      "url": "https://www.mayoclinic.org/diseases-conditions/anaphylaxis/diagnosis-treatment/drc-20351474",
-      "summary": "Many people at risk of anaphylaxis carry an autoinjector. This device is a combined syringe and concealed needle that injects a single dose of medication when pressed against the thigh. Replace epinephrine before its expiration date, or it might not work properly.",
+      "id": "5e2976975fc36828",
+      "title": "Men's Blue Suede Jackets - Nordstrom",
+      "url": "https://www.nordstrom.com/browse/men/clothing/coats-jackets/suede-jackets?filterByColor=blue",
+      "summary": "Discover a stylish selection of men's blue suede jackets at Nordstrom with free shipping and returns available.",
       "discovery_channel": "adjacent",
       "query": "hearable AI interface",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
+      "materiality_score": 2,
+      "keyword_hits": [
+        "shipping"
+      ],
       "status": "candidate",
       "disposition": "collected",
       "evidence_class": "secondary",
@@ -132,11 +172,12 @@
       "attribution_required": false,
       "relationship": "adjacent",
       "content_types": [
-        "news"
+        "model"
       ],
-      "primary_type": "news",
+      "primary_type": "model",
       "routing_targets": [
         "research_news_review",
+        "model_catalog_review",
         "adjacent_radar"
       ],
       "triage_priority": "low",
@@ -145,16 +186,18 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "10e5901be5b1c6e2",
-      "title": "Anaphylaxis Action Plan - Asthma and Allergy Foundation of America",
-      "url": "https://aafa.org/allergies/allergy-treatments/anaphylaxis-action-plan/",
-      "summary": "Epinephrine is the only proven treatment for anaphylaxis to reduce the risk of hospital stays or even death. The Asthma and Allergy Foundation of America has conducted or supported many studies on anaphylaxis.",
+      "id": "dfcdc1a3dcb057cf",
+      "title": "Shop Schott NYC Online | Nordstrom",
+      "url": "https://www.nordstrom.com/brands/schott-nyc--67426",
+      "summary": "Find the latest selection of Schott NYC in-store or online at Nordstrom. Shipping is always free and returns are accepted at any location. In-store pickup and alterations services available.",
       "discovery_channel": "adjacent",
       "query": "hearable AI interface",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
+      "materiality_score": 2,
+      "keyword_hits": [
+        "shipping"
+      ],
       "status": "candidate",
       "disposition": "collected",
       "evidence_class": "secondary",
@@ -163,11 +206,12 @@
       "attribution_required": false,
       "relationship": "adjacent",
       "content_types": [
-        "news"
+        "model"
       ],
-      "primary_type": "news",
+      "primary_type": "model",
       "routing_targets": [
         "research_news_review",
+        "model_catalog_review",
         "adjacent_radar"
       ],
       "triage_priority": "low",
@@ -176,166 +220,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "de4af02ed284e585",
-      "title": "Anaphylaxis Emergency Kit Contents | FAACT - foodallergyawareness.org",
-      "url": "https://www.foodallergyawareness.org/food-allergy-and-anaphylaxis/treatment-and-management/emergency-kit-contents",
-      "summary": "Medications that can be used to treat anaphylaxis include epinephrine, antihistamines, albuterol, and steroids. Learn what your emergency kit should contain.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "03696d9d36cd4354",
-      "title": "Anaphylaxis: Causes, Symptoms, Diagnosis & Treatment",
-      "url": "https://my.clevelandclinic.org/health/diseases/8619-anaphylaxis",
-      "summary": "Anaphylaxis is a severe and life-threatening allergic reaction. It causes difficulty breathing. Treatment involves using an epinephrine injector.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "76746f9aa6f4046e",
-      "title": "Approvals",
-      "url": "https://approvals.teams.microsoft.com/",
-      "summary": "Manage and track approvals seamlessly through Microsoft Teams with the Approvals app, streamlining workflows and enhancing collaboration for better productivity.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "tool"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "research_news_review",
-        "development_hacking",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "93423b161e239e05",
-      "title": "Emergency treatment of anaphylaxis: concise clinical guidance",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9345203/",
-      "summary": "Correct posturing is essential in the treatment of suspected anaphylaxis: changes in posture from supine to standing are associated with cardiovascular collapse and death. Intramuscular (IM) adrenaline is the most important treatment of anaphylaxis and should be given as early as possible.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "b581777a08d5c81c",
-      "title": "List of 13 Anaphylaxis Medications Compared - Drugs.com",
-      "url": "https://www.drugs.com/condition/anaphylaxis.html",
-      "summary": "Compare risks and benefits of common medications used for Anaphylaxis. Find the most popular drugs, view ratings and user reviews.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "18cafa3a3a9217aa",
-      "title": "Microsoft Teams",
-      "url": "https://teams.microsoft.com/",
-      "summary": "Microsoft Teams ... Microsoft Teams",
+      "id": "1e8d6ab85a4db88d",
+      "title": "2025-2026 Premier League Stats - FBref.com",
+      "url": "https://fbref.com/en/comps/9/2025-2026/2025-2026-Premier-League-Stats",
+      "summary": "Check out 2025-2026 for the Premier League Stats season.",
       "discovery_channel": "adjacent",
       "query": "electrochromic eyeglass lenses",
       "source": "Bing web RSS",
@@ -363,12 +251,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "44cc8603faf9a7fd",
-      "title": "Mnemonic for treatment of anaphylaxis - PubMed",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/2595435/",
-      "summary": "South Med J. 1989 Dec;82 (12):1588. doi: 10.1097/00007611-198912000-00039.",
+      "id": "c5e70ce4b1c37eab",
+      "title": "Cities Near Me - Ontario, California | Travelmath",
+      "url": "https://www.travelmath.com/cities-near/Ontario,+CA",
+      "summary": "Find the top 15 cities, towns, and suburbs near Ontario, CA, like Upland and Montclair, and explore the surrounding area for a day trip.",
       "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
+      "query": "near-eye display optics",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -394,12 +282,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "4e316b01f7473305",
-      "title": "Mnemonic to remember Anaphylaxis treatment - CoffeeClinicals",
-      "url": "https://coffeeclinicals.com/mnemonic-to-remember-anaphylaxis-treatment/",
-      "summary": "Epinephrine remains the main, number one treatment that acts fast to prevent cardiorespiratory disaster. A quick intramuscular jab on the thigh with an Epi-Pen is a lifesaver.",
+      "id": "b6d2d0f5ea1f33dd",
+      "title": "Cities Nearby Ontario, California, United States",
+      "url": "https://www.thecitiesnow.com/united_states/california/ontario",
+      "summary": "Find five hundred cities near Ontario, California, United States from closest to farthest by distance. Distances from Ontario to nearby cities are shown in miles, kilometers (km) and nautical miles (nm).",
       "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
+      "query": "near-eye display optics",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -425,72 +313,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "4badd2d6a407c12e",
-      "title": "MSAL IFrame - admin.teams.microsoft.com",
-      "url": "https://admin.teams.microsoft.com/index_msalredirect.html",
-      "summary": "Sign in to access the Microsoft Teams admin center and manage your account settings.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "dcefadfb0c67e6ac",
-      "title": "SAFE-BBOP! - A mnemonic for anaphylaxis management in the emergency ...",
-      "url": "https://iem-student.org/2019/12/11/a-mnemonic-for-anaphylaxis-management/",
-      "summary": "Following the diagnosis of anaphylaxis, epinephrine should be administered promptly, as delayed administration has been associated with increased mortality (1-4).",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "69822de698aad64a",
-      "title": "Share to Microsoft Teams",
-      "url": "https://teams.microsoft.com/share",
-      "summary": "Share content directly to Microsoft Teams for seamless collaboration and communication.",
+      "id": "8c34a16fdcb9f1a2",
+      "title": "England Premier League 2025-2026 League Statistics & Trends",
+      "url": "https://www.worldsoccerdata.com/stats/england/premier-league/league-stats/2025",
+      "summary": "The 2025-2026 Premier League season is broken down here through first-half and second-half output, goal timing, comeback patterns, late-goal pressure and team-level split performance.",
       "discovery_channel": "adjacent",
       "query": "electrochromic eyeglass lenses",
       "source": "Bing web RSS",
@@ -518,10 +344,73 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "f476cd8d5dec00d0",
-      "title": "SIP Gateway User Portal",
-      "url": "https://portal.sdg.teams.microsoft.com/",
-      "summary": "Access and manage SIP Gateway features for Microsoft Teams, enabling seamless integration of compatible SIP devices with your corporate credentials.",
+      "id": "7f77bf02e643b26f",
+      "title": "Men's Bomber Jackets - Nordstrom",
+      "url": "https://www.nordstrom.com/browse/men/clothing/coats-jackets/bomber-jackets",
+      "summary": "Men's Bomber Jackets All Coats & Jackets Men's Sale Coats & Jackets Under $200 New Arrivals Athletic Bomber Chore & Utility Corduroy Denim Fleece Leather & Faux Leather Long Coats Overcoats & Peacoats Parkas Puffer & Down Quilted Raincoats Shirt Jackets Suede Trench Varsity Vests Windbreakers Wool 557 items Sort: Featured",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "research_news_review",
+        "retail_rebrand_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6b4a155cb24dedff",
+      "title": "Men's Leather & Faux Leather Jackets - Nordstrom",
+      "url": "https://www.nordstrom.com/browse/men/clothing/coats-jackets/leather-jackets",
+      "summary": "Find a great selection of Men's Leather & Faux Leather Jackets at Nordstrom.com. Shop for top brands including Cole Haan, Levi's, Burberry and more.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "05b913f25e7178bd",
+      "title": "Premier League 2025-26: Table, Results & Goal Stats",
+      "url": "https://www.myfootballfacts.com/premier-league/all-time-premier-league/tables-stats/premier-league-scores-table-goal-stats-2025-26/",
+      "summary": "The 2025-26 Premier League season in numbers: every result, the table and the goal statistics, from the 15 August 2025 kick-off to 24 May 2026.",
       "discovery_channel": "adjacent",
       "query": "electrochromic eyeglass lenses",
       "source": "Bing web RSS",
@@ -549,108 +438,168 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "a07af2281371b337",
-      "title": "Easy German - YouTube",
-      "url": "https://www.youtube.com/channel/UCbxb2fqe9oNgglAoYqsYOtQ",
-      "summary": "Learn German naturally with real conversations and subtitles! Easy German is the world’s largest YouTube channel for learning German. We help beginners, intermediate and advanced learners ...",
+      "id": "e01990be9a07a282",
+      "title": "Premier League 2025/2026 – Results, Table & Stats - FootballDatabase",
+      "url": "https://www.footballdatabase.eu/en/competition/overall/22323-premier_league/2025-2026",
+      "summary": "Get fixtures, results, rankings and all statistics of Premier League for the 2025/2026 season",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "2798225635042bb8",
+      "title": "Premier League stats for 2025 - players and teams - FotMob",
+      "url": "https://www.fotmob.com/leagues/263/stats/premier-league?season=2025",
+      "summary": "Premier League statistics for 2025 with top scorers, assist leaders, player ratings, clean sheets and detailed performance data for every team.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "0c093fd93f3e1df3",
+      "title": "Premier League Stats | Opta Analyst",
+      "url": "https://theanalyst.com/competition/premier-league/stats",
+      "summary": "Comprehensive Premier League stats and data analysis.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "72842b1526dfe80c",
+      "title": "Premier League Top Scorers & Most Goals | Premierleague.com",
+      "url": "https://www.premierleague.com/en/stats/top/players/goals/2025-26",
+      "summary": "Some statistics are not available prior to the 2006/07 season. Click here for more details.→",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1e16a4e623cc72f4",
+      "title": "Women's Silk Bomber Jackets - Nordstrom",
+      "url": "https://www.nordstrom.com/browse/women/clothing/coats-jackets/bomber-jackets?filterByMaterial=100-silk",
+      "summary": "Find a great selection of Women's Silk Bomber Jackets at Nordstrom.com. Find faux fur, leather, suede jackets, cropped styles, and more. Shop from top brands like Levi's, Vince, and more.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "2ee7188ce3bc1c35",
+      "title": "30 Best Pokémon Gifts for Kids, Collectors, and Card Players",
+      "url": "https://www.goodhousekeeping.com/holidays/gift-ideas/a74520363/pokemon-gift-ideas/",
+      "summary": "For those who find collecting cards as the main appeal of Pokémon, this is a \"wow\" gift. It comes with nine booster packs and a full-art foil promo card. The set also comes with loads of...",
       "discovery_channel": "developer",
       "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "video",
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "video",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "ef4d2dee8a81e687",
-      "title": "Essential '90s R&B - YouTube Music",
-      "url": "https://music.youtube.com/playlist?list=RDCLAK5uy_ne3DJMol0EVIfwcuZnx2hQak0q6EbeBlY",
-      "summary": "Playlist • YouTube Music R&B defined American mainstream music throughout the '90s. Here are key tracks from R&B's most vital decade.",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "video",
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "video",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "e8b924c79964ddd7",
-      "title": "HONG KONG - YouTube",
-      "url": "https://www.youtube.com/hongkong",
-      "summary": "Come for one reason, stay for a thousand more. “Only in Hong Kong” invites you into the unique stories, experiences and moments of this Asia’s World City. From world-class mega events to ...",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "video",
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "video",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "006a16203c9e89b6",
-      "title": "Schadenfreude of the day: Rutgers dies on a buzzer beater",
-      "url": "https://westvirginia.forums.rivals.com/threads/schadenfreude-of-the-day-rutgers-dies-on-a-buzzer-beater.329761/",
-      "summary": "Probably a poor decision by #2 for Rutgers to help against a 7 footer trying to drive the lane instead of guarding a 40% 3-point shooter.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 3,
@@ -676,10 +625,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "b55b8f3382409ba6",
-      "title": "Sweden - YouTube",
-      "url": "https://www.youtube.com/Sweden",
-      "summary": "Welcome to Sweden's official YouTube channel. Find out all about Sweden and Swedes – and be inspired. Subscribe to stay tuned! For more, visit us on our other channels, see links below ...",
+      "id": "5d75fd76e41ded25",
+      "title": "30 best Pokémon gifts to give fans in 2026 | CNN Underscored",
+      "url": "https://www.cnn.com/cnn-underscored/gifts/best-pokemon-gifts",
+      "summary": "Our Pokémon expert found the 30 best Pokémon gifts, from video games to trading cards, for any fan on your list that’ll have them wanting to catch ‘em all.",
       "discovery_channel": "developer",
       "query": "Everysight Maverick SDK",
       "source": "Bing web RSS",
@@ -708,10 +657,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "b1afe1f1a9dc1124",
-      "title": "The Why Files - YouTube",
-      "url": "https://www.youtube.com/thewhyfiles",
-      "summary": "The Why Files is a channel for people who are fascinated (obsessed) with mysteries, myths, legends and conspiracies. We tell stories, seek the truth, and have a few laughs along the way. 📬 ...",
+      "id": "fdacbf799ae62e52",
+      "title": "Amazon.com: Pokemon Card Gift Set",
+      "url": "https://www.amazon.com/pokemon-card-gift-set/s?k=pokemon+card+gift+set",
+      "summary": "Pokémon TCG: 100 Card Bundle with Legendary Ultra Rare Cards & LCC Deck Box Includes 100 Assorted Pokémon TCG Cards, 1 Double Rare Legendary Card and an LCC Deck Box for Storage, Trading and Collecting",
       "discovery_channel": "developer",
       "query": "Everysight Maverick SDK",
       "source": "Bing web RSS",
@@ -726,11 +675,11 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "video",
         "tool",
-        "sdk"
+        "sdk",
+        "retail"
       ],
-      "primary_type": "video",
+      "primary_type": "tool",
       "routing_targets": [
         "reject_noise"
       ],
@@ -740,29 +689,61 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "ffcb285f51ca5a57",
-      "title": "UNITED STATES PATENT AND TRADEMARK OFFICE BEFORE THE DIRECTOR OF THE ...",
-      "url": "https://foiadocuments.uspto.gov/oed/Final-Order-(D2021-10)-(Hom)-Redacted.pdf",
-      "summary": "a chosen mark is availab s, improve the accuracy of trademark submissions to the USPTO, and safeguard the integrity of the U.S. trademark register. For example, practitioners who represent trademark applicants before the USPTO are expected to,",
+      "id": "82b3dad1e376ad9a",
+      "title": "Give the Gift of Pokémon: Shop Gift Cards | Pokémon Center ...",
+      "url": "https://www.pokemoncenter.com/gift-card",
+      "summary": "Need a quick, easy gift for a Pokémon fan in your life? Pokémon Center gift cards can be delivered straight to their email address—or you can print them at home to hand deliver yourself!",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5417ed1d2a5d4da5",
+      "title": "Mobile games that are actually good : r/gamingsuggestions",
+      "url": "https://www.reddit.com/r/gamingsuggestions/comments/18d7cdi/mobile_games_that_are_actually_good/",
+      "summary": "The controls are simple, but you will keep learning new things and new strategies as you play. I'll occasionally stop playing for a few months, but start a new game and get sucked back in. Different tribes have different starting research on the tech tree, so you can switch to a different tribe to keep the game interesting.",
       "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
+      "query": "new smart glasses 2026",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 3,
       "keyword_hits": [
-        "patent"
+        "research"
       ],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
       "gr_conclusion_authorized": false,
-      "attribution_required": false,
+      "attribution_required": true,
       "relationship": "irrelevant",
       "content_types": [
-        "rumor"
+        "research",
+        "community"
       ],
-      "primary_type": "rumor",
+      "primary_type": "research",
       "routing_targets": [
         "reject_noise"
       ],
@@ -772,10 +753,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "905ca3941cf3bc49",
-      "title": "Watch Start TV online | YouTube TV (Free Trial)",
-      "url": "https://tv.youtube.com/browse/start-tv-UC32zGI8oQjkYkFHHwpM4vzg",
-      "summary": "Start a Free Trial to watch Start TV on YouTube TV (and cancel anytime). Stream live TV from ABC, CBS, FOX, NBC, ESPN & popular cable networks. Cloud DVR with no storage limits. 6 accounts per household included.",
+      "id": "6ee8605bef0c607d",
+      "title": "Pokemon Gift Cards | Shop TCG, Scarlet & Violet, & More",
+      "url": "https://www.target.com/s/pokemon+gift+card",
+      "summary": "Find the best Pokemon gift cards for any occasion. Choose from Scarlet & Violet booster bundles, trading card games, and more. Perfect for collectors, available in various denominations-shop now for instant delivery.",
       "discovery_channel": "developer",
       "query": "Everysight Maverick SDK",
       "source": "Bing web RSS",
@@ -790,11 +771,11 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "video",
+        "model",
         "tool",
         "sdk"
       ],
-      "primary_type": "video",
+      "primary_type": "model",
       "routing_targets": [
         "reject_noise"
       ],
@@ -804,10 +785,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "d018678378886293",
-      "title": "YouTube Music Charts",
-      "url": "https://charts.youtube.com/about",
-      "summary": "Top Songs, Artists, Videos on YouTube.",
+      "id": "3dc890526327f917",
+      "title": "Pokemone Card Gifts - 60+ Gift Ideas for 2026 - Etsy",
+      "url": "https://www.etsy.com/market/pokemone_card_gifts",
+      "summary": "Discover unique Pokémon card gifts, perfect for trainers and collectors. Explore personalized cards, custom holders, and themed deck boxes, ideal for birthdays, anniversaries, and any fan.",
       "discovery_channel": "developer",
       "query": "Everysight Maverick SDK",
       "source": "Bing web RSS",
@@ -822,8 +803,250 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "video",
         "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e20dacd1cee1f68b",
+      "title": "The Ultimate Holiday Gift Guide for Pokémon TCG Fans in 2026",
+      "url": "https://www.tcgplayer.com/content/article/The-Ultimate-Holiday-Gift-Guide-for-Pok%C3%A9mon-TCG-Fans-in-2026/875f1396-2080-44e1-a479-8355b337073b/",
+      "summary": "These are the best holiday gifts for players and collectors of the Pokémon TCG in 2026. They like Pokémon cards? Get them a pack of Pokémon cards! Every Pokémon booster pack is basically a present already, with a delightfully rippable wrapper and unknown treasures inside.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
+        "teardown"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1e90561da95ba1e3",
+      "title": "1 Microsoft Way Redmond 98052 Washington US - Bing Maps",
+      "url": "https://www.bing.com/maps/search?q=1+Microsoft+Way+Redmond+98052+Washington+US&cp=47.642282%7E-122.136833&lvl=16&style=r",
+      "summary": "Map multiple locations, get transit/walking/driving directions, view live traffic conditions, plan trips, view satellite, aerial and 3d imagery. Do more with Bing Maps.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4ae27de43ae374f1",
+      "title": "1 Microsoft Way, Redmond, Washington - MapQuest",
+      "url": "https://www.mapquest.com/us/washington/redmond/98052-6399/1-microsoft-way-47.63921,-122.12971",
+      "summary": "Get more information for 1 Microsoft Way in Redmond, Washington. See reviews, map, get the address, and find directions.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a5ae1d38518a0d27",
+      "title": "A game like World Of Warcraft but more Modern - Reddit",
+      "url": "https://www.reddit.com/r/gamingsuggestions/comments/1d5cbs6/a_game_like_world_of_warcraft_but_more_modern/",
+      "summary": "Honestly, New World is the only MMO currently that the game itself feels \"new\". It has a lot of the UI, graphic, and quality of life stuff you see in new games that is missing from the older ones. It's not a very good game unfortunately, but it does have a lot of polish.",
+      "discovery_channel": "broad_web",
+      "query": "new smart glasses 2026",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "9ba2b2455b274735",
+      "title": "Any games that give off Gantz vibes? : r/gamingsuggestions",
+      "url": "https://www.reddit.com/r/gamingsuggestions/comments/1czwmbd/any_games_that_give_off_gantz_vibes/",
+      "summary": "Mostly looking for something with intense action where you're fighting a myriad of cool monsters/aliens. Nioh 2 and the Souls games obviously are the closest thing I can think of immediately (especially Nioh 2 since some of my favorite enemies in Gantz were the Nurarihyon aliens), but is there anything else? Also mostly looking for something with a dark atmosphere.",
+      "discovery_channel": "broad_web",
+      "query": "new smart glasses 2026",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "df660ca8555035e1",
+      "title": "Any good AI games out there? : r/gamingsuggestions - Reddit",
+      "url": "https://www.reddit.com/r/gamingsuggestions/comments/1askhv6/any_good_ai_games_out_there/",
+      "summary": "Even if you ask it to do some new and novel, it'll be kinda vague. On the other hand, if you accept they aren't real thinking characters, and you're willing to guide them in the direction you want them to go, it can be like roleplaying with a toy doll. You can use your own imagination.",
+      "discovery_channel": "broad_web",
+      "query": "new smart glasses 2026",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "18225fae3c32719f",
+      "title": "Autopilot: meet your trusted personal teammate | Microsoft Community Hub",
+      "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/autopilot-meet-your-trusted-personal-teammate/4572611",
+      "summary": "Meet Autopilot: a trusted digital teammate that understands your work, collaborates with other people, and keeps making progress even when you're focused...",
+      "discovery_channel": "broad_web+developer",
+      "query": "ThinkAR AiLENS; ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "26c9d2268446ed27",
+      "title": "Building the next generation of multimodal AI experiences with fal in ...",
+      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/building-the-next-generation-of-multimodal-ai-experiences-with-fal-in-microsoft-/4570032",
+      "summary": "Microsoft and fal partner to expand video generation in Microsoft Foundry, helping developers bring creative ideas into enterprise applications. Video workloads do not all start with the same input or aim for the same result. A creative team might explore several interpretations of a written brief.",
+      "discovery_channel": "broad_web+developer",
+      "query": "ThinkAR AiLENS; ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video",
         "sdk"
       ],
       "primary_type": "video",
@@ -836,10 +1059,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "9ca8812b76c241f8",
-      "title": "5kydue5l - ttabvue.uspto.gov",
-      "url": "https://ttabvue.uspto.gov/ttabvue/ttabvue-91217095-OPP-72.pdf",
-      "summary": "Primrose Retirement Communities, LLC (“Opposer”) opposed registration under Section 2(d) of the Trademark Act, 15 U.S.C. § 1052(d), on the ground that Applicant’s mark, when used in connection with Applicant’s services, so resembles Opposer’s previously used and registered mark PRIMROSE (in typed form) for “providing congregate, independent, and assisted living facilities” in ...",
+      "id": "c8f78cdc1544a3d3",
+      "title": "Deciding between a Wells Fargo, PNC, and Bank of America account",
+      "url": "https://www.reddit.com/r/personalfinance/comments/37bdq2/deciding_between_a_wells_fargo_pnc_and_bank_of/",
+      "summary": "I'm a recent graduate who is about to move to Arlington, Va and I want to bank with an institution that is close to where I'll be living and working, which is why I'm looking at just Wells Fargo, PNC, and Bank of America. Specifically, I want a bank where I can set up my checking (with direct deposit), savings, and possibly a credit card through them. Does anyone here have experience with ...",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
@@ -848,15 +1071,15 @@
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
       "gr_conclusion_authorized": false,
-      "attribution_required": false,
+      "attribution_required": true,
       "relationship": "irrelevant",
       "content_types": [
-        "news"
+        "community"
       ],
-      "primary_type": "news",
+      "primary_type": "community",
       "routing_targets": [
         "reject_noise"
       ],
@@ -866,40 +1089,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "4f4bfef15c6ff689",
-      "title": "Calculating Lengths of a List in Jinja2 Templates using Python 3",
-      "url": "https://dnmtechs.com/calculating-lengths-of-a-list-in-jinja2-templates-using-python-3/",
-      "summary": "Calculating the lengths of lists in Jinja2 templates using Python 3 is a common task that can be easily accomplished using the “length” filter. This allows developers to perform various operations based on the length of a list, such as displaying the number of items or iterating over the list.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "sdk"
-      ],
-      "primary_type": "sdk",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "a7de79b8600199de",
-      "title": "Calculating String Length in Jinja/Flask using Python 3",
-      "url": "https://dnmtechs.com/calculating-string-length-in-jinja-flask-using-python-3/",
-      "summary": "By using the len () function in Python, we can easily determine the number of characters in a string. Jinja’s template engine allows us to pass these calculated values to HTML templates and display them dynamically.",
+      "id": "6515f586c7d883fa",
+      "title": "Easy Roasted Pork Tenderloin Recipe | Food Network",
+      "url": "https://www.foodnetwork.com/recipes/roasted-pork-tenderloin-recipe0-3381265",
+      "summary": "Make this Roasted Pork Tenderloin recipe tonight for a satisfying, flavor packed meal with simple ingredients. Try the full recipe today.",
       "discovery_channel": "broad_web",
       "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
@@ -926,10 +1119,370 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "262367f28c1e5d51",
-      "title": "Damas online gratis – ¡Juega en FlyOrDie.com!",
-      "url": "https://www.flyordie.com/es/damas",
-      "summary": "♟️ Damas Online Gratis – ¡Conviértete en el Maestro del Tablero en FlyOrDie.com! ¿Listo para poner a prueba tu mente estratégica y tu velocidad de reacción? FlyOrDie.com te invita a sumergirte en el clásico juego de damas online, donde cada movimiento cuenta y cada partida es una batalla de ingenio.",
+      "id": "eac2a73a1d467812",
+      "title": "Games where you can Parkour/Roam : r/gamingsuggestions - Reddit",
+      "url": "https://www.reddit.com/r/gamingsuggestions/comments/1acat9u/games_where_you_can_parkourroam/",
+      "summary": "true Pretty simple, not to long ago I finished ac unity and really enjoyed just parkouring and running round the streets. I really want to play more games with some similar sort of mechanics. I played dying light aswell and enjoyed that just as much so now I need some new suggestions. Anything Helps :)",
+      "discovery_channel": "broad_web",
+      "query": "new smart glasses 2026",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "055ba2cd79a2938b",
+      "title": "Games with realistic scenarios : r/gamingsuggestions - Reddit",
+      "url": "https://www.reddit.com/r/gamingsuggestions/comments/17aqapn/games_with_realistic_scenarios/",
+      "summary": "I'm not sure how to describe what I'm looking for. I'm 40 years old so with some life experience and I find myself often saying \"no one in their…",
+      "discovery_channel": "broad_web",
+      "query": "new smart glasses 2026",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ef16400da0e3dc9c",
+      "title": "Google",
+      "url": "https://www.google.com.br/maps?+sp",
+      "summary": "We would like to show you a description here but the site won’t allow us.",
+      "discovery_channel": "broad_web",
+      "query": "ENGO smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "9255635bace3644b",
+      "title": "How to find new games : r/gamingsuggestions - Reddit",
+      "url": "https://www.reddit.com/r/gamingsuggestions/comments/1cweuid/how_to_find_new_games/",
+      "summary": "So I'm making this post to ask you guys, how do you find new games to play. What sounds ideal to me is some newsletter that gets updated weekly and its like : hey, heres a list of all the games that dropped this year and that arent garbage (7+/10 rating).",
+      "discovery_channel": "broad_web",
+      "query": "new smart glasses 2026",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f96385df2cdc826e",
+      "title": "I want a game with skills & skill progression like Runescape",
+      "url": "https://www.reddit.com/r/gamingsuggestions/comments/16n2nhk/i_want_a_game_with_skills_skill_progression_like/",
+      "summary": "I've read a lot of older posts asking for the same thing with older game recommendations. I'm looking for something newer with skills & skill progression like Runescape. It does not have to be an MMO.",
+      "discovery_channel": "broad_web",
+      "query": "new smart glasses 2026",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "06b1c9277a27b191",
+      "title": "I want a new game to get addicted to : r/gamingsuggestions - Reddit",
+      "url": "https://www.reddit.com/r/gamingsuggestions/comments/16vd2k1/i_want_a_new_game_to_get_addicted_to/",
+      "summary": "I want a new game to get addicted to My most played/favorite games are Killing Floor 2, CoD, Guild Wars 2, Planet Coaster, Counter Strike, Roller Coaster Tycoon, Yakuza, Sims, Titan Quest, Forza Horizon, Diablo, Tropico, GTA, Borderlands and Bioshock.",
+      "discovery_channel": "broad_web",
+      "query": "new smart glasses 2026",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "00ba45c52f1c5496",
+      "title": "Inside Microsoft’s new ‘Experience Center One’: What ... - GeekWire",
+      "url": "https://www.geekwire.com/2025/inside-microsofts-new-experience-center-one-what-we-learned-at-the-edge-of-the-ai-frontier/",
+      "summary": "On the edge of Microsoft’s headquarters, overlooking Lake Bill amid a stand of evergreens, a new four-story building has emerged as a destination for business and tech decision-makers.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "teardown"
+      ],
+      "primary_type": "teardown",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a27e550b4c1adb34",
+      "title": "Instruções de Direção, Atualizações do Tráfego Em Tempo Real ...",
+      "url": "https://www.waze.com/pt-BR/live-map/directions",
+      "summary": "Instruções de direção em tempo real com base em mapa gps com dados de tráfego atualizados ao vivo pelo Waze - Obtenha a melhor rota até seu destino com dicas de outros motoristas",
+      "discovery_channel": "broad_web",
+      "query": "ENGO smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6c7d5b1edb34bbeb",
+      "title": "Is it a bad idea to get pre-approved by Wells Fargo? (CA, USA)",
+      "url": "https://www.reddit.com/r/RealEstate/comments/4spg7w/is_it_a_bad_idea_to_get_preapproved_by_wells/",
+      "summary": "The mortgage broker (whether you go through Wells Fargo or an independent broker), gets commission when the loan is written. This is outside of what you pay. Getting pre-approved is really just running your credit, and looking at your income history to make sure you MAY qualify.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "84085555d683ca42",
+      "title": "Is using these Wells Fargo \"Superchecks\" (i.e., checks that ... - Reddit",
+      "url": "https://www.reddit.com/r/personalfinance/comments/2fguch/is_using_these_wells_fargo_superchecks_ie_checks/",
+      "summary": "Here's the deal: Every couple months, Wells Fargo sends me three \"superchecks.\" Anything I buy/transfer with these superchecks gets charged to my Wells Fargo Visa and has 0% interest for 12 months, but a 4% transfer fee. My instinct would be to use it to, for example, make a large payment on my car loan. Is this a good idea?",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ba45d951689852f4",
+      "title": "Itapevi, São Paulo, Brazil - Google Maps",
+      "url": "https://www.google.com/maps/search/ITAPEVI%2C+SP%2C+Brasil",
+      "summary": "Itapevi is a municipality in the western area of the São Paulo Metropolitan Region, in the state of São Paulo, in the Southeast Region of Brazil.",
+      "discovery_channel": "broad_web",
+      "query": "ENGO smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4fa30b109db2eb91",
+      "title": "Maps - Apple",
+      "url": "https://www.apple.com/maps/",
+      "summary": "Maps is packed with smart features that make getting to and getting the most out of your destination fast and easy.",
+      "discovery_channel": "broad_web",
+      "query": "ENGO smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "42ba688312933a69",
+      "title": "Microsoft campus - Wikipedia",
+      "url": "https://en.m.wikipedia.org/wiki/Microsoft_Campus",
+      "summary": "The Microsoft campus is the corporate headquarters of Microsoft Corporation, located in Redmond, Washington, United States, a part of the Seattle metropolitan area. Microsoft initially moved onto the grounds of the campus on February 26, 1986, shortly before going public on March 13.",
       "discovery_channel": "broad_web",
       "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
@@ -956,10 +1509,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "362f3baeea274bbd",
-      "title": "Entre agora e descubra jogos online incríveis - FlyOrDie.com",
-      "url": "https://www.flyordie.com/pt/jogos",
-      "summary": "Jogue jogos online grátis no FlyOrDie.com! Desfrute de jogos multiplayer, quebra-cabeças, estratégia, esportes e muito mais. Junte-se à nossa comunidade e desafie jogadores de todo o mundo.",
+      "id": "01898b1cba1addd3",
+      "title": "Microsoft Corporation · One Microsoft Way, Redmond, WA 98052",
+      "url": "https://opencorpdata.com/us-or/37025681",
+      "summary": "The registered business location is at One Microsoft Way, Redmond, WA 98052.",
       "discovery_channel": "broad_web",
       "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
@@ -986,10 +1539,71 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "553a4009ce28cb83",
-      "title": "FlyOrDie Backgammon - Enjoy the Timeless Game Online",
-      "url": "https://www.flyordie.com/backgammon",
-      "summary": "About Backgammon – Play Online for Free Backgammon is a classic two-player board game that combines strategy, probability, and a little luck. The rules are easy to learn, but making the right decisions takes practice. On FlyOrDie, you can play Backgammon online for free, challenge other players from around the world, and enjoy one of the oldest board games in a modern multiplayer setting ...",
+      "id": "37115f16897580c7",
+      "title": "Porn on Youtube - Reddit",
+      "url": "https://www.reddit.com/r/pornonyoutube/about/",
+      "summary": "Youtube videos depicting explicit sexual acts. These porn videos are usually taken down quickly",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video",
+        "community"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "77faab3058f0d0c3",
+      "title": "Question about Wells Fargo \"home projects\" account",
+      "url": "https://www.reddit.com/r/personalfinance/comments/17cm8sc/question_about_wells_fargo_home_projects_account/",
+      "summary": "Does this sound right? I'll for sure contact Wells Fargo but I wanted to see if anyone else has gone through such a situation like this before. Archived post. New comments cannot be posted and votes cannot be cast.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "82cf2e07954d3e5f",
+      "title": "Store and Visitor Center FAQ - download.microsoft.com",
+      "url": "https://download.microsoft.com/download/F/E/E/FEEFEF94-E835-4484-A404-4E70A804251E/Microsoft%20Store%20and%20Visitor%20Center%20FAQ.pdf",
+      "summary": "A: The Microsoft Store and Visitor Center is located in Building 92 of our main campus in Redmond. Visitor parking areas are on the east side of the building and are clearly marked with signage.",
       "discovery_channel": "broad_web",
       "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
@@ -1016,12 +1630,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "84e057a43f7574b5",
-      "title": "Get lengths of a list in a jinja2 template - Stack Overflow",
-      "url": "https://stackoverflow.com/questions/1465249/get-lengths-of-a-list-in-a-jinja2-template",
-      "summary": "You can also use this syntax in expressions like ... jinja2's builtin filters are documented here; and specifically, as you've already found, length (and its synonym count) is documented to: Return the number of items of a sequence or mapping.",
+      "id": "dc5012da47156165",
+      "title": "Volkswagen Cars, SUVs, & Minivans - Consumer Reports",
+      "url": "https://www.consumerreports.org/cars/volkswagen/",
+      "summary": "Most Volkswagens are well-built, agile, fun-to-drive cars that feel slightly more premium than their competitors—although that advantage has been slipping. Its lineup is focused on SUVs, most of ...",
       "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
+      "query": "Volkswagen Smart Glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1046,40 +1660,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "3c25a000ca37db34",
-      "title": "Get lengths of a list in a jinja2 template | Codemia",
-      "url": "https://codemia.io/knowledge-hub/path/get_lengths_of_a_list_in_a_jinja2_template",
-      "summary": "If you only need an empty-state message, for plus else is often nicer than checking length manually. Use length when the count itself matters in the rendered output.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "048d2e085aedf916",
-      "title": "How to Amend from the Principal to the Supplemental Register",
-      "url": "https://www.uspto.gov/trademarks/laws/how-amend-principal-supplemental-register",
-      "summary": "To overcome an ornamental refusal, you may request to amend your application from the Principal Register to the Supplemental Register. The Supplemental Register is a second trademark register where trademarks can be registered that are not yet eligible for registration on the Principal Register, but may, over time, become an indicator of source.",
+      "id": "027bf79d07c2b6a9",
+      "title": "Warning! Spoofed caller ID from Wells Fargo : r/Scams - Reddit",
+      "url": "https://www.reddit.com/r/Scams/comments/18mbryv/warning_spoofed_caller_id_from_wells_fargo/",
+      "summary": "Then, two hours later the same Wells Fargo number is calling me back, telling me someone gained access to my online banking account and did a cash advance from my credit cards to my checking account. Unfortunately, I fell for it Reply reply GetOutTheDoor •",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
@@ -1088,15 +1672,15 @@
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
       "gr_conclusion_authorized": false,
-      "attribution_required": false,
+      "attribution_required": true,
       "relationship": "irrelevant",
       "content_types": [
-        "news"
+        "community"
       ],
-      "primary_type": "news",
+      "primary_type": "community",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1106,100 +1690,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "21245b1af0cf5dc2",
-      "title": "How to Count a List in Python Jinja2 Templates: Fixing 'len' Undefined ...",
-      "url": "https://www.pythontutorials.net/blog/python-jinja2-template-how-to-count-a-list/",
-      "summary": "However, many developers encounter the frustrating 'len' is undefined error when trying to use Python’s built-in len () function directly in Jinja2. This blog will demystify how to count lists in Jinja2 templates, explain why the len error occurs, and provide actionable solutions.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "sdk"
-      ],
-      "primary_type": "sdk",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "ca74db825ab24534",
-      "title": "html - Looping through the length of a list in jinja2 - Stack Overflow",
-      "url": "https://stackoverflow.com/questions/74557398/looping-through-the-length-of-a-list-in-jinja2",
-      "summary": "I'm looking to populate something similar in jinja in html. ... I need both the i, j value as well and to not just iterate through the list. Don't know if there is something equivalent to range in jinja2",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "9d5541e25d4b6104",
-      "title": "Huawei Enterprise",
-      "url": "https://e.huawei.com/en/talent/",
-      "summary": "We're sorry but elogic-html doesn't work properly without JavaScript enabled. Please enable it to continue.",
-      "discovery_channel": "broad_web",
-      "query": "Huawei AI Glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "f9a66e09fb19e0f7",
-      "title": "In re Snowflake Enterprises, LLC - ttabvue.uspto.gov",
-      "url": "https://ttabvue.uspto.gov/ttabvue/ttabvue-87496454-EXA-9.pdf",
-      "summary": "The subject mark, NIGGA, must register for the same reasons the mark THE SLANTS was found to have a trademark function and was registerable in Matal v. Tam. The Final Office Action ignores Matal v. Tam and the clear legal proposition that common racial slurs contain expressive content and therefore function as trademarks.",
+      "id": "aa8a70f9ee19b0f4",
+      "title": "Wells Fargo Active Cash Credit Card actually approved me?!",
+      "url": "https://www.reddit.com/r/CreditCards/comments/1b9y5uc/wells_fargo_active_cash_credit_card_actually/",
+      "summary": "Even as a WF customer with a checking, savings, and paid off auto loads with them, I was so hesitant to apply for any of Wells Fargo’s cards because #1 They are extremely selective of who they approve. And #2, from all of the experiences people had regarding verification, application holds which took weeks, some with scores of 790+ not being approved, and the the worse case scenarios were ...",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
@@ -1208,13 +1702,104 @@
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
       "gr_conclusion_authorized": false,
-      "attribution_required": false,
+      "attribution_required": true,
       "relationship": "irrelevant",
       "content_types": [
-        "policy"
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "d6436da2fddccdd2",
+      "title": "Wells Fargo launches the new Autograph Journey Visa",
+      "url": "https://www.reddit.com/r/CreditCards/comments/1b7zowj/wells_fargo_launches_the_new_autograph_journey/",
+      "summary": "I honestly really respect Wells Fargo’s playbook here. They took Chase’s freedom -> sapphire earning system, and added their own spin with the regular autograph being transferable currency as well. Reply reply More repliesMore replies mrks_ •",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "947c4d2018186bad",
+      "title": "Wells Fargo Monthly Service Fees : r/personalfinance - Reddit",
+      "url": "https://www.reddit.com/r/personalfinance/comments/g9seqh/wells_fargo_monthly_service_fees/",
+      "summary": "I know we all hate the big names, but I do have a couple Wells Fargo accounts; Checking & Savings. There are a few parameters to follow to avoid a $12 Monthly Service Fee:",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5a684a0fd032c8ba",
+      "title": "Wells Fargo overdraft question : r/personalfinance - Reddit",
+      "url": "https://www.reddit.com/r/personalfinance/comments/3ew2ig/wells_fargo_overdraft_question/",
+      "summary": "Ex-Wells Fargo Banker here. If you opted out (said no) of the \"Debit Card Overdraft Service\" (emphasis on Debit Card) then you wont receive an overdraft fee. However, this policy only applies to your Debit Card, hence the name of the service.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "policy",
+        "community"
       ],
       "primary_type": "policy",
       "routing_targets": [
@@ -1226,27 +1811,27 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "3437d2336f1bf03b",
-      "title": "Jinja Length: filter function to count items in a container",
-      "url": "https://digitalpomegranate.com/jinja-length-filter-function-to-count-items-in-a-container/",
-      "summary": "By using length, you can easily implement logic for conditional rendering, display item counts, and perform other tasks that rely on knowing the size of your data.",
+      "id": "4f1a3ba701309b2f",
+      "title": "What games have the best New Game +? : r/gamingsuggestions - Reddit",
+      "url": "https://www.reddit.com/r/gamingsuggestions/comments/17gsdcr/what_games_have_the_best_new_game/",
+      "summary": "The first cycle of ng plus is usually new enemy placement, new tiers of gear to collect, and a new mechanic or 2, but then later cycles of NG++ and so on add entirely new areas to fight through seperate from the campaign, such as the underworld and the abyss, with new bosses and all sorts. Reply reply TheRenamon •",
       "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
+      "query": "new smart glasses 2026",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
       "gr_conclusion_authorized": false,
-      "attribution_required": false,
+      "attribution_required": true,
       "relationship": "irrelevant",
       "content_types": [
-        "news"
+        "community"
       ],
-      "primary_type": "news",
+      "primary_type": "community",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1256,15 +1841,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "521442cd9d2f703d",
-      "title": "Jinja Literal Expression: lists – Jinja Documentation",
-      "url": "https://jinja.app/documentation/jinja-expressions/jinja-literal-expression-lists",
-      "summary": ": This example shows how to access the first element using ` [0]` and the last element using the negative index ` [-1]`. The output will be the values \"apple\" and \"cherry\", respectively.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
+      "id": "26680fb38f3b2cc2",
+      "title": "Microsoft Copilot | Sign in",
+      "url": "http://copilot.com/",
+      "summary": "Microsoft Copilot is AI built to help you get things done. Create, brainstorm, learn, and solve problems with AI chat that works across your day.",
+      "discovery_channel": "adjacent+community",
+      "query": "AI smart glasses real world test reddit; AI wearable camera",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 2,
+      "materiality_score": 1,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -1274,520 +1859,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "tool"
+        "community"
       ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "f6017dd2c8801e9a",
-      "title": "Multiplayer Board Games Online – Connect & Compete",
-      "url": "https://www.flyordie.com/board-games",
-      "summary": "Whether you're a chess master, a backgammon brawler, or a casual checkers fan, FlyOrDie.com offers the best online board games experience—free, fun, and fiercely competitive.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "0e64b2dc24472cc6",
-      "title": "Nine Men’s Morris | Online Game by FlyOrDie",
-      "url": "https://www.flyordie.com/mill",
-      "summary": "Play Nine Men’s Morris online—fun for all ages, great for building logic and strategy skills. Free, classic, and brain-boosting!",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "2a8392b7ff967db0",
-      "title": "Online Checkers Game – Easy to Play, Hard to Put Down",
-      "url": "https://www.flyordie.com/checkers",
-      "summary": "Jump, crown, repeat! Play online Checkers—where one wrong move turns your king into a casualty. Classic fun with a twist of drama.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "2372e9a0d2d43823",
-      "title": "Online Chess Game – Think, Move, Regret | FlyOrDie",
-      "url": "https://www.flyordie.com/chess",
-      "summary": "Chess online—free, fast, and focused. Play now and sharpen your mind with the world’s most iconic strategy game.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "c6e21b464c85cd9c",
-      "title": "Placeholders in jinja2 Template - Python - GeeksforGeeks",
-      "url": "https://www.geeksforgeeks.org/python/placeholders-in-jinja2-template-python/",
-      "summary": "Web pages use HTML for the things that users see or interact with. But how do we show things from an external source or a controlling programming language like Python? To achieve this templating engine like Jinja2 is used.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "60e3662c6da406e1",
-      "title": "Play Gomoku Online – Outsmart Opponents on FlyOrDie",
-      "url": "https://www.flyordie.com/gomoku",
-      "summary": "Play Gomoku against other people online On FlyOrDie you can challenge players from around the world. Different opponents bring different plans, so even familiar openings can lead to very different games. The game settings let you choose the board’s size and shape, the thinking time, the opening rules and the number of games in a match.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "7a2c6b1fae67aec7",
-      "title": "PRINT - tbmp.uspto.gov",
-      "url": "https://tbmp.uspto.gov/RDMS/TBMP/print?version=current&href=sec-bdacef53-7b72-4ca5-8ceb-215e4afda588.html",
-      "summary": "(1) Trademark Act § 2 (d), 15 U.S.C. § 1052 (d): That defendant’s mark so resembles a mark registered in the Office, or a mark or trade name previously used in the United States by another and not abandoned, as to be likely, when used on or in connection with the goods or services of the defendant, to cause confusion, or to cause mistake ...",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "7785f36e398716c0",
-      "title": "Python len() Function - GeeksforGeeks",
-      "url": "https://www.geeksforgeeks.org/python/python-len-function/",
-      "summary": "len () function returns the number of items present in an object. It can be used with strings, lists, tuples, dictionaries, sets and other container types to determine their size.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "8ef96851c1db143d",
-      "title": "Reversi Online, Othello Games, Internet Reversi",
-      "url": "https://www.flyordie.com/reversi",
-      "summary": "Free Reversi Game - Join FlyOrDie's multiplayer Internet Reversi game. The \"Trap and Turn\" game!",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "f7045a0c2ca7989b",
-      "title": "Speel dammen online – Daag uit en word kampioen! - FlyOrDie",
-      "url": "https://www.flyordie.com/vls/dammen",
-      "summary": "Speel da nu, hé! Dammen online en da nog gratis ook! Klik, schuif, win — en roep “Amai!” als ge iemand van ’t bord veegt.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "3f928aebc327cd28",
-      "title": "Titanium Statistics and Information | U.S. Geological Survey",
-      "url": "https://www.usgs.gov/centers/national-minerals-information-center/titanium-statistics-and-information",
-      "summary": "As a metal, titanium is well known for corrosion resistance and for its high strength-to-weight ratio. Approximately 95% of titanium is consumed in the form of titanium dioxide (TiO 2), a white pigment in paints, paper, and plastics.",
-      "discovery_channel": "retail",
-      "query": "titanium AI glasses ChatGPT site:walmart.com",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "research",
-        "retail"
-      ],
-      "primary_type": "research",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "4bf4d732df72f387",
-      "title": "Trademark search",
-      "url": "https://tmsearch.uspto.gov/search/search-information",
-      "summary": "Enter your email to subscribe or update your preferences Subscribe",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "854b6fd88bf8f460",
-      "title": "Trademark Status & Document Retrieval (TSDR)",
-      "url": "https://tsdr.uspto.gov/",
-      "summary": "Access trademark status and retrieve related documents easily through this USPTO tool.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "f7bcfabc3bb29d32",
-      "title": "Trump’s Transportation Secretary Sean P. Duffy Delivers State-of-the ...",
-      "url": "https://www.faa.gov/newsroom/trumps-transportation-secretary-sean-p-duffy-delivers-state-art-air-traffic-control",
-      "summary": "The FAA began using SMART in a limited mode today in the airspace around Washington, D.C. and plans to gradually expand it to other parts of the country. SMART cannot be used to replace the critical role air traffic controllers play or take over control of an aircraft.",
-      "discovery_channel": "adjacent+broad_web+community+developer+research",
-      "query": "smart glasses hands-on; smart glasses YouTube; smart glasses rumors; smart glasses patents; smart glasses lenses optics; smart glasses waveguide microLED; smart glasses teardown; smart glasses optics teardown; smart glasses microdisplay waveguide projection engine; smart glasses repair; smart glasses tools; smart glasses SDK; smart glasses developer; smart glasses firmware; smart glasses OEM ODM rebrand; smart glasses biometric lawsuit; smart glasses facial recognition privacy lawsuit; smart glasses SDK GitHub; smart glasses app GitHub; smart glasses BLE GitHub; smart glasses ADB Android; smart glasses firmware GitHub; smart glasses developer API; smart eyewear research university; smart glasses HCI research; smart glasses privacy research; smart glasses health research; smart glasses sensing research; smart glasses optics research; smart glasses waveguide research; smart glasses microdisplay optical engine research; smart glasses LCoS projection engine; smart eyewear site:media.mit.edu; smart glasses biometric privacy litigation; smart glasses owner review forum; smart glasses hack forum; smart glasses community database; smart contact lens research",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "abc2f23f0aebfd4a",
-      "title": "USPTO | TMOG Search",
-      "url": "https://tmog.uspto.gov/",
-      "summary": "An official website of the United States government Here’s how you know keyboard_arrow_down",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "3d14500fd8fe5365",
-      "title": "Virginia Energy - Geology and Mineral Resources - Titanium",
-      "url": "https://www.energy.virginia.gov/geology/Titanium.shtml",
-      "summary": "The element titanium is a very strong metal with a low density. Titanium is a non-magnetic silvery metal with the chemical symbol Ti. It is resistant to corrosion and has a very high strength-to-weight ratio. Titanium is predominantly associated with the minerals rutile and ilmenite (Table 1).",
-      "discovery_channel": "retail",
-      "query": "titanium AI glasses ChatGPT site:walmart.com",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "retail"
-      ],
-      "primary_type": "retail",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "004ac34308731c79",
-      "title": "What to do if you've been scammed | USPTO",
-      "url": "https://www.uspto.gov/trademarks/protect/what-to-do-if-youve-been-scammed",
-      "summary": "Find out what to do if you’ve been scammed by someone offering trademark-related services or your application has false information.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
+      "primary_type": "community",
       "routing_targets": [
         "reject_noise"
       ],
