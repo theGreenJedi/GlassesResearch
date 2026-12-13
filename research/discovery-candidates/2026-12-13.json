@@ -1,39 +1,42 @@
 {
   "schema": 3,
-  "discovered_utc": "2026-12-13T16:12:13.256096+00:00",
-  "candidate_count": 57,
-  "classifier_irrelevant_count": 40,
+  "discovered_utc": "2026-12-13T23:54:39.160401+00:00",
+  "candidate_count": 90,
+  "classifier_irrelevant_count": 71,
   "precision_rejected_count": 0,
   "channel_counts": {
-    "adjacent": 16,
-    "broad_web": 39,
-    "developer": 3
+    "adjacent": 15,
+    "broad_web": 57,
+    "developer": 17,
+    "research": 1
   },
   "relationship_counts": {
-    "direct": 1,
+    "direct": 4,
     "enabling": 0,
-    "adjacent": 16,
+    "adjacent": 15,
     "speculative": 0,
-    "irrelevant": 40
+    "irrelevant": 71
   },
   "type_counts": {
-    "model": 2,
-    "video": 8,
-    "news": 26,
-    "tool": 18,
-    "sdk": 5,
-    "optics": 1,
-    "retail": 1,
-    "community": 10
+    "model": 11,
+    "news": 45,
+    "research": 3,
+    "tool": 26,
+    "sdk": 17,
+    "optics": 2,
+    "policy": 1,
+    "retail": 4,
+    "teardown": 1,
+    "community": 9
   },
   "routing_counts": {
-    "adjacent_radar": 16,
-    "community_evidence_review": 9,
+    "adjacent_radar": 15,
     "development_hacking": 4,
-    "reject_noise": 40,
-    "report_card_evidence": 1,
-    "research_news_review": 17,
-    "research_optics": 1
+    "model_catalog_review": 2,
+    "reject_noise": 71,
+    "research_news_review": 19,
+    "research_optics": 2,
+    "retail_rebrand_review": 1
   },
   "policy": {
     "collection": "high recall across ordinary search surfaces",
@@ -47,12 +50,80 @@
   "collector_errors": [],
   "candidates": [
     {
-      "id": "851df20ea42d763c",
-      "title": "How to Set Up Your ENGO Smart Glasses | Quick Start Guide",
-      "url": "https://engoeyewear.com/pages/how-to-setup",
-      "summary": "See the complete list of supported devices and third-party apps that work seamlessly with engo. Step-by-step instructions for pairing ENGO with your specific watch model. Clear, simple guidance to get you from unboxing to your first run in under 5 minutes. Train with engo for 30 days.",
+      "id": "0211f528e91aa514",
+      "title": "EIO AR-1 — Full-Color Open-Source AI Glasses for ... - Kickstarter",
+      "url": "https://www.kickstarter.com/projects/eiofuture/eio-viso-the-lightest-full-color-display-aiandar-glasses",
+      "summary": "An open-source AI glasses platform with a full-color waveguide display, camera, audio, and on-device intelligence.",
       "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
+      "query": "AR glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "waveguide"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "tool",
+        "optics"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "research_news_review",
+        "development_hacking",
+        "research_optics"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: ai glasses",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "840dd7dad35bbe39",
+      "title": "Xynavo — Lightweight AR Glasses for Cinema-Scale Immersion",
+      "url": "https://www.kickstarter.com/projects/798790151/xynavo-lightweight-ar-glasses-for-cinema-scale-immersion",
+      "summary": "What’s Included: (Xynavo AR Glasses + USB-C Power Cable )× 2 HDMI adapter ×2 Magnetic in-ear earphones (Two pairs) Cleaning cloth ×2 Includes a free multi-function adapter for expanded connectivity. Shipping details, delivery information, and color selections will be collected through PledgeBox after the campaign ends.",
+      "discovery_channel": "broad_web",
+      "query": "AR glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "shipping"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: ar glasses",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "0c0d0b75ea6fc441",
+      "title": "Amazon.com: Smart Glasses With Camera",
+      "url": "https://www.amazon.com/smart-glasses-camera/s?k=smart+glasses+with+camera",
+      "summary": "Shop smart glasses featuring 8MP cameras, real-time AI translation, and Bluetooth connectivity. Available in various lens options for any occasion.",
+      "discovery_channel": "broad_web",
+      "query": "camera smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -65,12 +136,16 @@
       "attribution_required": false,
       "relationship": "direct",
       "content_types": [
-        "video"
+        "model",
+        "optics",
+        "retail"
       ],
-      "primary_type": "video",
+      "primary_type": "model",
       "routing_targets": [
         "research_news_review",
-        "report_card_evidence"
+        "model_catalog_review",
+        "research_optics",
+        "retail_rebrand_review"
       ],
       "triage_priority": "normal",
       "publication_eligible": true,
@@ -78,15 +153,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "c5ea2099a154eac7",
-      "title": "Best Steakhouse Blaine & Coon Rapids MN | American Restaurant Open Near ...",
-      "url": "https://www.kendallstc.com/",
-      "summary": "If you’re looking for the best lunch restaurants near Coon Rapids, MN, Kendall’s Tavern & Chophouse should be at the very top of your list. With a diverse and delicious menu of chophouse classics, tavern favorites, and fresh, seasonal cuisine, Kendall’s offers options for everyone.",
-      "discovery_channel": "adjacent",
-      "query": "near-eye display optics",
+      "id": "84843eecdeb285dc",
+      "title": "Smart Glasses with Camera: AI Vision for Daily Life - RayNeo",
+      "url": "https://www.rayneo.com/collections/smart-glasses-with-camera",
+      "summary": "RayNeo brings cameras, AI assistance, transparent displays, and spatial tools together for our best smart glasses with a camera, making your everyday tasks fit more naturally into modern life.",
+      "discovery_channel": "broad_web",
+      "query": "camera smart glasses",
       "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
+      "source_lane": "research_radar",
+      "materiality_score": 2,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -94,56 +169,24 @@
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "adjacent",
+      "relationship": "direct",
       "content_types": [
         "news"
       ],
       "primary_type": "news",
       "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
+        "research_news_review"
       ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: rayneo, smart glasses",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "c913f09469432d74",
-      "title": "Cities Nearby Blaine, Minnesota, United States",
-      "url": "https://www.thecitiesnow.com/united_states/minnesota/blaine",
-      "summary": "Find five hundred cities near Blaine, Minnesota, United States from closest to farthest by distance. Distances from Blaine to nearby cities are shown in miles, kilometers (km) and nautical miles (nm).",
-      "discovery_channel": "adjacent",
-      "query": "near-eye display optics",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "a1a44418d72b61ac",
-      "title": "Comparable station/playlist to Sirius XM The Bridge or The Blend",
-      "url": "https://www.reddit.com/r/iheartradio/comments/1b2lem4/comparable_stationplaylist_to_sirius_xm_the/",
-      "summary": "Yes, Tunein allows you to listen every terrestrial IHeartRadio, Audacy , cumulus and independent radio stations all in one app.",
+      "id": "fd9c2939f1901145",
+      "title": "Document Has Moved - lt.mail.yahoo.com",
+      "url": "https://lt.mail.yahoo.com/plan-smarter",
+      "summary": "Document Has Moved Description: The document you requested has moved to a new location. The new location is \"https://lt.mail.yahoo.com/overview/plan-smarter\".",
       "discovery_channel": "adjacent",
       "query": "hearable AI interface",
       "source": "Bing web RSS",
@@ -152,20 +195,17 @@
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
-      "attribution_required": true,
+      "attribution_required": false,
       "relationship": "adjacent",
       "content_types": [
-        "tool",
-        "community"
+        "news"
       ],
-      "primary_type": "tool",
+      "primary_type": "news",
       "routing_targets": [
         "research_news_review",
-        "development_hacking",
-        "community_evidence_review",
         "adjacent_radar"
       ],
       "triage_priority": "low",
@@ -174,10 +214,41 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "893d307f5ab078e6",
-      "title": "Electrochromic Materials and Device Applications - Nature",
-      "url": "https://www.nature.com/nature-index/topics/l4/electrochromic-materials-and-device-applications",
-      "summary": "Electrochromic systems exploit reversible redox processes to modulate optical properties in response to an applied voltage, enabling dynamic control of light transmission, absorption or reflection ...",
+      "id": "4a999a9080f08181",
+      "title": "Entrar no Yahoo Mail",
+      "url": "https://br.mail.yahoo.com/%3cBR%3e",
+      "summary": "Entre na conta para acessar o melhor Yahoo Mail, notícias locais, nacionais e internacionais, finanças, esportes, música, cinema… Aproveite a Web ao máximo e viva mais a vida.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f9daf7289f929a61",
+      "title": "Find Words Containing Specific Letters | WordFinder®",
+      "url": "https://wordfinder.yourdictionary.com/words-with-the-letter/",
+      "summary": "When you have a specific query and you want to find words containing letters in a certain way, our letter unscrambler is the word game helper you need. Simply enter the letters you have (up to 20 of them!) and let the tool work its magic.",
       "discovery_channel": "adjacent",
       "query": "electrochromic eyeglass lenses",
       "source": "Bing web RSS",
@@ -192,205 +263,12 @@
       "attribution_required": false,
       "relationship": "adjacent",
       "content_types": [
-        "optics"
-      ],
-      "primary_type": "optics",
-      "routing_targets": [
-        "research_news_review",
-        "research_optics",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "9a36c40baacd609f",
-      "title": "I can’t take it anymore : r/iheartradio - Reddit",
-      "url": "https://www.reddit.com/r/iheartradio/comments/npsaw2/i_cant_take_it_anymore/",
-      "summary": "I can’t take these same repetitive commercials over and over and over again. I swear iheart has 6 national advertisers and they keep playing the same commercials to the point that I want to hang myself with a lamp cord. I listen to WDVE in Pittsburgh and they just bomb this station continuously. I gotta find another way of listening to my favorite radio station Share Sort by: Best Open ...",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "adjacent",
-      "content_types": [
-        "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "research_news_review",
-        "community_evidence_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "1971f7023db2a796",
-      "title": "i heart radio - playing podcasts in order? : r/podcasts - Reddit",
-      "url": "https://www.reddit.com/r/podcasts/comments/k59f7l/i_heart_radio_playing_podcasts_in_order/",
-      "summary": "I STILL can't figure out how to play podcasts in order. Does someone know the trick to this? I clicked the arrow and it shows the order I want to…",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "adjacent",
-      "content_types": [
-        "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "research_news_review",
-        "community_evidence_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "e013a653af308c7b",
-      "title": "iHeartMedia's 1000 dollar giveaway contest? : r/radio - Reddit",
-      "url": "https://www.reddit.com/r/radio/comments/idk49h/iheartmedias_1000_dollar_giveaway_contest/",
-      "summary": "So the iheartradio guy called within an hour of me putting in a keyword, he said the station I won on, which was WJRR Orlando's rock station, would email me by the next day with the form to fill out.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "adjacent",
-      "content_types": [
-        "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "research_news_review",
-        "community_evidence_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "5ba15d580c8186b7",
-      "title": "iHeartRadio ruined everything that was even decent about radio.",
-      "url": "https://www.reddit.com/r/iheartradio/comments/15u29ik/iheartradio_ruined_everything_that_was_even/",
-      "summary": "Yeah, radio sucks nowadays and iHeartRadio is the main reason why. A big problem is they own most of the stations, so they all get the crappy snydicated feed. The logic is that people tune in for much shorter periods of time now than they once did.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "adjacent",
-      "content_types": [
-        "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "research_news_review",
-        "community_evidence_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "901390a9a843c17c",
-      "title": "iHeartRadio: Listen to Free Radio Stations & Music Online",
-      "url": "https://www.iheart.com/",
-      "summary": "All Your Favorite Music. All Your Favorite Stations. All FREE. Listen to thousands of live stations or create your own artist stations. Let the music play!",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "ebb00f7ec8c49c0d",
-      "title": "Is there a better AM/FM radio app than TuneIn or iHeartRadio?",
-      "url": "https://www.reddit.com/r/androidapps/comments/21um9u/is_there_a_better_amfm_radio_app_than_tunein_or/",
-      "summary": "I loathe iHeartRadio, but I'm using TuneIn less because so many good stations and programs are iHeartRadio exclusive, like Dan Patrick and my favorite local sports radio station WGFX, which isn't even ClearChannel, who runs iHeartRadio",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "adjacent",
-      "content_types": [
-        "tool",
-        "community"
+        "tool"
       ],
       "primary_type": "tool",
       "routing_targets": [
         "research_news_review",
         "development_hacking",
-        "community_evidence_review",
         "adjacent_radar"
       ],
       "triage_priority": "low",
@@ -399,12 +277,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "142522a234e1c457",
-      "title": "Malmborgs Garden Center & Greenhouse",
-      "url": "https://malmborgsinc.com/",
-      "summary": "Malmborg's is your one-stop-shop for all things plants in Rogers and Blaine, Minnesota. Learn more here: Home.",
+      "id": "fbc79f0e3ccf642d",
+      "title": "Free Word Descrambler and Word Finder",
+      "url": "https://www.thewordfinder.com/literati.php",
+      "summary": "Use our Word Descrambler tool to find all possible word combinations from your rack letters. Our Word Finder is gives you all anagrams given your input word or letters.",
       "discovery_channel": "adjacent",
-      "query": "near-eye display optics",
+      "query": "electrochromic eyeglass lenses",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -417,76 +295,12 @@
       "attribution_required": false,
       "relationship": "adjacent",
       "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "3c435ac3c40282d1",
-      "title": "Movie Showtimes and Theaters near Blaine, MN | Fandango",
-      "url": "https://www.fandango.com/blaine_mn_movietimes",
-      "summary": "Discover showtimes and movie theaters near you with Fandango! Find showtimes, tickets, and more for your favorite cinema experience in Blaine, MN.",
-      "discovery_channel": "adjacent",
-      "query": "near-eye display optics",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "1270360a5c5a47df",
-      "title": "r/iheartradio on Reddit: Is there a way of seeing your recently played ...",
-      "url": "https://www.reddit.com/r/iheartradio/comments/dqy920/is_there_a_way_of_seeing_your_recently_played/",
-      "summary": "255 subscribers in the iheartradio community. Subreddit for iHeartRadio. Download the free iHeartRadio app for all your music, radio, and podcasts.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "adjacent",
-      "content_types": [
-        "tool",
-        "community"
+        "tool"
       ],
       "primary_type": "tool",
       "routing_targets": [
         "research_news_review",
         "development_hacking",
-        "community_evidence_review",
         "adjacent_radar"
       ],
       "triage_priority": "low",
@@ -495,44 +309,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "c885a945f672211f",
-      "title": "So, I just listened to the entire iHeartRadio 2012 performance ... - Reddit",
-      "url": "https://www.reddit.com/r/greenday/comments/he8q3u/so_i_just_listened_to_the_entire_iheartradio_2012/",
-      "summary": "Well, that was my (21st Century) breakdown of Green Day’s infamous performance at the iHeartRadio Music Festival, 2012. Thanks to anyone who stuck around and read this entire thing, again, all respects go to Billie, I am not making fun of him in anyway, because I love him and the band so much.",
+      "id": "d3af47f3cd5a1001",
+      "title": "Iniciar sesión | Yahoo - Yahoo Mail",
+      "url": "https://mail.yahoo.com/hg/?.intl=es",
+      "summary": "Inicia sesión para acceder a Yahoo Mail, el mejor correo electrónico de su clase, con noticias de última hora locales, nacionales y mundiales, finanzas, deportes, música, cine… Sacarás mucho más partido de Internet, ¡y también de la vida!",
       "discovery_channel": "adjacent",
       "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "adjacent",
-      "content_types": [
-        "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "research_news_review",
-        "community_evidence_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "51afb0229b7300bd",
-      "title": "THE BEST 10 RESTAURANTS IN BLAINE, MN - (2026 GUIDE) - VERIFIED ... - Yelp",
-      "url": "https://www.yelp.com/search?cflt=restaurants&find_loc=Blaine%2C+MN",
-      "summary": "Top 10 Best Restaurants Near Blaine, Minnesota - With Real Reviews Sort: Recommended",
-      "discovery_channel": "adjacent",
-      "query": "near-eye display optics",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -558,10 +340,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "ef53e38fd65bba50",
-      "title": "Who is 'iHeartRadio' and why are they taking over all of my ... - Reddit",
-      "url": "https://www.reddit.com/r/OutOfTheLoop/comments/3f1tl2/who_is_iheartradio_and_why_are_they_taking_over/",
-      "summary": "iHeartRadio is in fact a streaming radio/music app, kind of a mashup between Pandora, and traditional internet radio. iHeartMedia (the parent company) is a quasi-new conglomerate buying up radio stations all over the US, which is why you hear their advertising all over the place.",
+      "id": "fef1adb6473a0b1f",
+      "title": "Iniciar sesión | Yahoo - Yahoo Mail",
+      "url": "https://espanol.mail.yahoo.com/welcome/*http:/ar.autos.yahoo.com",
+      "summary": "Inicia sesión para acceder al mejor servicio, Yahoo Mail, noticias de última hora locales, nacionales e internacionales, finanzas, deportes, música, cine... Disfruta lo mejor de la web.",
       "discovery_channel": "adjacent",
       "query": "hearable AI interface",
       "source": "Bing web RSS",
@@ -570,20 +352,17 @@
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
-      "attribution_required": true,
+      "attribution_required": false,
       "relationship": "adjacent",
       "content_types": [
-        "tool",
-        "community"
+        "news"
       ],
-      "primary_type": "tool",
+      "primary_type": "news",
       "routing_targets": [
         "research_news_review",
-        "development_hacking",
-        "community_evidence_review",
         "adjacent_radar"
       ],
       "triage_priority": "low",
@@ -592,18 +371,364 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "669d74ea7d870f31",
-      "title": "Facebook Messenger API pages_messaging permission",
-      "url": "https://stackoverflow.com/questions/37970021/facebook-messenger-api-pages-messaging-permission",
-      "summary": "I have this all working correctly, but facebook will not approve my app due to the facebook permission pages_messaging and them \"not receiving a response from my bot\" (I have been denied three straight times).",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
+      "id": "3ecef05220075979",
+      "title": "Iniciar sessão | Yahoo",
+      "url": "https://xp.mail.yahoo.com/stay-protected",
+      "summary": "Inicie sessão para aceder ao melhor Yahoo Mail, notícias locais, nacionais e globais, finanças, desporto, música, cinema... Aproveite melhor a web, aproveite melhor a vida.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "21dc33d44e6b5140",
+      "title": "Letter Word Finder",
+      "url": "https://letterwordfinder.com/",
+      "summary": "Make words from your letters and wildcards for Scrabble, Wordle, Words with Friends, and crosswords.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3b6028e3a9164a87",
+      "title": "Organize Your Inbox with Spaces and Planner | Yahoo Mail",
+      "url": "https://dk.mail.yahoo.com/plan-smarter",
+      "summary": "Yahoo Mail · Spaces + Planner Stop searching your inbox for what matters Spaces keeps related emails together by topic and Planner pulls tasks and events into one view so you never miss a thing.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e6043a5c453a8c82",
+      "title": "The Ultimate Word Finder & Unscrambler - Wordle Helper & Cheats",
+      "url": "https://www.wordhippo.com/what-is/word-finder-unscrambler.html",
+      "summary": "Search through our comprehensive database of words using our advanced word finder and unscrambler. Works great for Wordle!",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "cb7afa5fad358d73",
+      "title": "Word Finder – Scrabble, Wordle & Word Game Solver",
+      "url": "https://wordfinder.yourdictionary.com/",
+      "summary": "Word Finder instantly finds valid words from any letters for Scrabble, Words With Friends, Wordle, and more. Rated 4.8★ on the App Store.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "tool"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "research_news_review",
+        "development_hacking",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "433a8a8a526505c0",
+      "title": "Word Finder: Find & make words with these letters",
+      "url": "https://word.tips/",
+      "summary": "Enter your letters in the Word Finder above and it lists every word they can make, from two letters up to the full length of your rack. Use the filters to narrow the list to a specific length or pattern.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4c99903329667e04",
+      "title": "Word Finder: Scrabble & Word Game Solver | Merriam-Webster",
+      "url": "https://www.merriam-webster.com/wordfinder",
+      "summary": "Word Finder helps you win word games. Search for words by starting letter, ending letter, or any other letter combination. We’ll give you all the matching words in the Merriam-Webster dictionary. The most complete word search of its kind.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "bc4440c561d0e01e",
+      "title": "Words With Letters - WordTips",
+      "url": "https://word.tips/words-with-letters/",
+      "summary": "Find words containing these letters, grouped by length and valid in Scrabble and Words With Friends. Enter your tiles to find words containing those letters.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8e11939b587a9ddc",
+      "title": "Words With These Letters",
+      "url": "https://wordswiththeseletters.com/",
+      "summary": "Words With These Letters is a collection of word finders to make words from the given letters. You can use it to get help while solving word puzzles like Wordle, while playing multi-player games like Scrabble and Words With Friends, or even completing crossword puzzles.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f9d3309b32eac45b",
+      "title": "BetMGM Login",
+      "url": "https://www.betmgm.com/en/labelhost/login",
+      "summary": "Register now! Follow us! We use cookies and third-party cookies. You can modify the settings and obtain further information in our Privacy Policy. You accept its use by continuing the navigation. Gambling problem?",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 4,
+      "keyword_hits": [
+        "privacy"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
+        "policy"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "09df63fd88be2bb4",
+      "title": "Major League Baseball schedule - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Major_League_Baseball_schedule",
+      "summary": "Each year, the MLB considers the scheduling proposals from various external groups. The upcoming MLB regular season schedule is usually released while the current regular season is ongoing, typically after the All-Star Game or later.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 4,
+      "keyword_hits": [
+        "released"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model",
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "2e9082f359f4de29",
+      "title": "2026 MLB Regular Season Schedule | Baseball-Reference.com",
+      "url": "https://www.baseball-reference.com/leagues/majors/2026-schedule.shtml",
+      "summary": "Check out the 2026 MLB Regular Season Schedule and more on Baseball-Reference.com",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 3,
-      "keyword_hits": [
-        "api"
-      ],
+      "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
       "evidence_class": "secondary",
@@ -625,12 +750,575 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "083e6b9487a1061a",
-      "title": "FloSports Launches Free Apps to Expand Accessibility and Accuracy of ...",
-      "url": "https://www.flosports.tv/newsroom/flosports-launches-free-apps-to-expand-accessibility-and-accuracy-of-youth-wrestling-programs-across-the-u-s",
-      "summary": "New Tools Help More than 15,000 Programs Stream and Score Events For Over 360,000 Athletes This Wrestling Season AUSTIN, TX — (October 29, 2026) — FloSports, one of the largest investors in the sport of wrestling, is making it easier to score and watch thousands of youth wrestling matches across the country with the launch of two new free apps. The new apps, FloWrestling Scorekeeper and ...",
+      "id": "41578d0af0ab2e03",
+      "title": "2026 MLB Schedule | FOX Sports",
+      "url": "https://www.foxsports.com/mlb/schedule",
+      "summary": "View the full 2026 MLB season schedule. Includes game times, TV listings, location and odds information for all Major League Baseball games.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5f0406675d3ded89",
+      "title": "Kickstarter Blog: Crowdfunding Tips, Creator Stories, and Project Insights",
+      "url": "https://updates.kickstarter.com/",
+      "summary": "Discover expert crowdfunding tips, inspiring creator stories, and project insights to launch and grow your Kickstarter campaign with confidence.",
+      "discovery_channel": "broad_web",
+      "query": "AR glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "launch"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "89cbf5051d5ca806",
+      "title": "Log In with your provider | MGM+",
+      "url": "https://www.mgmplus.com/login-mso",
+      "summary": "Sign in to MGM+ using your TV or cable provider credentials.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "599b035c14443485",
+      "title": "Login - MGM+",
+      "url": "https://www.mgmplus.com/login",
+      "summary": "Sign in to your MGM+ account to continue watching.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a5ded8a8550c0147",
+      "title": "MGM Resorts",
+      "url": "https://www.mgmresorts.com/account/auth/login",
+      "summary": "Thanks for signing in...",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "dead41b2b5736ab4",
+      "title": "MGM Rewards | Loyalty Program | Earn Points & Special Discounts",
+      "url": "https://www.mgmresorts.com/en/mgm-rewards.html",
+      "summary": "Play our casino games for free to collect daily bonuses, accumulate loyalty points, and redeem real rewards to use in real casinos. The more you play, the more you spin, the more you win! Up to 15% off our Flexible Rate, exclusively to members. Learn more about the MGM Rewards program.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "7861877dcc21d70c",
+      "title": "MLB Schedule - espn.com",
+      "url": "https://www.espn.com/mlb/schedule/_/seasontype/3",
+      "summary": "Friday, February 19, 2027 - Spring Training Saturday, February 20, 2027 - Spring Training",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "58084dfb2c17567b",
+      "title": "MLB Schedule 2027 - CBS Sports",
+      "url": "https://www.cbssports.com/mlb/schedule/",
+      "summary": "Get the full schedule for the 2026 MLB season, including matchups, dates, times and TV and ticket information.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8845e476c036cca0",
+      "title": "MLB Schedule 2027 | MLB Schedule",
+      "url": "https://www.mlb.com/schedule",
+      "summary": "The official schedule of Major League Baseball including probable pitchers, Gameday, ticket and postseason information.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "17b0b22f45310feb",
+      "title": "MLB Schedules, Scores & Standings | MLB-Schedules.com",
+      "url": "https://www.mlb-schedules.com/",
+      "summary": "MLB games today and tonight with start times and live scores, plus results, standings and every MLB schedule back to 1876.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "bf0d737594287302",
+      "title": "My Apps",
+      "url": "https://myapps.microsoft.com/Citrix/MGMNSGatewayWeb/",
+      "summary": "My Apps ... My Apps",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ede05b82b0bb7ebf",
+      "title": "My MGM",
+      "url": "https://preview.mymgm.com/",
+      "summary": "My MGM. You need to enable JavaScript to run this app. Web site created using create-react-app.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ad8dbc935dadaee2",
+      "title": "My MGM",
+      "url": "https://www.mymgm.com/",
+      "summary": "Web site created using create-react-app",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8462c8f3a6062a17",
+      "title": "My Profile | MGM Resorts",
+      "url": "https://www.mgmresorts.com/account/profile/",
+      "summary": "Manage your MGM Rewards profile, update personal information, and access exclusive benefits with MGM Resorts.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3b0934e451e048fc",
+      "title": "Online Shopping India | Buy Mobiles, Electronics ... - Flipkart",
+      "url": "https://www.flipkart.com/account/login?ret=/",
+      "summary": "Shop for electronics, apparels & more using our Flipkart app Free shipping & COD.",
       "discovery_channel": "broad_web",
       "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "shipping"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model",
+        "tool"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "9e9e1b033c227efb",
+      "title": "Plan your Kickstarter launch: what to do at each stage | Kickstarter",
+      "url": "https://launch.kickstarter.com/launch-kit",
+      "summary": "What to do before launch, during pre-launch, on launch day and after funding, and the Kickstarter tools that help at each stage.",
+      "discovery_channel": "broad_web",
+      "query": "AR glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "launch"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "76a092e4878ef6d7",
+      "title": "Profile - MGM+",
+      "url": "https://www.mgmplus.com/profile",
+      "summary": "Manage your MGM+ account settings, subscription, and preferences.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "343bedcde8c76019",
+      "title": "Registered sex offenders in Chipley, Florida",
+      "url": "https://www.city-data.com/so/so-Chipley-Florida.html",
+      "summary": "According to our research of Florida and other state lists, there were 49 registered sex offenders living in Chipley as of November 17, 2026. The ratio of all residents to sex offenders in Chipley is 75 to 1. Crime in Chipley detailed stats: murders, rapes, robberies, assaults, burglaries, thefts, arson",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "research"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "research"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ddaaf3a96611d294",
+      "title": "Short Films Start Here: Long Story Short 2026 Returns",
+      "url": "https://updates.kickstarter.com/short-films-start-here-long-story-short-2026-returns/",
+      "summary": "Long Story Short, our annual open call for short films, returns for 2026. Throughout the month, filmmakers from around the world launch projects across narrative, animation, and documentary, connecting with audiences who are actively looking to discover and support new work. This isn’t just a celebration. It’s a moment when short films consistently perform better on the platform, with ...",
+      "discovery_channel": "broad_web",
+      "query": "AR glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 3,
@@ -646,7 +1334,7 @@
       "relationship": "irrelevant",
       "content_types": [
         "model",
-        "video"
+        "tool"
       ],
       "primary_type": "model",
       "routing_targets": [
@@ -658,17 +1346,17 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "86403097d25f49a5",
-      "title": "How to extract the direct facebook video url - Stack Overflow",
-      "url": "https://stackoverflow.com/questions/34978051/how-to-extract-the-direct-facebook-video-url",
-      "summary": "Notice that you can play around with the fields you're querying for, the username and the objects you're requesting (in this case, videos). However, also notice that you must create your own access tokens and that queries you make will have your name on them, (so don't abuse this). You can play around (and create your own access token) with Facebook's API in their Graph Explorer Tool: https ...",
+      "id": "6537b718c0091169",
+      "title": "Stores HUB products for sale | eBay",
+      "url": "https://stores.ebay.com/",
+      "summary": "Get the best deals on Stores HUB when you shop the largest online selection at eBay.com. Free shipping on many items | Browse your favorite brands | affordable prices.",
       "discovery_channel": "broad_web",
       "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 3,
       "keyword_hits": [
-        "api"
+        "shipping"
       ],
       "status": "candidate",
       "disposition": "collected",
@@ -678,258 +1366,10 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "video",
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "video",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "ada662fc139086c9",
-      "title": "How to login into Instagram using Python Requests?",
-      "url": "https://stackoverflow.com/questions/72859355/how-to-login-into-instagram-using-python-requests",
-      "summary": "Last time I tried, I'd to create an app within the facebook developer account and make an accesstoken from the Facebook / Instagram Graph API to access Instagram and make login stuffs.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "api"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "e2e181d3eacaac5b",
-      "title": "Manage your recommendations & search results - YouTube Help - Google Help",
-      "url": "https://support.google.com/youtube/answer/6342839?hl=en",
-      "summary": "YouTube may also use data from your Google Account activity to influence your recommendations, search results, in-app notifications, and suggested videos in other places.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "video",
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "video",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "b055c0b93ee91be8",
-      "title": "Upload videos longer than 15 minutes - Android phone & tablet - YouTube ...",
-      "url": "https://support.google.com/youtube/answer/71673?hl=en&co=GENIE.Platform=Android",
-      "summary": "Increase your video length limit By default, you can upload videos that are up to 15 minutes long. Verified accounts can upload videos longer than 15 minutes. To verify your Google Account: Open the YouTube mobile app . Tap Create Upload a video. Select a video longer than 15 minutes. Choose your video’s title, description, and settings, then tap NEXT. Follow the steps to verify your Google ...",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "video",
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "video",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "540bd9299805aac1",
-      "title": "1. GWMMO をダウンロードしてインストールする - Google Workspace ラーニング センター",
-      "url": "https://support.google.com/a/users/answer/181236?hl=ja",
-      "summary": "始める前に: Outlook が起動していないことを確認してください。 GWMMO のダウンロード ページ から EXE ファイル（「Recommended for users」という記載があります）をダウンロードします。 インストーラを実行し、画面の案内に沿って GWMMO をインストールします。",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "4f7e9c1a04371bdb",
-      "title": "Boutly — 7 wrestling apps in 1",
-      "url": "https://www.boutly.ai/",
-      "summary": "7 wrestling apps, all in one: sign-ups, brackets, mat-side scoring, live watching, stats, practice plans and weight tracking.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "90ddb80408824fb0",
-      "title": "Chrome へのショートカットを追加する - Google Chrome ヘルプ",
-      "url": "https://support.google.com/chrome/answer/16737842?hl=ja",
-      "summary": "Chrome をインストールした後、タスクバーに追加すると、簡単にアクセスできます。",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "a0350b47536e6d5e",
-      "title": "Como recuperar mi cuenta de gmail si me robaron el celular?",
-      "url": "https://support.google.com/accounts/thread/154939895/como-recuperar-mi-cuenta-de-gmail-si-me-robaron-el-celular?hl=es",
-      "summary": "Hola buen día, me pasa lo siguiente me robaron el celular y para poder rastrearlo queria abrir la cuenta de gmail me acuerdo de la contraseña y todo pero me pide verificacion de 2 pasos que dice que me va a mandar un codigo de seguridad a mi telefono o a mi numero cuando en cuestion no tengo ninguno como me robaron el celular espero que pueda solucionar mi problema gracias",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "cf96ebcead8f8fce",
-      "title": "Computer Monitors: LCD, LED Monitors - Best Buy",
-      "url": "https://www.bestbuy.com/site/computers-pcs/computer-monitors/abcat0509000.c?id=abcat0509000",
-      "summary": "When it comes to choosing the best computer monitor for your setup, consider size, resolution and display type. In terms of display type, there are LCD monitors, LED monitors and OLED monitors as well as the sub-type IPS monitors designed to preserve color accuracy.",
-      "discovery_channel": "broad_web",
-      "query": "display smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
+        "model",
         "retail"
       ],
-      "primary_type": "retail",
+      "primary_type": "model",
       "routing_targets": [
         "reject_noise"
       ],
@@ -939,102 +1379,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "edea910a85f51558",
-      "title": "Contact ENGO Eyewear",
-      "url": "https://engoeyewear.com/pages/contact",
-      "summary": "See the complete list of supported devices and third-party apps that work seamlessly with engo. Step-by-step instructions for pairing ENGO with your specific watch model. Clear, simple guidance to get you from unboxing to your first run in under 5 minutes. Train with engo for 30 days.",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "video"
-      ],
-      "primary_type": "video",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "21b5fa59c0625021",
-      "title": "Encontrar tu ubicación y mejorar la precisión en Google Maps",
-      "url": "https://support.google.com/maps/answer/2839911?hl=es&co=GENIE.Platform=Android",
-      "summary": "Puede que a Google Maps le resulte difícil encontrar tu ubicación. Si la ubicación GPS del punto azul en el mapa es incorrecta o no aparece, puedes hacer lo siguiente para solucionar el problema.",
+      "id": "1a5bf89568187a04",
+      "title": "\"Taxes In Retirement 567\" Group (community, state, relationship ...",
+      "url": "https://www.city-data.com/forum/retirement/3115414-taxes-retirement-567-group.html",
+      "summary": "This is not a Free Steak or Gourmet Dinner event, I get lots of those invitations too. I have received invitations to both the Retirement Tax Planning and Estate Planning seminars offered by the 567 Group in the past two days. This sounds like more than just a personal education event as I have searched the net for more info. I will pass. We already have long relationship with a Financial ...",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "31498f5345e39cc0",
-      "title": "Establecer Chrome como navegador predeterminado",
-      "url": "https://support.google.com/chrome/answer/95417?hl=es&co=GENIE.Platform%3DDesktop",
-      "summary": "De esta forma, los enlaces se abrirán automáticamente en Chrome. En algunos países, puede que se te pida que elijas un navegador predeterminado. Puedes cambiar tu navegador predeterminado en cualquie",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "f46c96299740d8a8",
-      "title": "Facebook messenger scam - PayPal Community",
-      "url": "https://www.paypal-community.com/t5/Disputes-and-Limitations/Facebook-messenger-scam/td-p/1742765",
-      "summary": "Facebook messenger scam Options sharpiemarker Esteemed Advisor Feb-19-201911:05 AM @Andywheeldon100 I don't think this person is a friend. The money you received was probably from a stolen PayPal account and/or stolen linked payment method so the account holder filed an unauthorized payment on it and you are held responsible.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1059,100 +1409,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "32393f73c91dfab8",
-      "title": "Free AI Translator Online | DeepTranslate",
-      "url": "https://deeptranslate.ai/translate",
-      "summary": "Translate text online free with DeepTranslate’s multi-engine AI translator. Compare GPT, Claude, Gemini, DeepSeek & Google across 140+ languages.",
-      "discovery_channel": "broad_web",
-      "query": "translation smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "509004e4162a55f7",
-      "title": "Google Health App kennenlernen - Google Health-Hilfe",
-      "url": "https://support.google.com/googlehealth/answer/14237011?hl=de",
-      "summary": "App herunterladen Lade die Google Health App von einer der folgenden Seiten herunter und installiere sie: Android: Google Play Store iPhone und iPad: App Store Im Artikel Voraussetzungen für die Einrichtung der Google Health App findest du Informationen dazu, ob die Google Health App auf deinem Smartphone oder Tablet funktioniert. Du kannst die Google Health App auf die gleiche Weise ...",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "d734b768e1626a14",
-      "title": "Google pixel stuck in boot loop. The google logo appears and the phone ...",
-      "url": "https://support.google.com/pixelphone/thread/8594116/google-pixel-stuck-in-boot-loop-the-google-logo-appears-and-the-phone-shuts-down-again?hl=en",
-      "summary": "My Pixel 3 xl is less than a week old. Today my phone shut off and won't restart. Frozen on the Google logo screen - I have tried the reboot options - does not allow me to move forward beyond reboot message screen - then I get a robot with a red exclamation mark and message saying \"no command \" please help!",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "08bd4ea3c4826d0c",
-      "title": "Hobart and William Smith Colleges",
-      "url": "https://apps.hws.edu/secure/login.aspx",
-      "summary": "Please Log In Offices/Administration Offices Back to: Home Offices/Administration Please Log in using your HWS Credentials Username: Password:",
+      "id": "89b6b0c0044b4023",
+      "title": "2025 OFFICIAL PLAYING RULES OF THE NATIONAL FOOTBALL LEAGUE",
+      "url": "https://media.nfl.com/content/dam/communications/Official%20Playing%20Rules/2025%20Official%20Playing%20Rules.pdf",
+      "summary": "PREFACE sional football that are in effect for the 2025 NFL season. Member clubs of the League may amend the rules from time to time, pursuant to the appl Any intra-League dispute or call for interpretation in connection with these rules will be decided by the Commissioner of the League, whose ruling will be final.",
       "discovery_channel": "broad_web",
       "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
@@ -1179,12 +1439,42 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "8ed7ff94fdbb49e9",
-      "title": "HWS Accommodate Login",
-      "url": "https://sso.hws.edu/SecureAuth63/SecureAuth.aspx",
-      "summary": "Please enter your Username below. Copyright 2016 SecureAuth Corp. All rights reserved.",
+      "id": "1302c3edfab3fd60",
+      "title": "2026 NFL League Standings",
+      "url": "https://www.nfl.com/standings/league/2026/reg",
+      "summary": "The latest NFL Standings by Division, Conference and League",
       "discovery_channel": "broad_web",
       "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "research"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6d1945ab3eeccccf",
+      "title": "Advanced Shipment Tracking | FedEx",
+      "url": "https://www.fedex.com/wtrk/fedextracking/",
+      "summary": "We're sorry, we can't process your request right now. It appears you don't have permission to view this webpage. Thank you for choosing FedEx.",
+      "discovery_channel": "broad_web",
+      "query": "upcoming smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1209,130 +1499,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "61b84947012f4c58",
-      "title": "HWS Box Login",
-      "url": "https://sso.hws.edu/SecureAuth28/SecureAuth.aspx",
-      "summary": "Please enter your Username below. Copyright 2016 SecureAuth Corp. All rights reserved.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "014ab58a4327df81",
-      "title": "HWS Canvas Login",
-      "url": "https://canvas.hws.edu/login",
-      "summary": "Please enter your Username below. Copyright 2016 SecureAuth Corp. All rights reserved.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "c73314f538aae09b",
-      "title": "HWS M365 Login - Hobart and William Smith Colleges",
-      "url": "https://sso.hws.edu/secureauth40/?wa=wsignin1.0&wtrealm=urn%3afederation%3aMicrosoftOnline",
-      "summary": "Please enter your Username below. Copyright 2016 SecureAuth Corp. All rights reserved.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "1abfd3bc1191182f",
-      "title": "HWS: Login",
-      "url": "https://campus.hws.edu/secure/login.aspx",
-      "summary": "HWS: Login Please Login Username: Password:",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "911bd23348a3bcd0",
-      "title": "iWrestle — Become a Better Wrestler After Every Match",
-      "url": "https://www.iwrestle.app/",
-      "summary": "Watch yourself get better at six skills over the season. Hundreds of moves with clear examples and quality ratings. Short clips and a profile you can send to coaches and recruiters. Pace, Chain, Mat Control, Scramble IQ, Finishing, Composure. Folkstyle, freestyle, and Greco — every style is covered.",
+      "id": "bb4a6432a59c4f94",
+      "title": "All Categories - Buy All Categories Online at Best ... - Flipkart",
+      "url": "https://www.flipkart.com/all-categories/pr?sid=0hx%3D",
+      "summary": "RETRY ABOUT Contact Us About Us Careers Flipkart Stories Press Corporate Information GROUP COMPANIES Myntra Cleartrip Shopsy HELP",
       "discovery_channel": "broad_web",
       "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
@@ -1347,10 +1517,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "video",
-        "tool"
+        "news"
       ],
-      "primary_type": "video",
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1360,10 +1529,40 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "ecee2228b268a068",
-      "title": "iWrestle: Youth Wrestling Hub - App Store",
-      "url": "https://apps.apple.com/us/app/iwrestle-youth-wrestling-hub/id6756827197",
-      "summary": "Discover & track wrestling events faster than ever. Find tournaments, duals and camps near you. Stay on top of dates, locations, and registration — all in one place. iWrestle helps wrestlers, parents, and coaches discover, track, and share wrestling events — all in one place.",
+      "id": "c309fde667ab6af2",
+      "title": "Arizona Cardinals at Kansas City Chiefs 2026 REG 11 - Game Center",
+      "url": "https://www.nfl.com/games/cardinals-at-chiefs-2026-reg-11",
+      "summary": "Keep up with Arizona Cardinals at Kansas City Chiefs 2026 REG 11 | NFL.com",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "04a1b511903abacd",
+      "title": "Become an Online Seller in India | Flipkart Seller Hub",
+      "url": "https://seller.flipkart.com/",
+      "summary": "Online Seller - Become a Flipkart seller & boost your business with the best leading online selling platform in India. Grow your online selling business with minimum investment.",
       "discovery_channel": "broad_web",
       "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
@@ -1390,12 +1589,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "f0ea381ff7b0f7ef",
-      "title": "Log in - Hobart and William Smith Colleges",
-      "url": "https://campus.hws.edu/ITServices/Account/Login",
-      "summary": "Password © 2026 - Hobart and William Smith Colleges",
+      "id": "87cda77e7cb4a8d0",
+      "title": "Buy, Sell, and Save on eBay's Global Marketplace",
+      "url": "https://m.ebay.com/?SSOWebDispatcher",
+      "summary": "Find great deals on electronics, fashion, collectibles, and more. Buy and sell with confidence on eBay's global marketplace with hassle-free returns.",
       "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
+      "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1420,12 +1619,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "c1f619b0539bbb71",
-      "title": "My HWS Account",
-      "url": "http://myaccount.hws.edu/",
-      "summary": "Please enter your Username below.",
+      "id": "677fe162c82c0f62",
+      "title": "Comanche Moon Characters - eNotes.com",
+      "url": "https://www.enotes.com/topics/comanche-moon/characters",
+      "summary": "Much like Blue Duck in Lonesome Dove and Buffalo Hump in Dead Man's Walk , Ahumado remains an enigma, his actions and mindset alien to both characters and readers.",
       "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
+      "query": "open source smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1450,12 +1649,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "59c1301fd3354b37",
-      "title": "PeopleSoft Login - Hobart and William Smith Colleges",
-      "url": "https://sso.hws.edu/secureauth64/SecureAuth.aspx",
-      "summary": "Please enter your Username below. Copyright 2016 SecureAuth Corp. All rights reserved.",
+      "id": "c7aca1b82128f971",
+      "title": "Comprar y Vender Electrónica, Moda, Móviles y mucho más | eBay",
+      "url": "https://www.ebay.es/",
+      "summary": "¿Regalos top? ¡Sólo en eBay! ¿A qué esperas? Sorprende a los tuyos con los cupones 10%* y 5%*.",
       "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
+      "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1480,12 +1679,192 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "df94a03dd7e24305",
-      "title": "PeopleSoft Portal - Hobart and William Smith Colleges",
-      "url": "https://www.hws.edu/itservices/ps_portal.aspx",
-      "summary": "PeopleSoft Portal Landing Page NOTE: If you experience any issues, please clear your web browser cache and retry. Instructions on clearing cache are available here for Mac and here for Windows. Simply select from the list of PeopleSoft environments below and log in using your HWS credentials.",
+      "id": "64550846949e4996",
+      "title": "Difference between 3457ak and 3757k bulbs? (best, running, money, power ...",
+      "url": "https://www.city-data.com/forum/automotive/1622431-difference-between-3457ak-3757k-bulbs.html",
+      "summary": "What is the difference between 3457ak and 3757k bulbs? They do have a different socket. It it is modified they work fine. But which are brighter? Also",
       "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "cb2e713e366229b8",
+      "title": "eBay - Sign in CPaSS",
+      "url": "https://cpass.ebay.com/",
+      "summary": "Process orders from multiple eBay accounts at the same time, saving you valuable time. Simple and friendly user interface that enables you to process, ship and track your packages in a seamless workflow.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "914979875e3f5ede",
+      "title": "Features | Kickstarter",
+      "url": "https://features.kickstarter.com/",
+      "summary": "Kickstarter has always had a very clear mission — to bring creative projects to life. With over $8 billion pledged, we're proud to say we've been true to that mission. And now we're continuing the momentum. Starting with Late Pledges, we'll be unveiling new initiatives designed to provide end-to-end support to creators and backers, every step of the way. Because we're more than just a ...",
+      "discovery_channel": "broad_web",
+      "query": "AR glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "63f7f7990d1db308",
+      "title": "FedEx",
+      "url": "https://www.fedex.com/en-us/tracking.html",
+      "summary": "We're sorry, we can't process your request right now. It appears you don't have permission to view this webpage. Thank you for choosing FedEx.",
+      "discovery_channel": "broad_web",
+      "query": "upcoming smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8458d5b1558e8ece",
+      "title": "FedEx Tracking",
+      "url": "https://fds2tracking.emea.fedex.com/",
+      "summary": "Do you need an information about the status of your shipment or do you want to receive a Proof of Delivery? Please enter your tracking or reference number below.",
+      "discovery_channel": "broad_web",
+      "query": "upcoming smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a72b081445e93b32",
+      "title": "FedEx Tracking | Track FedEx Packages - TrackingMore",
+      "url": "https://www.trackingmore.com/fedex-tracking",
+      "summary": "Track your FedEx shipments in real time. Enter your tracking number to view package status, delivery updates, and estimated arrival times.",
+      "discovery_channel": "broad_web",
+      "query": "upcoming smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3ce689ec65d7dfd0",
+      "title": "Film crowdfunding for independent filmmakers | Kickstarter",
+      "url": "https://launch.kickstarter.com/film",
+      "summary": "Bring your film to the people who want to see it made. Set a funding goal, rally backers, and move your vision forward without waiting for a studio.",
+      "discovery_channel": "broad_web",
+      "query": "AR glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1510,10 +1889,672 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "794fa37fbb3df5b3",
-      "title": "Pre-Owned cars Brownsville TX | Payne Brownsville Volkswagen",
-      "url": "https://paynebrownsvillevolkswagen.com/inventory/used-cars-all",
-      "summary": "Find Pre-Owned Cars, Trucks, SUVs in Brownsville TX at Payne Brownsville Volkswagen .",
+      "id": "4025e55864b8e6b3",
+      "title": "Flipkart",
+      "url": "https://www.flipkart.com/",
+      "summary": "Be it the Flipkart app or the comprehensive Flipkart website, discover an unmatched universe of products, incredible Flipkart offers, blockbuster Flipkart sale events, and seamless service.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "retail"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ab98bbdae581e04b",
+      "title": "Flipkart - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Flipkart",
+      "summary": "Flipkart also rolled out Flipkart Quick, a hyperlocal 90-minute delivery service for product categories such as groceries, home accessories, mobile phones, and stationery.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "cbd4113accba15e6",
+      "title": "Homosassa Springs, Florida (FL 34448) profile: population, maps, real ...",
+      "url": "https://www.city-data.com/city/Homosassa-Springs-Florida.html",
+      "summary": "Homosassa Springs, Florida detailed profile Mean prices in 2024: all housing units: $229,532; detached houses: $308,416; townhouses or other attached units: $195,667; mobile homes: $133,275 Median gross rent in 2024: $940. December 2024 cost of living index in Homosassa Springs: 78.6 (low, U.S. average is 100) Homosassa Springs, FL residents, houses, and apartments details Percentage of ...",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "57d0aae9fe73c975",
+      "title": "How exciting you were at Cerritos, CA during the early 1970s... (Los ...",
+      "url": "https://www.city-data.com/forum/los-angeles/1004283-how-exciting-you-were-cerritos-ca.html",
+      "summary": "Our swimming instructor was Mike Kekich, Sr., father of Mike Kekich, who played for the Los Angeles Dodgers, New York Yankees, Cleveland Indians, Texas Rangers and Seattle Mariners in parts of nine seasons spanning 1965–1977.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3e792c41b70f7ec5",
+      "title": "Hyper-V Virtual TPMs, Certificates, VM Export and Migration | Microsoft ...",
+      "url": "https://techcommunity.microsoft.com/blog/itopstalkblog/hyper-v-virtual-tpms-certificates-vm-export-and-migration/4430584",
+      "summary": "Virtual Trusted Platform Modules (vTPM) in Hyper-V allow you to run guest operating systems, such as Windows 11 or Windows Server 2025 with security features...",
+      "discovery_channel": "broad_web",
+      "query": "Meta NameTag smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e417b593dd2be772",
+      "title": "In what year does the story Lonesome Dove take place? - eNotes.com",
+      "url": "https://www.enotes.com/topics/lonesome-dove/questions/what-year-did-story-lonesome-dove-take-place-4879",
+      "summary": "The story of \"Lonesome Dove\" takes place from 1875 to about 1878. It follows former Texas Rangers, Captain Gus and Captain Woodrow Call, as they embark on a cattle drive from Texas to Montana.",
+      "discovery_channel": "broad_web",
+      "query": "open source smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f7f8245896d9ec94",
+      "title": "Kickstarter at 2026 CES",
+      "url": "https://landing.kickstarter.com/kickstarter-at-2026-ces",
+      "summary": "Thank you for joining us at CES 2026! 2025 marked the strongest year ever for Kickstarter’s Design & Technology category, driven by Kickstarter creators who introduced bold new ideas across hardware, home goods, maker tools, and more. What you saw in our space is just a glimpse of where that journey, powered by Kickstarter and our global community, can lead. We're just getting started!",
+      "discovery_channel": "broad_web",
+      "query": "AR glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "41cb3c741b533521",
+      "title": "Kickstarter Jobs",
+      "url": "https://jobs.kickstarter.com/",
+      "summary": "Kickstarter is an equal opportunity employer. As part of our commitment to fight for equality, we work to ensure a fair and consistent interview process. We celebrate diversity and we are committed to an inclusive work environment. ‍ If you need assistance or accommodations to complete the online application through our career site due to a disability or current medical condition, you may ...",
+      "discovery_channel": "broad_web",
+      "query": "AR glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f1a79cc4aa2d138d",
+      "title": "Lonesome Dove Analysis - eNotes.com",
+      "url": "https://www.enotes.com/topics/lonesome-dove/in-depth",
+      "summary": "Lonesome Dove Larry McMurtry's \"Lonesome Dove\" is an epic historical novel that immerses readers in the adventures and challenges of the American West in the late 1870s.",
+      "discovery_channel": "broad_web",
+      "query": "open source smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4eeef8058e9765ff",
+      "title": "Lonesome Dove Characters - eNotes.com",
+      "url": "https://www.enotes.com/topics/lonesome-dove/characters",
+      "summary": "Analysis and discussion of characters in Larry McMurtry's Lonesome Dove",
+      "discovery_channel": "broad_web",
+      "query": "open source smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4feaa55d1e90e00f",
+      "title": "Lonesome Dove Questions and Answers - eNotes.com",
+      "url": "https://www.enotes.com/topics/lonesome-dove/questions",
+      "summary": "The story of \"Lonesome Dove\" takes place from 1875 to about 1878. It follows former Texas Rangers, Captain Gus and Captain Woodrow Call, as they embark on a cattle drive from Texas to Montana.",
+      "discovery_channel": "broad_web",
+      "query": "open source smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5f3dc5a97795bc20",
+      "title": "Lonesome Dove Summary - eNotes.com",
+      "url": "https://www.enotes.com/topics/lonesome-dove",
+      "summary": "Complete summary of Larry McMurtry's Lonesome Dove. eNotes plot summaries cover all the significant action of Lonesome Dove.",
+      "discovery_channel": "broad_web",
+      "query": "open source smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "fa44a8d5b219c3a2",
+      "title": "Lonesome Dove Themes - eNotes.com",
+      "url": "https://www.enotes.com/topics/lonesome-dove/themes",
+      "summary": "Discussion of themes and motifs in Larry McMurtry's Lonesome Dove. eNotes critical analyses help you gain a deeper understanding of Lonesome Dove so you can excel on your essay or test.",
+      "discovery_channel": "broad_web",
+      "query": "open source smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "87b2debb27e31904",
+      "title": "Mobile Phones: Buy Smartphones Online at Best Prices | Flipkart",
+      "url": "https://www.flipkart.com/mobile-phones-store",
+      "summary": "Explore a wide range of mobile phones on Flipkart. From budget devices to latest flagship smartphones, compare specs and shop top brands at the best prices.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3bce2f3f8b6b828f",
+      "title": "New York City vs Los Angeles - detailed comparison",
+      "url": "https://www.city-data.com/compare/New-York-NY-vs-Los-Angeles-CA",
+      "summary": "New York City and Los Angeles are two of the most renowned cities in the United States, each offering a unique way of life. Whether it be tourists exploring the city charm or individuals trying to base their decision on relocating, it's vital to delve into aspects like safety, cost of living, education, work and economy, and the cultural tapestry that makes each city unique. Here's a ...",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b80e670c925af4b9",
+      "title": "NFL Week 8 picks: Upset and score predictions, matchup breakdowns for ...",
+      "url": "https://fantasy-www.nfl.com/news/nfl-picks-week-8-2026-nfl-season",
+      "summary": "Can Caleb Williams and the Bears storm Seattle and overwhelm the Seahawks' ferocious defense? Check out our analyst picks for this juicy matchup on \"Monday Night Football.\"",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "dd2f3c932a91d39d",
+      "title": "Quick Find - FedEx Trade Networks",
+      "url": "https://ftn.fedex.com/dotracking",
+      "summary": "PARS carriers please go to FedEx Logistics Portal to check the status of your PARS. Enter ISF Number, House Bill, or Master Bill into the ISF Number field to search for ISF Status.",
+      "discovery_channel": "broad_web",
+      "query": "upcoming smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "fe6f6f4ea5a0a25d",
+      "title": "Sell Online - Start Selling Online on Flipkart Seller Hub",
+      "url": "https://seller.flipkart.com/sell-online",
+      "summary": "Flipkart offers a diverse range of over 3000+ categories where you can sell your products. These categories represent just a fraction of the wide variety available on Flipkart, providing ample opportunities for sellers to showcase their products to a large customer base.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f3acb0e3582165b5",
+      "title": "Submit a request – NFL - National Football League",
+      "url": "https://support.nfl.com/hc/en-us/requests/new",
+      "summary": "NFL and the NFL shield design are registered trademarks of the National Football League.The team names, logos and uniform designs are registered trademarks of the teams indicated.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "cefbd68db151ba0d",
+      "title": "The Gift of the Magi Criticism - eNotes.com",
+      "url": "https://www.enotes.com/topics/gift-magi/criticism",
+      "summary": "In the following essay, Law asserts that “The Gift of the Magi” illustrates a unique and artistic type of the short story, founded partly on French models, but springing more truly from the ...",
+      "discovery_channel": "broad_web",
+      "query": "open source smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1d57e5cdaa900f2a",
+      "title": "The Power of Belief",
+      "url": "https://start.kickstarter.com/belief",
+      "summary": "Inside each of us there is a power, called belief. Kickstarter creators shape culture across every category: Art, Film, Music, Fashion, Games, Design & Technology, Comics, Publishing, and more. They are artists, entrepreneurs, influencers, craftspeople, and hobbyists who have launched hundreds of thousands of projects to an audience ready for their creativity.",
+      "discovery_channel": "broad_web",
+      "query": "AR glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model",
+        "teardown"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8005eb003ce4e27e",
+      "title": "Track Your Shipment | FedEx Freight Canada",
+      "url": "https://www.fedexfreight.com/en-ca/tracking",
+      "summary": "See up to 20,000 active FedEx Freight shipments at a time, including estimated delivery dates. View tracking details for any shipment connected to your account when you’re logged in.",
+      "discovery_channel": "broad_web",
+      "query": "upcoming smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "d297215e43d7be9a",
+      "title": "Volkswagen Dealer near Albany & Troy | Latham, NY | Nemer ...",
+      "url": "https://www.nemervw.com/",
+      "summary": "Shop the latest new VW models, certified pre-owned vehicles, expert auto service, and flexible financing across the Capital Region.",
       "discovery_channel": "broad_web",
       "query": "Volkswagen Smart Glasses",
       "source": "Bing web RSS",
@@ -1540,42 +2581,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "c7de361d38cf76da",
-      "title": "Prêmios para Criadores do YouTube",
-      "url": "https://support.google.com/youtube/answer/7682560?hl=pt-BR",
-      "summary": "O programa Prêmios para Criadores do YouTube é a maneira que encontramos para reconhecer todo o esforço que os YouTubers dedicam aos próprios canais, além de ajudar a criar comunidades bem-sucedidas com responsabilidade. Para receber um prêmio, é preciso cumprir os critérios de qualificação e seguir nossas políticas.",
-      "discovery_channel": "broad_web+developer",
-      "query": "Xiaodu AI glasses; ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "video"
-      ],
-      "primary_type": "video",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "d2a719f12ee3244f",
-      "title": "TAP - Wrestling Training & Achievement Platform",
-      "url": "https://tapwrestling.com/",
-      "summary": "Traditional wrestling training lacks structured practice plans and progress tracking. TAP provides a comprehensive digital platform that revolutionizes independent practice and skill development with structured workouts, timers, and tracking tools.",
+      "id": "f6e6548065b3fc10",
+      "title": "Welcome to eBay | eBay.co.uk",
+      "url": "https://pages.ebay.co.uk/welcome-to-ebay/",
+      "summary": "Welcome to eBay, Tips & Tricks, Shop with confidence, Top categories, Seller Spotlight",
       "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
+      "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1588,9 +2599,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "tool"
+        "news"
       ],
-      "primary_type": "tool",
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1600,10 +2611,40 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "16a6bb5fa4226e62",
-      "title": "Tạo Tài khoản Google - Máy tính - Tài khoản Google Trợ giúp",
-      "url": "https://support.google.com/accounts/answer/27441?hl=vi-gb&co=GENIE.Platform%3DDesktop",
-      "summary": "Lưu ý quan trọng: Khi tạo Tài khoản Google cho doanh nghiệp của mình, bạn có thể bật tính năng cá nhân hoá cho doanh nghiệp. Tài khoản doanh nghiệp cũng giúp bạn dễ dàng thiết lập Trang doanh nghiệp trên Google để cải thiện mức độ hiện diện và quản lý thông tin trực tuyến về doanh nghiệp của bạn. Khi bạn tạo ...",
+      "id": "cea8ced7d0c12d9e",
+      "title": "What examples in Lonesome Dove show why Lorena is traumatized and ...",
+      "url": "https://www.enotes.com/topics/lonesome-dove/questions/novel-lonesome-dove-by-larry-mcmurtry-what-some-810954",
+      "summary": "Get an answer for 'What examples in Lonesome Dove show why Lorena is traumatized and dissociates herself?' and find homework help for other Lonesome Dove questions at eNotes",
+      "discovery_channel": "broad_web",
+      "query": "open source smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4959407e5e618e41",
+      "title": "What states do you personally consider \"yankee\"? (best, better, life ...",
+      "url": "https://www.city-data.com/forum/city-vs-city/142173-what-states-do-you-personally-consider.html",
+      "summary": "Most yankees talk and act different. But I don't mind that at all. They make life interesting and really help us out when they spend money touring places like Colonial Williamsburg or Nashville, TN. There are people I know from Kansas, and parts of the southern midwestern states that are much more southern than yankee.",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
@@ -1618,9 +2659,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "tool"
+        "community"
       ],
-      "primary_type": "tool",
+      "primary_type": "community",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1630,160 +2671,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "589ce6ccafa2cbd3",
-      "title": "USA Bracketing - Login",
-      "url": "https://www.usabracketing.com/",
-      "summary": "Explore USA Bracketing for comprehensive tournament management solutions. Create, customize, and manage sports brackets effortlessly with real-time updates, detailed stats, and seamless user experience. Perfect for leagues, teams, and fans.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "1e4d258b15f1c235",
-      "title": "Wrestle Brawl – Wrestling Game From NipsApp Game Studios",
-      "url": "https://nipsapp.com/wrestle-brawl/",
-      "summary": "Do you have what it takes to become a wrestling legend? Find out now! Download Wrestle Brawl and step into the squared circle for an unforgettable wrestling experience. Tag team action, thrilling animations, and intense battles await. Get ready to rumble!”",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "baf1b199058056f9",
-      "title": "Wrestling Scheduler",
-      "url": "https://icwl.app/",
-      "summary": "Youth wrestling meet scheduler and pairing tool",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "f772dca2a0af210e",
-      "title": "Youth Wrestling App, Play Wrestling, Free app",
-      "url": "https://sportsplus.app/wrestling",
-      "summary": "Generate schedules. Automate scores, standings and brackets. Publish to the website and mobile app.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "e5dc17c22e936799",
-      "title": "Youth Wrestling Schedule - FloWrestling",
-      "url": "https://www.flowrestling.org/youth/schedule",
-      "summary": "Latest Youth Wrestling schedule from FloWrestling.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "1ab1f1de90b18704",
-      "title": "アナリティクス アカデミー - アナリティクス ヘルプ",
-      "url": "https://support.google.com/analytics/answer/15440208?hl=ja",
-      "summary": "スキルショップのアナリティクス アカデミーは、Google アナリティクスを最大限に活用できるよう、アナリティクスのエキスパートが設計した無料の e ラーニング コースのコレクションです。Google アナリティクスには、現在 4 つのトレーニング コースと 1 つの認定資格があります。 これらの ...",
+      "id": "78189d602782c86f",
+      "title": "When will yankees stop moving south (generation, Baby Boomers, cost ...",
+      "url": "https://www.city-data.com/forum/politics-other-controversies/3324653-when-will-yankees-stop-moving-south.html",
+      "summary": "So my question is when will yankees stop moving here? Once housing costs are the same as they are up north? They will stop moving South when they've succeeded in turning all Southern states Blue! Georgia is a great example of that!",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
@@ -1798,9 +2689,131 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "cc07f85d14716f20",
+      "title": "why are pornhub videos not loading? : r/techsupport - Reddit",
+      "url": "https://www.reddit.com/r/techsupport/comments/b1rx8p/why_are_pornhub_videos_not_loading/",
+      "summary": "here is what I did to fix it (you will have to do this for both Pornhub and Pornhub premium if you want to use both, but not required).",
+      "discovery_channel": "research",
+      "query": "Meta NameTag biometrics",
+      "source": "Bing web RSS",
+      "source_lane": "research",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "research",
+        "community"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "51523a5d555f5c4c",
+      "title": "Why doesn't Call tell Newt he's his father in Lonesome Dove ...",
+      "url": "https://www.enotes.com/topics/lonesome-dove/questions/why-does-father-call-never-tell-newt-that-he-his-278510",
+      "summary": "Quick answer: Call doesn't tell Newt he's his father in Lonesome Dove due to his emotionally distant character, inability to relate to women, and strict personal code. Call's cold nature and pride ...",
+      "discovery_channel": "broad_web",
+      "query": "open source smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
         "news"
       ],
       "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "0b0ff02e8b6a3a06",
+      "title": "Yankees/Mets geography of fans (New York, Buffalo: live in, suburbs ...",
+      "url": "https://www.city-data.com/forum/new-york/934120-yankees-mets-geography-fans.html",
+      "summary": "As far as today's Yankees and Mets fans in the state of New York, how does that work? Is there a certain portion of the state that is primarily Mets fans or Yankee fans, or are the fans of both teams evenly placed throughout the state? I also assume that the Yankees are by far the more popular team in the state, because of their high success rate.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "04e5ae8292150e91",
+      "title": "Your eBay. Your way. | eBay.com",
+      "url": "https://pages.ebay.com/make-the-most-of-ebay/",
+      "summary": "eBay is a vibrant community where you can find exactly what you want, at a price you’ll love.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "retail",
+        "community"
+      ],
+      "primary_type": "retail",
       "routing_targets": [
         "reject_noise"
       ],
