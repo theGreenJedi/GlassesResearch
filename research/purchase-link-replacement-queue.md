@@ -1,6 +1,6 @@
 # Purchase Link Replacement Queue
 
-Generated: 2026-12-13T01:24:36Z
+Generated: 2026-12-14T01:14:09Z
 
 This queue is generated from the purchase-link health checker. Canonical purchase URLs are never silently replaced or deleted by the checker.
 

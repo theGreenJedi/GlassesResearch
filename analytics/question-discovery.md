@@ -1,12 +1,12 @@
 # Question Discovery — Latest
 
-Generated: **2026-12-13T02:02:55+00:00**
+Generated: **2026-12-14T01:58:35+00:00**
 
 - Published evidence-backed answers: **233** (minimum **1000**, no ceiling)
 - Remaining to minimum: **767**
-- Canonical registry size: **418** (not the published count)
-- Unanswered research candidates: **123**
-- Observations this run: **56**
+- Canonical registry size: **419** (not the published count)
+- Unanswered research candidates: **124**
+- Observations this run: **55**
 - New distinct questions: **1**
 
 ## Source health
@@ -14,12 +14,12 @@ Generated: **2026-12-13T02:02:55+00:00**
 - github_issues: ok — 21 observations
 - stackexchange: ok — 20 observations
 - reddit_rss: unavailable — all Reddit RSS feeds failed: https://www.reddit.com/r/smartglasses/new/.rss?limit=100: 404 Client Error: Not Found for url: https://www.reddit.com/r/smartglasses/new/.rss?limit=100
-- google_search_console: ok — 15 observations
+- google_search_console: ok — 14 observations
 - approved_feed: ok — 0 observations
 
 ## New questions
 
-- **Q-000418** — Why do AI glasses and embodied robots still feel a beat behind?
+- **Q-000419** — ** A Ray-Ban Meta owner (first user: an iPhone owner with latest-generation Ray-Ban Meta glasses) wants to talk hands-free with a multimodal model that sees what they see while doing a task: "which wire is the ground?
 
 ## Research queue (first 20)
 
