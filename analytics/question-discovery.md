@@ -1,25 +1,25 @@
 # Question Discovery — Latest
 
-Generated: **2026-12-14T01:58:35+00:00**
+Generated: **2026-12-15T07:43:11+00:00**
 
-- Published evidence-backed answers: **233** (minimum **1000**, no ceiling)
-- Remaining to minimum: **767**
-- Canonical registry size: **419** (not the published count)
-- Unanswered research candidates: **124**
-- Observations this run: **55**
+- Published evidence-backed answers: **234** (minimum **1000**, no ceiling)
+- Remaining to minimum: **766**
+- Canonical registry size: **421** (not the published count)
+- Unanswered research candidates: **125**
+- Observations this run: **52**
 - New distinct questions: **1**
 
 ## Source health
 
-- github_issues: ok — 21 observations
+- github_issues: ok — 20 observations
 - stackexchange: ok — 20 observations
 - reddit_rss: unavailable — all Reddit RSS feeds failed: https://www.reddit.com/r/smartglasses/new/.rss?limit=100: 404 Client Error: Not Found for url: https://www.reddit.com/r/smartglasses/new/.rss?limit=100
-- google_search_console: ok — 14 observations
+- google_search_console: ok — 12 observations
 - approved_feed: ok — 0 observations
 
 ## New questions
 
-- **Q-000419** — ** A Ray-Ban Meta owner (first user: an iPhone owner with latest-generation Ray-Ban Meta glasses) wants to talk hands-free with a multimodal model that sees what they see while doing a task: "which wire is the ground?
+- **Q-000421** — Are there plans to support the second-generation Rokid Glasses, particularly the Chinese RV301 model (and potentially the international RV302)?
 
 ## Research queue (first 20)
 
