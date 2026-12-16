@@ -1,38 +1,41 @@
 {
   "schema": 3,
-  "discovered_utc": "2026-12-16T15:53:48.330149+00:00",
-  "candidate_count": 39,
-  "classifier_irrelevant_count": 31,
+  "discovered_utc": "2026-12-16T21:50:51.481110+00:00",
+  "candidate_count": 61,
+  "classifier_irrelevant_count": 58,
   "precision_rejected_count": 0,
   "channel_counts": {
-    "adjacent": 7,
-    "broad_web": 23,
-    "developer": 9
+    "adjacent": 9,
+    "broad_web": 42,
+    "community": 17,
+    "developer": 24,
+    "research": 17,
+    "retail": 10
   },
   "relationship_counts": {
     "direct": 1,
     "enabling": 0,
-    "adjacent": 7,
+    "adjacent": 2,
     "speculative": 0,
-    "irrelevant": 31
+    "irrelevant": 58
   },
   "type_counts": {
-    "model": 5,
-    "review": 1,
-    "video": 1,
-    "news": 24,
-    "tool": 10,
-    "sdk": 9,
-    "hack": 1,
+    "model": 2,
+    "video": 2,
+    "news": 36,
+    "research": 3,
+    "tool": 19,
+    "sdk": 17,
     "retail": 1,
     "teardown": 1
   },
   "routing_counts": {
-    "adjacent_radar": 7,
+    "adjacent_radar": 2,
+    "deep_research": 1,
     "development_hacking": 1,
-    "model_catalog_review": 1,
-    "reject_noise": 31,
-    "research_news_review": 8
+    "reject_noise": 58,
+    "report_card_evidence": 2,
+    "research_news_review": 3
   },
   "policy": {
     "collection": "high recall across ordinary search surfaces",
@@ -46,18 +49,16 @@
   "collector_errors": [],
   "candidates": [
     {
-      "id": "bc51a8c2b0efb05e",
-      "title": "XREAL Firmware Update | OTA Support",
-      "url": "https://ota.xreal.com/",
-      "summary": "Update your XREAL AR glasses via browser — no app required. Explore the latest firmware features, performance improvements, and full release notes.",
-      "discovery_channel": "broad_web",
-      "query": "XREAL xbx a01+",
+      "id": "245a0eb07fab41d1",
+      "title": "First Person: The Next Great Camera Shift - CES",
+      "url": "https://www.ces.tech/schedule/first-person-the-next-great-camera-shift/",
+      "summary": "Every camera shift creates new stars. How are smart glasses and POV capture becoming the next great format? Conference Track Creator Stage",
+      "discovery_channel": "broad_web+community+research+retail",
+      "query": "smart glasses; smart glasses site:amazon.com; smart glasses site:walmart.com; smart glasses site:aliexpress.com; smart glasses site:alibaba.com; smart glasses site:spectrum.ieee.org; smart glasses site:reddit.com/r/SmartGlasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "firmware"
-      ],
+      "materiality_score": 2,
+      "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
       "evidence_class": "secondary",
@@ -66,28 +67,25 @@
       "attribution_required": false,
       "relationship": "direct",
       "content_types": [
-        "model",
-        "tool",
-        "hack"
+        "research"
       ],
-      "primary_type": "model",
+      "primary_type": "research",
       "routing_targets": [
         "research_news_review",
-        "model_catalog_review",
-        "development_hacking"
+        "deep_research"
       ],
       "triage_priority": "normal",
       "publication_eligible": true,
-      "publication_gate_reason": "explicit smart-glasses/eyewear signals: ar glasses, xreal",
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: smart glasses",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "caeecaa75cfb2fc1",
-      "title": "2026 Seattle Seahawks Schedule - Pro Football Network",
-      "url": "https://www.profootballnetwork.com/nfl-hq/teams/seattle-seahawks/schedule",
-      "summary": "The 2026 Seattle Seahawks schedule week by week: opponent, date, kickoff time in ET, TV network and venue, plus the final score of every game already played. Mike Macdonald (HC).",
+      "id": "ea9d87e1eddfb0ce",
+      "title": "AdSense for YouTube - Google Help",
+      "url": "https://support.google.com/youtube/answer/11602441?hl=en",
+      "summary": "AdSense for YouTube is Google’s program through which creators in the YouTube Partner Program get paid. To start getting paid on YouTube, set up an AdSense for YouTube account from within YouTube Studio.",
       "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
+      "query": "hearable AI interface",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -100,11 +98,12 @@
       "attribution_required": false,
       "relationship": "adjacent",
       "content_types": [
-        "news"
+        "video"
       ],
-      "primary_type": "news",
+      "primary_type": "video",
       "routing_targets": [
         "research_news_review",
+        "report_card_evidence",
         "adjacent_radar"
       ],
       "triage_priority": "low",
@@ -113,12 +112,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "e1341e3dac4b5900",
-      "title": "NFL 2026 Seattle Seahawks Schedule | NFL.com",
-      "url": "https://www.nfl.com/schedules/2026/by-team/seattle-seahawks",
-      "summary": "In Week 16, two of the four designated matchups will be played on Saturday at 4:30 PM ET and 8:00 PM ET on NFL Network, with the remainder to be played either on Thursday night (8:15 PM ET),...",
+      "id": "24e65578f27417b5",
+      "title": "Update the YouTube and YouTube Studio app",
+      "url": "https://support.google.com/youtube/answer/7341336?hl=en&co=GENIE.Platform=Android",
+      "summary": "For the best experience with the YouTube and YouTube Studio app, we encourage you to update to the latest version of the app. We send updates so you can get new features, a faster experience, fixes, and more.",
       "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
+      "query": "hearable AI interface",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -131,212 +130,26 @@
       "attribution_required": false,
       "relationship": "adjacent",
       "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "95fe99b3ee9e8e89",
-      "title": "Seattle Seahawks 2026 Regular Season NFL Schedule - ESPN",
-      "url": "https://www.espn.com/nfl/team/schedule/_/name/sea/seattle-seahawks",
-      "summary": "ESPN has the full 2026 Seattle Seahawks Regular Season NFL schedule. Includes game times, TV listings and ticket information for all Seahawks games.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "e9daa75a8e6c5271",
-      "title": "Seattle Seahawks 2026 Regular Season NFL Schedule - ESPN",
-      "url": "https://www.espn.com/nfl/team/schedule/_/name/sea/_nr=0",
-      "summary": "ESPN has the full 2026 Seattle Seahawks Regular Season NFL schedule. Includes game times, TV listings and ticket information for all Seahawks games.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "dab8c1e5c09aaaa6",
-      "title": "Seattle Seahawks Schedule 2026-27 - CBS Sports",
-      "url": "https://www.cbssports.com/nfl/teams/sea/seattle-seahawks/schedule/",
-      "summary": "View the Seattle Seahawks schedule for the 2026 NFL season. Find game opponents, dates and times, results and more.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "5c451ded75b34d98",
-      "title": "Seattle Seahawks Schedule 2026: Dates, Times, TV & Results",
-      "url": "https://statchasers.com/nfl/teams/seattle-seahawks/schedule/",
-      "summary": "Seattle Seahawks 2026 schedule: every game with date, kickoff time, TV network, venue and result, plus the Seahawks bye week and next game.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "cd26e961c3d8c064",
-      "title": "Seattle Seahawks TV schedule 2026: every game & channel",
-      "url": "https://www.channeltonight.com/nfl/seattle-seahawks/schedule",
-      "summary": "Seahawks play next on Dec 19, when they visit Philadelphia Eagles, on FOX. 2 of the 4 games still to play have a national TV window; the rest are local or regional broadcasts. Of those, 1 at home and 3 on the road.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "d4ff171eff110684",
-      "title": "555 W Roosevelt Rd - Best Buy",
-      "url": "https://stores.bestbuy.com/il/chicago/555-w-roosevelt-rd-1142.html",
-      "summary": "Visit your local Best Buy at 555 W Roosevelt Rd in Chicago, IL for electronics, computers, appliances, cell phones, video games & more new tech. In-store pickup & free shipping.",
-      "discovery_channel": "broad_web",
-      "query": "best smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "shipping"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "model",
         "video",
-        "retail"
+        "tool"
       ],
-      "primary_type": "model",
+      "primary_type": "video",
       "routing_targets": [
-        "reject_noise"
+        "research_news_review",
+        "report_card_evidence",
+        "development_hacking",
+        "adjacent_radar"
       ],
       "triage_priority": "low",
       "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "d490b8843fc9d26e",
-      "title": "Daily Chinese Horoscope: Rat | Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/chinese/horoscope-chinese-daily-today.aspx?sign=3",
-      "summary": "Get your daily chinese horoscope for rat from Horoscope.com. Checkout other rat horoscopes; daily chinese horoscopes, weekly chinese horoscopes, monthly chinese horoscopes, and more!",
+      "id": "75735fdd0a2621d8",
+      "title": "20 Best Gastroenterologists Near Lawton, OK - Healthgrades",
+      "url": "https://www.healthgrades.com/gastroenterology-directory/ok-oklahoma/lawton",
+      "summary": "There are 10 hospitals near Lawton, OK with affiliated Gastroenterology specialists, including Comanche County Memorial Hospital, Duncan Regional Hospital and Jackson County Memorial Hospital.",
       "discovery_channel": "developer",
       "query": "Everysight Maverick SDK",
       "source": "Bing web RSS",
@@ -364,10 +177,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "834ed81a8f33f3c4",
-      "title": "Daily Numerology: One | Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/numerology/horoscope-numerology-daily-today.aspx?sign=1",
-      "summary": "Get your daily numerology horoscope for one from Horoscope.com. Checkout other one horoscopes; daily numerology, weekly numerology, monthly numerology, and more!",
+      "id": "15e9065499ede84e",
+      "title": "Best Gastroenterologists in Lawton, OK (2026) | Top-Rated ... - WebMD",
+      "url": "https://doctor.webmd.com/providers/specialty/gastroenterology/oklahoma/lawton",
+      "summary": "Discover top Gastroenterologists in Lawton, OK - View 13 providers with an average of 43 years experience and 212 reviews.",
       "discovery_channel": "developer",
       "query": "Everysight Maverick SDK",
       "source": "Bing web RSS",
@@ -395,72 +208,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "e2160c63f80a307b",
-      "title": "Get Free Divination Games just for fun - Horoscope.com",
-      "url": "https://www.horoscope.com/us/games/divination/game-luck-meter.aspx",
-      "summary": "Love Meter Career Meter Money Meter Today's Tip: Happy 30th, Scream: Your Zodiac Sign’s Character Match More Games Card of the Day The Sun Here comes the sun! This is one of the most positive cards in the deck. Feel free to breathe a sigh of relief—you've earned it. Like a light at the end of the tunnel, the...",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "6b4418bbc5d4d9e4",
-      "title": "Love Horoscopes | Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/love/index-horoscope-love-daily.aspx",
-      "summary": "Read your love horoscope to learn about love, romance, relationships and compatibility between the signs. Who are you most compatible with?",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "5826694527124341",
-      "title": "Microsoft Copilot | Sign in",
-      "url": "https://copilot.com/",
-      "summary": "Chat to find answers, create content, and complete tasks with AI that understands your work. Think through projects, summarize information, and keep work moving forward in one conversation. Get grounded answers and quickly find the information, files, and insights you need to get work done.",
+      "id": "08b8b0594d1c5c65",
+      "title": "Box Style tua da € 139 al mese. - dongfeng-italia.it",
+      "url": "https://www.dongfeng-italia.it/promo/box-style-tua-da-eur-139-al-mese",
+      "summary": "Esempio di finanziamento: DONGFENG Box 32,6 kWh Style Edition Prezzo di listino €23.300. Prezzo promo €17.900, anticipo €5.890; importo totale del credito €12.010, da restituire in 35 rate mensili ognuna di €139, ed una maxi-rata di €10.019, importo totale dovuto dal consumatore €15.081,27.",
       "discovery_channel": "developer",
       "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
@@ -488,10 +239,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "42be2f983c1c9f1a",
-      "title": "Monthly Tarot Reading | Horoscope.com",
-      "url": "https://www.horoscope.com/us/tarot/tarot-monthly.aspx",
-      "summary": "Monthly Tarot Wondering what this month holds for you in terms of your love life, career, and personal wellness? Get answers with this 3-card reading, complete with advice for making it a month to remember!",
+      "id": "835f4276e4492cf5",
+      "title": "Center for Digestive Health - Memorial Health Systems of Southwest Oklahoma",
+      "url": "https://www.memorialhealthswok.com/services/center-for-digestive-health/",
+      "summary": "The Center for Digestive Health at Memorial Health System of Southwest Oklahoma is proud to offer care from experienced physicians and nurses who bring together teamwork, expertise, and a genuine commitment to their patients.",
       "discovery_channel": "developer",
       "query": "Everysight Maverick SDK",
       "source": "Bing web RSS",
@@ -519,10 +270,103 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "a29825994dd252c5",
-      "title": "Pisces Horoscopes: Daily & Today | Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=12",
-      "summary": "Read your free daily Pisces horoscope on Horoscope.com. Gain insights into what the planets have predicted for you today!",
+      "id": "88fb7e95038d6532",
+      "title": "Dongfeng Box",
+      "url": "https://www.dongfeng-italia.it/box",
+      "summary": "Dongfeng Box protegge conducente e passeggeri attraverso sensori di ultima generazione e dispositivi elettronici intelligenti. La dotazione è focalizzata sul supporto attivo alla guida nel traffico cittadino e sulla semplificazione delle manovre di precisione.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "897180fe5e5977a3",
+      "title": "Dongfeng Box - Prezzo, autonomia e promozioni: la guida completa",
+      "url": "https://autotradeandlogistics.it/dongfeng-box-prezzo-autonomia-e-promozioni-la-guida-completa",
+      "summary": "Dongfeng Box: scopri il prezzo reale, allestimenti (Style/Premium), autonomia e promozioni 2026. La guida completa per la tua scelta!",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "64d2b60c1848980d",
+      "title": "Dongfeng Box 2026: listino prezzi, motori e consumi - Patentati",
+      "url": "https://www.patentati.it/listini-auto/marca/Dongfeng/box.html",
+      "summary": "Scopri la Nuova Dongfeng Box. Listino prezzi aggiornato, allestimenti, news, foto, dati tecnici e principali concorrenti.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "fc59301673d6289f",
+      "title": "Dr. Ajay Bhargava, MD, Gastroenterologist | Lawton, OK | WebMD",
+      "url": "https://doctor.webmd.com/doctor/ajay-bhargava-766f4f9e-4adf-4d3b-8474-b13e14e3bd04-overview",
+      "summary": "With 52 years in gastroenterology, Dr. Ajay Bhargava has focused on diagnosing and treating disorders of the digestive system at Memorial Health Southwest. He also practices internal medicine and...",
       "discovery_channel": "developer",
       "query": "Everysight Maverick SDK",
       "source": "Bing web RSS",
@@ -550,42 +394,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "ce8b403f35ef1376",
-      "title": "Pre-Cruise Immigration & Documentation for Alaska Cruises",
-      "url": "https://www.alaskacruises.com/cruises/immigration-info.html",
-      "summary": "Pre-Cruise Immigration Information Pre-Cruise Immigration Information Before your Alaska cruise, review passport, visa, and documentation requirements carefully. Alaska itineraries often include travel through both the United States and Canada, and requirements may vary by citizenship, residency status, and itinerary.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "review"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "review"
-      ],
-      "primary_type": "review",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "c15bcf163eb5608d",
-      "title": "Scorpio Money - Horoscope.com",
-      "url": "https://www.horoscope.com/us/horoscopes/money/horoscope-money-weekly.aspx?sign=8",
-      "summary": "Should you save, spend or splurge? Get your free Scorpio money horoscope and find out what the planets have in store for your finances today!",
+      "id": "c173f07b58d8ed54",
+      "title": "Dr. Rhody Fawaz, MD - Gastroenterologist in Lawton, OK | Healthgrades",
+      "url": "https://www.healthgrades.com/physician/dr-rhody-fawaz-36bnb",
+      "summary": "Dr. Rhody Fawaz, MD is a gastroenterologist in Lawton, OK. Dr. Fawaz has extensive experience in Pancreatic Disease. He is affiliated with Stillwater Medical Center. He is accepting new patients.",
       "discovery_channel": "developer",
       "query": "Everysight Maverick SDK",
       "source": "Bing web RSS",
@@ -613,10 +425,103 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "4c3bb1fec7fd7dd5",
-      "title": "Today's Birthday Horoscope - December 16 | Horoscope.com",
-      "url": "https://www.horoscope.com/birthday-horoscope.aspx",
-      "summary": "Happy birthday, Sagittarius! Sagittarius Birthday Horoscope for December 16. Horoscope.com has birthday horoscopes for all 365 days of the year. Learn what the year has in store for you now!",
+      "id": "8173e937d9b57343",
+      "title": "Listino Dongfeng Box prezzo - scheda tecnica - consumi - foto ...",
+      "url": "https://www.alvolante.it/listino_auto/dongfeng-box",
+      "summary": "Utilitaria elettrica lunga poco più di quattro metri, la Dongfeng Box è la più piccola tra i modelli offerti in Italia dalla casa cinese. Il suo stile è personale e simpatico, con forme levigate e volumi tondeggianti.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c62babc287f2d9b6",
+      "title": "Listino DONGFENG Box Prezzo e Configuratore Allestimenti ...",
+      "url": "https://www.quattroruote.it/listino/dongfeng/box",
+      "summary": "Scopri su Quattroruote.it il listino prezzi della DONGFENG Box, configura l'allestimento della tua nuova auto e approfondisci dettagli tecnici come consumi, dimensioni e interni.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "98eb8d119a3305a7",
+      "title": "Listino DONGFENG Prezzo e Configuratore Allestimenti ...",
+      "url": "https://www.quattroruote.it/listino/dongfeng",
+      "summary": "Scopri su Quattroruote.it il listino prezzi della DONGFENG, configura l'allestimento della tua nuova auto e approfondisci dettagli tecnici come consumi, dimensioni e interni.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "d6c53a6a59bc804b",
+      "title": "MEMORIAL MEDICAL GROUP GASTROENTEROLOGY - NPI 1811917867",
+      "url": "https://npiprofile.com/npi/1811917867",
+      "summary": "MEMORIAL MEDICAL GROUP GASTROENTEROLOGY (NPI 1811917867) is a healthcare organization registered as a gastroenterology in Lawton, Oklahoma and active in the NPI registry since July 2006.",
       "discovery_channel": "developer",
       "query": "Everysight Maverick SDK",
       "source": "Bing web RSS",
@@ -644,15 +549,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "29468552a1c83416",
-      "title": "10 Night Denali Explorer Tour BB3 Cruise and Land Tour from Fairbanks",
-      "url": "https://m.alaskacruises.com/itineraries/10-night-denali-explorer-tour-bb3-cruise-and-land-tour_royal-princess_bb3-5-22-2024.html",
-      "summary": "This cruise has already sailed 10 Night Denali Explorer Tour BB3 Cruise and Land Tour from Fairbanks Ship: Royal Princess Cruise Line: Princess Cruises Sailed: Wednesday, May 22, 2024 from Fairbanks, United States Ended: Saturday, Jun 1, 2024",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
+      "id": "afd998f13f6c6280",
+      "title": "MMG Gastroenterology in Lawton, OK 73505 - 580-250...",
+      "url": "https://www.chamberofcommerce.com/business-directory/oklahoma/lawton/doctor/2017203261-mmg-gastroenterology",
+      "summary": "MMG Gastroenterology located at 110 NW 31st St 3rd Floor, Lawton, OK 73505 - reviews, ratings, hours, phone number, directions, and more.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 2,
+      "materiality_score": 3,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -662,9 +567,10 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "news"
+        "tool",
+        "sdk"
       ],
-      "primary_type": "news",
+      "primary_type": "tool",
       "routing_targets": [
         "reject_noise"
       ],
@@ -674,15 +580,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "3fa09993a3b864f3",
-      "title": "Alaska Cruise in August | When to Cruise | Alaska Cruises",
-      "url": "https://www.alaskacruises.com/alaska-vacations/when-to-cruise-to-alaska-august.html",
-      "summary": "Cruising to Alaska in August August keeps Alaska?s cruise season busy, with strong wildlife viewing, comfortable late-summer weather, and full access to most shore excursions. It can be especially appealing for travelers interested in whales, salmon runs, and bear activity.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
+      "id": "6c5b3f1d8141fdc3",
+      "title": "MMG Gastroenterology | Doctor | Lawton OK",
+      "url": "https://www.conciergemedicaldirectory.com/biz/mmg-gastroenterology/2376130/",
+      "summary": "Get direct access to top-rated concierge medical doctors near you. Skip the wait times and experience personalized, patient-focused healthcare. Fill out the form to connect with a doctor who fits your needs. MMG Gastroenterology, Doctor, 110 NW 31st St 3rd Floor, Lawton OK, (580) 250-5200.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 2,
+      "materiality_score": 3,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -692,9 +598,10 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "news"
+        "tool",
+        "sdk"
       ],
-      "primary_type": "news",
+      "primary_type": "tool",
       "routing_targets": [
         "reject_noise"
       ],
@@ -704,15 +611,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "8f76eb8d9eaf5c6a",
-      "title": "Alaska Cruises from Los Angeles 2027 & 2028 | Top Deals & Ships",
-      "url": "https://www.alaskacruises.com/cruises/alaska-cruises-from-los-angeles.php",
-      "summary": "Browse top Alaska cruise from Los Angeles for 2027 & 2028. Discover the best deals, ships, and itineraries for your next scenic Alaskan adventure.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
+      "id": "40b0b3cf488f6a70",
+      "title": "TOP 10 BEST Gastroenterologist in Lawton, OK - (2026 Guide) - Yelp",
+      "url": "https://www.yelp.com/search?find_desc=Gastroenterologist&find_loc=Lawton%2C+OK",
+      "summary": "Top 10 Best Gastroenterologist Near Lawton, Oklahoma (Updated 2026) Sort: Recommended Price",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 2,
+      "materiality_score": 3,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -722,9 +629,11 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "news"
+        "tool",
+        "sdk",
+        "retail"
       ],
-      "primary_type": "news",
+      "primary_type": "tool",
       "routing_targets": [
         "reject_noise"
       ],
@@ -734,45 +643,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "61882cc90ed37adf",
-      "title": "Alaska Cruises from Seattle 2027 & 2028 | Top Deals & Ships",
-      "url": "https://www.alaskacruises.com/cruises/alaska-cruises-from-seattle.php",
-      "summary": "Browse top Alaska cruises from Seattle for 2027 & 2028. Discover the best deals, ships, and itineraries for your next scenic Pacific Northwest adventure.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
+      "id": "2e6dc988375a54d3",
+      "title": "Top 13 Gastroenterologists near Lawton, OK| Vitals",
+      "url": "https://www.vitals.com/gastroenterology/ok/lawton",
+      "summary": "We found 13 Gastroenterologists available in Lawton, OK with an average 3 stars across 142 reviews. Find the best one for your needs by years of experience, distance, reviews on Vitals, and more through the filters provided below.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "a357ccc5a838e022",
-      "title": "Alaska Inside Passage Cruises - AlaskaCruises.com",
-      "url": "https://www.alaskacruises.com/destinations/alaska-inside-passage-cruises.html",
-      "summary": "Longer 10- and 11-night Inside Passage Cruises are available from California. Depending on your ship and itinerary, a typical Alaska Inside Passage cruise spends the first day cruising the famed Inside Passage, a narrow waterway nestled between towering mountains, waterfront communities, and the Pacific Ocean.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
+      "materiality_score": 3,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -783,9 +662,310 @@
       "relationship": "irrelevant",
       "content_types": [
         "model",
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "2f64d64c8710b157",
+      "title": "About Us | Corporate Support Specialists | Beyond EAP",
+      "url": "https://www.beyondeap.co.uk/meet-the-team/",
+      "summary": "That's why Beyond EAP combines professional expertise with genuine compassion, understanding and real-world experience. Founder & Director | Specialist Employee Support, Coaching & Workplace Mediation.",
+      "discovery_channel": "adjacent+broad_web+community+developer+research",
+      "query": "smart glasses hands-on; smart glasses YouTube; smart glasses rumors; smart glasses patents; smart glasses lenses optics; smart glasses waveguide microLED; smart glasses teardown; smart glasses optics teardown; smart glasses microdisplay waveguide projection engine; smart glasses repair; smart glasses tools; smart glasses SDK; smart glasses developer; smart glasses firmware; smart glasses OEM ODM rebrand; smart glasses biometric lawsuit; smart glasses facial recognition privacy lawsuit; smart glasses SDK GitHub; smart glasses app GitHub; smart glasses BLE GitHub; smart glasses ADB Android; smart glasses firmware GitHub; smart glasses developer API; smart eyewear research university; smart glasses HCI research; smart glasses privacy research; smart glasses health research; smart glasses sensing research; smart glasses optics research; smart glasses waveguide research; smart glasses microdisplay optical engine research; smart glasses LCoS projection engine; smart eyewear site:media.mit.edu; smart glasses biometric privacy litigation; smart glasses owner review forum; smart glasses hack forum; smart glasses community database; smart contact lens research",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "bc056848472e5737",
+      "title": "Accessibility & AgeTech Reception",
+      "url": "https://www.ces.tech/schedule/accessibility-agetech-reception/",
+      "summary": "CES® is the most powerful tech event in the world — the proving ground for breakthrough technologies and global innovators. This is where brands get business done, meet new partners and where the industry’s sharpest minds take the stage to unveil their latest releases and boldest breakthroughs. Owned and produced by the Consumer Technology Association (CTA)®, CES is the only trade show ...",
+      "discovery_channel": "broad_web+community+research+retail",
+      "query": "smart glasses; smart glasses site:amazon.com; smart glasses site:walmart.com; smart glasses site:aliexpress.com; smart glasses site:alibaba.com; smart glasses site:spectrum.ieee.org; smart glasses site:reddit.com/r/SmartGlasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f4afd68b65ed0220",
+      "title": "All Locations - Golden Corral",
+      "url": "https://www.goldencorral.com/locations/all-locations/",
+      "summary": "Find a Golden Corral location near you. Lake Placid 322-us 27 South, Lake Placid, FL 33852 GC Grill House by Golden Corral Now Open for Breakfast",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3cdb1ac51a5f3a5e",
+      "title": "America's #1 Buffet Restaurant - Golden Corral",
+      "url": "https://www.goldencorral.com/locations/location-detail/735/golden-corral-spectrum-drive/",
+      "summary": "With over 150 choices in our endless buffet, There's something for everyone at Golden Corral. Find a Golden Corral near you today!",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ec01545670068259",
+      "title": "Can We Talk? The Smart Home Gets Conversational",
+      "url": "https://www.ces.tech/schedule/can-we-talk-the-smart-home-gets-conversational/",
+      "summary": "From smart panels to batteries and AI-driven energy management, discover how homes are becoming active players in the grid while balancing cost and comfort.",
+      "discovery_channel": "broad_web+community+research+retail",
+      "query": "smart glasses; smart glasses site:amazon.com; smart glasses site:walmart.com; smart glasses site:aliexpress.com; smart glasses site:alibaba.com; smart glasses site:spectrum.ieee.org; smart glasses site:reddit.com/r/SmartGlasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a10fb8a271e74b89",
+      "title": "CES 2027 Investor Networking Reception",
+      "url": "https://www.ces.tech/schedule/ces-2027-investor-networking-reception/",
+      "summary": "Join investors, VCs and industry leaders for conversation and connections at this networking reception. By invite-only. For more information, contact Investors@cta.tech. All CES conference sessions are seated on a first-come, first-served basis. Got a big idea? Shark Tank is holding an open call at ...",
+      "discovery_channel": "broad_web+community+research+retail",
+      "query": "smart glasses; smart glasses site:amazon.com; smart glasses site:walmart.com; smart glasses site:aliexpress.com; smart glasses site:alibaba.com; smart glasses site:spectrum.ieee.org; smart glasses site:reddit.com/r/SmartGlasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "research"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "506b408a0144f8c9",
+      "title": "CES 2027 Wireless Mixer, presented by Fairphone",
+      "url": "https://www.ces.tech/schedule/ces-2027-wireless-mixer-presented-by-fairphone/",
+      "summary": "A networking reception bringing together professionals and industry leaders from across the consumer technology ecosystem to connect, collaborate, and build relationships. CES show badge required for entry. All CES conference sessions are seated on a first-come, first-served basis. Got a big idea ...",
+      "discovery_channel": "broad_web+community+research+retail",
+      "query": "smart glasses; smart glasses site:amazon.com; smart glasses site:walmart.com; smart glasses site:aliexpress.com; smart glasses site:alibaba.com; smart glasses site:spectrum.ieee.org; smart glasses site:reddit.com/r/SmartGlasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "research"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "74a812a793bd6a12",
+      "title": "CES 2027: Tech Trends Shaping the Future",
+      "url": "https://www.ces.tech/schedule/ces-2027-tech-trends-shaping-the-future/",
+      "summary": "CES® is the most powerful tech event in the world — the proving ground for breakthrough technologies and global innovators. This is where brands get business done, meet new partners and where the industry’s sharpest minds take the stage to unveil their latest releases and boldest breakthroughs. Owned and produced by the Consumer Technology Association (CTA)®, CES is the only trade show ...",
+      "discovery_channel": "broad_web+community+research+retail",
+      "query": "smart glasses; smart glasses site:amazon.com; smart glasses site:walmart.com; smart glasses site:aliexpress.com; smart glasses site:alibaba.com; smart glasses site:spectrum.ieee.org; smart glasses site:reddit.com/r/SmartGlasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "0244abab686c32df",
+      "title": "CES Accessibility Roundtable",
+      "url": "https://www.ces.tech/schedule/ces-accessibility-roundtable/",
+      "summary": "Connect with accessibility leaders across industry, government, academia and advocacy in small-group discussions on making technology work for everyone. By invite-only.",
+      "discovery_channel": "broad_web+community+research+retail",
+      "query": "smart glasses; smart glasses site:amazon.com; smart glasses site:walmart.com; smart glasses site:aliexpress.com; smart glasses site:alibaba.com; smart glasses site:spectrum.ieee.org; smart glasses site:reddit.com/r/SmartGlasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "24398005d745282b",
+      "title": "Creating Trust in AI: Building the Standards Behind the AI Revolution",
+      "url": "https://www.ces.tech/schedule/creating-trust-in-ai-building-the-standards-behind-the-ai-revolution/",
+      "summary": "AI is moving from generating answers to taking action. Learn what standards are needed to keep AI trusted, measurable, secure and interoperable without slowing innovation. What’s next for the 2027 U.S. Cyber Trust Mark? Get an inside look at program progress, requirements, and how the label will ...",
+      "discovery_channel": "broad_web+community+research+retail",
+      "query": "smart glasses; smart glasses site:amazon.com; smart glasses site:walmart.com; smart glasses site:aliexpress.com; smart glasses site:alibaba.com; smart glasses site:spectrum.ieee.org; smart glasses site:reddit.com/r/SmartGlasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
         "teardown"
       ],
-      "primary_type": "model",
+      "primary_type": "teardown",
       "routing_targets": [
         "reject_noise"
       ],
@@ -795,280 +975,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "69f8ee9734048304",
-      "title": "Alaska Southbound Glacier Cruises - AlaskaCruises.com",
-      "url": "https://www.alaskacruises.com/destinations/alaska-southbound-glacier-cruises.html",
-      "summary": "Pre-Cruise Options in Anchorage Most visitors to Alaska elect to take an Alaska Cruisetour which combines a cruise with a land tour into the Interior of Alaska. Most cruise lines operating Southbound Glacier Cruises offer these cruisetours from Anchorage, Denali National Park, or Fairbanks that include motorcoach and domed rail cars.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "82c477700f49d6c2",
-      "title": "Events — Iowa Firefighters Association",
-      "url": "https://www.iowafirefightersassociation.com/events",
-      "summary": "Join firefighters and first responders from across the state at the 2026 Iowa Firefighters Association Annual Convention, hosted by the Manchester Fire Department September 9–13 in Manchester, Iowa. The convention features several days of friendly competition, networking, entertainment, and fire service tradition.",
-      "discovery_channel": "broad_web",
-      "query": "IFA 2026 smart glasses; IFA smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "4b5ce7d868078267",
-      "title": "Find Deals on Alaska Cruises in March 2027 | AlaskaCruises.com",
-      "url": "https://www.alaskacruises.com/cruises/alaska-cruises-march-2027.html",
-      "summary": "Explore unbeatable offers for Alaska Cruises in March 2027. Embark on your dream Alaska Cruise voyage. Don’t wait! Book your next unforgettable adventure with AlaskaCruises.com today.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "5d22d79f6bdc54ae",
-      "title": "Holland America Alaska Cruisetour Highlights",
-      "url": "https://www.alaskacruises.com/cruise-lines/alaska-holland-america-cruisetours.html",
-      "summary": "See and experience more of Alaska with Holland America's exclusive cruisetour features: Their mv Yukon Queen II is the only sightseeing vessel on the Yukon River.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "0f90fcea500853e5",
-      "title": "IFA Annual Report 2025 | Economic Development & Finance Authority",
-      "url": "https://opportunityiowa.gov/about/iowa-finance-authority/ifa-annual-report-2025",
-      "summary": "Different Programs. One Purpose. Whether it’s a home, a farm, or reliable water infrastructure, IFA’s work is about creating opportunity and stability for Iowans, today and for generations to come.",
-      "discovery_channel": "broad_web",
-      "query": "IFA 2026 smart glasses; IFA smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "64b9a2c77f420cb2",
-      "title": "Iowa Firefighters Association",
-      "url": "https://www.iowafirefightersassociation.com/",
-      "summary": "The Iowa Firefighters Association — the voice of Iowa's 15,500 volunteer and career firefighters since 1879. News, events, membership, and resources.",
-      "discovery_channel": "broad_web",
-      "query": "IFA 2026 smart glasses; IFA smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "493dec7ae1317de0",
-      "title": "My Volkswagen of Muskegon | Volkswagen Dealership in Muskegon MI",
-      "url": "https://www.vwofmuskegon.com/",
-      "summary": "Visit My Volkswagen of Muskegon in Muskegon for a variety of new & used cars cars, parts, service, and financing. We are a full service dealership, ready to meet you and earn your business.",
-      "discovery_channel": "broad_web",
-      "query": "Volkswagen Smart Glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "339468a0f320adb9",
-      "title": "New Volkswagen and Used Car Dealer Serving Grand Rapids | My Volkswagen ...",
-      "url": "https://www.myvolkswagenofnorthgrandrapids.com/",
-      "summary": "Visit My Volkswagen of North Grand Rapids for a variety of new and used cars by Volkswagen, serving Grand Rapids, Michigan. We serve Michigan and are ready to assist you!",
-      "discovery_channel": "broad_web",
-      "query": "Volkswagen Smart Glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "c6f213c6e1510e43",
-      "title": "Queen Mary 2 Cruise Ship - Cunard Line Queen Mary 2 on AlaskaCruises.com",
-      "url": "https://m.alaskacruises.com/ships/cunard-line-queen-mary-2.html",
-      "summary": "Find Queen Mary 2 Cruise Ship Information and Rates on AlaskaCruises.com. Book Cunard Line Queen Mary 2 online or call 1-800-201-6937 - AlaskaCruises.com",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "febf70c0baae6784",
-      "title": "Registering for Your Paychex Flex Account",
-      "url": "https://go.paychex.com/sites/default/files/2026-10/flex-registration.pdf",
-      "summary": "istering for Your Paychex Flex Account 1. You will receive an email with a subject line of “T. e . o set up your Paychex Flex account” 2. Simply select Set up ac. : . ogin details Step 3: Security settings 3. Congratulations your account setup is complete . an log in using your c. edentials. Yo. r account is ready! © 2026 Pay.",
+      "id": "b3efc398aea73401",
+      "title": "Douglasville - Order Online",
+      "url": "https://order.goldencorral.com/menu/883",
+      "summary": "Order Online at Douglasville, Douglasville. Pay Ahead. Skip the Line®.",
       "discovery_channel": "broad_web",
       "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
@@ -1095,12 +1005,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "da4163703c6b4a8e",
-      "title": "Sign On | Wells Fargo Bank, N.A. Tablet Application",
-      "url": "https://retailservices.sec.wellsfargo.com/tablet/login-input",
-      "summary": "Custom-branded industry and private-label consumer credit card programs designed to increase sales, drive repeat purchases, and generate customer loyalty for businesses, buying groups, and dealer manufacturers.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
+      "id": "128a2ed4fa5bf130",
+      "title": "EAP Support | Employer Training | Beyond EAP | London",
+      "url": "https://www.beyondeap.co.uk/services/",
+      "summary": "At Beyond EAP, we provide specialist, workplace-aware coaching and therapeutic support for employees navigating high-impact life events — from parental transitions and family-building, to trauma, bereavement, serious diagnosis, recovery and return-to-work.",
+      "discovery_channel": "adjacent+broad_web+community+developer+research",
+      "query": "smart glasses hands-on; smart glasses YouTube; smart glasses rumors; smart glasses patents; smart glasses lenses optics; smart glasses waveguide microLED; smart glasses teardown; smart glasses optics teardown; smart glasses microdisplay waveguide projection engine; smart glasses repair; smart glasses tools; smart glasses SDK; smart glasses developer; smart glasses firmware; smart glasses OEM ODM rebrand; smart glasses biometric lawsuit; smart glasses facial recognition privacy lawsuit; smart glasses SDK GitHub; smart glasses app GitHub; smart glasses BLE GitHub; smart glasses ADB Android; smart glasses firmware GitHub; smart glasses developer API; smart eyewear research university; smart glasses HCI research; smart glasses privacy research; smart glasses health research; smart glasses sensing research; smart glasses optics research; smart glasses waveguide research; smart glasses microdisplay optical engine research; smart glasses LCoS projection engine; smart eyewear site:media.mit.edu; smart glasses biometric privacy litigation; smart glasses owner review forum; smart glasses hack forum; smart glasses community database; smart contact lens research",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1125,10 +1035,100 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "6319376a0f39c02e",
-      "title": "Support for Paychex Clients and Employees",
-      "url": "https://www.paychex.com/support",
-      "summary": "Log in for resources, answers, and support specific to your business. Do you need an account? Sign up to get started. Here you’ll find answers to common questions about logging in to and accessing information in Paychex Flex® and making adjustments to your employer-sponsored Paychex 401 (k) retirement plan.",
+      "id": "94fc45e18d989568",
+      "title": "Employee Reviews | Specialist Employee Support | Beyond EAP",
+      "url": "https://www.beyondeap.co.uk/what-our-employeecoachessay/?trk=public_post_comment-text",
+      "summary": "My various sessions with Jane Smart were invaluable in helping me to navigate the different options available to me and, most importantly, to give me confidence in executing the decisions I had made.",
+      "discovery_channel": "adjacent+broad_web+community+developer+research",
+      "query": "smart glasses hands-on; smart glasses YouTube; smart glasses rumors; smart glasses patents; smart glasses lenses optics; smart glasses waveguide microLED; smart glasses teardown; smart glasses optics teardown; smart glasses microdisplay waveguide projection engine; smart glasses repair; smart glasses tools; smart glasses SDK; smart glasses developer; smart glasses firmware; smart glasses OEM ODM rebrand; smart glasses biometric lawsuit; smart glasses facial recognition privacy lawsuit; smart glasses SDK GitHub; smart glasses app GitHub; smart glasses BLE GitHub; smart glasses ADB Android; smart glasses firmware GitHub; smart glasses developer API; smart eyewear research university; smart glasses HCI research; smart glasses privacy research; smart glasses health research; smart glasses sensing research; smart glasses optics research; smart glasses waveguide research; smart glasses microdisplay optical engine research; smart glasses LCoS projection engine; smart eyewear site:media.mit.edu; smart glasses biometric privacy litigation; smart glasses owner review forum; smart glasses hack forum; smart glasses community database; smart contact lens research",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ee0304d50575255f",
+      "title": "engo3 Titanium",
+      "url": "https://us.engoeyewear.com/products/engo3-titanium",
+      "summary": "For Garmin: build your own display, right from the Engo app. Choose from 40+ metrics - pace, heart rate, power, cadence, and more. Set different layouts for easy runs, intervals, and race day.",
+      "discovery_channel": "broad_web",
+      "query": "ENGO smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "68c372eec95395c1",
+      "title": "Entrar ou cadastrar-se no LinkedIn | LinkedIn",
+      "url": "https://www.linkedin.com/login/pt-br",
+      "summary": "Entre no LinkedIn para manter contato, compartilhar ideias e desenvolver sua carreira.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a4adf3e611056ca7",
+      "title": "Fort Walton Beach - Order Online",
+      "url": "https://order.goldencorral.com/menu/642",
+      "summary": "Order Online at Fort Walton Beach, Fort Walton Beach. Pay Ahead. Skip the Line®.",
       "discovery_channel": "broad_web",
       "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
@@ -1155,12 +1155,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "e125c672610bbc70",
-      "title": "Used Vehicle Inventory | My Volkswagen of Muskegon in Muskegon",
-      "url": "https://www.vwofmuskegon.com/used-inventory/index.htm",
-      "summary": "If you are in the market for a used vehicle in the Muskegon area, then you've found the right dealership. Browse our inventory and come on in for a test drive.",
+      "id": "d8338eb34469f11f",
+      "title": "Golden Corral Gift Cards | Golden Corral Buffet Restaurants",
+      "url": "https://www.goldencorral.com/giftcards/",
+      "summary": "Purchase Golden Corral Gift Cards online or at your local store. Share the gift of good food with the people in your life today!",
       "discovery_channel": "broad_web",
-      "query": "Volkswagen Smart Glasses",
+      "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1185,12 +1185,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "562998cef8c7759b",
-      "title": "Wells Fargo Branch with ATM",
-      "url": "https://locations.wellsfargo.com/ny/holbrook/5801-sunrise-hwy-unit-5",
-      "summary": "Some Wells Fargo branches offer safe deposit boxes with sizes and pricing that vary by location. Check Holbrook’s Bank Features or call to confirm availability. Select Make an Appointment to schedule with a Premier banker at this branch or select “Find an advisor” to connect with Wells Fargo Advisors near you.",
+      "id": "2371a39ce2581d74",
+      "title": "Golden Corral | Endless Buffet | America's #1 Buffet Restaurant",
+      "url": "https://www.goldencorral.com/",
+      "summary": "Golden Corral ® offers a legendary, endless buffet at breakfast, lunch, and dinner. From our home-style menu favorites to signature sirloin steaks to seasonal promotion specials, there are always new menu items to explore.",
       "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
+      "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1203,9 +1203,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "model"
+        "news"
       ],
-      "primary_type": "model",
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1215,12 +1215,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "16740199440f58f7",
-      "title": "Wells Fargo Branch with ATM at 2440 Fairview Ave N in Roseville MN ...",
-      "url": "https://locations.wellsfargo.com/mn/roseville/2440-fairview-ave-n",
-      "summary": "Get phone number, store hours, banking services available and driving directions for 2440 Fairview Ave N",
+      "id": "4218f81282f4a1d6",
+      "title": "Ho Chi Minh City Weather | Today & 14-Day Forecast",
+      "url": "https://weatherin.org/vietnam/ho-chi-minh/ho-chi-minh-city",
+      "summary": "Today’s weather and a 14-day forecast for Ho Chi Minh City, Ho Chi Minh, with hourly temperature, rain chance, wind and humidity.",
       "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
+      "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1233,9 +1233,669 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "model"
+        "news"
       ],
-      "primary_type": "model",
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "2653231d224145be",
+      "title": "Ho Chi Minh City, Ho Chi Minh, Vietnam Weather Forecast | AccuWeather",
+      "url": "https://www.accuweather.com/en/vn/ho-chi-minh-city/353981/weather-forecast/353981",
+      "summary": "Ho Chi Minh City, Ho Chi Minh, Vietnam Weather Forecast, with current conditions, wind, air quality, and what to expect for the next 3 days.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3072e5793ab36131",
+      "title": "Ho Chi Minh City, SG, VN Current Weather - The Weather Network",
+      "url": "https://www.theweathernetwork.com/en/city/vn/ho-chi-minh/ho-chi-minh-city/current",
+      "summary": "Get Ho Chi Minh City, SG, VN current weather report with temperature, feels like, wind, humidity, pressure, UV and more from TheWeatherNetwork.com.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "64b7b1a0385245c6",
+      "title": "Ho Chi Minh City, Vietnam 14-Day Weather Forecast",
+      "url": "https://temperatures.com/weather/ho-chi-minh-city/forecast",
+      "summary": "14-day weather forecast for Ho Chi Minh City: daily highs and lows, rain and snow chances, wind, humidity, UV and sunrise and sunset times.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6a7501d937a51b8a",
+      "title": "Ho Chi Minh City, Vietnam Weather & Forecast - temperatures.com",
+      "url": "https://temperatures.com/weather/ho-chi-minh-city",
+      "summary": "Ho Chi Minh City, Vietnam weather now: 88°F (31°C), overcast. Hourly and 14-day forecasts, air quality and monthly climate averages.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "93684f9ab82fb88b",
+      "title": "Ho Chi Minh City, VN Weather Conditions | Weather Underground",
+      "url": "https://www.wunderground.com/weather/vn/ho-chi-minh-city",
+      "summary": "Weather Underground provides local & long-range weather forecasts, weather reports, maps & tropical weather conditions for the Ho Chi Minh City area.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "aad5a7dcd8d1e1fb",
+      "title": "Insights & Resources | Beyond EAP",
+      "url": "https://www.beyondeap.co.uk/insights-and-resources/",
+      "summary": "Practical manager training to help organisations confidently support employees through pregnancy, maternity leave and their return to work.",
+      "discovery_channel": "adjacent+broad_web+community+developer+research",
+      "query": "smart glasses hands-on; smart glasses YouTube; smart glasses rumors; smart glasses patents; smart glasses lenses optics; smart glasses waveguide microLED; smart glasses teardown; smart glasses optics teardown; smart glasses microdisplay waveguide projection engine; smart glasses repair; smart glasses tools; smart glasses SDK; smart glasses developer; smart glasses firmware; smart glasses OEM ODM rebrand; smart glasses biometric lawsuit; smart glasses facial recognition privacy lawsuit; smart glasses SDK GitHub; smart glasses app GitHub; smart glasses BLE GitHub; smart glasses ADB Android; smart glasses firmware GitHub; smart glasses developer API; smart eyewear research university; smart glasses HCI research; smart glasses privacy research; smart glasses health research; smart glasses sensing research; smart glasses optics research; smart glasses waveguide research; smart glasses microdisplay optical engine research; smart glasses LCoS projection engine; smart eyewear site:media.mit.edu; smart glasses biometric privacy litigation; smart glasses owner review forum; smart glasses hack forum; smart glasses community database; smart contact lens research",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6b80d170b0abadfb",
+      "title": "Leave & Return | Beyond EAP",
+      "url": "https://www.beyondeap.co.uk/leave-and-return/",
+      "summary": "Parental leave is a critical career transition, and the right support is vital. This includes maternity, paternity, adoption and Shared Parental Leave — all of which bring their own challenges, expectations and adjustments. It is common for employees to experience anxiety, a loss of confidence, disengagement, or difficulty reintegrating into the workplace following time away and a shift in ...",
+      "discovery_channel": "adjacent+broad_web+community+developer+research",
+      "query": "smart glasses hands-on; smart glasses YouTube; smart glasses rumors; smart glasses patents; smart glasses lenses optics; smart glasses waveguide microLED; smart glasses teardown; smart glasses optics teardown; smart glasses microdisplay waveguide projection engine; smart glasses repair; smart glasses tools; smart glasses SDK; smart glasses developer; smart glasses firmware; smart glasses OEM ODM rebrand; smart glasses biometric lawsuit; smart glasses facial recognition privacy lawsuit; smart glasses SDK GitHub; smart glasses app GitHub; smart glasses BLE GitHub; smart glasses ADB Android; smart glasses firmware GitHub; smart glasses developer API; smart eyewear research university; smart glasses HCI research; smart glasses privacy research; smart glasses health research; smart glasses sensing research; smart glasses optics research; smart glasses waveguide research; smart glasses microdisplay optical engine research; smart glasses LCoS projection engine; smart eyewear site:media.mit.edu; smart glasses biometric privacy litigation; smart glasses owner review forum; smart glasses hack forum; smart glasses community database; smart contact lens research",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "24d382ea6b6ef7b7",
+      "title": "LinkedIn Italia: accedi o iscriviti",
+      "url": "https://it.linkedin.com/",
+      "summary": "1 miliardo di utenti | Gestisci la tua identità professionale. Crea la tua rete professionale e interagisci con essa. Accedi al sapere, a informazioni importanti e a tante opportunità.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "284206ff631cfffb",
+      "title": "LinkedIn Learning | Login",
+      "url": "https://www.linkedin.com/learning/login",
+      "summary": "LinkedIn Learning login page Sign In Sign in using the same email address you use for Linkedin.com or your organization email",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "764f5ad2e6085097",
+      "title": "LinkedIn Login, Einloggen | LinkedIn",
+      "url": "https://www.linkedin.com/login/de",
+      "summary": "Loggen Sie sich bei LinkedIn ein und bleiben Sie in Kontakt, tauschen Sie Ideen aus und verfolgen Sie Ihre beruflichen Ziele.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "03a1c17c62260dbd",
+      "title": "LinkedIn: Einloggen oder anmelden",
+      "url": "https://de.linkedin.com/",
+      "summary": "1 Mrd. Mitglieder | Die Plattform für Ihre berufliche Identität. Bauen Sie Ihr berufliches Netzwerk auf und bleiben Sie informiert. Finden Sie nützliche Informationen, Insider-Einblicke und Karrierechancen.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ee66c80bb58d720c",
+      "title": "Log ind | LinkedIn",
+      "url": "https://www.linkedin.com/login/da",
+      "summary": "Log på LinkedIn for at holde kontakten med bekendte, dele idéer og styrke karrieren.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e09cc464fc285368",
+      "title": "Login - LinkedIn",
+      "url": "https://www.linkedin.com/company/login/",
+      "summary": "Login | 153,957 followers on LinkedIn. Your local Arizona technology team: managed IT, AI, business internet, phones and data center for 25+ years. | Login is a local technology team that has kept ...",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "7e1b72377c82451a",
+      "title": "Roanoke - Order Online",
+      "url": "https://order.goldencorral.com/menu/774",
+      "summary": "Order Online at Roanoke, Roanoke. Pay Ahead. Skip the Line®.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "22efd19cf4015668",
+      "title": "Santa Maria - Order Online",
+      "url": "https://order.goldencorral.com/menu/2719",
+      "summary": "Order Online at Santa Maria, SANTA MARIA. Pay Ahead. Skip the Line®.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3a13395b0271c6e5",
+      "title": "Sign In to LinkedIn",
+      "url": "https://www.linkedin.com/uas/login",
+      "summary": "LinkedIn. Sign in; Join now Main content starts below. Make sure you have cookies and Javascript enabled in your browser before signing in. Sign in to LinkedIn.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "9893c1a6274d0b39",
+      "title": "Specialist Employee Support & Coaching | Beyond EAP",
+      "url": "https://www.beyondeap.co.uk/",
+      "summary": "Beyond EAP provides specialist support that helps organisations retain talent, reduce absence and build sustainable performance. Trusted by HR, People, Wellbeing and Occupational Health teams since 2014. The moments that shape our personal lives inevitably influence our working lives too.",
+      "discovery_channel": "adjacent+broad_web+community+developer+research",
+      "query": "smart glasses hands-on; smart glasses YouTube; smart glasses rumors; smart glasses patents; smart glasses lenses optics; smart glasses waveguide microLED; smart glasses teardown; smart glasses optics teardown; smart glasses microdisplay waveguide projection engine; smart glasses repair; smart glasses tools; smart glasses SDK; smart glasses developer; smart glasses firmware; smart glasses OEM ODM rebrand; smart glasses biometric lawsuit; smart glasses facial recognition privacy lawsuit; smart glasses SDK GitHub; smart glasses app GitHub; smart glasses BLE GitHub; smart glasses ADB Android; smart glasses firmware GitHub; smart glasses developer API; smart eyewear research university; smart glasses HCI research; smart glasses privacy research; smart glasses health research; smart glasses sensing research; smart glasses optics research; smart glasses waveguide research; smart glasses microdisplay optical engine research; smart glasses LCoS projection engine; smart eyewear site:media.mit.edu; smart glasses biometric privacy litigation; smart glasses owner review forum; smart glasses hack forum; smart glasses community database; smart contact lens research",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "690fe48de079c3b4",
+      "title": "The AI House @ CES 2027",
+      "url": "https://www.ces.tech/schedule/the-ai-house-ces-2027/",
+      "summary": "Join The AI House at CES 2027, presented by KPMG, for exclusive executive discussions on AI innovation, transformation, and what's next. By invitation only, apply here.",
+      "discovery_channel": "broad_web+community+research+retail",
+      "query": "smart glasses; smart glasses site:amazon.com; smart glasses site:walmart.com; smart glasses site:aliexpress.com; smart glasses site:alibaba.com; smart glasses site:spectrum.ieee.org; smart glasses site:reddit.com/r/SmartGlasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e635f1de2d62773a",
+      "title": "The Connected Enterprise - CES",
+      "url": "https://www.ces.tech/schedule/the-connected-enterprise/",
+      "summary": "CES® is the most powerful tech event in the world — the proving ground for breakthrough technologies and global innovators. This is where brands get business done, meet new partners and where the industry’s sharpest minds take the stage to unveil their latest releases and boldest breakthroughs. Owned and produced by the Consumer Technology Association (CTA)®, CES is the only trade show ...",
+      "discovery_channel": "broad_web+community+research+retail",
+      "query": "smart glasses; smart glasses site:amazon.com; smart glasses site:walmart.com; smart glasses site:aliexpress.com; smart glasses site:alibaba.com; smart glasses site:spectrum.ieee.org; smart glasses site:reddit.com/r/SmartGlasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "18e624875c9baa5c",
+      "title": "Vancouver - Order Online - Golden Corral",
+      "url": "https://order.goldencorral.com/menu/2691",
+      "summary": "Order Online at Vancouver, Vancouver. Pay Ahead. Skip the Line®.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ee1065490f8d18eb",
+      "title": "Waco - Order Online",
+      "url": "https://order.goldencorral.com/menu/563",
+      "summary": "Order Online at Waco, Waco. Pay Ahead. Skip the Line®.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "d5ef0973eb7a71fb",
+      "title": "Why Beyond EAP | Beyond EAP",
+      "url": "https://www.beyondeap.co.uk/why-beyond-eap/",
+      "summary": "Since 2014, we have partnered with HR, People, Wellbeing and Occupational Health teams to support employees through parenthood, health challenges, trauma, loss, burnout and major life transitions.",
+      "discovery_channel": "adjacent+broad_web+community+developer+research",
+      "query": "smart glasses hands-on; smart glasses YouTube; smart glasses rumors; smart glasses patents; smart glasses lenses optics; smart glasses waveguide microLED; smart glasses teardown; smart glasses optics teardown; smart glasses microdisplay waveguide projection engine; smart glasses repair; smart glasses tools; smart glasses SDK; smart glasses developer; smart glasses firmware; smart glasses OEM ODM rebrand; smart glasses biometric lawsuit; smart glasses facial recognition privacy lawsuit; smart glasses SDK GitHub; smart glasses app GitHub; smart glasses BLE GitHub; smart glasses ADB Android; smart glasses firmware GitHub; smart glasses developer API; smart eyewear research university; smart glasses HCI research; smart glasses privacy research; smart glasses health research; smart glasses sensing research; smart glasses optics research; smart glasses waveguide research; smart glasses microdisplay optical engine research; smart glasses LCoS projection engine; smart eyewear site:media.mit.edu; smart glasses biometric privacy litigation; smart glasses owner review forum; smart glasses hack forum; smart glasses community database; smart contact lens research",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
