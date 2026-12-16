@@ -1,39 +1,48 @@
 {
   "schema": 3,
-  "discovered_utc": "2026-12-16T00:32:20.182391+00:00",
-  "candidate_count": 56,
-  "classifier_irrelevant_count": 36,
+  "discovered_utc": "2026-12-16T04:54:48.293863+00:00",
+  "candidate_count": 53,
+  "classifier_irrelevant_count": 30,
   "precision_rejected_count": 0,
   "channel_counts": {
     "adjacent": 21,
-    "broad_web": 32,
-    "community": 1,
-    "developer": 5,
-    "research": 1,
-    "retail": 1
+    "broad_web": 16,
+    "developer": 15,
+    "manufacturer_catalog": 2,
+    "research": 3
   },
   "relationship_counts": {
-    "direct": 0,
-    "enabling": 0,
-    "adjacent": 20,
+    "direct": 3,
+    "enabling": 1,
+    "adjacent": 19,
     "speculative": 0,
-    "irrelevant": 36
+    "irrelevant": 30
   },
   "type_counts": {
-    "model": 2,
-    "news": 37,
-    "tool": 13,
-    "sdk": 13,
+    "model": 4,
+    "news": 16,
+    "research": 1,
+    "tool": 21,
+    "sdk": 17,
+    "hack": 1,
+    "optics": 2,
     "policy": 1,
     "retail": 2,
     "teardown": 1,
-    "community": 3
+    "community": 12
   },
   "routing_counts": {
-    "adjacent_radar": 20,
-    "development_hacking": 9,
-    "reject_noise": 36,
-    "research_news_review": 20
+    "adjacent_radar": 19,
+    "community_evidence_review": 11,
+    "deep_research": 1,
+    "development_hacking": 3,
+    "model_catalog_review": 3,
+    "policy_privacy": 1,
+    "reject_noise": 30,
+    "report_card_evidence": 1,
+    "research_news_review": 23,
+    "research_optics": 2,
+    "retail_rebrand_review": 2
   },
   "policy": {
     "collection": "high recall across ordinary search surfaces",
@@ -47,18 +56,83 @@
   "collector_errors": [],
   "candidates": [
     {
-      "id": "d2931c1ac44cab37",
-      "title": "Akai MPC Plugin SDK: Build Your Own MPC Plugins in MPC OS 3.10.1",
-      "url": "https://www.musictechtips.com/akai-mpc-plugin-sdk-mpc-os-3-10-1",
-      "summary": "If you've ever wanted a synth, effect or utility your MPC doesn't ship with, now you can build it and run it natively on the hardware. With an AI agent you don't need a C++ background, and experienced developers get a documented, MIT-licensed target with a proper simulator. More information: github.com/inmusic-software/mpc-plugin-builder-sdk",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
+      "id": "75aa41a1367b580f",
+      "title": "Manufacturer catalog lead: INMO Future",
+      "url": "https://www.inmoxr.com/pages/inmo-future",
+      "summary": "Same-domain catalog/developer link discovered from https://www.inmoxr.com/",
+      "discovery_channel": "manufacturer_catalog",
+      "query": "",
+      "source": "https://www.inmoxr.com/",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "model",
+        "sdk"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review",
+        "development_hacking"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "known smart-glasses source",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4dd9394adac37cdc",
+      "title": "Manufacturer catalog lead: inmo go3 ai glasses reviews",
+      "url": "https://www.inmoxr.com/blogs/news/inmo-go3-ai-glasses-reviews",
+      "summary": "Same-domain catalog/developer link discovered from https://www.inmoxr.com/",
+      "discovery_channel": "manufacturer_catalog",
+      "query": "",
+      "source": "https://www.inmoxr.com/",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "model",
+        "sdk"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review",
+        "development_hacking"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "known smart-glasses source",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "69db85e865d7aea7",
+      "title": "Pharmacy | Online Rx Refills - Walmart.com",
+      "url": "https://www.walmart.com/cp/Pharmacy/5431",
+      "summary": "Can I get my prescription medication from Walmart Pharmacy? Yes. Walmart Pharmacy offers an easy prescription experience, from medication refills with just a few clicks to low-cost generic meds starting at just $4. You can also transfer your prescription online quickly and easily. Just click \"start a transfer\" to create an account.",
+      "discovery_channel": "adjacent+broad_web+research",
+      "query": "prescription smart glasses; prescription smart glasses lens research; prescription lens technology eyewear",
       "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
+      "source_lane": "research_radar",
       "materiality_score": 3,
       "keyword_hits": [
-        "github",
-        "sdk"
+        "prescription"
       ],
       "status": "candidate",
       "disposition": "collected",
@@ -66,51 +140,84 @@
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "adjacent",
+      "relationship": "enabling",
       "content_types": [
-        "tool",
-        "sdk"
+        "optics",
+        "retail"
       ],
-      "primary_type": "tool",
+      "primary_type": "optics",
       "routing_targets": [
         "research_news_review",
-        "development_hacking",
-        "adjacent_radar"
+        "research_optics",
+        "retail_rebrand_review"
       ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "enabling technology signals: prescription",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "094241ea58330612",
-      "title": "GitHub - inmusic-software/mpc-plugin-builder-sdk: Build instrument and ...",
-      "url": "https://github.com/inmusic-software/mpc-plugin-builder-sdk",
-      "summary": "This SDK allows you to build instrument and effect plugins for Akai MPC standalone hardware from a plain-language description using an AI coding agent, and install it directly onto your MPC.",
+      "id": "dc923e41345dcaab",
+      "title": "Smart Glasses in Wearable Technology - Walmart.com",
+      "url": "https://www.walmart.com/browse/sports-outdoors/smart-glasses/4125_4134_1229723_2776031",
+      "summary": "Smart glasses give you hands-free access to audio, calls, cameras, and helpful displays while you stay focused on movement, work, or daily routines. You can compare lens options, connectivity, and controls more easily when you start with the features that match how you plan to wear them.",
+      "discovery_channel": "research",
+      "query": "smart eyewear site:media.mit.edu",
+      "source": "Bing web RSS",
+      "source_lane": "research",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "research",
+        "optics",
+        "retail"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "research_news_review",
+        "research_optics",
+        "retail_rebrand_review",
+        "deep_research"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: smart glasses",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8b49ea6d11af97c7",
+      "title": "A Place To Discuss The NoSleep Podcast! - Reddit",
+      "url": "https://www.reddit.com/r/TheNSPDiscussion/",
+      "summary": "Hi — I think I read this on NoSleep or listened to it on the NoSleep podcast, but I can’t find it. The story as I recall went like this: a king and his family are preparing a grand feast for the annual visit from the neighboring, higher ranking actual king.",
       "discovery_channel": "adjacent",
       "query": "hearable AI interface",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "github",
-        "sdk"
-      ],
+      "materiality_score": 1,
+      "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "primary_artifact",
-      "delegated_action": "record_attributed_evidence",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
       "gr_conclusion_authorized": false,
       "attribution_required": true,
       "relationship": "adjacent",
       "content_types": [
-        "tool",
-        "sdk"
+        "model",
+        "community"
       ],
-      "primary_type": "tool",
+      "primary_type": "model",
       "routing_targets": [
         "research_news_review",
-        "development_hacking",
+        "model_catalog_review",
+        "community_evidence_review",
         "adjacent_radar"
       ],
       "triage_priority": "low",
@@ -119,34 +226,30 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "4f5442f658e9a2e5",
-      "title": "mpc-plugin-builder-sdk/GETTING_STARTED.md at main - GitHub",
-      "url": "https://github.com/inmusic-software/mpc-plugin-builder-sdk/blob/main/GETTING_STARTED.md",
-      "summary": "You need: a Mac, Windows or Linux computer with Python 3.9+ and an AI coding agent (Claude Code or OpenAI Codex), an MPC standalone running MPC OS 3.10.1 or later (earlier versions cannot load third-party plugins), and a USB stick or SD card.",
+      "id": "221966c7f5dce927",
+      "title": "Best \"list of rules\" stories? : r/NoSleepOOC - Reddit",
+      "url": "https://www.reddit.com/r/NoSleepOOC/comments/rmscmh/best_list_of_rules_stories/",
+      "summary": "42 votes, 15 comments. This is my favorite \"genre\" of nosleep stories. Things like \"the apartment i moved into has a strange list of rules\", \"the…",
       "discovery_channel": "adjacent",
       "query": "hearable AI interface",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "github",
-        "sdk"
-      ],
+      "materiality_score": 1,
+      "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "primary_artifact",
-      "delegated_action": "record_attributed_evidence",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
       "gr_conclusion_authorized": false,
       "attribution_required": true,
       "relationship": "adjacent",
       "content_types": [
-        "tool",
-        "sdk"
+        "community"
       ],
-      "primary_type": "tool",
+      "primary_type": "community",
       "routing_targets": [
         "research_news_review",
-        "development_hacking",
+        "community_evidence_review",
         "adjacent_radar"
       ],
       "triage_priority": "low",
@@ -155,167 +258,30 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "480d61119b00927f",
-      "title": "How to make your own MPC plugins with AI - CUSTOM MPC",
-      "url": "https://custommpc.com/guides/build-mpc-plugins-with-ai/",
-      "summary": "A free step-by-step guide to building your own Akai MPC standalone plugins with an AI coding agent and Akai's plugin SDK. Works for MPC OS 3.10.1+ and MPC Sample 1.4.",
+      "id": "320c17e3560a80e9",
+      "title": "Borrasca - III : r/nosleep - Reddit",
+      "url": "https://www.reddit.com/r/nosleep/comments/3ec542/borrasca_iii/",
+      "summary": "Nosleep is a place for redditors to share their scary personal experiences. Please read our guidelines in the sidebar/\"about\" section before proceeding. MembersOnline • The_Dalek_Emperor ADMIN MOD",
       "discovery_channel": "adjacent",
       "query": "hearable AI interface",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
-      "materiality_score": 2,
-      "keyword_hits": [
-        "sdk"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "sdk"
-      ],
-      "primary_type": "sdk",
-      "routing_targets": [
-        "research_news_review",
-        "development_hacking",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "e2ece68dd859a35e",
-      "title": "MPC Plugin SDK (Akai) (developer tool for MPC standalones)",
-      "url": "https://custommpc.com/mods/mpc-plugin-sdk/",
-      "summary": "Akai's official SDK for building instrument and effect plugins for MPC standalones. You describe the plugin in plain language and an AI coding agent writes the C++.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 2,
-      "keyword_hits": [
-        "sdk"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "research_news_review",
-        "development_hacking",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "cdb37c8f5947b159",
-      "title": "MPC Plugin SDK (inmusic-software/mpc-plugin-builder-sdk)",
-      "url": "https://context7.com/inmusic-software/mpc-plugin-builder-sdk",
-      "summary": "MPC Plugin SDK lets you build instrument and effect plugins for Akai MPC standalone hardware in C++, with a header-only framework, the build.py tool and a host simulator.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 2,
-      "keyword_hits": [
-        "sdk"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "research_news_review",
-        "development_hacking",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "2f32c76877d367e8",
-      "title": "MPC Plugin SDK: What Akai's MPC 3.10.1 Really Opens Up",
-      "url": "https://dreyandersson.com/blog/mpc-plugin-sdk/",
-      "summary": "Akai's MPC Plugin SDK lets you build plugins for standalone MPCs on OS 3.10.1. I read the docs: supported models, install steps, limits and what stays closed.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 2,
-      "keyword_hits": [
-        "sdk"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "sdk"
-      ],
-      "primary_type": "sdk",
-      "routing_targets": [
-        "research_news_review",
-        "development_hacking",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "04ef9e84dad1d474",
-      "title": "Bloxd Hop - bloxd.io",
-      "url": "https://bloxd.io/game/parkour",
-      "summary": "Bloxd hop is where it all began a pure parkour rush through floating blocks, tight jumps and checkpoints that built the world of bloxd one leap at a time.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
       "materiality_score": 1,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
       "gr_conclusion_authorized": false,
-      "attribution_required": false,
+      "attribution_required": true,
       "relationship": "adjacent",
       "content_types": [
-        "news"
+        "community"
       ],
-      "primary_type": "news",
+      "primary_type": "community",
       "routing_targets": [
         "research_news_review",
+        "community_evidence_review",
         "adjacent_radar"
       ],
       "triage_priority": "low",
@@ -324,167 +290,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "c25579244bd5c464",
-      "title": "Bloxd Pirates: Team Cannon Battles on the High Seas",
-      "url": "https://bloxd.io/game/pirates",
-      "summary": "Fire cannons, pick from 26 kits and smash the enemy's spawn blocks in Bloxd Pirates, a chaotic team sea battle across 11 pirate maps.",
+      "id": "09ad402088643365",
+      "title": "Hawkeye Radio Network - Iowa Hawkeyes Athletics - Official Athletics ...",
+      "url": "https://hawkeyesports.com/hawkeye-radio-network",
+      "summary": "Women's Basketball vs. Southern - Sunday at 11:30 am CT Men's Basketball vs. Western Illinois - Sunday at 4 pm CT Statewide Radio Stations ... Are you tuning in from outside of Iowa? Try one our live streams on this page or download the Varsity App.",
       "discovery_channel": "adjacent",
       "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "ab89c42810dd0c86",
-      "title": "Bloxd.io - Play Free Online Games!",
-      "url": "https://bloxd.io/",
-      "summary": "Play free online games like bedwars, skywars. Build, pvp, and explore in block worlds. No downloads, no login!",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "fed41c5b08c28b64",
-      "title": "Custom Games - bloxd.io",
-      "url": "https://www.bloxd.io/custom-games",
-      "summary": "Play free games made by Bloxd.io players: parkour, PvP, horror, simulators and more. No downloads, no login!",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "dfb91384d280a03d",
-      "title": "Dress Up - bloxd.io",
-      "url": "https://bloxd.io/game/dressUp",
-      "summary": "Express yourself! Dress up your character to match the theme, then strut the catwalk and get voted on by other players.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "de6a9c055f7c58ec",
-      "title": "Edgar Character - bloxd.io",
-      "url": "https://bloxd.io/store/edgarcharacter",
-      "summary": "The Edgar outfit for your Bloxd character, paid in SuperGems or gifted to a friend.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "586d3a12c480ca1b",
-      "title": "Install the Plugin Manager - Open MPC - Plugin Catalog",
-      "url": "https://open-mpc.github.io/install.html",
-      "summary": "Put the OpenMPC Plugin Manager on your MPC once, then browse the catalog and install plugins on the MPC or from your phone.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -511,12 +322,46 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "44f79c0d55c25002",
-      "title": "News - Wareable",
-      "url": "https://www.wareable.com/tag/news",
-      "summary": "Coros and Amazfit have emerged as the fastest-growing wearable brands on Strava year over year, signaling an accelerating shift in how athletes track their activities.",
+      "id": "f277ce5e5ed37082",
+      "title": "Home Page - Men's Basketball - Iowa Hawkeyes Athletics - Official ...",
+      "url": "https://hawkeyesports.com/sports/mbball",
+      "summary": "The University of Iowa men’s basketball team defeated Western Illinois, 76-49, on Sunday evening on Mediacom Court inside Carver-Hawkeye Arena.",
       "discovery_channel": "adjacent",
-      "query": "wearable AI interface; wearable gesture control interface; wearable eye tracking; wearable haptics interface",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "policy",
+        "teardown"
+      ],
+      "primary_type": "policy",
+      "routing_targets": [
+        "research_news_review",
+        "report_card_evidence",
+        "policy_privacy",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e9e9f01f7edea34f",
+      "title": "Home Page - Swimming & Diving - Iowa Hawkeyes Athletics - Official ...",
+      "url": "https://hawkeyesports.com/sports/wswim",
+      "summary": "The Official Athletic Site of the Iowa Hawkeyes, partner of WMT Digital. The most comprehensive coverage of Iowa Hawkeyes on the web with highlights, scores, game summaries, schedules, rosters, ticket information, and more.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -542,10 +387,72 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "5cb3f5a07bda4269",
-      "title": "Open MPC - Plugin Catalog",
-      "url": "https://open-mpc.github.io/",
-      "summary": "The official OpenMPC plugin manager for Gen1 and Gen2 MPCs (32-bit build for Force, Live, One, X, Key; 64-bit for the Live III and kin). Browse this catalog and install, update and remove plugins on the MPC itself, with rollback if an install fails. Built on poloq's mpc-vst-manager.",
+      "id": "6149da2dfe87a94b",
+      "title": "Home Page - Women's Basketball - Iowa Hawkeyes Athletics - Official ...",
+      "url": "https://hawkeyesports.com/sports/wbball",
+      "summary": "The Official Athletic Site of the Iowa Hawkeyes, partner of WMT Digital. The most comprehensive coverage of Iowa Hawkeyes on the web with highlights, scores, game summaries, schedules, rosters, ticket information, and more.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "bf03fcdead0be3b4",
+      "title": "Home Page - Women's Golf - Iowa Hawkeyes Athletics - Official Athletics ...",
+      "url": "https://hawkeyesports.com/sports/wgolf",
+      "summary": "The Official Athletic Site of the Iowa Hawkeyes, partner of WMT Digital. The most comprehensive coverage of Iowa Hawkeyes on the web with highlights, scores, game summaries, schedules, rosters, ticket information, and more.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c1e8939072e40e7c",
+      "title": "I've been reading r/nosleep for years. Here are the best of ... - Reddit",
+      "url": "https://www.reddit.com/r/NoSleepOOC/comments/arqcvh/ive_been_reading_rnosleep_for_years_here_are_the/",
+      "summary": "The left/right game is legendary, i read it years ago and still think of it now! easily my favourite /nosleep story. Also the smiling man gives me the heebie jeebies.",
       "discovery_channel": "adjacent",
       "query": "hearable AI interface",
       "source": "Bing web RSS",
@@ -554,201 +461,396 @@
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "adjacent",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "research_news_review",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a6328221660f87af",
+      "title": "Iowa Dance Team - Iowa Hawkeyes Athletics - Official Athletics Website",
+      "url": "https://hawkeyesports.com/iowa-dance-team",
+      "summary": "The Iowa Dance Team is at the forefront of the University of Iowa, providing the BLACK and GOLD at intercollegiate athletics and UI campus/community events staged annually at the University of Iowa, throughout the state and nationally. The Iowa Dance Team provides entertainment for the 70,000 fans ...",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
       "evidence_class": "secondary",
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
       "relationship": "adjacent",
       "content_types": [
-        "tool"
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "research_news_review",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a92730f2c3c51130",
+      "title": "Men's Basketball 2026-27 - Iowa Hawkeyes Athletics - Official Athletics ...",
+      "url": "https://hawkeyesports.com/sports/mbball/schedule",
+      "summary": "Men's Basketball 2026-27",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5d08561b2fe503bc",
+      "title": "Men's Wrestling 2026-27 - Iowa Hawkeyes Athletics - Official Athletics ...",
+      "url": "https://hawkeyesports.com/sports/wrestling/roster",
+      "summary": "Thu, Mar 18 - Sat, Mar 20 / All Day Men's Wrestling",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "9c1c1bee0df90a5b",
+      "title": "My sugar daddy asks me for weird favors : r/nosleep - Reddit",
+      "url": "https://www.reddit.com/r/nosleep/comments/diuucz/my_sugar_daddy_asks_me_for_weird_favors/",
+      "summary": "Nosleep is a place for redditors to share their scary personal experiences. Please read our guidelines in the sidebar/\"about\" section before proceeding. MembersOnline • EaPAtbp ADMIN MOD",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "adjacent",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "research_news_review",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "974294ce0b153d98",
+      "title": "nosleep - Reddit",
+      "url": "https://www.reddit.com/r/nosleep/hot/",
+      "summary": "Nosleep is a place for redditors to share their scary personal experiences. Please read our guidelines in the sidebar/\"about\" section before proceeding.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "adjacent",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "research_news_review",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "48f79c5cecbe399b",
+      "title": "NoSleep Discussion - Reddit",
+      "url": "https://www.reddit.com/r/NoSleepOOC/wiki/index/",
+      "summary": "Welcome to NosleepOOC. This is an out of character subreddit created for the Nosleep community. Please feel free to discuss any matters related to the Nosleep community, horror, and writing in general.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "adjacent",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "research_news_review",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4824d240fdf7338f",
+      "title": "r/nosleep on Reddit: I'm a Search and Rescue Officer for the US Forest ...",
+      "url": "https://www.reddit.com/r/nosleep/comments/3iex1h/im_a_search_and_rescue_officer_for_the_us_forest/",
+      "summary": "Nosleep is a place for redditors to share their scary personal experiences. Please read our guidelines in the sidebar/\"about\" section before proceeding. MembersOnline • searchandrescuewoods ADMIN MOD",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "adjacent",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "research_news_review",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "057f83034c2bd16a",
+      "title": "r/nosleep on Reddit: The previous tenant of my new flat left a survival ...",
+      "url": "https://www.reddit.com/r/nosleep/comments/ci94do/the_previous_tenant_of_my_new_flat_left_a/",
+      "summary": "The previous tenant of my new flat left a survival guide. I’m not sure I want to live here anymore. : r/nosleep Go to nosleep r/nosleep r/nosleep",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "adjacent",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "research_news_review",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c87500382ef38a2e",
+      "title": "r/nosleep on Reddit: There's Only Five Of Us On This Camping Trip. We ...",
+      "url": "https://www.reddit.com/r/nosleep/comments/198v7lb/theres_only_five_of_us_on_this_camping_trip_we/",
+      "summary": "There were bright flashes of red in the sky. It's as if someone was waving around a flare light from space - faint but noticeable. We all made UFO jokes and laughed as we nailed our tents into the ground. I knew for sure that there were five of us. We have all been friends since early middle school and were celebrating our high school graduation with this getaway camping trip. The flashes of ...",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "adjacent",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "research_news_review",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "269413cd3dcddcf4",
+      "title": "Women's Gymnastics 2026-27 - University of Iowa Athletics",
+      "url": "https://hawkeyesports.com/sports/wgym/roster",
+      "summary": "Women's Gymnastics 2026-27",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b05791ef1d57fbfe",
+      "title": "Every front-end GUI client for ChatGPT API - GitHub",
+      "url": "https://github.com/billmei/every-chatgpt-gui",
+      "summary": "Every front-end GUI client for ChatGPT API Similar to Every Proximity Chat App, I made this list to keep track of every graphical user interface alternative to access the API for ChatGPT, Claude, and other LLMs. I wrote a quick guide on how to configure this for non-technical users: How I pay $1.79 instead of $20/mo for AI using a 5min hack",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 5,
+      "keyword_hits": [
+        "api",
+        "github"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "primary_artifact",
+      "delegated_action": "record_attributed_evidence",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
+        "hack"
       ],
       "primary_type": "tool",
       "routing_targets": [
-        "research_news_review",
-        "development_hacking",
-        "adjacent_radar"
+        "reject_noise"
       ],
       "triage_priority": "low",
       "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "6fec6d622eb9175d",
-      "title": "PvP Civilisation - bloxd.io",
-      "url": "https://bloxd.io/game/pvp-civilization",
-      "summary": "Climb the tier ladder by killing other players, become a PVP Pro and challenge the PVP God!",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "76428550d221b3b0",
-      "title": "staging.bloxd.io",
-      "url": "https://staging.bloxd.io/game/157434/Unstable-Macers",
-      "summary": "Moved Permanently. Redirecting to /game/157434/Unstable-Macers-UPD",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "f294d86f4f95dc4e",
-      "title": "Unstable SMP (UPD) - bloxd.io",
-      "url": "https://apkpure.bloxd.io/game/157434/Unstable-Macers",
-      "summary": "UPD Add friends to see when they're online and join their games",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "8bc3869dc7d80913",
-      "title": "Unstable SMP - bloxd.io",
-      "url": "https://staging.bloxd.io/game/157434/Unstable-SMP",
-      "summary": "Builds are now saved.... The SMP has begun... with unlimited pvp kits and a world to explore...",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "49852a0c2d7d36a5",
-      "title": "Amazon Registration",
-      "url": "https://track.amazon.com/register",
-      "summary": "By creating an account, you agree to Amazon's Site Terms and Privacy Notice.",
+      "id": "b8f1bc465b7b85d0",
+      "title": "ChatGPT Jailbroken! Includes FREE GPT-4 - GitHub",
+      "url": "https://github.com/RobSen0487/chatgpt-jailbroken",
+      "summary": "This repository allows users to ask ChatGPT any question possible. It even switches to GPT 4 for free! - RobSen0487/chatgpt-jailbroken",
       "discovery_channel": "developer",
       "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 4,
       "keyword_hits": [
-        "privacy"
+        "github"
       ],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
+      "evidence_class": "primary_artifact",
+      "delegated_action": "record_attributed_evidence",
       "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk",
-        "policy",
-        "retail"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "50532d6a00655b32",
-      "title": "Accelerated Reader Bookguide™ - Login",
-      "url": "https://www.arbookguide.com/",
-      "summary": "Need an Accelerated Reader Bookguide™ account? Create a new account.",
-      "discovery_channel": "developer",
-      "query": "AR glasses SDK developer",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
+      "attribution_required": true,
       "relationship": "irrelevant",
       "content_types": [
         "tool",
@@ -764,27 +866,28 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "ee050b0682e83ed1",
-      "title": "Amazon Work From Home Jobs",
-      "url": "https://hiring.amazon.com/job-opportunities/work-from-home-jobs",
-      "summary": "Amazon Work From Home Jobs Amazon work from home jobs While most of Amazon’s hourly job opportunities require being at a local Amazon facility, there are some jobs roles in customer service and corporate that offer partial remote or work from home potential.",
+      "id": "54321b6439cd7c79",
+      "title": "GitHub - ChatGPTBox-dev/chatGPTBox: Integrating ChatGPT into your ...",
+      "url": "https://github.com/ChatGPTBox-dev/chatGPTBox",
+      "summary": "Integrating ChatGPT into your browser deeply, everything you need is here - ChatGPTBox-dev/chatGPTBox",
       "discovery_channel": "developer",
       "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
+      "materiality_score": 4,
+      "keyword_hits": [
+        "github"
+      ],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
+      "evidence_class": "primary_artifact",
+      "delegated_action": "record_attributed_evidence",
       "gr_conclusion_authorized": false,
-      "attribution_required": false,
+      "attribution_required": true,
       "relationship": "irrelevant",
       "content_types": [
         "tool",
-        "sdk",
-        "retail"
+        "sdk"
       ],
       "primary_type": "tool",
       "routing_targets": [
@@ -796,17 +899,50 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "4bfa75837ee93cf4",
-      "title": "How to create a new Facebook account",
-      "url": "https://ccm.net/apps-sites/social-media-instant-messaging/9879-how-to-create-an-account-on-facebook/",
-      "summary": "Since its launch in 2004, Facebook has grown into a social media giant, amassing approximately 2 billion monthly actively users worldwide. Becoming part of the world's largest online community is easy and only requires you to create an account on the platform.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
+      "id": "9b466cd523398aca",
+      "title": "GitHub - zhayujie/CowAgent: Open-source personal AI assistant & Agent ...",
+      "url": "https://github.com/zhayujie/CowAgent",
+      "summary": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, ...",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 3,
+      "materiality_score": 4,
       "keyword_hits": [
-        "launch"
+        "github"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "primary_artifact",
+      "delegated_action": "record_attributed_evidence",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4252a97591d52c7d",
+      "title": "Welcome To The Planet Fitness Shop - Shop Planet Fitness",
+      "url": "https://shop.planetfitness.com/",
+      "summary": "Wrap up the year with perfect orders! Shopping early minimizes possible shipping delays for smooth delivery. We greatly appreciate your business and wish you a wonderful holiday season.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 4,
+      "keyword_hits": [
+        "shipping"
       ],
       "status": "candidate",
       "disposition": "collected",
@@ -818,7 +954,7 @@
       "content_types": [
         "model",
         "tool",
-        "community"
+        "sdk"
       ],
       "primary_type": "model",
       "routing_targets": [
@@ -830,43 +966,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "8a0a925db79fbde2",
-      "title": "Rotating credentials in Azure API Management | Microsoft Community Hub",
-      "url": "https://techcommunity.microsoft.com/blog/integrationsonazureblog/rotating-credentials-in-azure-api-management/4575478",
-      "summary": "This guide explains how to find and rotate the secrets and credentials configured in your Azure API Management instances. It includes example Azure CLI operations and links to public documentation. Test every command in a non-production instance first.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "api"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "sdk",
-        "community"
-      ],
-      "primary_type": "sdk",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "b11e99565b711e1a",
-      "title": "Sign in to your account - Office",
-      "url": "https://outlook.cloud.microsoft/mail/",
-      "summary": "No account? Create one! Can’t access your account?",
+      "id": "215d25df05405950",
+      "title": "1010P Beards Hill Rd, Aberdeen, MD 21001 - Planet Fitness",
+      "url": "https://www.planetfitness.com/gyms/aberdeen-md",
+      "summary": "That’s why at Planet Fitness Aberdeen, MD, we make sure our club is clean and welcoming, our team members are friendly, and our certified trainers are ready to help. Whether you’re a first-time gym user or a fitness veteran, you’ll always have a home in our Judgement Free Zone®.",
       "discovery_channel": "developer",
       "query": "Everysight Maverick SDK",
       "source": "Bing web RSS",
@@ -894,15 +997,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "256d39f9defc1bcb",
-      "title": "A random chat ALWAYS top of my facebook messages on desktop - CCM",
-      "url": "https://ccm.net/forum/affich-1175872-a-random-chat-always-top-of-my-facebook-messages-on-desktop",
-      "summary": "Hi for several years now when I open fb messages on my desktop via any web browser a chat from a particular person (an old customer of mine) opens up on the screen.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
+      "id": "d985c055aaaa38ad",
+      "title": "2353 National Blvd, Galesburg, IL 61401 - Planet Fitness",
+      "url": "https://www.planetfitness.com/gyms/galesburg-il",
+      "summary": "That’s why at Planet Fitness Galesburg, IL, we make sure our club is clean and welcoming, our team members are friendly, and our certified trainers are ready to help. Whether you’re a first-time gym user or a fitness veteran, you’ll always have a home in our Judgement Free Zone®.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 2,
+      "materiality_score": 3,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -912,9 +1015,259 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "7ba3ac984e394bac",
+      "title": "Gym in Altoona, PA - Planet Fitness",
+      "url": "https://www.planetfitness.com/gyms/altoona-pa",
+      "summary": "That’s why at Planet Fitness Altoona, PA, we make sure our club is clean and welcoming, our team members are friendly, and our certified trainers are ready to help. Whether you’re a first-time gym user or a fitness veteran, you’ll always have a home in our Judgement Free Zone®.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f8e3d909f429073f",
+      "title": "Gym in Belton, TX | 525 N Main St, Belton, TX 76513 | Planet Fitness",
+      "url": "https://www.planetfitness.com/gyms/belton-tx",
+      "summary": "That’s why at Planet Fitness Belton, TX, we make sure our club is clean and welcoming, our team members are friendly, and our certified trainers are ready to help. Whether you’re a first-time gym user or a fitness veteran, you’ll always have a home in our Judgement Free Zone®.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "9d0b6da74e683450",
+      "title": "Gym in Issaquah, WA - Planet Fitness",
+      "url": "https://www.planetfitness.com/gyms/issaquah-wa",
+      "summary": "That’s why at Planet Fitness Issaquah, WA, we make sure our club is clean and welcoming, our team members are friendly, and our certified trainers are ready to help. Whether you’re a first-time gym user or a fitness veteran, you’ll always have a home in our Judgement Free Zone®.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "02882fe6b948979d",
+      "title": "Gym in Plattsburgh, NY - Planet Fitness",
+      "url": "https://www.planetfitness.com/gyms/plattsburgh-ny",
+      "summary": "That’s why at Planet Fitness Plattsburgh, NY, we make sure our club is clean and welcoming, our team members are friendly, and our certified trainers are ready to help. Whether you’re a first-time gym user or a fitness veteran, you’ll always have a home in our Judgement Free Zone®.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1f955b90b90d856e",
+      "title": "Planet Fitness",
+      "url": "https://talent.planetfitness.com/",
+      "summary": "Planet Fitness ... Planet Fitness",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b4dcf93cafac743d",
+      "title": "Planet Fitness - Official Site",
+      "url": "https://www.planetfitness.com/",
+      "summary": "Tons of cardio and strength equipment. Unlimited fitness training. Super friendly staff. And the home of the Judgement Free Zone®. All just $10 a month.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "803a0f05f4570a85",
+      "title": "Planet Fitness Inc. - Investors",
+      "url": "https://investor.planetfitness.com/investors/default.aspx",
+      "summary": "Who is Planet Fitness We're not a gym. We're Planet Fitness. Friendly staff, brand name equipment, and a comfortable atmosphere. These are just a few of the things that make us, well, us. And with more than 2,900 locations, we're one of the fastest growing health club franchises in the U.S. Learn more",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c3e65337b1566f32",
+      "title": "Reddit - The heart of the internet",
+      "url": "https://www.reddit.com/r/Claude/",
+      "summary": "FYI, most other services like chatgpt for example, don't include the specific model name in the system prompt, so others would 100% hallucinate which model they are. Claude is different because they waste your tokens to inform the model of its version. Really hope Claude is not scamming me. Please test this yourselves and give me your thoughts!",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
         "community"
       ],
-      "primary_type": "community",
+      "primary_type": "tool",
       "routing_targets": [
         "reject_noise"
       ],
@@ -924,12 +1277,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "bf9cf3ce5e2d7ad9",
-      "title": "About Us - Spoonful of Comfort",
-      "url": "https://www.spoonfulofcomfort.com/pages/about-us",
-      "summary": "Our Dedication to Sustainability Every Spoonful of Comfort package is made to take care of its recipient, but we also make sure our packages take care of the planet too. Smart Design Care That Keeps On Going",
+      "id": "d92289e21bb7c390",
+      "title": "About | Katie McCarthy LLC",
+      "url": "https://katiemccarthyllc.com/about",
+      "summary": "Today, through Katie McCarthy LLC, I provide my Meant for CHAOS framework. Whether through Reiki healing, wellness retreats, or 1:1 coaching, my goal is to help you regulate your nervous system and find your anchor.",
       "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
+      "query": "upcoming smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -942,100 +1295,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "2533a8fe85b2f455",
-      "title": "Blanketed in Comfort Package | Spoonful of Comfort",
-      "url": "https://www.spoonfulofcomfort.com/products/blanketed-in-warmth-package",
-      "summary": "Blanket them in comfort with our two most popular items. Our classic soup meal makes the coziest of combos paired with our super-soft blanket.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "c1bdf1675aebbcb4",
-      "title": "Careers - spoonfulofcomfort.com",
-      "url": "https://www.spoonfulofcomfort.com/pages/careers",
-      "summary": "Spoonful of Comfort Careers",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "43e44f65e3a7ce40",
-      "title": "Change Facebook language: in browser, in app - CCM",
-      "url": "https://ccm.net/apps-sites/social-media-instant-messaging/591-how-to-change-facebook-language/",
-      "summary": "To meet the needs of its growing international user base, Facebook is now available in over 100 languages. This tutorial will teach you three simple ways to change your language settings on the social network.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "model",
         "tool"
       ],
-      "primary_type": "model",
+      "primary_type": "tool",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1045,12 +1307,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "c13f6d5eca1f5dc9",
-      "title": "Combos of Care - Spoonful of Comfort",
-      "url": "https://www.spoonfulofcomfort.com/products/combos-of-care",
-      "summary": "Take comfort knowing that your package is 100% guaranteed. \"I promise to make and deliver a Spoonful of Comfort with as much care as if I were sending it to my own mother.\"",
+      "id": "848a59b55a057a4c",
+      "title": "CBD & Chronic Pain",
+      "url": "https://katiemccarthyllc.com/blog/f/cbd-chronic-pain",
+      "summary": "Throughout the past few years in my role as a registered nurse and cannabis health coach, I have been grateful to see many clients benefit from using CBD as a tool to support their journey with chronic pain.",
       "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
+      "query": "upcoming smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1063,9 +1325,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "news"
+        "tool"
       ],
-      "primary_type": "news",
+      "primary_type": "tool",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1075,460 +1337,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "f24da6e195a3ee5a",
-      "title": "Cookie Packages - Spoonful of Comfort",
-      "url": "https://www.spoonfulofcomfort.com/collections/cookie-packages",
-      "summary": "\"I promise to deliver a Spoonful of Comfort with as much care as if I were sending it to my own mother.\"",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "e55075b2707db9f4",
-      "title": "corppay.spoonfulofcomfort.com",
-      "url": "https://corppay.spoonfulofcomfort.com/",
-      "summary": "Password: Submit",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "42057ccf221f4e22",
-      "title": "Create Instagram account: without phone number, on PC",
-      "url": "https://ccm.net/apps-sites/social-media-instant-messaging/155-how-to-create-an-instagram-account/",
-      "summary": "Create an Instagram account without Facebook Click Register and fill in all relevant information, including your email or phone number (Android users) or for iPhone users, click Create new account, enter your email address if you prefer to create an Instagram account without a mobile number, or enter your phone number (for which a confirmation ...",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "23e8984f9b2ecb2e",
-      "title": "Cómo entrar directo a tu Facebook sin poner la contraseña - CCM",
-      "url": "https://es.ccm.net/aplicaciones-e-internet/redes-sociales-y-mensajeria/2074-como-entrar-en-tu-facebook-directamente-sin-contrasena/",
-      "summary": "Por este motivo, la red social te permite guardar tu cuenta en el navegador de tu PC para ir a tu Facebook directamente y sin contraseña. Te contamos cómo hacerlo.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "1e6c11a4960cf5dc",
-      "title": "Free Online Webcam Test – Check Your Camera and Microphone | webcam.org",
-      "url": "https://webcam.org/test/",
-      "summary": "Test your webcam and microphone online for free. Preview your camera, check resolution, frame rate and lighting, and see your mic level without uploading media.",
-      "discovery_channel": "broad_web",
-      "query": "camera smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "ec19934891e083ed",
-      "title": "House of Lapland",
-      "url": "https://lapland.fi/",
-      "summary": "Omatahtoisten maa Lappi on paikka tekijöille. Täällä turha puhe katoaa tuuleen, mutta teot kantavat pitkälle. Ei ihme, että Lappi houkuttelee tekijöitä luomaan uutta. Palautuminen alkaa jo työpaikan…",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "5cb8f7a0d62ed06d",
-      "title": "How to get into a Facebook without the password - CCM",
-      "url": "https://ccm.net/apps-sites/social-media-instant-messaging/527-how-to-enter-facebook-without-having-to-enter-the-password/",
-      "summary": "Here's how to do so! How to access Facebook without logging in each time? To access your Facebook each time without entering your credentials, you need to change your login settings. This setting will authenticate your device, allowing for a secure connection where you will no longer have to enter your account details to enter Facebook.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "8a4ec27294cab041",
-      "title": "How to Improve Display Quality in Windows 11 and Windows 10",
-      "url": "https://helpdeskgeek.com/how-to-improve-windows-10-display-quality/",
-      "summary": "Windows 11 display looks blurry, washed out, or stuck at 60 Hz? Set the right resolution, refresh rate, color profile, and HDR for a sharper picture.",
-      "discovery_channel": "broad_web",
-      "query": "display smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "1adc42829d1d07e3",
-      "title": "How to Open Display Settings in Windows 11 [7 Ways]",
-      "url": "https://www.geeksdigit.com/open-display-settings-windows-11/",
-      "summary": "In this detailed guide, you will learn multiple easy methods to open Display Settings in Windows 11, along with explanations of what you can do once you open it.",
-      "discovery_channel": "broad_web",
-      "query": "display smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "78883df4b9111297",
-      "title": "How to recover a Facebook account",
-      "url": "https://ccm.net/apps-sites/social-media-instant-messaging/469-how-to-recover-a-facebook-account/",
-      "summary": "If you are having trouble logging in to your Facebook account, this can mean a lot of things: your account could have been deactivated, hacked or maybe you simply forgot your password or email address associated with your account.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "9a0b4f1a3376ce09",
-      "title": "Krillion Ventures - Details",
-      "url": "https://www.krillionventures.com/details/index.html",
-      "summary": "Krillion Ventures is a venture capital fund that provides Seed and Series A stage funding to tech-enabled companies based in Miami, New York City and San Francisco.",
-      "discovery_channel": "broad_web",
-      "query": "new smart glasses 2026",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "63aa735aefd0cb58",
-      "title": "Krillion Ventures - Portfolio",
-      "url": "https://www.krillionventures.com/portfolio/",
-      "summary": "Krillion Ventures is a venture capital fund that provides Seed and Series A stage funding to tech-enabled companies based in Miami, New York City and San Francisco.",
-      "discovery_channel": "broad_web",
-      "query": "new smart glasses 2026",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "f7b1c1ba1b753a45",
-      "title": "Krillion Ventures - Team",
-      "url": "https://www.krillionventures.com/team/",
-      "summary": "Krillion Ventures is a venture capital fund that provides Seed and Series A stage funding to tech-enabled companies based in Miami, New York City and San Francisco.",
-      "discovery_channel": "broad_web",
-      "query": "new smart glasses 2026",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "a8ba6adaf415527d",
-      "title": "Land of the spirited - lapland.fi",
-      "url": "https://lapland.fi/en/home/",
-      "summary": "Land of the spirited Lapland is a place for doers. Here, empty talk vanishes into the wind, but actions carry far. Taking action shows resilience.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "20d4afc1c59519c2",
-      "title": "Login - Smart",
-      "url": "https://www.smart.com.au/login/",
-      "summary": "New to Smart? We’re here to make life simpler and more rewarding by helping you get more from what you earn. We make it easier to access the benefits of salary packaging and novated leasing, supporting a smarter, more sustainable future where saving more and driving electric is within reach.",
-      "discovery_channel": "adjacent+broad_web+community+developer+research+retail",
-      "query": "smart glasses; smart glasses review; smart glasses hands-on; smart glasses YouTube; smart glasses rumors; smart glasses patents; smart glasses lenses optics; smart glasses waveguide microLED; smart glasses teardown; smart glasses optics teardown; smart glasses microdisplay waveguide projection engine; smart glasses repair; smart glasses tools; smart glasses SDK; smart glasses developer; smart glasses firmware; smart glasses OEM ODM rebrand; smart glasses biometric lawsuit; smart glasses facial recognition privacy lawsuit; smart glasses site:amazon.com; smart glasses site:walmart.com; smart glasses site:aliexpress.com; smart glasses site:alibaba.com; smart glasses SDK GitHub; smart glasses app GitHub; smart glasses BLE GitHub; smart glasses ADB Android; smart glasses firmware GitHub; smart glasses developer API; smart eyewear research university; smart glasses HCI research; smart glasses privacy research; smart glasses health research; smart glasses sensing research; smart glasses optics research; smart glasses waveguide research; smart glasses microdisplay optical engine research; smart glasses LCoS projection engine; smart eyewear site:media.mit.edu; smart glasses site:spectrum.ieee.org; smart glasses biometric privacy litigation; smart glasses site:reddit.com/r/SmartGlasses; smart glasses owner review forum; smart glasses hack forum; smart glasses community database; smart contact lens research",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "115e6c378a3d8082",
-      "title": "Microsoft USB Blog",
-      "url": "https://techcommunity.microsoft.com/blog/microsoftusbblog/introducing-rdma-over-usb4%C2%AE-on-windows-run-larger-local-ai-models-across-pcs/4574602",
-      "summary": "Developer preview: RDMA over USB4 lets connected Windows PCs run AI models too big for one PC, using their combined memory capacity and GPU compute.",
+      "id": "6725ab2d8289c6a5",
+      "title": "Download iCloud for Windows - Apple Support",
+      "url": "https://support.apple.com/en-us/103232",
+      "summary": "With iCloud for Windows, you can access your photos, videos, mail, calendar, files, and more on your PC. To use the latest version of iCloud for Windows, make sure that you update your Windows PC to Windows 11 or later and Outlook 2021 or later.",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
@@ -1543,9 +1355,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "sdk"
+        "news"
       ],
-      "primary_type": "sdk",
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1555,12 +1367,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "bbd47fb1ac5caa1d",
-      "title": "New Parent Care Package - Spoonful of Comfort",
-      "url": "https://www.spoonfulofcomfort.com/products/new-parent-care-package",
-      "summary": "The New Parent Care Package is a delightful gift for new parents, offering a comforting meal with delicious soup, rolls, and cookies. Customers praise the beautiful packaging, quick delivery, and the thoughtfulness of the gift. The care package is highly recommended for its convenience and the joy it brings to tired parents.",
+      "id": "a72099ae4e027bce",
+      "title": "iCloud Drive - Apple iCloud",
+      "url": "https://www.icloud.com/iclouddrive",
+      "summary": "Store, organize and collaborate on files and folders with iCloud Drive. Easily upload, delete or recover files. Changes will sync across your devices with iCloud.",
       "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
+      "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1585,12 +1397,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "056936a8f3457e90",
-      "title": "Product Use and Care - Spoonful of Comfort",
-      "url": "https://www.spoonfulofcomfort.com/pages/product-use-and-care",
-      "summary": "Product Use and Care Spoonful of Comfort packages are all about taking care of the person who receives them. Here are a few tips in return about taking care of what comes inside the box. Freshness Guarantee Everything from our kitchen is packed to withstand 4 days in transit. Our soups are “blast frozen” to lock in freshness and prepare them for their journey. We wrap each container in a ...",
+      "id": "1ef56368fe1d9eb8",
+      "title": "iCloud Photos - Apple iCloud",
+      "url": "https://www.icloud.com/photos",
+      "summary": "View, organize, and share photos and videos with iCloud Photos on the web. Changes will sync across your devices with iCloud.",
       "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
+      "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1603,9 +1415,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "teardown"
+        "news"
       ],
-      "primary_type": "teardown",
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1615,10 +1427,250 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "6ee4f631e67a0275",
-      "title": "Recover a blocked Facebook account due to birth date change",
-      "url": "https://ccm.net/apps-sites/social-media-instant-messaging/487-facebook-account-got-blocked-due-to-birth-date-change-what-to-do/",
-      "summary": "How to change your birth date on Facebook? It is easy to change your birthday date on your Facebook account. To do this, open Facebook and click on your photo in the upper right corner to access your profile. Next, in the options bar, go to About and select Contact and Basic Info in the left menu.",
+      "id": "a33fb369fc07947f",
+      "title": "iCloud+ - Apple",
+      "url": "https://www.apple.com/icloud/",
+      "summary": "iCloud.com. Easily view, manage, edit, and share what you have stored in iCloud from any browser, on any device. And with the iCloud for Windows app, you can access photos and files you’ve saved to iCloud directly from your PC.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4881f444ff21e8f1",
+      "title": "iCloud+ - Apple (IN)",
+      "url": "https://www.apple.com/in/icloud/",
+      "summary": "iCloud.com. Easily view, manage, edit and share what you have stored in iCloud from any browser, on any device. And with the iCloud for Windows app, you can access photos and files you’ve saved to iCloud directly from your PC.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "d3b4cc89b7009aba",
+      "title": "Katie McCarthy LLC",
+      "url": "https://katiemccarthyllc.com/contact-us",
+      "summary": "I'M HERE TO HOLD SPACE FOR ANYBODY WHO NEEDS IT. Feel free to contact us with any questions, inquiries, or to schedule an appointment.",
+      "discovery_channel": "broad_web",
+      "query": "upcoming smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c836fd597e13a959",
+      "title": "Katie McCarthy LLC",
+      "url": "https://katiemccarthyllc.com/blog",
+      "summary": "CBD & Chronic Pain Throughout the past few years in my role as a registered nurse and cannabis health coach, I have been grateful to see many clients benefit from using CBD as a tool to support their journey with chronic pain.",
+      "discovery_channel": "broad_web",
+      "query": "upcoming smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "74b254d240367bf8",
+      "title": "Katie McCarthy LLC - Cbd, Consultations",
+      "url": "https://katiemccarthyllc.com/",
+      "summary": "In this toolbox you will find, nurse approved CBD, workshops & retreats, essential oils for aromatherapy, a vitamin dispensary for medical grade supplements, and plant based wellness and beauty products.",
+      "discovery_channel": "broad_web",
+      "query": "upcoming smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "581f1b9e75a3ef2b",
+      "title": "My Prescriptions | Your Online Pharmacy Access - Harris Teeter",
+      "url": "https://www.harristeeter.com/rx/landing-page",
+      "summary": "Request refills, check order status and more with a My Prescriptions account. Sign in or create an account for pharmacy services at your fingertips.",
+      "discovery_channel": "adjacent+broad_web+research",
+      "query": "prescription smart glasses; prescription smart glasses lens research; prescription lens technology eyewear",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "608383c71ea410b3",
+      "title": "Shop CBD - Katie McCarthy LLC",
+      "url": "https://katiemccarthyllc.com/shop-cbd",
+      "summary": "Not all hemp is created equal. The farming process matters! Shop CBD from Katie's trusted brand below. She has done the vetting for you to ensure they check all of the rigorous safety and quality boxes. The use of hemp as a daily addition to your wellness regimen can add immense benefit to your body, mind, and spirit. If you need more information or product recommendations reach out to Katie ...",
+      "discovery_channel": "broad_web",
+      "query": "upcoming smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4f4472c4fea8fa0c",
+      "title": "Sign in and use iCloud.com - Apple Support",
+      "url": "https://support.apple.com/guide/icloud/sign-in-and-use-icloudcom-mm281e3e7d/icloud",
+      "summary": "On iCloud.com, use your iCloud apps and see your documents and data from anywhere using a supported web browser.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "341bfc5bbc579e0d",
+      "title": "Sign Up for Facebook",
+      "url": "https://apps.facebook.com/r.php/",
+      "summary": "Sign up for Facebook and find your friends. Create an account to start sharing photos and updates with people you know. It's easy to register.",
       "discovery_channel": "broad_web",
       "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
@@ -1627,10 +1679,10 @@
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
       "gr_conclusion_authorized": false,
-      "attribution_required": false,
+      "attribution_required": true,
       "relationship": "irrelevant",
       "content_types": [
         "news"
@@ -1645,132 +1697,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "2f371e8670013319",
-      "title": "Recover disabled Facebook account: 2023, after 30 days",
-      "url": "https://ccm.net/apps-sites/social-media-instant-messaging/437-what-to-do-when-your-facebook-account-is-locked-or-disabled/",
-      "summary": "Recently Facebook has taken steps to increase security and enforce guidelines more strictly; the consequence has been an increase in closed accounts. Here is what to do if your Facebook account is locked or disabled.",
+      "id": "0edf938f044ec825",
+      "title": "Upcoming Events - Katie McCarthy LLC",
+      "url": "https://katiemccarthyllc.com/upcoming-events",
+      "summary": "Join us for group support, workshops, and education! This isn’t just about setting goals; it’s about understanding YOU; what drives you, what blocks you, and what makes you unstoppable! Six Satu... Halifax, Ma. Copyright © 2026 Katie McCarthy LLC - All Rights Reserved.",
       "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "ddf41e7e25df376a",
-      "title": "Reset Facebook password: without email and phone number - CCM",
-      "url": "https://ccm.net/apps-sites/social-media-instant-messaging/557-how-to-reset-your-facebook-password/",
-      "summary": "How to reset your password via email address or phone number? To reset your password if you're not logged in to Facebook, go to the Facebook home page, and under the password field, click on Forgot password? Type the email address or phone number associated with your Facebook account. Note: Make sure to enter your entire mobile phone number with the country code. Erase any extra zeros, plus ...",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "c0acf36a5b36bbda",
-      "title": "spot.spoonfulofcomfort.com",
-      "url": "https://spot.spoonfulofcomfort.com/auth/get-access",
-      "summary": "To request access, please contact your manager or the IT department. Back to Login",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "c008be57fc1dae62",
-      "title": "Volkswagen of Mobile | New & Used VW Dealer in Mobile, AL",
-      "url": "https://www.volkswagenmobile.com/",
-      "summary": "Welcome to Volkswagen of Mobile, your local destination for new Volkswagen cars and SUVs, quality pre-owned vehicles, and expert service in Mobile, AL. Whether you need a family-friendly Atlas, a versatile Tiguan, or a fun-to-drive Golf GTI, our team makes it easy to find the right fit.",
-      "discovery_channel": "broad_web",
-      "query": "Volkswagen Smart Glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "cfbae9a3059f7d82",
-      "title": "Welcome To SPOT - spot.spoonfulofcomfort.com",
-      "url": "https://spot.spoonfulofcomfort.com/auth/login",
-      "summary": "Welcome To SPOT. Need an account? Request access here. Login. OR. Microsoft 365. Welcome To SPOT. Need an account? Request access here",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
+      "query": "upcoming smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
