@@ -1,17 +1,17 @@
 # Question Discovery — Latest
 
-Generated: **2026-12-16T04:46:56+00:00**
+Generated: **2026-12-16T19:57:15+00:00**
 
 - Published evidence-backed answers: **234** (minimum **1000**, no ceiling)
 - Remaining to minimum: **766**
 - Canonical registry size: **421** (not the published count)
 - Unanswered research candidates: **125**
-- Observations this run: **48**
+- Observations this run: **46**
 - New distinct questions: **0**
 
 ## Source health
 
-- github_issues: ok — 20 observations
+- github_issues: ok — 18 observations
 - stackexchange: ok — 20 observations
 - reddit_rss: unavailable — all Reddit RSS feeds failed: https://www.reddit.com/r/smartglasses/new/.rss?limit=100: 404 Client Error: Not Found for url: https://www.reddit.com/r/smartglasses/new/.rss?limit=100
 - google_search_console: ok — 8 observations
