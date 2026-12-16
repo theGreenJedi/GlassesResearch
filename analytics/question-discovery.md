@@ -1,25 +1,25 @@
 # Question Discovery — Latest
 
-Generated: **2026-12-15T07:43:11+00:00**
+Generated: **2026-12-16T04:46:56+00:00**
 
 - Published evidence-backed answers: **234** (minimum **1000**, no ceiling)
 - Remaining to minimum: **766**
 - Canonical registry size: **421** (not the published count)
 - Unanswered research candidates: **125**
-- Observations this run: **52**
-- New distinct questions: **1**
+- Observations this run: **48**
+- New distinct questions: **0**
 
 ## Source health
 
 - github_issues: ok — 20 observations
 - stackexchange: ok — 20 observations
 - reddit_rss: unavailable — all Reddit RSS feeds failed: https://www.reddit.com/r/smartglasses/new/.rss?limit=100: 404 Client Error: Not Found for url: https://www.reddit.com/r/smartglasses/new/.rss?limit=100
-- google_search_console: ok — 12 observations
+- google_search_console: ok — 8 observations
 - approved_feed: ok — 0 observations
 
 ## New questions
 
-- **Q-000421** — Are there plans to support the second-generation Rokid Glasses, particularly the Chinese RV301 model (and potentially the international RV302)?
+_No new materially distinct questions in this run._
 
 ## Research queue (first 20)
 
