@@ -1,21 +1,21 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-16T14:56:36.566092+00:00`
+Generated: `2026-12-16T15:42:07.625915+00:00`
 
-- Intake files inspected: **110**
-- Candidates retained in this review window/history: **3655**
+- Intake files inspected: **111**
+- Candidates retained in this review window/history: **3663**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 698
+- `adjacent_radar`: 700
 - `catalog_review`: 6
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 540
+- `needs_editorial_verification`: 535
 - `rejected_noise`: 2349
-- `source_review`: 25
-- `watching`: 33
+- `source_review`: 32
+- `watching`: 37
 
 ## Action queue
 
@@ -192,6 +192,8 @@ Generated: `2026-12-16T14:56:36.566092+00:00`
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2008](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2008) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2009](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2009) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2012](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2012) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2013](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2013) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Meta AI Glasses Officially Launch in South Africa, With Ray-Ban and Oakley Models Available - GLITCHED](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV21mQ05tdnpVV1NSRVBENVpPMndtcjk1YVhocmEzWFFoVkRxMHB1UDhpNmJQRHhlRGFTVDBWVnZuNFduVDRrMGp6S2hxQm1mS3Nhc3g4OUNVam80eE1MTkZOM2xLRGNJMnk1TjlwQktsVmE2cTBPdXUxODczRDJPcjdSUWVRZHZBR1Y1WE55ZjBvUGFQcXpuQ3BORU0yamxIdnh4U0V4UnIydFFsRVNLWF96Skl4Y2NBSHRj?oc=5) | reachable (200) | research_news_review, model_catalog_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Samsung Restricts Its Own AI Glasses at Chip Sites Four Days After Launch - Seoul Economic Daily](https://news.google.com/rss/articles/CBMinwFBVV95cUxNa3pzbUI3Z3d3eklDOFpyUDlWRkU1ZklHVUE0YW5IamFzMmdvLWsxUmxDeDY5ZVFCd2hlZ1NyRFRBTU5nMjF1c1ZkWnJqdXdwSWN4cG5faHl4dk91dDcwR1Z2REh1R2xVTVFIbWhiWDFFNHZyaUZtVmVDTHpKS2pKS2tYb0c1eGJDeE5nVUFGY0NsMDU2VEVoZDVVbFcyMGs?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Snap begins shipping $2,195 standalone Specs AR glasses with dual Snapdragon chips - MLQ.ai](https://news.google.com/rss/articles/CBMiowFBVV95cUxNbWUxT3I5bjY3NWZvNnZNMmlVaWVSNzY3dzl0OTJNT2xRcWpzUGJFeHJhSk1fNEVxN0F1R1V3TllQSFU1RkIyMHRWNmpySEdJaDlVSXRNSnh4Z0JadlpVQXh4elROSjJFcERaYjZoRlExTnZJY1NvSmUyN054U0VaVHNXVE5zeE5vVENhcGl2Z1A1NVBpNkd5VHRSOExzM0hoRnhr?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Xiaomi 18 Launch Date Announced; Watch 6 and AI Glasses Pro Key Details Revealed - News18](https://news.google.com/rss/articles/CBMixwFBVV95cUxNV3J6Q2QweGVVX3F1S3VGcGk0elBGWC1ZS1AyOW4wejRtUkZubDItUE9lTkVKc0J0UWQ2OUNSMmlJc21FMENMSVZtZVluQTZJcDdTTm5nMk95azZxMlUydjc4S00yeV9NODcwUTd2dklubDJaa3c4bEh1d3pnZXRKbHo0NHo4bGtJd0NwQTVNenRlME91LUJHTFRWUkxSWkJKMlBjeWxYbmJXdlVXdnNJQWNzTXh5QTJEdlZhYnRGTURmUEwyMlBn0gHMAUFVX3lxTE9Fd0xIWWNMakN6WEdVOFBCSEQwa1NXb2xQcTJsaWYyeUxHTUN5VExobF9xak9nN2ltb2pSWWRVakFIWG5XVmdDek5XaE5jNmpSUEE5TGlWcFJDWHhHSTZveTN5MHhabG15RmM4ZDdocnVBaHJnQms2Y3E2TVhHQlpzUVRxaXQzUTJxd0NGTkxIb0kxVHoyZ2dUMFZoUFptTGwzaDdHdEU2bUhiM2plMTR5c3VtU09JQmFXX1BHa0JGVzdDVFFWX0NSRXh6Yg?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence |
@@ -269,8 +271,6 @@ Generated: `2026-12-16T14:56:36.566092+00:00`
 | high | needs_editorial_verification | direct | [Shop New Meta Glasses: Prices Starting at $249 \| Meta Store](https://www.meta.com/ai-glasses/meta-glasses/) | reachable (200) | research_news_review |
 | high | needs_editorial_verification | direct | [Smart Glasses with Display & Ambient AI Prompts \| Even G2](https://www.evenrealities.com/smart-glasses) | reachable (200) | research_news_review |
 | high | needs_editorial_verification | direct | [Snap (SNAP) Starts Shipping SPECS AR Glasses In Its Biggest Hardware Push Yet - Simply Wall St](https://news.google.com/rss/articles/CBMiugFBVV95cUxOcERxM3dQMjFwSUNJci1RbWZtM2NmYTN6UklFaVN4cGQzdWgxR3BtTEtPQmhheS1Fb2lHXy0tZndFOVFSeXNaMTliejZhRFVhUWRuTk9HRDU4SC1QcU1sc01LSFdRQVFvTGotaDZiQkxhUlYyTGJ2U1J6QjJ3eUZTbFJMY3oxMWgzMlJibnZBVnJpSy1kRlFWNDVQN0tDZjJsbXFSUzB6c0Q4SlVYb2JJcThVV0FrSmlSMnfSAb8BQVVfeXFMTnh2ZkZGNHQ4dE1UemZhbFRhNC1ET0NIUW9FYUIwY2JlWFRUbl9YOGRKUGFUZThBeHhjTWUwVG5uaURxTmdlaTZkeFg4TnllWFdySDYybUJFbHlIZF9lNWJXa2Y2R0FJUjY4TEdqcHFmWFFxT2xsY1BJMjNRR2NkMjFjaXZENi1wS1VWNlgzMVVRX0NRY1NTVlN6ZU84MTB0TmZ0eHhDUUpLTW5tVlM2czJLVzJzM1FmUU5VQUR0QU0?oc=5) | reachable (200) | research_news_review, model_catalog_review |
-| high | needs_editorial_verification | direct | [Snap begins shipping SPECS AR glasses - TipRanks](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT2JfOTBqQ0w4MzV4WXE2Zmo0M3BnajJhTXJEWWRXSjQwcTVlek1LQTNUU01ZbnpTWS12eXRRNHNZQ21jd0dXWnRzczNsUWdzbkR1aWRYT09TdjhBMnJOMzdOSlF2a0VvUVdHRF9NUE5CZWF4N3E3TW92a2YxMWtuZ1hVXzdsQ25JYlc3d0hWc2U?oc=5) | reachable (200) | research_news_review, model_catalog_review |
-| high | needs_editorial_verification | direct | [Snap Begins Shipping SPECS AR Glasses - Wisevoter](https://news.google.com/rss/articles/CBMihgFBVV95cUxQd3RWdTZQRXliQnBSdW1TajRxbVJaZC10MG1kMW9FV0FJRU5nMXV3bVFJWV85eTFFb1VQS3VTenZtWEhlSndlYnRrc1dGNkpvRy1oQjFuVGZUNFVweW84TUg4aThfeVVpMnRjd21YcDVWQjhOcU8xZVJTSlBTTDhmbEdWdl8zZw?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 
 ## Meaning of states
 
