@@ -1,20 +1,20 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-16T22:59:23.753340+00:00`
+Generated: `2026-12-17T02:33:43.770135+00:00`
 
-- Intake files inspected: **113**
-- Candidates retained in this review window/history: **3748**
+- Intake files inspected: **115**
+- Candidates retained in this review window/history: **3835**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 718
+- `adjacent_radar`: 738
 - `catalog_review`: 5
 - `editorial_published`: 3
 - `editorial_watch`: 1
 - `needs_editorial_verification`: 542
-- `rejected_noise`: 2418
-- `source_review`: 23
+- `rejected_noise`: 2478
+- `source_review`: 30
 - `watching`: 38
 
 ## Action queue
@@ -28,7 +28,6 @@ Generated: `2026-12-16T22:59:23.753340+00:00`
 | high | needs_editorial_verification | direct | [Xiaomi AI Glasses Pro Set to Launch on December 10 With 4K Video Recording and Eye Tracking - Techgenyz](https://news.google.com/rss/articles/CBMibkFVX3lxTE9TY3VaNWo2WEJ0TFVDTktPUVNUbk1jQXZSc1MwQ1NGVFptOEFESGcyNEhxNW1YR0hzeVV2UXFWc0VncTQxclk1TWFEOURZQ0FSVlZVZG95aU9hTDJXSVhoclN4dDJSTkxzYTVZck9R?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence |
 | high | needs_editorial_verification | direct | [Xiaomi's AI Glasses Pro Brings 4K Video and Eye Tracking, Outpacing Meta's Specs Ahead of Dec. 10 Launch - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE4xd0g1NlBJdzVVY2hCYkRTUy1aaXkyZXA0bE9oMHQtX3I2YzZYdEhUUzdhNENNVE0zdnBDRzluUmZ6X3d0dGF4LW9qUHQwaGw2QUZ3cU9USVFMOTcwbVlqc25KSG12OElETGJrR0FDbTRpLVlaN0E?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence |
 | high | needs_editorial_verification | direct | [[After Using It] Samsung AI Glasses Launch in 10 Days …From interpretation and translation to filming, we handle it all - 뉴스웍스](https://news.google.com/rss/articles/CBMibEFVX3lxTFBXVFRIU0hpbHZfSlZlNW5Xd2h1NUFvaG1BVFgwdTBIS0lkdC1WMHZPQ081NkQyYlRQcTRDVnJicWJqeERXWk5fdGRodVBacWNRYmRyVkk4dU4tUEp3aUNDUG5lTjBTQndfTEhFSA?oc=5) | reachable (200) | research_news_review, model_catalog_review |
-| high | needs_editorial_verification | direct | [Apple’s 2027 Launch Plans: Six New iPhones, AI Glasses and Camera AirPods - The Hans India](https://news.google.com/rss/articles/CBMisgFBVV95cUxOTTFVcDdNeE1kVmpSb280bkxtdUJ0OWE0alhvYld1bnI4NjlUWERHaVZMNTk1bVotUXlOTDlRSDk3UXU4Zk80aWYxMHpwUUpYTGJObU1RR1ExbWd2ZDJSSV9oaUd0VUlkUFZRcUxHRjVaazBNZjJXUFNKWDNzdk14aWRnY3pOVk40UDVBdHZ6aGc1UUxlYTZBVmhsTVhzZ3loT242SWFJbVl6VENjYjJNQTd30gG3AUFVX3lxTE40bk52enBXbGUxNzJDcFp4ZWRLSV9vMXhYMllCQ1NsVkdfeVktc256V0FJdjFGRll0S0FvNUhodWxkNjd0UFlveDE3VXVMYWF0T083aWpnUGRjTmVlZi1kZDlWZ0VRMDRGVkNGX0NaMldhbEVSNktVVXdxTV8zWGtGR2hUc1B2c0VXQVFBRHdEeklJVUJDZnJrRHBCZDRjeTQtUk5UWGQ0WVZFdnZCMzB1c2VRV3B2dw?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1647](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1647) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1687](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1687) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1691](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1691) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
@@ -193,6 +192,8 @@ Generated: `2026-12-16T22:59:23.753340+00:00`
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2014](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2014) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2015](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2015) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2016](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2016) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2026](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2026) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2028](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2028) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Meta AI Glasses Officially Launch in South Africa, With Ray-Ban and Oakley Models Available - GLITCHED](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV21mQ05tdnpVV1NSRVBENVpPMndtcjk1YVhocmEzWFFoVkRxMHB1UDhpNmJQRHhlRGFTVDBWVnZuNFduVDRrMGp6S2hxQm1mS3Nhc3g4OUNVam80eE1MTkZOM2xLRGNJMnk1TjlwQktsVmE2cTBPdXUxODczRDJPcjdSUWVRZHZBR1Y1WE55ZjBvUGFQcXpuQ3BORU0yamxIdnh4U0V4UnIydFFsRVNLWF96Skl4Y2NBSHRj?oc=5) | reachable (200) | research_news_review, model_catalog_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Samsung Restricts Its Own AI Glasses at Chip Sites Four Days After Launch - Seoul Economic Daily](https://news.google.com/rss/articles/CBMinwFBVV95cUxNa3pzbUI3Z3d3eklDOFpyUDlWRkU1ZklHVUE0YW5IamFzMmdvLWsxUmxDeDY5ZVFCd2hlZ1NyRFRBTU5nMjF1c1ZkWnJqdXdwSWN4cG5faHl4dk91dDcwR1Z2REh1R2xVTVFIbWhiWDFFNHZyaUZtVmVDTHpKS2pKS2tYb0c1eGJDeE5nVUFGY0NsMDU2VEVoZDVVbFcyMGs?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Snap begins shipping $2,195 standalone Specs AR glasses with dual Snapdragon chips - MLQ.ai](https://news.google.com/rss/articles/CBMiowFBVV95cUxNbWUxT3I5bjY3NWZvNnZNMmlVaWVSNzY3dzl0OTJNT2xRcWpzUGJFeHJhSk1fNEVxN0F1R1V3TllQSFU1RkIyMHRWNmpySEdJaDlVSXRNSnh4Z0JadlpVQXh4elROSjJFcERaYjZoRlExTnZJY1NvSmUyN054U0VaVHNXVE5zeE5vVENhcGl2Z1A1NVBpNkd5VHRSOExzM0hoRnhr?oc=5) | reachable (200) | research_news_review, model_catalog_review |
@@ -257,6 +258,7 @@ Generated: `2026-12-16T22:59:23.753340+00:00`
 | high | needs_editorial_verification | direct | [Inside the First Feature Shot with Ray-Ban Meta Glasses, Which Have More in Common with Film Cameras Than You’d Think - IMDb](https://news.google.com/rss/articles/CBMiZkFVX3lxTE54NjNoa1AtUkZqY2ZOMnZVNXI5Rm0xUV8xeS1BMnlHcXY5dDZMcUFQOXA3ZjFQbW12S0NDY2hLWDl6ZTRDVmpzYVR3RGNHRlRqRFZEYXVHM0VER2V4ZzIwZjY0UFJIQQ?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Las Ray-Ban Meta abren una nueva vía de investigación en el ámbito de la accesibilidad - Modaengafas.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTl9tN2JRVDExVWRocUZuUkwtZFZnVnIyQ1JfTTI0cFZ5SDhTeXBQSXRDelluZmxuQVVGUUg0LXVSeE00aFU1WF9RRFJQRVlmb1cxcTFLZUNoSnRxUkxXWXZUVDlndmgtczZBYXZlZDRRTUFraVJqWlNFWVBvaVlneXdlVWFZREl2OWtYeVNuOHMyQTVNUnhSTmtNT0RUOEdpQXlrTU9xYjdremdhUkk0?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [LiteRT-LM 0.20.0 + CyanBridge patches](https://github.com/FerSaiyan/Alternative-HeyCyan-App-and-SDK/releases/tag/litertlm-0.20.0-cyanbridge.1) | reachable (200) | research_news_review, report_card_evidence, development_hacking |
+| high | needs_editorial_verification | direct | [Meta Fury AI Glasses Review: The Worst Company Still Makes ... - Gizmodo](https://gizmodo.com/meta-fury-ai-glasses-review-the-worst-company-still-makes-the-best-smart-glasses-2000777827) | reachable (200) | research_news_review, report_card_evidence, policy_privacy |
 | high | needs_editorial_verification | direct | [Meta Goes Big on AI Smart Glasses as Ray-Ban Meta (Gen 2) Hits a Record Low in a Holiday Stock Clearout - Kotaku](https://news.google.com/rss/articles/CBMiywFBVV95cUxNaXZTRWZPZ3BZS0NGYUJzVWt3dDJKYkx0RTlCV3N2c1BiMGVPTHNJejlwRHUyRzZLblotTmdFenJGbVJHUTdncmVCTy1UdlM1SXBTOE1vMEdLOE1CNV9OdlZleTlvczk1ZW1qMEdXM0N2XzlhVlVXVVdzTjFHNl9qbUVMclRrWVVheWpMUkw5d2hETVlqRjZkNWVkb2pYRDdhb0RNNE40TmtZMnYwT0p6NUxUQWstX3VqZTc3bmtDcmJNU3dXTHFwQ0prUQ?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Meta Launches Muse AI Agent in Beta on US Smart Glasses - AI Weekly](https://news.google.com/rss/articles/CBMiigFBVV95cUxOMkItNlU1YWU3aHlSRFQ3MmhTREdpeVlfakU0SVJxaUtPTnVYT3hWaWZpaVctVW9sQmNpcHN0ZEFHcEhGdE9zWjNfdjNOMDBUbEc5UkdhSHRabEluaDg4V3kwaGhoYjBXenktcG5ZbkNVMFdPaXlHbUlxZFdlZ005R0ZaTzA3Ml9ES0E?oc=5) | reachable (200) | research_news_review |
 | high | needs_editorial_verification | direct | [Meta's Muse AI Goes Live on Ray-Ban Smart Glasses - The Tech Buzz](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVG84cGNfYlZ2czFHY0xOSXRXTnRwdW84bWZQb0lIaUFlUy00aUNyRl9TTkkxT1BFZ2NHNTVvTmpKdWp6bElqUlBuTUhwQnk2RWZMeDlOaE5vQU1ISGNEak0wcEN4STRPVFRFZEFzNDdrcGc5TUZHNmJrblk0NDhHeFY3NWlHeFV2aVE?oc=5) | reachable (200) | research_news_review, policy_privacy |
@@ -269,8 +271,6 @@ Generated: `2026-12-16T22:59:23.753340+00:00`
 | high | needs_editorial_verification | direct | [Snap begins shipping SPECS AR glasses - TipRanks](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT2JfOTBqQ0w4MzV4WXE2Zmo0M3BnajJhTXJEWWRXSjQwcTVlek1LQTNUU01ZbnpTWS12eXRRNHNZQ21jd0dXWnRzczNsUWdzbkR1aWRYT09TdjhBMnJOMzdOSlF2a0VvUVdHRF9NUE5CZWF4N3E3TW92a2YxMWtuZ1hVXzdsQ25JYlc3d0hWc2U?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Snap Begins Shipping SPECS AR Glasses - Wisevoter](https://news.google.com/rss/articles/CBMihgFBVV95cUxQd3RWdTZQRXliQnBSdW1TajRxbVJaZC10MG1kMW9FV0FJRU5nMXV3bVFJWV85eTFFb1VQS3VTenZtWEhlSndlYnRrc1dGNkpvRy1oQjFuVGZUNFVweW84TUg4aThfeVVpMnRjd21YcDVWQjhOcU8xZVJTSlBTTDhmbEdWdl8zZw?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Snap begins shipping SPECS AR glasses at $2,195 - Investing.com](https://news.google.com/rss/articles/CBMipAFBVV95cUxQYnFPRXVaanJMdzl4amxveTVOemwzUTNBNnNZNTVob1pkR1B1b0NMY21DVXVoanNETFlzVTg2RnlUb3ZCYmE4ZDJCWktWaVRkRnlnOGFRTThSWThEb1NpS0xYZ29SOVdRdUVwamsydVRBOEN4Wmd1enM0XzBZakJIV3FWem9WM3RNc3NDVjZfSWVZZTVjbFN3eUg3eElhbnotc0EwYQ?oc=5) | reachable (200) | research_news_review, model_catalog_review |
-| high | needs_editorial_verification | direct | [Snap begins shipping SPECS AR glasses at $2,195 - StreetInsider](https://news.google.com/rss/articles/CBMirwFBVV95cUxNMzJIa2RDUDdUV1RQdEpfOUtTU1lWWkJ0M1ZiV2trQ3NZOVRHdG5MZU8yWHRscGV2XzBxdzdtTWJqbDJEZnFxaWxvcW45eXU4MzlueDNyWUJDNUJaT0JxdmJmQm9QMjFIeWJ3dUJ5WDZtQW9vVHp1Ml9sdlVrVUVtNTJUeFROVFFSWjh0TVV2aWo1RXRZUkNHRk1BdTJEdGxpWkI4SFNWTWZ6NDRqZU8w?oc=5) | reachable (200) | research_news_review, model_catalog_review |
-| high | needs_editorial_verification | direct | [Snap Begins Shipping SPECS AR Glasses to Customers - Auganix.org](https://news.google.com/rss/articles/CBMicEFVX3lxTE92bmZvS3g4SXV3WV9IUWpKZElaUkg4Q0d0Ukd0bjEyV2VoZXlkbkhiWlcwWmxSM2NqMHBsT3V5Umg4Z3E5OW1jMmhvMkpxRU12cy1IWlVyZk55Y2hLQ05kekNFWDZmVVBzZE12WnpnSTg?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 
 ## Meaning of states
 
