@@ -1,20 +1,20 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-17T11:22:11.814511+00:00`
+Generated: `2026-12-17T16:23:22.524541+00:00`
 
-- Intake files inspected: **118**
-- Candidates retained in this review window/history: **3970**
+- Intake files inspected: **120**
+- Candidates retained in this review window/history: **4025**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 779
+- `adjacent_radar`: 793
 - `catalog_review`: 5
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 545
-- `rejected_noise`: 2568
-- `source_review`: 30
+- `needs_editorial_verification`: 542
+- `rejected_noise`: 2608
+- `source_review`: 34
 - `watching`: 39
 
 ## Action queue
@@ -258,19 +258,19 @@ Generated: `2026-12-17T11:22:11.814511+00:00`
 | high | needs_editorial_verification | direct | [Apple wants to launch smart glasses to rival Meta and Samsung: But is it really late? - Digit](https://news.google.com/rss/articles/CBMiywFBVV95cUxOREFSME0yQVBlQkJJM1Y1cXA2c0Zwb29FdG0tZE4zRlcyRTlnUzIwclJHRkFJTnpGZmdQMU9tZWNIN2ZNQlBZNkExQlJEb0dZbkpqU3B4T3htMHJ2VGlSVlVCREhiel9pa3czRUQwVElWSjBBeGxlTjNwczBhRXpabmNxdGpNb3B5TnpBb3hKSWlBdEZhVGo0cjVJSVZTbld6TnhZNU5ZcXpnSldzMDF1UUUwZmliSjk2czRNQVFPSldNUVRrUlZhZkd2VdIB0gFBVV95cUxNRzVrS2xzRm52b19TclJHR0RSMmZzNUEwdF93VTFxczdBdkh2aS1tMzVqb3hla0thQVlnVFVhcHhSSXBwY0k4WU1wbjdHRzY5MHE5Q1hyWTRjN1pXX0VMNS01Qi04bnZjUzZNTU1tejRLNmFIY2JIYmZTNHVfMnJpbHZIRk1keU9kM21pS0JoRUVyU2txczlac2xpeVdsZ0E2RWlzaGpYaUE1VEFXMEtqYjVHSThxeFRTV2NmcXdBUHd2eFFURE1fbTlRazFacUg3cnc?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Apple’s 2027 mega launch plan revealed: New iPhones, Macs, smart glasses and more coming - Firstpost](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQU0xxcGlpWVlCcnR3YU5fZC1DR2ZDUEJuSnA0NVIyVHNKVDIwSHNhdkZIV3hzZXRQR1J6WjRPR08xOGRDT0x4QWZGZjBxUno5SFA1eHF2NnV1dWlRVEttRnY3RWxqb21IZHVQRmkySE1ndnJHYTB5VDRCR0N0dzI0U21KRUJEc0dNSlNJbFNLQUVURlBJNnA5emJ3T0twbUhnb2tDX0lhMDk3NnhYZmhGSk96ZlgzUXNLMWlHXzRtMHFvdGItOFNBatIBzgFBVV95cUxOalM5VTZQT3dpQncwb3lNSDdDWkkyNGZobEItZHRTMEhqV0VudFFjb0NNdmtSSUdSbkJOMlJKdE9hcFl0NWI3a2tPT1JMWDVDaWxHb0ZiNzNHNW50QmRxSlczeXhkT0J0YmdlRmNRRWxscmdkeFJaUk5DelFieEs5S0VqZGozcExYMlRxSEhXQTBRU2UtSTRDNDkxRFhuN3c3NHh1NkFOLVFOVlZxbHZYclJnNjNCY2IzaXA4VWZYSldzVEFxNDNVZ2RxUjNWUQ?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Britain Bans Smart Glasses from Parliament Over Privacy and Security Concerns - https://newsalert.com.pk/](https://news.google.com/rss/articles/CBMihwFBVV95cUxQbVZ0WFk3YVRvUm44QTJycjNnUEJlcmNSdnQ2aGd1ZjEtXzJSd2ZZOV9KX3plWmpHUm01UnJ1SXY4dUVEdGdNUF9mZmlDYUdvSnhqcU5sWVBmQ19XczNUTVQyRk9vVTRyanpDdkFWR0p4eWFUQUZSQ0pCZGVyY3RZSTVHbXpYSlU?oc=5) | reachable (200) | research_news_review, policy_privacy |
-| high | needs_editorial_verification | direct | [Digital Trends 7d ago From courtrooms to classrooms, the movement to ban smart glasses keeps spreading](https://www.digitaltrends.com/wearables/from-courtrooms-to-classrooms-the-movement-to-ban-smart-glasses-keeps-spreading/) | reachable (200) | research_news_review, policy_privacy |
+| high | needs_editorial_verification | direct | [Digital Trends 8d ago From courtrooms to classrooms, the movement to ban smart glasses keeps spreading](https://www.digitaltrends.com/wearables/from-courtrooms-to-classrooms-the-movement-to-ban-smart-glasses-keeps-spreading/) | reachable (200) | research_news_review, policy_privacy |
+| high | needs_editorial_verification | direct | [Engadget Nov 15, 2026 Some places have already banned AI glasses, and the list just keeps growing](https://www.engadget.com/2313707/ai-glasses-banned-places-list-keeps-growing/) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Google Speeds Up Gemini 4 Live Ahead of Smart Glasses Launch - Demokratis.co.id](https://news.google.com/rss/articles/CBMibEFVX3lxTE9CM0Jqdmg2NmYtZm1kdk9kcGFTTHhRWE9FTk42UUZFMXc1cVpiMHd3MDVXZHI1dm9RQlNoVTdKUXpjbkRFWHZTNDRROWJxZjBSelNMNHhTUzllTTMwWVZnVGF6cVZTSWpWZ2JINA?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Illinois law adds AI smart glasses to distracted-driving ban - Mahomet Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMG5kY3UwU3I0OUlOM0VZdWx0eVNCdnoyRmJ2a3FwRGVYVHNRTFRIYjItZElsNGs1NENsbmNDbkN1UlhGUlU3YmFfNUw2NG5sSUZoZUVMTUVYV1Izb0U5YTliUUFjTzNmWFYyTkxJX2RfTEJuWjRuemxQR1U3QTBLcE1XZjdGWTFfZEhvM0Mwaw?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Immersive Wire 24d ago Dutch regulator advises against buying AI smart glasses](https://www.immersivewire.com/p/dutch-regulator-advises-against-buying-ai-smart-glasses) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [LiteRT-LM 0.20.0 + CyanBridge patches](https://github.com/FerSaiyan/Alternative-HeyCyan-App-and-SDK/releases/tag/litertlm-0.20.0-cyanbridge.1) | reachable (200) | research_news_review, report_card_evidence, development_hacking |
 | high | needs_editorial_verification | direct | [Meta Fury AI Glasses Review: The Worst Company Still Makes ... - Gizmodo](https://gizmodo.com/meta-fury-ai-glasses-review-the-worst-company-still-makes-the-best-smart-glasses-2000777827) | reachable (200) | research_news_review, report_card_evidence, policy_privacy |
+| high | needs_editorial_verification | direct | [Meta Muse Comes to Smart Glasses: Which Ray-Ban and Oakley Models Get the Beta? - TechRepublic](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbmM2WWlvZHRWSXdVbG9VQ2ZIakkweC1Kc2NqQk5GeFBqSjN6S3BwU3M3LVFPLXg3TlFmVVpNVEVkODVzWGY5dDl4b1NlTEdGcWs5T2o1cW14UVYtZXJIZUQ1cnA2c3BFdllCcVRNeDRHM1pGc3BXaWlDUEhuaVNrbk1HLW8tOUlGRkUxQUdPZzZHTTd1X1E?oc=5) | reachable (200) | research_news_review, policy_privacy |
+| high | needs_editorial_verification | direct | [Meta releases Muse on smart glasses with beta in the US - portalcripto.com.br](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZTY3M0lLVUV3Y1ZPQ2hUWnd3RjNQWkpWSlJYMmVFejF6VEdMbnlEbFpHNXg3OFdWa2w0LURNd2JJTnBwcl9YZzM1WXhsQ0lyY1l3WUM0TXVlRF9taENjZENHc1lZQ0pOV2wtdm83a1dNd0l0QzhsVms3eW9FNDNvbzVBUms5aExVcElBVjk0aw?oc=5) | reachable (200) | research_news_review |
 | high | needs_editorial_verification | direct | [Prescription Smart Glasses \| Add Your Rx – LUCYD EYEWEAR](https://lucyd.co/pages/all-prescription) | reachable (200) | research_news_review, model_catalog_review, research_optics |
-| high | needs_editorial_verification | direct | [Snap (SNAP) Starts Shipping SPECS AR Glasses In Its Biggest Hardware Push Yet - Simply Wall St](https://news.google.com/rss/articles/CBMiugFBVV95cUxOcERxM3dQMjFwSUNJci1RbWZtM2NmYTN6UklFaVN4cGQzdWgxR3BtTEtPQmhheS1Fb2lHXy0tZndFOVFSeXNaMTliejZhRFVhUWRuTk9HRDU4SC1QcU1sc01LSFdRQVFvTGotaDZiQkxhUlYyTGJ2U1J6QjJ3eUZTbFJMY3oxMWgzMlJibnZBVnJpSy1kRlFWNDVQN0tDZjJsbXFSUzB6c0Q4SlVYb2JJcThVV0FrSmlSMnfSAb8BQVVfeXFMTnh2ZkZGNHQ4dE1UemZhbFRhNC1ET0NIUW9FYUIwY2JlWFRUbl9YOGRKUGFUZThBeHhjTWUwVG5uaURxTmdlaTZkeFg4TnllWFdySDYybUJFbHlIZF9lNWJXa2Y2R0FJUjY4TEdqcHFmWFFxT2xsY1BJMjNRR2NkMjFjaXZENi1wS1VWNlgzMVVRX0NRY1NTVlN6ZU84MTB0TmZ0eHhDUUpLTW5tVlM2czJLVzJzM1FmUU5VQUR0QU0?oc=5) | reachable (200) | research_news_review, model_catalog_review |
-| high | needs_editorial_verification | direct | [Snap begins shipping SPECS AR glasses - TipRanks](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT2JfOTBqQ0w4MzV4WXE2Zmo0M3BnajJhTXJEWWRXSjQwcTVlek1LQTNUU01ZbnpTWS12eXRRNHNZQ21jd0dXWnRzczNsUWdzbkR1aWRYT09TdjhBMnJOMzdOSlF2a0VvUVdHRF9NUE5CZWF4N3E3TW92a2YxMWtuZ1hVXzdsQ25JYlc3d0hWc2U?oc=5) | reachable (200) | research_news_review, model_catalog_review |
-| high | needs_editorial_verification | direct | [Snap Begins Shipping SPECS AR Glasses - Wisevoter](https://news.google.com/rss/articles/CBMihgFBVV95cUxQd3RWdTZQRXliQnBSdW1TajRxbVJaZC10MG1kMW9FV0FJRU5nMXV3bVFJWV85eTFFb1VQS3VTenZtWEhlSndlYnRrc1dGNkpvRy1oQjFuVGZUNFVweW84TUg4aThfeVVpMnRjd21YcDVWQjhOcU8xZVJTSlBTTDhmbEdWdl8zZw?oc=5) | reachable (200) | research_news_review, model_catalog_review |
-| high | needs_editorial_verification | direct | [Snap begins shipping SPECS AR glasses at $2,195 - Investing.com](https://news.google.com/rss/articles/CBMipAFBVV95cUxQYnFPRXVaanJMdzl4amxveTVOemwzUTNBNnNZNTVob1pkR1B1b0NMY21DVXVoanNETFlzVTg2RnlUb3ZCYmE4ZDJCWktWaVRkRnlnOGFRTThSWThEb1NpS0xYZ29SOVdRdUVwamsydVRBOEN4Wmd1enM0XzBZakJIV3FWem9WM3RNc3NDVjZfSWVZZTVjbFN3eUg3eElhbnotc0EwYQ?oc=5) | reachable (200) | research_news_review, model_catalog_review |
-| high | needs_editorial_verification | direct | [Snap begins shipping SPECS AR glasses at $2,195 - StreetInsider](https://news.google.com/rss/articles/CBMirwFBVV95cUxNMzJIa2RDUDdUV1RQdEpfOUtTU1lWWkJ0M1ZiV2trQ3NZOVRHdG5MZU8yWHRscGV2XzBxdzdtTWJqbDJEZnFxaWxvcW45eXU4MzlueDNyWUJDNUJaT0JxdmJmQm9QMjFIeWJ3dUJ5WDZtQW9vVHp1Ml9sdlVrVUVtNTJUeFROVFFSWjh0TVV2aWo1RXRZUkNHRk1BdTJEdGxpWkI4SFNWTWZ6NDRqZU8w?oc=5) | reachable (200) | research_news_review, model_catalog_review |
-| high | needs_editorial_verification | direct | [Snap Begins Shipping SPECS AR Glasses to Customers - Auganix.org](https://news.google.com/rss/articles/CBMicEFVX3lxTE92bmZvS3g4SXV3WV9IUWpKZElaUkg4Q0d0Ukd0bjEyV2VoZXlkbkhiWlcwWmxSM2NqMHBsT3V5Umg4Z3E5OW1jMmhvMkpxRU12cy1IWlVyZk55Y2hLQ05kekNFWDZmVVBzZE12WnpnSTg?oc=5) | reachable (200) | research_news_review, model_catalog_review |
+| high | needs_editorial_verification | direct | [Ray-Ban and Oakley smart glasses get Muse AI assistant - UkrMedia News](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMkhkQlU0VGJ4MklzTDdldUFQQnJTSm8xQkpNekxCMlR0dmNicnRaVTVYU05MTGJpQTQ0TGtwVlNSMm9JX1NkWHk0emcwdWtBRk4zMWtGQllFRm9LbENmMEgtRHNfR0Y1aTBBTF8yTmUzd1daZzZJYUpSZzdPX2FQR1hwaXpCYjFJTHZITw?oc=5) | reachable (200) | research_news_review, policy_privacy |
+| high | needs_editorial_verification | direct | [Smart glasses: useful technology or privacy nightmare](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b240bcdf63c4efd9f885284041a915f&url=https%3a%2f%2fwww.msn.com%2fen-us%2ftechnology%2ftech-companies%2fsmart-glasses-useful-technology-or-privacy-nightmare%2fvi-AA2jMgra&c=13474419392937859752&mkt=en-us) | reachable (200) | research_news_review, policy_privacy |
+| high | needs_editorial_verification | direct | [Smartglasses: bright future or privacy nightmare? - NZ Optics](https://news.google.com/rss/articles/CBMijgFBVV95cUxPM041MUVaUFZQMFd3Uk5UTElfVzllNWl4cTF5ZkFETF9jbEllOC1sZDNWZjRFdG5id2NtTGxQX05RMDJ4bDg2UURYcy1ZQUdXM3pNdTQwNzdHWTBhWDhOSlZrc3lvbGZnQXc2VW5QeS1PLURRbHRxWEdsTEt1b215OVZRak85Wnl1b3BycnFn?oc=5) | reachable (200) | research_news_review, policy_privacy |
 
 ## Meaning of states
 
