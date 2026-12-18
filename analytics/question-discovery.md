@@ -1,25 +1,26 @@
 # Question Discovery — Latest
 
-Generated: **2026-12-17T16:39:14+00:00**
+Generated: **2026-12-18T16:17:17+00:00**
 
 - Published evidence-backed answers: **234** (minimum **1000**, no ceiling)
 - Remaining to minimum: **766**
-- Canonical registry size: **421** (not the published count)
-- Unanswered research candidates: **125**
-- Observations this run: **43**
-- New distinct questions: **0**
+- Canonical registry size: **423** (not the published count)
+- Unanswered research candidates: **127**
+- Observations this run: **44**
+- New distinct questions: **2**
 
 ## Source health
 
-- github_issues: ok — 18 observations
+- github_issues: ok — 23 observations
 - stackexchange: ok — 20 observations
 - reddit_rss: unavailable — all Reddit RSS feeds failed: https://www.reddit.com/r/smartglasses/new/.rss?limit=100: 404 Client Error: Not Found for url: https://www.reddit.com/r/smartglasses/new/.rss?limit=100
-- google_search_console: ok — 5 observations
+- google_search_console: ok — 1 observations
 - approved_feed: ok — 0 observations
 
 ## New questions
 
-_No new materially distinct questions in this run._
+- **Q-000422** — 0 need a specific glasses firmware, or is it not yet enabled for Ray-Ban Meta?
+- **Q-000423** — When will the stable Bluetooth SDK 3.5.0 be published to Maven Central?
 
 ## Research queue (first 20)
 
