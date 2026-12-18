@@ -1,20 +1,20 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-18T10:06:46.295871+00:00`
+Generated: `2026-12-18T10:48:15.721387+00:00`
 
-- Intake files inspected: **128**
-- Candidates retained in this review window/history: **4330**
+- Intake files inspected: **130**
+- Candidates retained in this review window/history: **4372**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 884
+- `adjacent_radar`: 893
 - `catalog_review`: 6
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 535
-- `rejected_noise`: 2816
-- `source_review`: 44
+- `needs_editorial_verification`: 540
+- `rejected_noise`: 2851
+- `source_review`: 37
 - `watching`: 41
 
 ## Action queue
@@ -226,6 +226,7 @@ Generated: `2026-12-18T10:06:46.295871+00:00`
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2077](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2077) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2078](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2078) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2079](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2079) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2088](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2088) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Meta AI Glasses Officially Launch in South Africa, With Ray-Ban and Oakley Models Available - GLITCHED](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV21mQ05tdnpVV1NSRVBENVpPMndtcjk1YVhocmEzWFFoVkRxMHB1UDhpNmJQRHhlRGFTVDBWVnZuNFduVDRrMGp6S2hxQm1mS3Nhc3g4OUNVam80eE1MTkZOM2xLRGNJMnk1TjlwQktsVmE2cTBPdXUxODczRDJPcjdSUWVRZHZBR1Y1WE55ZjBvUGFQcXpuQ3BORU0yamxIdnh4U0V4UnIydFFsRVNLWF96Skl4Y2NBSHRj?oc=5) | reachable (200) | research_news_review, model_catalog_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Samsung Restricts Its Own AI Glasses at Chip Sites Four Days After Launch - Seoul Economic Daily](https://news.google.com/rss/articles/CBMinwFBVV95cUxNa3pzbUI3Z3d3eklDOFpyUDlWRkU1ZklHVUE0YW5IamFzMmdvLWsxUmxDeDY5ZVFCd2hlZ1NyRFRBTU5nMjF1c1ZkWnJqdXdwSWN4cG5faHl4dk91dDcwR1Z2REh1R2xVTVFIbWhiWDFFNHZyaUZtVmVDTHpKS2pKS2tYb0c1eGJDeE5nVUFGY0NsMDU2VEVoZDVVbFcyMGs?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Xiaomi 18 Launch Date Announced; Watch 6 and AI Glasses Pro Key Details Revealed - News18](https://news.google.com/rss/articles/CBMixwFBVV95cUxNV3J6Q2QweGVVX3F1S3VGcGk0elBGWC1ZS1AyOW4wejRtUkZubDItUE9lTkVKc0J0UWQ2OUNSMmlJc21FMENMSVZtZVluQTZJcDdTTm5nMk95azZxMlUydjc4S00yeV9NODcwUTd2dklubDJaa3c4bEh1d3pnZXRKbHo0NHo4bGtJd0NwQTVNenRlME91LUJHTFRWUkxSWkJKMlBjeWxYbmJXdlVXdnNJQWNzTXh5QTJEdlZhYnRGTURmUEwyMlBn0gHMAUFVX3lxTE9Fd0xIWWNMakN6WEdVOFBCSEQwa1NXb2xQcTJsaWYyeUxHTUN5VExobF9xak9nN2ltb2pSWWRVakFIWG5XVmdDek5XaE5jNmpSUEE5TGlWcFJDWHhHSTZveTN5MHhabG15RmM4ZDdocnVBaHJnQms2Y3E2TVhHQlpzUVRxaXQzUTJxd0NGTkxIb0kxVHoyZ2dUMFZoUFptTGwzaDdHdEU2bUhiM2plMTR5c3VtU09JQmFXX1BHa0JGVzdDVFFWX0NSRXh6Yg?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence |
@@ -270,7 +271,6 @@ Generated: `2026-12-18T10:06:46.295871+00:00`
 | high | needs_editorial_verification | direct | [AI Glasses and Smart Glasses: Ray-Ban, Oakley \| Meta Store](https://www.meta.com/ai-glasses/) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Amazon to launch Alexa-powered mobile devices in 2027, also hints at new smart glasses - Digit](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd0hiYm9ELTFqZmNfZ0stWW8yZW9DZ2wzcUUwRy1tVFRkZ09lZElXVkZ3czNFSHBuRzhySGg0OUI3Q2RLX2VFSTlRSGRZamhZRlAwVWlDQ1hKc2tqa1RkX3NuNGZfa2czYmNJWGlZa3RXT0FVOFhPSS0wZVFfNjhEZExtU084a0l6MGFkcGNKQWx6VXhSWGdEMXQxclNXYVJpVUU0OF9uOEkycFNrUjVRYThqOWJXUkRFdGZpNjBHa2xUZ9IByAFBVV95cUxPbjZZMzViSGE0UGNxWDVUOVdoYVQ1UVVXZ0V3c3FaYUJOV2c4VTdJa1ZPdjNmM29Vb09KU1IyUDJmaGt2NksyeWFlVUdDYlRmZmFLTzNsTTc5TEdNN1RRN1JIR2lTR2N2bzVLRGVSWjZCTFdFaTZ3MHA3ZVJIVTU4Q0trRHdYR3Zvc1pTTEFfZ2tpOWlRZDZSdy1tYl9nS1hqVjVuWjZUSFA2bUJ0QnBmOFJkLUU0eXlHNm43RXA5S1dBVlp5N0NSVg?oc=5) | reachable (200) | research_news_review, model_catalog_review, retail_rebrand_review |
 | high | needs_editorial_verification | direct | [Apple Could Preview Its First Smart Glasses at WWDC 2027 Before a Late-Year Launch - Android Headlines](https://news.google.com/rss/articles/CBMilAFBVV95cUxQLXh6dE5iVlVqT2llVHhWV2plQW5ka25ZVjZEQlh5Q051SmVhVEpzMEFRMjVSejcwakUtcGxKV24zTXdnUXk3VUd0WUNwcmN2bXZKalZUekdNWVFqMkFza1VSRFQ1R0hZRW9VMTA4a0p1eXplRUVBVHE4QjFVSERWdjEwNHc5bU9NZWVqaG1WWm12Y1hD?oc=5) | reachable (200) | research_news_review, model_catalog_review |
-| high | needs_editorial_verification | direct | [Apple plans 1st smart glasses launch for 2027 debut - NewsBytes](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVTFtcjZxQ0EyMnhXa2tHbnRnWU5leDdfRjNzaFpOQTctcWh0WlkyellCRy1TS1lJMmJXLThabnpJTlBjMWoxblBpcXFGTWRnb3o5WUpmSGZ6a2lFdFhtWEVmaUJtc3FNSlBObHhtU09ZY2hGbklqUlg3T281NmNTcEQ1dDBpcWx6NU52SVM2VnlFVldfck00RnlmSXNUSFE?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 
 ## Meaning of states
 
