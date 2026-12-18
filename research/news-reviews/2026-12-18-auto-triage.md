@@ -1,21 +1,21 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-18T08:29:16.682604+00:00`
+Generated: `2026-12-18T10:06:46.295871+00:00`
 
-- Intake files inspected: **130**
-- Candidates retained in this review window/history: **4358**
+- Intake files inspected: **128**
+- Candidates retained in this review window/history: **4330**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 885
+- `adjacent_radar`: 884
 - `catalog_review`: 6
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 549
-- `rejected_noise`: 2836
-- `source_review`: 36
-- `watching`: 42
+- `needs_editorial_verification`: 535
+- `rejected_noise`: 2816
+- `source_review`: 44
+- `watching`: 41
 
 ## Action queue
 
@@ -30,7 +30,6 @@ Generated: `2026-12-18T08:29:16.682604+00:00`
 | high | needs_editorial_verification | direct | [[After Using It] Samsung AI Glasses Launch in 10 Days …From interpretation and translation to filming, we handle it all - 뉴스웍스](https://news.google.com/rss/articles/CBMibEFVX3lxTFBXVFRIU0hpbHZfSlZlNW5Xd2h1NUFvaG1BVFgwdTBIS0lkdC1WMHZPQ081NkQyYlRQcTRDVnJicWJqeERXWk5fdGRodVBacWNRYmRyVkk4dU4tUEp3aUNDUG5lTjBTQndfTEhFSA?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Android XR “XREAL AURA” December 2026 Update Released - jetstream.blog](https://news.google.com/rss/articles/CBMiakFVX3lxTE13U2NGQVFtTTJvQVVzTG03YkdkRF9JMmdGdlU5X1RyVW0yZTFqWkRGakY0ZFc3dHVmYWczRjRVWFlHb1NKREw4OW00SXVHVDM5WFQ0NDFrRnVvOV84OGtISG94VGFrNEJxSFE?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Apple’s 2027 Launch Plans: Six New iPhones, AI Glasses and Camera AirPods - The Hans India](https://news.google.com/rss/articles/CBMisgFBVV95cUxOTTFVcDdNeE1kVmpSb280bkxtdUJ0OWE0alhvYld1bnI4NjlUWERHaVZMNTk1bVotUXlOTDlRSDk3UXU4Zk80aWYxMHpwUUpYTGJObU1RR1ExbWd2ZDJSSV9oaUd0VUlkUFZRcUxHRjVaazBNZjJXUFNKWDNzdk14aWRnY3pOVk40UDVBdHZ6aGc1UUxlYTZBVmhsTVhzZ3loT242SWFJbVl6VENjYjJNQTd30gG3AUFVX3lxTE40bk52enBXbGUxNzJDcFp4ZWRLSV9vMXhYMllCQ1NsVkdfeVktc256V0FJdjFGRll0S0FvNUhodWxkNjd0UFlveDE3VXVMYWF0T083aWpnUGRjTmVlZi1kZDlWZ0VRMDRGVkNGX0NaMldhbEVSNktVVXdxTV8zWGtGR2hUc1B2c0VXQVFBRHdEeklJVUJDZnJrRHBCZDRjeTQtUk5UWGQ0WVZFdnZCMzB1c2VRV3B2dw?oc=5) | reachable (200) | research_news_review, model_catalog_review |
-| high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1697](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1697) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1705](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1705) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1706](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1706) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1718](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1718) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
@@ -63,7 +62,6 @@ Generated: `2026-12-18T08:29:16.682604+00:00`
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1899](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1899) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1918](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1918) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1995](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1995) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1698](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1698) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1699](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1699) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1701](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1701) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1703](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1703) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
@@ -271,6 +269,8 @@ Generated: `2026-12-18T08:29:16.682604+00:00`
 | high | needs_editorial_verification | direct | [Xiaomi Unveils Xiaomi 18 Smartphone Series and AI Glasses Pro in China as Pro Model Confirms January 2027 India Launch - nokiapoweruser.com](https://news.google.com/rss/articles/CBMi3wFBVV95cUxON3AtelRFeUJGaU11eEFKYUJ0OEVBM2NYUnNIMFk3Nm0wOVh0Q1ZNTlNISzB1ckRTM2w4azVsWFVETm5sUncyWW1SV0ZuOG44b1g2elJVOS1jc1Q1b21laUZQXzN5LWpDMW95V29jdXNYU0NzcVJCb0xtanBiZTNwYmZ0ZkV0MVRQdGtUNGNBcnRobzVsYlpCeEdnWHh4VkpPdWliakJnY2pvRWZfaXl1QjYwaU4zaVZfZFRvNFBRN21TY01Kek9TSjZxWjFydnd2akpIWUlOQVdMZXNuYThN?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [AI Glasses and Smart Glasses: Ray-Ban, Oakley \| Meta Store](https://www.meta.com/ai-glasses/) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Amazon to launch Alexa-powered mobile devices in 2027, also hints at new smart glasses - Digit](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd0hiYm9ELTFqZmNfZ0stWW8yZW9DZ2wzcUUwRy1tVFRkZ09lZElXVkZ3czNFSHBuRzhySGg0OUI3Q2RLX2VFSTlRSGRZamhZRlAwVWlDQ1hKc2tqa1RkX3NuNGZfa2czYmNJWGlZa3RXT0FVOFhPSS0wZVFfNjhEZExtU084a0l6MGFkcGNKQWx6VXhSWGdEMXQxclNXYVJpVUU0OF9uOEkycFNrUjVRYThqOWJXUkRFdGZpNjBHa2xUZ9IByAFBVV95cUxPbjZZMzViSGE0UGNxWDVUOVdoYVQ1UVVXZ0V3c3FaYUJOV2c4VTdJa1ZPdjNmM29Vb09KU1IyUDJmaGt2NksyeWFlVUdDYlRmZmFLTzNsTTc5TEdNN1RRN1JIR2lTR2N2bzVLRGVSWjZCTFdFaTZ3MHA3ZVJIVTU4Q0trRHdYR3Zvc1pTTEFfZ2tpOWlRZDZSdy1tYl9nS1hqVjVuWjZUSFA2bUJ0QnBmOFJkLUU0eXlHNm43RXA5S1dBVlp5N0NSVg?oc=5) | reachable (200) | research_news_review, model_catalog_review, retail_rebrand_review |
+| high | needs_editorial_verification | direct | [Apple Could Preview Its First Smart Glasses at WWDC 2027 Before a Late-Year Launch - Android Headlines](https://news.google.com/rss/articles/CBMilAFBVV95cUxQLXh6dE5iVlVqT2llVHhWV2plQW5ka25ZVjZEQlh5Q051SmVhVEpzMEFRMjVSejcwakUtcGxKV24zTXdnUXk3VUd0WUNwcmN2bXZKalZUekdNWVFqMkFza1VSRFQ1R0hZRW9VMTA4a0p1eXplRUVBVHE4QjFVSERWdjEwNHc5bU9NZWVqaG1WWm12Y1hD?oc=5) | reachable (200) | research_news_review, model_catalog_review |
+| high | needs_editorial_verification | direct | [Apple plans 1st smart glasses launch for 2027 debut - NewsBytes](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVTFtcjZxQ0EyMnhXa2tHbnRnWU5leDdfRjNzaFpOQTctcWh0WlkyellCRy1TS1lJMmJXLThabnpJTlBjMWoxblBpcXFGTWRnb3o5WUpmSGZ6a2lFdFhtWEVmaUJtc3FNSlBObHhtU09ZY2hGbklqUlg3T281NmNTcEQ1dDBpcWx6NU52SVM2VnlFVldfck00RnlmSXNUSFE?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 
 ## Meaning of states
 
