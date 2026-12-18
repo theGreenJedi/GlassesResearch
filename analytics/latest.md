@@ -1,20 +1,20 @@
 # GlassesResearch Analytics — Latest
 
-Generated automatically: **2026-12-17T12:24:34+00:00**
+Generated automatically: **2026-12-18T12:00:11+00:00**
 
 > **Interpretation rule:** Google Search Console measures search discovery; Cloudflare Web Analytics/RUM measures browser-side page loads; Cloudflare HTTP edge traffic is infrastructure traffic and must not be treated as a count of human readers.
 
 ## Executive summary
 
-- **Google, latest final 7 days (2026-12-09 → 2026-12-15):** 84 impressions, 0 clicks, 0.00% CTR, average position 70.6.
-- **7-day change:** impressions +64.7%; clicks n/a.
-- **Rolling 28 days:** 1221 impressions, 5 clicks, 0.41% CTR, average position 23.8.
+- **Google, latest final 7 days (2026-12-10 → 2026-12-16):** 75 impressions, 0 clicks, 0.00% CTR, average position 72.1.
+- **7-day change:** impressions +50.0%; clicks n/a.
+- **Rolling 28 days:** 958 impressions, 3 clicks, 0.31% CTR, average position 27.2.
 
 ## Practical Answers — search discovery
 
 - Latest 7 days: **0 impressions**, **0 clicks**, **0.00% CTR**, average position **0.0**, across **0 answer pages receiving impressions**.
 - Week-over-week: impressions n/a; clicks n/a.
-- Rolling 28 days: **1 impressions**, **0 clicks**, **1 answer pages receiving impressions**.
+- Rolling 28 days: **0 impressions**, **0 clicks**, **0 answer pages receiving impressions**.
 
 ### Queries reaching Practical Answers
 
@@ -24,7 +24,7 @@ _No rows yet._
 
 | Item | Clicks | Impressions | CTR | Position |
 |---|---:|---:|---:|---:|
-| eye tracking smart glasses | 0 | 9 | 0.00% | 87.4 |
+| eye tracking smart glasses | 0 | 7 | 0.00% | 88.7 |
 | high tech sunglasses | 0 | 1 | 0.00% | 64.0 |
 | irisstick | 0 | 1 | 0.00% | 61.0 |
 | most advanced glasses in the world | 0 | 1 | 0.00% | 62.0 |
@@ -32,19 +32,19 @@ _No rows yet._
 | new technology eye glasses | 0 | 1 | 0.00% | 67.0 |
 | open source ar glasses | 0 | 1 | 0.00% | 91.0 |
 | open source augmented reality glasses | 0 | 1 | 0.00% | 55.0 |
-| reading-glasses github | 0 | 3 | 0.00% | 48.7 |
 | remote support glasses | 0 | 1 | 0.00% | 85.0 |
+| smart glasses eye tracking | 0 | 9 | 0.00% | 87.3 |
 
 ## Google — top pages
 
 | Item | Clicks | Impressions | CTR | Position |
 |---|---:|---:|---:|---:|
-| https://glassesresearch.org/ | 0 | 4 | 0.00% | 52.8 |
+| https://glassesresearch.org/ | 0 | 3 | 0.00% | 67.0 |
 | https://glassesresearch.org/docs/news/articles/2026-10-06-meta-nametag-biometric-lawsuit/ | 0 | 1 | 0.00% | 76.0 |
 | https://glassesresearch.org/evidence/EV-0074-Maverick-AI-primary-product/ | 0 | 1 | 0.00% | 68.0 |
 | https://glassesresearch.org/guides/open-source-smart-glasses/ | 0 | 2 | 0.00% | 60.0 |
-| https://glassesresearch.org/hacking/ | 0 | 6 | 0.00% | 51.8 |
-| https://glassesresearch.org/models/catalog/ | 0 | 64 | 0.00% | 75.2 |
+| https://glassesresearch.org/hacking/ | 0 | 3 | 0.00% | 55.0 |
+| https://glassesresearch.org/models/catalog/ | 0 | 59 | 0.00% | 75.4 |
 | https://glassesresearch.org/models/catalog/gls-0073/ | 0 | 1 | 0.00% | 69.0 |
 | https://glassesresearch.org/models/catalog/gls-0119/ | 0 | 1 | 0.00% | 38.0 |
 | https://glassesresearch.org/models/catalog/gls-0128/ | 0 | 1 | 0.00% | 55.0 |
@@ -52,18 +52,18 @@ _No rows yet._
 
 ## Cloudflare Web Analytics — browser traffic
 
-- Rolling 24h: **35 browser pageviews**, **28 RUM visits**.
-- Rolling 7d: **249 browser pageviews**, **207 RUM visits**.
+- Rolling 24h: **24 browser pageviews**, **11 RUM visits**.
+- Rolling 7d: **180 browser pageviews**, **130 RUM visits**.
 - Browser-side RUM is the preferred Cloudflare signal for readership; it is still not a unique-person count.
 
 ### Paths readers are finding — rolling 7 days
 
 | Destination | Observed browser pageviews |
 |---|---:|
-| Practical Answers | 11 |
+| Practical Answers | 0 |
 | Buying and use-case guides | 0 |
-| Model research | 10 |
-| Find & Compare | 3 |
+| Model research | 0 |
+| Find & Compare | 0 |
 | Follow verified work | 0 |
 
 These are minimum counts from RUM's returned popular paths, **not a session funnel** or proof a reader moved between pages. Cloudflare Web Analytics does not provide custom journey events; do not invent conversion rates.
@@ -72,48 +72,33 @@ These are minimum counts from RUM's returned popular paths, **not a session funn
 
 | Path | Pageviews | RUM visits |
 |---|---:|---:|
-| / | 9 | 8 |
-| /models/catalog/ | 4 | 0 |
-| /hacking/OPEN_HACKING_RESOURCE_LEDGER/ | 3 | 3 |
-| /lineages/XREAL/ | 1 | 1 |
-| /models/RokidGlasses/ | 1 | 1 |
-| /gls/gls-0101/ | 1 | 1 |
-| /research/investigations/MYVU_STARV_LINEAGE_2026-09-02/ | 1 | 1 |
-| /docs/COMPARISON_ENGINE/ | 1 | 0 |
-| /docs/ResearchLog/ | 1 | 1 |
-| /resources/COMMUNITY_AND_DEVELOPMENT/ | 1 | 1 |
+| /docs/faq/ | 100 | 0 |
 
 ### Top referrers — rolling 24h
 
 | Referrer | Pageviews | RUM visits |
 |---|---:|---:|
-| (direct / none) | 24 | 24 |
-| glassesresearch.org | 7 | 0 |
-| noai.duckduckgo.com | 1 | 1 |
-| chatgpt.com | 1 | 1 |
-| bing.com | 1 | 1 |
-| www.perplexity.ai | 1 | 1 |
 
 ## Cloudflare edge traffic
 
-- Rolling 24h: **23,547 requests**, **3,442 HTTP visits**, **370.2 MB** served.
-- Rolling 7d: **111,645 requests**, **18,950 HTTP visits**, **1700.4 MB** served.
+- Rolling 24h: **11,724 requests**, **3,323 HTTP visits**, **205.1 MB** served.
+- Rolling 7d: **110,730 requests**, **20,817 HTTP visits**, **1725.2 MB** served.
 - These figures can contain bots, scanners, crawlers and owner/development traffic; do **not** equate them with unique human readers.
 
 ### Top countries by request count — rolling 24h
 
 | Country | Requests | HTTP visits |
 |---|---:|---:|
-| US | 14,262 | 2,798 |
-| BE | 3,784 | 3 |
-| CN | 905 | 60 |
-| CA | 612 | 183 |
-| MX | 568 | 22 |
-| NL | 512 | 28 |
-| GB | 483 | 13 |
-| BR | 450 | 46 |
-| AU | 286 | 1 |
-| DE | 253 | 110 |
+| US | 8,284 | 2,840 |
+| NL | 917 | 33 |
+| CN | 575 | 84 |
+| MX | 323 | 16 |
+| CL | 274 | 2 |
+| GB | 235 | 7 |
+| BR | 120 | 43 |
+| SG | 118 | 16 |
+| ES | 115 | 2 |
+| CA | 102 | 89 |
 
 ## What to watch
 
