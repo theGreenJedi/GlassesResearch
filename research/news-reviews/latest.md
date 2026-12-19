@@ -1,20 +1,20 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-19T05:17:49.526765+00:00`
+Generated: `2026-12-19T06:28:44.445592+00:00`
 
-- Intake files inspected: **134**
-- Candidates retained in this review window/history: **4537**
+- Intake files inspected: **136**
+- Candidates retained in this review window/history: **4654**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 919
+- `adjacent_radar`: 974
 - `catalog_review`: 7
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 571
-- `rejected_noise`: 2960
-- `source_review`: 28
+- `needs_editorial_verification`: 569
+- `rejected_noise`: 3017
+- `source_review`: 35
 - `watching`: 48
 
 ## Action queue
@@ -242,6 +242,8 @@ Generated: `2026-12-19T05:17:49.526765+00:00`
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2130](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2130) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2131](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2131) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2132](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2132) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2134](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2134) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2137](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2137) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Meta AI Glasses Officially Launch in South Africa, With Ray-Ban and Oakley Models Available - GLITCHED](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV21mQ05tdnpVV1NSRVBENVpPMndtcjk1YVhocmEzWFFoVkRxMHB1UDhpNmJQRHhlRGFTVDBWVnZuNFduVDRrMGp6S2hxQm1mS3Nhc3g4OUNVam80eE1MTkZOM2xLRGNJMnk1TjlwQktsVmE2cTBPdXUxODczRDJPcjdSUWVRZHZBR1Y1WE55ZjBvUGFQcXpuQ3BORU0yamxIdnh4U0V4UnIydFFsRVNLWF96Skl4Y2NBSHRj?oc=5) | reachable (200) | research_news_review, model_catalog_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Samsung Restricts Its Own AI Glasses at Chip Sites Four Days After Launch - Seoul Economic Daily](https://news.google.com/rss/articles/CBMinwFBVV95cUxNa3pzbUI3Z3d3eklDOFpyUDlWRkU1ZklHVUE0YW5IamFzMmdvLWsxUmxDeDY5ZVFCd2hlZ1NyRFRBTU5nMjF1c1ZkWnJqdXdwSWN4cG5faHl4dk91dDcwR1Z2REh1R2xVTVFIbWhiWDFFNHZyaUZtVmVDTHpKS2pKS2tYb0c1eGJDeE5nVUFGY0NsMDU2VEVoZDVVbFcyMGs?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Xiaomi 18 Launch Date Announced; Watch 6 and AI Glasses Pro Key Details Revealed - News18](https://news.google.com/rss/articles/CBMixwFBVV95cUxNV3J6Q2QweGVVX3F1S3VGcGk0elBGWC1ZS1AyOW4wejRtUkZubDItUE9lTkVKc0J0UWQ2OUNSMmlJc21FMENMSVZtZVluQTZJcDdTTm5nMk95azZxMlUydjc4S00yeV9NODcwUTd2dklubDJaa3c4bEh1d3pnZXRKbHo0NHo4bGtJd0NwQTVNenRlME91LUJHTFRWUkxSWkJKMlBjeWxYbmJXdlVXdnNJQWNzTXh5QTJEdlZhYnRGTURmUEwyMlBn0gHMAUFVX3lxTE9Fd0xIWWNMakN6WEdVOFBCSEQwa1NXb2xQcTJsaWYyeUxHTUN5VExobF9xak9nN2ltb2pSWWRVakFIWG5XVmdDek5XaE5jNmpSUEE5TGlWcFJDWHhHSTZveTN5MHhabG15RmM4ZDdocnVBaHJnQms2Y3E2TVhHQlpzUVRxaXQzUTJxd0NGTkxIb0kxVHoyZ2dUMFZoUFptTGwzaDdHdEU2bUhiM2plMTR5c3VtU09JQmFXX1BHa0JGVzdDVFFWX0NSRXh6Yg?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence |
@@ -269,8 +271,6 @@ Generated: `2026-12-19T05:17:49.526765+00:00`
 | high | needs_editorial_verification | direct | [Meta Smart Glasses Launch in South Africa, the First African Country to Receive the AI-Powered Eyewear - Wisevoter](https://news.google.com/rss/articles/CBMihwFBVV95cUxPN3V5Z242N01za1k3aG04N2p3OWxaaHVKNlAzNHlHS1gwZkprWkxXNjNlLXhCTlRpa3BDTkx0c1NNUlpKTG1zbGtRM3pUeTlJZnBZVHlvczZMVGlmNU5iS2d0NVVwWDNVck83emltLVVCOTZ5UjkweDNWZkdzMWpNQTB2R2N0ZzA?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [PIPC chief Song Kyung-hee says guidelines for AI agents and smart glasses to be released by year-end - 머니투데이](https://news.google.com/rss/articles/CBMia0FVX3lxTFBLbmp6OGw0RjBIZDBKQWNPV0ZEcmdLLWlMdHJnY3I1MURNQnVFUHhwWjN2ZG56dDZUMktZYUVRY3NCOFBPTHRELWQxYTVJM01aZjRBZTZEU1YyN3oydWo2VGxIeVZ4MHUwZ0VN?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Rokid Color pre-launch opens with full-color MicroLED - Gadget Pilipinas](https://news.google.com/rss/articles/CBMicEFVX3lxTFBVLXliRVZEMGEyWnhMMk5BSjdGZ3U4MVE2d3g3RUhoM1VaTVlfVTJmX3c5V1ZhakhvZEhfRnpxMHIwZzFnb2tXZW5EVlJWWi1xZnRTMTVKVjFTMzhtc2R0dmY0SWhYMTJGbkZfR1N1TXM?oc=5) | reachable (200) | research_news_review, model_catalog_review, research_optics |
-| high | needs_editorial_verification | direct | [Samsung and Google Join Forces to Launch AI Glasses: Can They Break Meta's 94% Monopoly? - SBS 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE9Pb1J5S1BNYm1zMU9qOTRBcXRWMjVzd3RrYV9TOTZfMzRDRm5GQUlJcWNnNWFPRXF0LWNmT0o5d18tcl9aRzN0RHd5Y3JMT0ZBNGp0M2wzZFFTVG1OSVh0RVd6b2ZwMXdxVUVuWkxn0gFmQVVfeXFMTXBpX0pJeTVBYXRVRGR4SjdnUi1pNFl3N2lxbE5WSUhLNnZ6UFNoM1d4UzJXaEI3b18zV0FaemlOX3h0aUZyMDRxQkRPd0w0OC0wUHdhVUZRaTFIOEN4Q0o4eXJ4REFB?oc=5) | reachable (200) | research_news_review, model_catalog_review |
-| high | needs_editorial_verification | direct | [Samsung and Google launch AI glasses in South Korea. - Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE1wMVVRTzJzM0ItTWNpOU5IU255bnZaSVh6UlpFR2FSREJNVUdpeTAxb2hpT0N2YlZMdURram1MWTQzZ0haeFA3N3haLXl1ajVOV2lUSWJURUhqUVNuTjhaaTBvZmsza2kwZlB0MzgydnY5YnphVXdZaUwtVQ?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 
 ## Meaning of states
 
