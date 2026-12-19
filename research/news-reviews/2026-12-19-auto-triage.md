@@ -1,20 +1,20 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-19T13:24:22.463772+00:00`
+Generated: `2026-12-19T15:46:27.670663+00:00`
 
-- Intake files inspected: **139**
-- Candidates retained in this review window/history: **4687**
+- Intake files inspected: **138**
+- Candidates retained in this review window/history: **4688**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 974
+- `adjacent_radar`: 981
 - `catalog_review`: 7
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 578
-- `rejected_noise`: 3039
-- `source_review`: 37
+- `needs_editorial_verification`: 588
+- `rejected_noise`: 3025
+- `source_review`: 35
 - `watching`: 48
 
 ## Action queue
@@ -260,17 +260,17 @@ Generated: `2026-12-19T13:24:22.463772+00:00`
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2153](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2153) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2154](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2154) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2155](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2155) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2156](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2156) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2157](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2157) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2158](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2158) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2160](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2160) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2161](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2161) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2162](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2162) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2163](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2163) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Meta AI Glasses Officially Launch in South Africa, With Ray-Ban and Oakley Models Available - GLITCHED](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV21mQ05tdnpVV1NSRVBENVpPMndtcjk1YVhocmEzWFFoVkRxMHB1UDhpNmJQRHhlRGFTVDBWVnZuNFduVDRrMGp6S2hxQm1mS3Nhc3g4OUNVam80eE1MTkZOM2xLRGNJMnk1TjlwQktsVmE2cTBPdXUxODczRDJPcjdSUWVRZHZBR1Y1WE55ZjBvUGFQcXpuQ3BORU0yamxIdnh4U0V4UnIydFFsRVNLWF96Skl4Y2NBSHRj?oc=5) | reachable (200) | research_news_review, model_catalog_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Samsung Restricts Its Own AI Glasses at Chip Sites Four Days After Launch - Seoul Economic Daily](https://news.google.com/rss/articles/CBMinwFBVV95cUxNa3pzbUI3Z3d3eklDOFpyUDlWRkU1ZklHVUE0YW5IamFzMmdvLWsxUmxDeDY5ZVFCd2hlZ1NyRFRBTU5nMjF1c1ZkWnJqdXdwSWN4cG5faHl4dk91dDcwR1Z2REh1R2xVTVFIbWhiWDFFNHZyaUZtVmVDTHpKS2pKS2tYb0c1eGJDeE5nVUFGY0NsMDU2VEVoZDVVbFcyMGs?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Xiaomi 18 Launch Date Announced; Watch 6 and AI Glasses Pro Key Details Revealed - News18](https://news.google.com/rss/articles/CBMixwFBVV95cUxNV3J6Q2QweGVVX3F1S3VGcGk0elBGWC1ZS1AyOW4wejRtUkZubDItUE9lTkVKc0J0UWQ2OUNSMmlJc21FMENMSVZtZVluQTZJcDdTTm5nMk95azZxMlUydjc4S00yeV9NODcwUTd2dklubDJaa3c4bEh1d3pnZXRKbHo0NHo4bGtJd0NwQTVNenRlME91LUJHTFRWUkxSWkJKMlBjeWxYbmJXdlVXdnNJQWNzTXh5QTJEdlZhYnRGTURmUEwyMlBn0gHMAUFVX3lxTE9Fd0xIWWNMakN6WEdVOFBCSEQwa1NXb2xQcTJsaWYyeUxHTUN5VExobF9xak9nN2ltb2pSWWRVakFIWG5XVmdDek5XaE5jNmpSUEE5TGlWcFJDWHhHSTZveTN5MHhabG15RmM4ZDdocnVBaHJnQms2Y3E2TVhHQlpzUVRxaXQzUTJxd0NGTkxIb0kxVHoyZ2dUMFZoUFptTGwzaDdHdEU2bUhiM2plMTR5c3VtU09JQmFXX1BHa0JGVzdDVFFWX0NSRXh6Yg?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence |
 | high | needs_editorial_verification | direct | [Xiaomi 18 Launch Date Announced; Watch 6 and AI Glasses Pro Key Details Revealed - News18](https://news.google.com/rss/articles/CBMizAFBVV95cUxPRXdMSFljTGpDelhHVThQQkhEMGtTV29sUHEybGlmMnlMR01DeVRMaGxfcWpPZzdpbW9qUllkVWpBSFhuV1ZnQ3pOV2hOYzZqUlBBOUxpVnBSQ1h4R0k2b3kzeTB4WmxteUZjOGQ3aHJ1QWhyZ0JrNmNxNk1YR0Jac1FUcWl0M1EycXdDRk5MSG9JMVR6MmdnVDBWaFBabUxsM2g3R3RFNm1IYjNqZTE0eXN1bVNPSUJhV19QR2tCRlc3Q1RRVl9DUkV4emLSAcwBQVVfeXFMT0V3TEhZY0xqQ3pYR1U4UEJIRDBrU1dvbFBxMmxpZjJ5TEdNQ3lUTGhsX3FqT2c3aW1valJZZFVqQUhYbldWZ0N6TldoTmM2alJQQTlMaVZwUkNYeEdJNm95M3kweFpsbXlGYzhkN2hydUFocmdCazZjcTZNWEdCWnNRVHFpdDNRMnF3Q0ZOTEhvSTFUejJnZ1QwVmhQWm1MbDNoN0d0RTZtSGIzamUxNHlzdW1TT0lCYVdfUEdrQkZXN0NUUVZfQ1JFeHpi?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence |
-| high | needs_editorial_verification | direct | [Xiaomi Watch 6 unveiled with 1,200mAh battery, Xiaomi AI Glasses also launch - GSMArena.com news - GSMArena.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxPdkxWMUhiMEMzV0ZxX2V0eDNlZUx1VnJUZjZIRW9GZmxSbjE0eXFuVTNvZFMwSWxRZUlDMWpiV0NxWWY4NFNfb1U0UVlRODBoNXByWlcwSXRLcnlKU3BfdGdrVG9TR0hIbnZiTkpfS1p6NGNkVzFHR3NJU3hjRkt4NjFBTzhsYVZYeTRHSzZRRzRKbTZFa3NjNUtYZm15dkdaV3ItRHhDODBSX0phckpXM013aXjSAbABQVVfeXFMUFZadFl5V1ZES25RTzVfc1Y2UzFiQ3N6ci1wUm1NQVpfYjBoUzJmOHVoZy1WcFdldXZUbTBfRkhJd3c4X2U5SmF4dWkyV2xzX05pUGkxNjhTV2c3X3dwSEtkNkxVUk9CbnhBdWR4WjBkbFo2elVlLVB0TW5FV0wxTTNueDJkZUhscWtzTWpnV01aa2Q5VWZqamIyWEs5eEpSazdjcURfbVoxcVhzN2Q4SFc?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence |
-| high | needs_editorial_verification | direct | [AI Smart Glasses, Miniature Cameras Blocked at Source... Security Check at 'Disaster Prevention Professional Certification Exam' - 아시아경제](https://news.google.com/rss/articles/CBMieEFVX3lxTE1mWUNDakd3blRRbzFzT0JJVGlIeXctLXBGeXRIYVZxUkZGSnpueGJSVTF0bHptTi00Um1EeGM1U19yWnByOGY1bFUzQnE4T1o2b0ZzQVptb0FFZ00taktvNE5BU0ZhNXhTQ3Y4TlpPZTB2VFhtNHJkNw?oc=5) | reachable (200) | research_news_review |
-| high | needs_editorial_verification | direct | [AI Smart Glasses, Miniature Cameras Blocked at Source... Security Check at 'Disaster Prevention Professional Certification Exam' - 아시아경제](https://news.google.com/rss/articles/CBMiZEFVX3lxTE96NUNwOUp6TUFQU1c1MUEzV0VkYzE0VVREbzRhT2xWelF5YVJiOEV5bWNoMEZxU3V4SVlEQlozZFYtbzNEbWdGOGVCV3VUVU40V0tKMGY3SlI2VGNlQjg2MnZCc0E?oc=5) | reachable (200) | research_news_review |
-| high | needs_editorial_verification | direct | [First update — Xreal Aura's first patch solves early issues post-launch - Android Central](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTnAwY0hiZ3NGeU9BS1JSd2ZPejNYNnBlanVPSlhnVEhSM0lVYVNLMVhOcHlSVnJ2cHRYNDVHRVd1bW9OemI5WVlRWVdnOWZsSm5LVUdDd296bF9jcVVyTElfbWFSTWVtcjlOcHJSOVFKS0dMTnBmVUZNMXhfdjN4Z1ZSalkzZkpjTC04WkhfU1AwMDFJQ3JKemhBbExWc05SVjkzWW0yZFJ5YW5YTWVkell0Sk9jZUFHa0FwblZNYUhpamUyckN0Y2FiS0ZjMGhT?oc=5) | reachable (200) | research_news_review, model_catalog_review |
-| high | needs_editorial_verification | direct | [First update — Xreal Aura's first patch solves early issues post-launch - Yahoo Tech](https://news.google.com/rss/articles/CBMiigFBVV95cUxOTWtTX3M0dFhGZ2JPYndGNFJfNlo4X3RKejFxUDBZQlRaaVhXOG9tRjkyM0VGMmI4aktkcWdaZ05WWGl5NUM0N2ZISGpZNXhRVFFkY09xam0xQTZqWWo1dDI0UjJ1M0h4ZjRSMDVPdHNNQVFPcXpKcWhwa0twYTlaYmYzMTJHRjlkWnc?oc=5) | reachable (200) | research_news_review, model_catalog_review |
-| high | needs_editorial_verification | direct | [Gentle Monster's AI glasses draw crowds on launch day - Aju Press](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwOHluWFdabnB6OXlUeFF3eW13eFoyekZnSjBGNDlHYmpGUU1VSlM4d1pqcExSUTQ2Ynh0MnJPX1ZzT1RiaEJVc0pIeTBHLThBc2ZZWmFJLVNLWXc?oc=5) | reachable (200) | research_news_review, model_catalog_review |
-| high | needs_editorial_verification | direct | [Google and Samsung Launch AI Smart Glasses, Consumer AI Hardware Enters New Competition - NAI500](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTVYtcFVtdktibmZBZFI3Y0g5TVJWTGh2RHJIMGkxbHdIbGJqSWRLN3A3aTljX3NFME1icTkwREF6UHozOS1Odzhra09MNDVvWGVRNHBjTzdGZGZKNkJZanpfaWpVbnIzajFoNmRkdG40YXVrVzl0MldDTi1fYXUwRk03LVY5SDBaZElzNWU4bTFadnFhR2RsZTJYX2tVeFRJRDJNMlVXdjJuOEtBWlFuMWE1ODR0dEZpejJB?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 
 ## Meaning of states
 
