@@ -1,20 +1,20 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-19T09:41:24.560004+00:00`
+Generated: `2026-12-19T10:22:59.454336+00:00`
 
-- Intake files inspected: **136**
-- Candidates retained in this review window/history: **4654**
+- Intake files inspected: **135**
+- Candidates retained in this review window/history: **4605**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 974
+- `adjacent_radar`: 965
 - `catalog_review`: 7
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 570
-- `rejected_noise`: 3017
-- `source_review`: 34
+- `needs_editorial_verification`: 575
+- `rejected_noise`: 2973
+- `source_review`: 33
 - `watching`: 48
 
 ## Action queue
@@ -244,6 +244,14 @@ Generated: `2026-12-19T09:41:24.560004+00:00`
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2132](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2132) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2134](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2134) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2137](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2137) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2139](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2139) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2140](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2140) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2141](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2141) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2142](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2142) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2144](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2144) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2145](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2145) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2146](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2146) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2147](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2147) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Meta AI Glasses Officially Launch in South Africa, With Ray-Ban and Oakley Models Available - GLITCHED](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV21mQ05tdnpVV1NSRVBENVpPMndtcjk1YVhocmEzWFFoVkRxMHB1UDhpNmJQRHhlRGFTVDBWVnZuNFduVDRrMGp6S2hxQm1mS3Nhc3g4OUNVam80eE1MTkZOM2xLRGNJMnk1TjlwQktsVmE2cTBPdXUxODczRDJPcjdSUWVRZHZBR1Y1WE55ZjBvUGFQcXpuQ3BORU0yamxIdnh4U0V4UnIydFFsRVNLWF96Skl4Y2NBSHRj?oc=5) | reachable (200) | research_news_review, model_catalog_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Samsung Restricts Its Own AI Glasses at Chip Sites Four Days After Launch - Seoul Economic Daily](https://news.google.com/rss/articles/CBMinwFBVV95cUxNa3pzbUI3Z3d3eklDOFpyUDlWRkU1ZklHVUE0YW5IamFzMmdvLWsxUmxDeDY5ZVFCd2hlZ1NyRFRBTU5nMjF1c1ZkWnJqdXdwSWN4cG5faHl4dk91dDcwR1Z2REh1R2xVTVFIbWhiWDFFNHZyaUZtVmVDTHpKS2pKS2tYb0c1eGJDeE5nVUFGY0NsMDU2VEVoZDVVbFcyMGs?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Xiaomi 18 Launch Date Announced; Watch 6 and AI Glasses Pro Key Details Revealed - News18](https://news.google.com/rss/articles/CBMixwFBVV95cUxNV3J6Q2QweGVVX3F1S3VGcGk0elBGWC1ZS1AyOW4wejRtUkZubDItUE9lTkVKc0J0UWQ2OUNSMmlJc21FMENMSVZtZVluQTZJcDdTTm5nMk95azZxMlUydjc4S00yeV9NODcwUTd2dklubDJaa3c4bEh1d3pnZXRKbHo0NHo4bGtJd0NwQTVNenRlME91LUJHTFRWUkxSWkJKMlBjeWxYbmJXdlVXdnNJQWNzTXh5QTJEdlZhYnRGTURmUEwyMlBn0gHMAUFVX3lxTE9Fd0xIWWNMakN6WEdVOFBCSEQwa1NXb2xQcTJsaWYyeUxHTUN5VExobF9xak9nN2ltb2pSWWRVakFIWG5XVmdDek5XaE5jNmpSUEE5TGlWcFJDWHhHSTZveTN5MHhabG15RmM4ZDdocnVBaHJnQms2Y3E2TVhHQlpzUVRxaXQzUTJxd0NGTkxIb0kxVHoyZ2dUMFZoUFptTGwzaDdHdEU2bUhiM2plMTR5c3VtU09JQmFXX1BHa0JGVzdDVFFWX0NSRXh6Yg?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence |
@@ -263,14 +271,6 @@ Generated: `2026-12-19T09:41:24.560004+00:00`
 | high | needs_editorial_verification | direct | [Google and Samsung’s new AI smart glasses launch this week: Here is what South Africans need to know - IOL](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQLWgxem1CVHNjeUZOelpzWW5mZEVyeWkzT2J1Z0cxUlA1VWNRajQ3U3Q1MEZmbjZIZjcwa1ZWM19HSExJRGQwVVlRd0Y5UUplZVBkb0h6T3RybWdMZXFXbk5EQUZ6NWxTcGhpcWlTY29mcVE3cGhCUDIxdUVUSEJtM3R2N0FIZHRyRGJCd2psa2NUYUdBNVhSemJwbDE4dmJabzVEM00zNkwxd2VXQ3VoZ0lkUlp0WjhxOVd4M3ByTnN6bG1kclE3MU9qSjF5UTBSOW1QdzVB?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Google and Samsung’s new AI smart glasses launch this week: Here is what South Africans need to know - sundayindependent.co.za](https://news.google.com/rss/articles/CBMi6AFBVV95cUxObUcxQzc2d0xpdnFxZTMzNjdWT2ZFN3FHbGlUbnNRc3VleWwzNXZwa0R6UnZmTUgxUXR1VkQ0QS1zSWUyd2hwbEVXanVjeUdDV3AtTTZqSk0zZGJnQ2FGMC1aQVAzZm14T2RQd3JDY0VQbGQ3dTYweGNmeTFEb2hFS19oV3MwYVhpSzJ1cjNuR0xmcy0ydTZPOGM3Z2pGQ1Z6TE5iNEMtbUxsa09WTXlKTGNlbTVsTXpRYnNkR01XWjdlOEtIcmJTem5YNndOTGdkTFZoUWp4ZGhPazZoNlh1WEJ2STVJSHB2?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Google, Samsung AI Glasses: Dec. 10 Launch, From $449 - shattered.io](https://news.google.com/rss/articles/CBMimAFBVV95cUxORi1WVWhUOFZyQXdCMFVtYUpaS08tREFfUS1SdFY5MExfZjFRV2dteUduY0NrdTVOd0Z5bjhxemNmWDlKNVlTbFBVMWxYcU9NdjF4U2w0eG15aUxYSTNXLVVkSmEtQVhKWWMxTDU0R0lwVS01eDk0b3E2WmZSNndSRWhiSXZLa1MyN3U4aUpwYmJJZkJscndQVw?oc=5) | reachable (200) | research_news_review, model_catalog_review |
-| high | needs_editorial_verification | direct | [Google-Samsung AI Glasses 'Gentle Monster' Launch in US, Korea on the 10th — Smartphone Compatibility a Bottleneck - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE80OFhYVUxEVDBIdTlyUGlzVmZuV0NOZ0d5azQxTnh0VkgwaXo4TmdjWTZvczBXY3YwbDJNLXlBLUFLd2NXOXNZbEZfMzZUdUZmUm1zM21vVmRPUDZQRkZoanJSMl9QUEtlcEwtdkRYYnVTVGswYnc?oc=5) | reachable (200) | research_news_review, model_catalog_review |
-| high | needs_editorial_verification | direct | [Google-Samsung AI Glasses Launch in US and Korea on 10th, Smartphone Compatibility Issues Loom - RS Web Solutions](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQVBFZEFHemE2V1VwaVgwTjhKdEU1YVl4VlViT3ozWV9sbWdpU082QThmUVZnc1h1UVVPYmZ2QmFZTHdPbm1jbkVVT1VUc0pqZUFJb3JBaFZYbmRWbk00NnBDeGM3RUxhbk1MOF84aHVnMklZempPUTlvVmYtZTBYbm1VVk12a1FMU0lyT1R6VXQyVE5yVFhoOWtfZWtIOTZpeXlVRDUzQUdRckJpZ2ZZTjU1NkVrWHhXOUNOVERJc2JNa2RVTkg0OGRxWWxWREVHek5mdWhUSl85V2o3UTBpelVGNG1ZdHlLSWU2TXdaelhLdnRzTzEyLQ?oc=5) | reachable (200) | research_news_review, model_catalog_review |
-| high | needs_editorial_verification | direct | [Google’s AI glasses launch: one reviewer ditched earbuds, another got bad directions - Digg](https://news.google.com/rss/articles/CBMiREFVX3lxTE12TzFkYXBWMnZydEtDRkNGQXBoako0aTd4YWJ2ZVo1dkpEZmZMbUdpN09pUFd2b1NBRHM2dVVROGlVa3Jy?oc=5) | reachable (200) | research_news_review, model_catalog_review |
-| high | needs_editorial_verification | direct | [Li Auto's AI Glasses Livis Shipments Top 100,000 Units; Spinoff Rumored, Financing to Launch in Early 2027 - finance.biggo.com](https://news.google.com/rss/articles/CBMidkFVX3lxTE0tLUlpODdYVEhTQmh3YTZWcExsWEl2NWRRNGdkLURLM0lpOVRoS3pWa2t0TGhyTk40RVZfbTRTeEtmVm1zQXludW9NV0RiNGJHMlpSYlNlTDBaYmZIUXVzQ0dyQURHSzlTOGczeDdQWWZ6VElOYnc?oc=5) | reachable (200) | research_news_review, model_catalog_review |
-| high | needs_editorial_verification | direct | [Meta Muse AI Glasses Launch Beta with Personalized Voice Tasks - The Cryptonomist](https://news.google.com/rss/articles/CBMia0FVX3lxTE1Ua25HUXVob2VuODdDUmdIbUl4dGtTTnFzS3Q4bVh6RlhrZ2VVODRLSmh0X2RGSkJ5N0tZeDdqdDZidTlCbDgydldJbnppcE9OaEhBaXhPejI4N01KY2t5M0Jhd002WUNPSnJR?oc=5) | reachable (200) | research_news_review, model_catalog_review |
-| high | needs_editorial_verification | direct | [Meta Smart Glasses Launch in South Africa, the First African Country to Receive the AI-Powered Eyewear - Wisevoter](https://news.google.com/rss/articles/CBMihwFBVV95cUxPN3V5Z242N01za1k3aG04N2p3OWxaaHVKNlAzNHlHS1gwZkprWkxXNjNlLXhCTlRpa3BDTkx0c1NNUlpKTG1zbGtRM3pUeTlJZnBZVHlvczZMVGlmNU5iS2d0NVVwWDNVck83emltLVVCOTZ5UjkweDNWZkdzMWpNQTB2R2N0ZzA?oc=5) | reachable (200) | research_news_review, model_catalog_review |
-| high | needs_editorial_verification | direct | [PIPC chief Song Kyung-hee says guidelines for AI agents and smart glasses to be released by year-end - 머니투데이](https://news.google.com/rss/articles/CBMia0FVX3lxTFBLbmp6OGw0RjBIZDBKQWNPV0ZEcmdLLWlMdHJnY3I1MURNQnVFUHhwWjN2ZG56dDZUMktZYUVRY3NCOFBPTHRELWQxYTVJM01aZjRBZTZEU1YyN3oydWo2VGxIeVZ4MHUwZ0VN?oc=5) | reachable (200) | research_news_review, model_catalog_review |
-| high | needs_editorial_verification | direct | [Rokid Color pre-launch opens with full-color MicroLED - Gadget Pilipinas](https://news.google.com/rss/articles/CBMicEFVX3lxTFBVLXliRVZEMGEyWnhMMk5BSjdGZ3U4MVE2d3g3RUhoM1VaTVlfVTJmX3c5V1ZhakhvZEhfRnpxMHIwZzFnb2tXZW5EVlJWWi1xZnRTMTVKVjFTMzhtc2R0dmY0SWhYMTJGbkZfR1N1TXM?oc=5) | reachable (200) | research_news_review, model_catalog_review, research_optics |
 
 ## Meaning of states
 
