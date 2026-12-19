@@ -1,20 +1,20 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-19T22:19:34.365173+00:00`
+Generated: `2026-12-19T22:30:24.711571+00:00`
 
 - Intake files inspected: **142**
-- Candidates retained in this review window/history: **4800**
+- Candidates retained in this review window/history: **4805**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 1010
+- `adjacent_radar`: 993
 - `catalog_review`: 7
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 603
-- `rejected_noise`: 3098
-- `source_review`: 30
+- `needs_editorial_verification`: 596
+- `rejected_noise`: 3119
+- `source_review`: 38
 - `watching`: 48
 
 ## Action queue
