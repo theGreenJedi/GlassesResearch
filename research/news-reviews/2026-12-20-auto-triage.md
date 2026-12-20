@@ -1,20 +1,20 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-20T21:15:36.301900+00:00`
+Generated: `2026-12-20T23:43:00.453913+00:00`
 
-- Intake files inspected: **149**
-- Candidates retained in this review window/history: **5041**
+- Intake files inspected: **147**
+- Candidates retained in this review window/history: **4963**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 1036
+- `adjacent_radar`: 1028
 - `catalog_review`: 7
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 613
-- `rejected_noise`: 3296
-- `source_review`: 37
+- `needs_editorial_verification`: 611
+- `rejected_noise`: 3232
+- `source_review`: 33
 - `watching`: 48
 
 ## Action queue
@@ -57,9 +57,6 @@ Generated: `2026-12-20T21:15:36.301900+00:00`
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1899](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1899) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1918](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1918) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1995](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1995) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1723](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1723) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1724](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1724) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1725](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1725) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1728](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1728) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1729](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1729) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1732](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1732) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
@@ -271,6 +268,9 @@ Generated: `2026-12-20T21:15:36.301900+00:00`
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2167](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2167) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2168](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2168) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2169](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2169) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2170](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2170) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2171](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2171) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2172](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2172) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 
 ## Meaning of states
 
