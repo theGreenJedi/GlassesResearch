@@ -15,4 +15,4 @@ Observed 2026-12-05 in [ffs-os issue #4](https://github.com/yonif8/ffs-os/issues
 
 Proposed answer: /docs/faq/09-development-openness/#how-can-i-obtain-a-firmware-image-for-even-realities-g2-to-try-ffs-glasses-os
 
-Publication and registry credit pending exact production proof.
+Publication verified 2026-12-14 at 20:59 UTC: [production proof run 49391054414](https://github.com/theGreenJedi/GlassesResearch/actions/runs/49391054414) checked the exact answer page (digest `174e2e694fcf`), evidence page (`752b1eb6021e`) and evergreen directory (`737eaa7d52f3`) for merge `bbae7f95f7c8a9a08f1b92b582638b9dbe8ae2c3`. The answer was independently retrieved again on 2026-12-20. Q-000420 already credits the same canonical URL; reconciling the original observation Q-000415 adds no distinct URL.
