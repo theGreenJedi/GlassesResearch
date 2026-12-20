@@ -1,17 +1,17 @@
 # Question Discovery — Latest
 
-Generated: **2026-12-19T15:29:49+00:00**
+Generated: **2026-12-20T15:43:01+00:00**
 
 - Published evidence-backed answers: **234** (minimum **1000**, no ceiling)
 - Remaining to minimum: **766**
-- Canonical registry size: **423** (not the published count)
-- Unanswered research candidates: **127**
-- Observations this run: **45**
-- New distinct questions: **0**
+- Canonical registry size: **424** (not the published count)
+- Unanswered research candidates: **128**
+- Observations this run: **47**
+- New distinct questions: **1**
 
 ## Source health
 
-- github_issues: ok — 24 observations
+- github_issues: ok — 26 observations
 - stackexchange: ok — 20 observations
 - reddit_rss: unavailable — all Reddit RSS feeds failed: https://www.reddit.com/r/smartglasses/new/.rss?limit=100: 404 Client Error: Not Found for url: https://www.reddit.com/r/smartglasses/new/.rss?limit=100
 - google_search_console: ok — 1 observations
@@ -19,7 +19,7 @@ Generated: **2026-12-19T15:29:49+00:00**
 
 ## New questions
 
-_No new materially distinct questions in this run._
+- **Q-000424** — rby camera glasses or a drone, would an optional offline lookup of the venue's own published policy (for example, whether a museum, gym, campus, or park actually bans camera glasses or drones) be useful context for users?
 
 ## Research queue (first 20)
 
