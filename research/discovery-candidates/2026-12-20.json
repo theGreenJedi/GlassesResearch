@@ -1,39 +1,42 @@
 {
   "schema": 3,
-  "discovered_utc": "2026-12-20T17:49:36.022354+00:00",
-  "candidate_count": 59,
-  "classifier_irrelevant_count": 47,
+  "discovered_utc": "2026-12-20T20:11:05.613024+00:00",
+  "candidate_count": 88,
+  "classifier_irrelevant_count": 80,
   "precision_rejected_count": 0,
   "channel_counts": {
-    "adjacent": 11,
-    "broad_web": 33,
-    "developer": 15,
-    "research": 1
+    "adjacent": 7,
+    "broad_web": 48,
+    "developer": 22,
+    "research": 11
   },
   "relationship_counts": {
     "direct": 1,
     "enabling": 0,
-    "adjacent": 11,
+    "adjacent": 7,
     "speculative": 0,
-    "irrelevant": 47
+    "irrelevant": 80
   },
   "type_counts": {
     "model": 3,
     "review": 1,
-    "video": 1,
-    "news": 24,
-    "research": 6,
-    "tool": 15,
-    "sdk": 15,
-    "policy": 3,
+    "video": 10,
+    "news": 37,
+    "research": 13,
+    "tool": 24,
+    "sdk": 24,
+    "optics": 1,
+    "policy": 2,
     "retail": 3,
-    "community": 14
+    "community": 17,
+    "rumor": 1
   },
   "routing_counts": {
-    "adjacent_radar": 11,
-    "reject_noise": 47,
-    "report_card_evidence": 1,
-    "research_news_review": 12
+    "adjacent_radar": 7,
+    "reject_noise": 80,
+    "research_news_review": 8,
+    "research_optics": 1,
+    "retail_rebrand_review": 2
   },
   "policy": {
     "collection": "high recall across ordinary search surfaces",
@@ -47,16 +50,18 @@
   "collector_errors": [],
   "candidates": [
     {
-      "id": "846d51ec2a334571",
-      "title": "XREAL AURA | Tutorials",
-      "url": "https://tutorials.xreal.com/zh-CN/docs/aura/intro/",
-      "summary": "使用 XREAL AURA — Android XR、导航、旅行技巧，以及作为外部显示器使用 佩戴与调节 — 佩戴调节和处方镜框 电源与充电 — 电池和充电 保养与维护 — 清洁和收纳指南 开发者指南 — 开发者资源 常见问题（FAQ） — 常见问题与解答 规格 — 技术规格",
+      "id": "c06b021d36b7b877",
+      "title": "Amazon.com: Smart Glasses Prescription Ready",
+      "url": "https://www.amazon.com/smart-glasses-prescription-ready/s?k=smart+glasses+prescription+ready",
+      "summary": "AI Smart Glasses with ChatGPT, Real-Time Translation & Bluetooth Audio Photochromic Lenses, 10H Battery Life, Open-Ear Music, Hands-Free Calls, UV & Blue Light Protection for Men & Women",
       "discovery_channel": "broad_web",
-      "query": "XREAL AURA",
+      "query": "prescription smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
+      "materiality_score": 3,
+      "keyword_hits": [
+        "prescription"
+      ],
       "status": "candidate",
       "disposition": "collected",
       "evidence_class": "secondary",
@@ -65,211 +70,25 @@
       "attribution_required": false,
       "relationship": "direct",
       "content_types": [
-        "news"
+        "optics",
+        "retail"
       ],
-      "primary_type": "news",
+      "primary_type": "optics",
       "routing_targets": [
-        "research_news_review"
+        "research_news_review",
+        "research_optics",
+        "retail_rebrand_review"
       ],
       "triage_priority": "normal",
       "publication_eligible": true,
-      "publication_gate_reason": "explicit smart-glasses/eyewear signals: xreal",
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: smart glasses",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "f899c8825ad705d1",
-      "title": "The Best 10 Restaurants near Carmichael, CA 95608 - Yelp",
-      "url": "https://www.yelp.com/search?cflt=restaurants&find_loc=Carmichael%2C+CA+95608",
-      "summary": "What are people saying about restaurants near Carmichael, CA? This is a review for restaurants near Carmichael, CA: \"The food was absolutely delicious--everything I ordered, I'd happily order again in a heartbeat. That said, it just means I'll be trying something new next time so I can keep adding to my growing list of favorites here!",
-      "discovery_channel": "adjacent",
-      "query": "near-eye display optics",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 2,
-      "keyword_hits": [
-        "review"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "review"
-      ],
-      "primary_type": "review",
-      "routing_targets": [
-        "research_news_review",
-        "report_card_evidence",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "a24206b96b54305a",
-      "title": "How to Add This PC to Desktop in Windows 11/10 - Techbout",
-      "url": "https://www.techbout.com/add-this-pc-to-desktop-windows-12254/",
-      "summary": "Once “This PC” Icon is added back to Desktop, you will be able to gain quick access to Hard Disk, Storage Drives, Network Locations and major folders like Documents, Downloads, Music, Pictures and Videos on your computer by clicking on it.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "8e7d2b9f21de4963",
-      "title": "How to Get a \"My Computer\" Icon on the Desktop in Windows 10",
-      "url": "https://www.howtogeek.com/202/display-my-computer-icon-on-the-desktop-in-windows-10/",
-      "summary": "The My Computer icon was a fixture on Windows desktops for decades, but it was removed and renamed with the introduction of Windows 10. Now properly called \"This PC,\" the icon must be added back manually. Here's how to get the This PC icon on your desktop.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "59ebdbe0c1183614",
-      "title": "How to get a \"This PC\" shortcut on the desktop in Windows 11",
-      "url": "https://www.howtogeek.com/windows-11-this-pc-shortcut-on-desktop/",
-      "summary": "You'll now see the This PC icon on your desktop. Double-click it, and Windows opens the This PC view in File Explorer, where you can browse your drives, folders, and connected devices just as you normally would.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "140b4c5cb1cb110b",
-      "title": "how to see my computer on windows 11. - Microsoft Q&A",
-      "url": "https://learn.microsoft.com/en-us/answers/questions/5641340/how-to-see-my-computer-on-windows-11",
-      "summary": "Here are some steps you can follow to find your computer and access your files: Open File Explorer: You can do this by clicking on the folder icon in the taskbar or pressing Windows + E on your keyboard. Access This PC: In the left sidebar of File Explorer, you should see an option labeled \"This PC\". Click on it to view your drives and folders.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "4d1ab77fa23bd9a3",
-      "title": "How to Show “This PC” (My Computer) on Desktop in Windows 11/10/8.1/7",
-      "url": "https://pcvenus.com/how-to-show-this-pc-on-desktop-in-windows/",
-      "summary": "In this guide, you’ll learn step-by-step how to show the “This PC” icon on your desktop in Windows 11, Windows 10, Windows 8.1, and Windows 7. We’ll also offer tips on renaming the icon, removing it, or pinning it to the Start menu for faster access.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "d634458642265d87",
-      "title": "Microsoft Edge - AI-Powered Browser",
-      "url": "https://edgemobileapp.microsoft.com/",
-      "summary": "Enhance your browsing with AI-powered Microsoft Edge. Download now for iOS and Android.",
+      "id": "3e5b9c595fcc5f44",
+      "title": "Di Bruno Bros – South 9th Street Italian Market",
+      "url": "https://italianmarketphilly.org/merchant/di-bruno-bros/",
+      "summary": "Imported and domestic cheeses, oils and vinegars, cured meats and so many other gourmet specialty foods. Gourmet goodness since 1939.",
       "discovery_channel": "adjacent",
       "query": "electrochromic eyeglass lenses",
       "source": "Bing web RSS",
@@ -297,10 +116,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "164070251bdd0f05",
-      "title": "Microsoft Edge Add-ons",
-      "url": "https://microsoftedge.microsoft.com/addons/Microsoft-Edge-Extensions-Home",
-      "summary": "Make Microsoft Edge your own with extensions that help you personalize the browser and be more productive.",
+      "id": "e551bbd1d183531b",
+      "title": "DI BRUNO BROS. - Updated December 2026 - 295 Reviews - 303 ...",
+      "url": "https://www.yelp.com/biz/di-bruno-bros-philadelphia-2",
+      "summary": "Di Bruno Bros., a Philadelphia retailer and importer since 1939, offers a curated selection of gourmet foods. True to our title, “The House of Cheese,” we offer a curated selection of over 300 cheeses!",
       "discovery_channel": "adjacent",
       "query": "electrochromic eyeglass lenses",
       "source": "Bing web RSS",
@@ -315,850 +134,187 @@
       "attribution_required": false,
       "relationship": "adjacent",
       "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "4af8baaff56ab4e5",
-      "title": "My Computer - Free download and install on Windows | Microsoft Store",
-      "url": "https://apps.microsoft.com/detail/9nrnmhmhm4wc?hl=en-US&gl=US",
-      "summary": "【My Computer】 for windows10 is back! We re-implement many features. If an error occurred, you can send feedbacks to us to solve it. [New Features] Mobile phone scanning code to play videos in the computer.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "49f2e595a1addd50",
-      "title": "What Is My Computer?",
-      "url": "https://www.computerhope.com/jargon/m/mycomput.htm",
-      "summary": "The features and functions of My Computer, now known as This PC, in Windows. Learn about file management, system settings, and navigating drives effectively.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "3f0574ca2cb7cc4c",
-      "title": "Where is ‘My Computer’ on Windows 11? How to Find ... - Techdows",
-      "url": "https://techdows.com/where-is-my-computer-on-windows-11-how-to-find-this-pc-easily.html",
-      "summary": "This guide shows the quickest way to open it, how to put the This PC icon on your desktop, how to make File Explorer open straight to it, and what to do when it seems to be missing.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "39ed2482a2c70f20",
-      "title": "Direct Deposit · Customer Self-Service",
-      "url": "https://bpxownerrelations.bpx.com/direct-deposit-sign-up/",
-      "summary": "Copyright © 2026 BPX Energy INC. All rights reserved. | Terms of Use | Privacy Notice | About Us.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 4,
-      "keyword_hits": [
-        "privacy"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk",
-        "policy"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "1d9f64802ffe449c",
-      "title": "Home [supplierportal.bpx.com]",
-      "url": "https://supplierportal.bpx.com/",
-      "summary": "Copyright © 2026 BPX Energy INC. All rights reserved. | Terms of Use | Privacy Notice | About Us | Support Question.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 4,
-      "keyword_hits": [
-        "privacy"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk",
-        "policy"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "3605407ae14c608c",
-      "title": "bl2prd0102.outlook.com",
-      "url": "https://bl2prd0102.outlook.com/owa/redir.aspx?C=84dfc2157add448682564afff3c1210c&URL=mailto%3aconsejonacionalarmenio%40cna.org.ar",
-      "summary": "bl2prd0102.outlook.com",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "838424b7bae9a91d",
-      "title": "bpx energy",
-      "url": "https://www.bp.com/en-US/about-us/what-we-do/oil-and-gas/bpx-energy",
-      "summary": "High-margin barrels produced responsibly bpx energy operates in the Permian and Eagle Ford basins in Texas, as well as the Haynesville Basin in Texas and Louisiana.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "7379612a9e065875",
-      "title": "Brave or Firefox? : r/browsers - Reddit",
-      "url": "https://www.reddit.com/r/browsers/comments/16zsuzm/brave_or_firefox/",
-      "summary": "Brave > Firefox I know Firefox can be modified for privacy and performance. However, if an update comes, the modifications may or may not work as they did before. Then new modifications might become necessary. On the other hand, Brave has privacy and performance by default.",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "privacy"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "policy",
-        "community"
-      ],
-      "primary_type": "policy",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "18bf9167523ead1d",
-      "title": "Buy Project Professional 2024 - On-premises Project Management Software ...",
-      "url": "https://www.microsoft.com/en-us/microsoft-365/p/project-professional-2024/cfq7ttc0ph40",
-      "summary": "Discover how Project Professional 2024 keeps you organized and on track. Manage your projects more efficiently with the right timelines, budgets, and resources.",
-      "discovery_channel": "developer+research",
-      "query": "Project Aria developer smart glasses; Project Aria smart glasses research",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "84c5b01092fd4a3d",
-      "title": "Direct deposit by ACH | Energy Trust Insider",
-      "url": "https://insider.energytrust.org/resources/direct-deposit-by-ach/",
-      "summary": "Fill out and electronically sign Energy Trust’s direct deposit by ACH agreement. Provide an image of a blank check as instructed on the form. If you do not have a check, submit a document from your bank that includes both your financial institution’s routing number and your bank account number.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "368cd236dd48330b",
-      "title": "DIRECT DEPOSIT/ACH (Automated Clearinghouse Network) AUTHORIZATION FORM",
-      "url": "https://bpxownerrelations.bpx.com/Direct%20Deposit%20Form%202026.pdf",
-      "summary": "Please note that paper statements are not available for owners paid by ACH. Paper statements are only issued to owners receiving payment by check. If you wish to receive payment by check and paper statements, please submit a written request via email to bpxownerrelations@bpx.com",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "model",
-        "research",
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "model",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "322490c1d179c139",
-      "title": "Electronic Payment / Direct Deposit - Submit an Electronic Form via ...",
-      "url": "https://www.hilcorp.com/wp-content/uploads/2024/03/Electronic-Payment-Instructions-v2.pdf",
-      "summary": "Electronic Payment / Direct Deposit - Submit an Electronic Form via Your EnergyLink Account Owners can enroll in direct deposit with the Operator, by submitting an \"Electronic Payment\" form electronically through EnergyLink.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "bb00bc7eb5b10ee0",
-      "title": "Enrolling in Direct Deposit - Merit Energy Company",
-      "url": "https://meritenergy.com/enrolling-in-direct-deposit/",
-      "summary": "Owners can enroll in direct deposit by submitting an “Electronic Payment” form electronically through EnergyLink by going to www.energylink.com. Submission can be done in two ways: Please note if you are a new Merit royalty owner, you must have received your first check in order to use this system.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "2e5097d03b9a472e",
-      "title": "Outlook",
-      "url": "https://outlook.com/owa/schools.nyc.gov",
-      "summary": "Outlook",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "33d503dc91658a2d",
-      "title": "Owners - Expand Energy Corporation",
-      "url": "https://www.expandenergy.com/owners/",
-      "summary": "Download the direct deposit form (English / Espanol) to begin enrollment or you may enroll by logging into your E nergyLink account. If you elect to receive electronic payments, you will no longer receive your payment detail by mail.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "9868da137116f805",
-      "title": "Owners :: Gulfport Energy Corporation (GPOR)",
-      "url": "https://www.gulfportenergy.com/owners",
-      "summary": "Direct deposit or automated clearing house (ACH), is now available to all interest owners with a United States bank account. To enroll, log into your EnergyLink account and complete the electronic payment process.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "model",
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "model",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "cea1dda7633a8545",
-      "title": "pod51007.outlook.com",
-      "url": "https://pod51007.outlook.com/owa/logoff.owa",
-      "summary": "pod51007.outlook.com",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "a93d5f0f8afe9eda",
-      "title": "Service",
-      "url": "https://nam10-quarantine.dataservice.protection.outlook.com/spamdigestesn/spamdigest.svc",
-      "summary": "Service This is a Windows© Communication Foundation service. Metadata publishing for this service is currently disabled. If you have access to the service, you can enable metadata publishing by completing the following steps to modify your web or application configuration file: 1. Create the following service behavior configuration, or add the element to an existing service ...",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "0d07b14305cf266e",
-      "title": "SWN Direct Deposit Letter 072414 (00009195)",
-      "url": "https://www.expandenergy.com/wp-content/uploads/2024/09/SWN-Direct-Deposit-Enrollment-Form.pdf",
-      "summary": "The below named owner(s) or authorized representative hereby authorizes Southwestern Energy Company and its subsidiaries to make electronic funds payments via ACH to Owner's bank account.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "f1279019322c0492",
-      "title": "Wedding Planners With Prices in New Orleans, LA - The Knot",
-      "url": "https://www.theknot.com/marketplace/wedding-planners-new-orleans-la",
-      "summary": "Learn more about wedding planners in New Orleans on The Knot. Find, research and contact wedding professionals on The Knot, featuring reviews and info on the best wedding vendors.",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "research"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "research"
-      ],
-      "primary_type": "research",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "35ffa9b2101fe26b",
-      "title": "Wedding Venues With Prices in Houston, TX - The Knot",
-      "url": "https://www.theknot.com/marketplace/wedding-reception-venues-houston-tx",
-      "summary": "Learn more about wedding venues in Houston on The Knot. Find, research and contact wedding professionals on The Knot, featuring reviews and info on the best wedding vendors.",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "research"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "research"
-      ],
-      "primary_type": "research",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "9da70d0e4cb1b12e",
-      "title": "Wedding Venues With Prices in Louisville, KY - The Knot",
-      "url": "https://www.theknot.com/marketplace/wedding-reception-venues-louisville-ky",
-      "summary": "Learn more about wedding venues in Louisville on The Knot. Find, research and contact wedding professionals on The Knot, featuring reviews and info on the best wedding vendors.",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "research"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "research"
-      ],
-      "primary_type": "research",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "979b4918fe5f4757",
-      "title": "Wedding Venues With Prices in Madison, WI - The Knot",
-      "url": "https://www.theknot.com/marketplace/wedding-reception-venues-madison-wi",
-      "summary": "Learn more about wedding venues in Madison on The Knot. Find, research and contact wedding professionals on The Knot, featuring reviews and info on the best wedding vendors.",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "research"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "research"
-      ],
-      "primary_type": "research",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "f24827c9b23074c6",
-      "title": "Wedding Venues With Prices in Salt Lake City, UT",
-      "url": "https://www.theknot.com/marketplace/wedding-reception-venues-salt-lake-city-ut",
-      "summary": "Learn more about wedding venues in Salt Lake City on The Knot. Find, research and contact wedding professionals on The Knot, featuring reviews and info on the best wedding vendors.",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "research"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "research"
-      ],
-      "primary_type": "research",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "fc2d933e6e290b6a",
-      "title": "14 Filipino Wedding Traditions and Customs for Your Day",
-      "url": "https://www.theknot.com/content/cultural-traditions-philippines",
-      "summary": "Read our expert guide on Filipino wedding customs and traditions to infuse into your wedding day, complete with attire to ceremony traditions.",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "eaaa96a7224ef13a",
-      "title": "Anyone have adaptibar promo code : r/barexam - Reddit",
-      "url": "https://www.reddit.com/r/barexam/comments/169fpq2/anyone_have_adaptibar_promo_code/",
-      "summary": "From what I remember there are no promo codes. Either you are using adaptibar for the second time and get a discount or you are using adaptibar through your school. The discount if you are using it for the second time is not much, maybe about $100 off the $400 price tag if I remember correctly.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "retail",
-        "community"
+        "retail"
       ],
       "primary_type": "retail",
       "routing_targets": [
-        "reject_noise"
+        "research_news_review",
+        "retail_rebrand_review",
+        "adjacent_radar"
       ],
       "triage_priority": "low",
       "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "0cf0eb545ef2a393",
-      "title": "apt - How do I install Firefox in WSL, when it requires snap, but snap ...",
-      "url": "https://askubuntu.com/questions/1444962/how-do-i-install-firefox-in-wsl-when-it-requires-snap-but-snap-doesnt-work",
-      "summary": "How do I install Firefox in WSL, when it requires snap, but snap doesn't work? Ask Question Asked 4 years ago Modified 2 years, 8 months ago",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
+      "id": "96609309cafa58aa",
+      "title": "Our Stores - help.dibruno.com",
+      "url": "https://help.dibruno.com/en-US/articles/our-stores-279375",
+      "summary": "Find information about visiting our Di Bruno Bros. locations, including addresses, hours, contact details, and directions for driving, public transit, and biking.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "7933eaa7b7a8d611",
+      "title": "Philadelphia's Finest: Di Bruno Bros. Specialty Foods",
+      "url": "https://dibruno.com/",
+      "summary": "Experience the rich flavors of Italy at Di Bruno Bros., Philadelphia's premier destination for gourmet Italian foods since 1939. Discover a curated selection of our famous Italian market gifts, artisanal cheeses, cured meats, pasta, and more.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "89e01d241bbace09",
+      "title": "Products – Di Bruno Bros.",
+      "url": "https://dibruno.com/collections/all",
+      "summary": "Experience the rich flavors of Italy at Di Bruno Bros., Philadelphia's premier destination for gourmet Italian foods since 1939. Discover a curated selection of our famous Italian market gifts, artisanal cheeses, cured meats, pasta, and more.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "36c47df1f1c5d0cc",
+      "title": "Specialty Foods: Philadelphia's Finest | Di Bruno Bros.",
+      "url": "https://dibrunobrosfood.com/",
+      "summary": "Taste the authentic flavors of Italy with Di Bruno Bros., a top Philadelphia destination for gourmet Italian food since 1939. Explore our curated collection of famous Italian market gifts, specialty cheeses, cured meats, and pasta. Shop online or visit our historic stores today.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "aca5d5dacabb508e",
+      "title": "Specialty Foods: Philadelphia's Finest | Di Bruno Bros.",
+      "url": "https://dibrunogoods.com/",
+      "summary": "Taste the authentic flavors of Italy with Di Bruno Bros., a top Philadelphia destination for gourmet Italian food since 1939. Explore our curated collection of famous Italian market gifts, handcrafted cheeses, charcuterie, pasta, and more. Visit our historic stores or shop online today.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "615d29cf44075d10",
+      "title": "WHITNEY RESEARCH GROUP - Genealogy.com",
+      "url": "https://www.genealogy.com/forum/surnames/topics/whitney/805/",
+      "summary": "WHITNEY RESEARCH GROUP By genealogy.com user November 05, 1999 at 06:51:03 While I am sure that many of you know of the Whitney Research Group (WRG) and many of you are probably members, I thought that I would describe our group for those of you who are not familiar with it. The Whitney Research Group (WRG) is an informal group of individuals interested in the scholarly research of Whitney ...",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
+      "materiality_score": 4,
+      "keyword_hits": [
+        "research"
+      ],
       "status": "candidate",
       "disposition": "collected",
       "evidence_class": "secondary",
@@ -1167,9 +323,12 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "news"
+        "research",
+        "tool",
+        "sdk",
+        "community"
       ],
-      "primary_type": "news",
+      "primary_type": "research",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1179,26 +338,121 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "4790711a247bb28c",
-      "title": "Capitalone Shopping - able to use promo code? : r/CreditCards",
-      "url": "https://www.reddit.com/r/CreditCards/comments/znf7je/capitalone_shopping_able_to_use_promo_code/",
-      "summary": "Capitalone Shopping - able to use promo code? If I use the Capital One shopping link to get cashback, am I able to use a promo code on the merchant website? There is a Fossil watch my fiance wants for xmas, it is $155 and I have a $25 coupon code. CapitalOne has a nice 16% cashback (as a stmt credit) if I purchase using their link.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
+      "id": "3d2bc7809cc18fd0",
+      "title": "All Express Stores | Shop Women's & Men's Clothing, Jeans, Shoes",
+      "url": "https://stores.express.com/",
+      "summary": "Express Insider Express Insider Rewards Frequently Asked Questions Terms and Conditions",
+      "discovery_channel": "developer",
+      "query": "Project Aria developer smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 2,
+      "materiality_score": 3,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
-      "attribution_required": true,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "acefb61627dd5878",
+      "title": "AllEvents Developers: Events API",
+      "url": "https://developer.allevents.in/",
+      "summary": "AllEvents Events API Every event in 40K+ cities. One API Build event discovery apps, travel experiences, local content and AI products on structured event data from AllEvents: search and list events by city, location, category or organizer as read-only JSON.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "api"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "sdk"
+      ],
+      "primary_type": "sdk",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6e11afeae392b679",
+      "title": "Can I bring a guest with me to Sam's Club?",
+      "url": "https://help.samsclub.com/app/answers/detail/a_id/210/~/can-i-bring-a-guest-with-me-to-sams-club%3F",
+      "summary": "If you want to give your guest a Sam's Club Membership, you can purchase a \"Gift of Membership\" gift card that is redeemable for one year of Membership or refer them as a new member via the Refer A Friend page.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "de766cc29d2be5d8",
+      "title": "Cancel YouTube Premium or YouTube Music Premium - Google Help",
+      "url": "https://support.google.com/youtube/answer/6308278?hl=en&co=GENIE.Platform%3DDesktop",
+      "summary": "You can cancel, pause, or resume your paid membership at any time as a YouTube Premium and YouTube Music Premium subscriber. You can also switch to an",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
         "video",
-        "community"
+        "tool",
+        "sdk"
       ],
       "primary_type": "video",
       "routing_targets": [
@@ -1210,15 +464,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "5347085dce4713d3",
-      "title": "Download Firefox — Free Web Browser",
-      "url": "https://www.mozilla.org/en-US/firefox/new/",
-      "summary": "Download Mozilla Firefox, a free Web browser. Firefox is created by a global non-profit dedicated to putting individuals in control online. Get Firefox for Windows, macOS, Linux, Android and iOS today!",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
+      "id": "24364aa1e3e5af62",
+      "title": "Error",
+      "url": "https://help.samsclub.com/app/answers/detail/a_id/3940/~/government-employee-new-membership-discount",
+      "summary": "Your browser either does not have JavaScript enabled or does not appear to support enough features of JavaScript to be used well on this site.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 2,
+      "materiality_score": 3,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -1228,9 +482,10 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "news"
+        "tool",
+        "sdk"
       ],
-      "primary_type": "news",
+      "primary_type": "tool",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1240,10 +495,580 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "fb73f61d0b4f4157",
-      "title": "Finding Promo Codes in Source Code? : r/HowToHack - Reddit",
-      "url": "https://www.reddit.com/r/HowToHack/comments/3a4dne/finding_promo_codes_in_source_code/",
-      "summary": "Is it possible to find Promo codes in an online retailer's source code? I don't know how the process of forms works but it seems like they would have a database somewhere that stores the codes and knows when you input an active one.",
+      "id": "444bbf4eb3dcef97",
+      "title": "Express",
+      "url": "https://stores.express.com/us/tx/san-antonio",
+      "summary": "Express Insider Express Insider Rewards Frequently Asked Questions Terms and Conditions Express Credit Card Benefits Pay/View Account Gift Cards Check Your Balance Buy Gift Cards About Express Careers For Investors Sourcing and Labor Standards Popular Pages",
+      "discovery_channel": "developer",
+      "query": "Project Aria developer smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "2990501c1f839f1b",
+      "title": "Express, Inc. - Oracle PeopleSoft Sign-in",
+      "url": "https://hrconnect.express.com/",
+      "summary": "HR CONNECT User ID Password",
+      "discovery_channel": "developer",
+      "query": "Project Aria developer smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b077a6e0f30d6076",
+      "title": "Get support for YouTube TV - Android phone & tablet - YouTube TV Help",
+      "url": "https://support.google.com/youtubetv/answer/7247018?hl=en&co=GENIE.Platform=Android",
+      "summary": "Have a question about your YouTube TV membership? We’re here to help! Make sure you’re signed in to your YouTube TV account, then select “Contact us” to get started.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video",
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c37049c479b5fe44",
+      "title": "Home | Express & Bonobos",
+      "url": "https://careers.express.com/",
+      "summary": "We inspire self-expression through both brands — Express and Bonobos. Since 1980, Express has embraced a design philosophy rooted in modern, confident and effortless style. Whether dressing for work, everyday or special occasions, Express ensures you look and feel your best, wherever life takes you. We Create Confidence. We Inspire Self ...",
+      "discovery_channel": "developer",
+      "query": "Project Aria developer smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f8653651e2b798c7",
+      "title": "How to watch NFL Games on YouTube TV or YouTube - Google Help",
+      "url": "https://support.google.com/youtubetv/answer/17594070?hl=en",
+      "summary": "Understand your NFL viewing options To get the games you want, it’s important to know the available options for local broadcasts and out-of-market games. Bundle NFL Sunday Ticket with a main YouTube TV plan or sports plan to watch all your out-of-market games alongside your local and national TV broadcasts in one seamless experience. Or purchase NFL Sunday Ticket by itself to watch out-of ...",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model",
+        "video",
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "2b1613472b4c4af6",
+      "title": "I signed in with a YouTube username - Google Help",
+      "url": "https://support.google.com/youtube/answer/55757?hl=en",
+      "summary": "If you created your channel before May 2009 and haven't been signed in since 2011, we have automatically connected your channel to a Brand Account. You need to link that Brand Account to an exist",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video",
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f9dc06f6d0b86550",
+      "title": "Looking for affordable GLP-1s? - Sam's Club",
+      "url": "https://help.samsclub.com/app/answers/detail/a_id/4182/~/looking-for-affordable-glp-1s%3F",
+      "summary": "The new Zepbound® KwikPens® are now available at Sam’s Club*! Starting at $299** self-pay for a starter dose with manufacturer offer and backed by the trusted care of Sam's Club Pharmacy.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model",
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "2841d510d7f8e0ed",
+      "title": "Men's Jackets & Coats - Express",
+      "url": "https://www.express.com/mens-clothing/coats/cat1490017",
+      "summary": "Layer up with men’s coats and jackets from Express. From tailored wool styles to casual everyday layers, find versatile outerwear built for warmth and style.",
+      "discovery_channel": "developer",
+      "query": "Project Aria developer smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c3b034a19347a927",
+      "title": "Men's Suit Jackets & Blazers - Express",
+      "url": "https://www.express.com/mens-clothing/suiting/blazers-vests/cat560005",
+      "summary": "With modern tailoring, versatile colors, and elevated fabrics, Express men’s blazers and suit jackets are designed to help you look polished without trying too hard. What's the difference between a men's blazer and a suit jacket? The main difference: a suit jacket is designed to match pants made from the same fabric. Blazers for men are solo ...",
+      "discovery_channel": "developer",
+      "query": "Project Aria developer smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8fcb32a618ff9e01",
+      "title": "Re: Roberts in Wilkes Co. N.C - Genealogy.com",
+      "url": "https://www.genealogy.com/forum/surnames/topics/roberts/9050/",
+      "summary": "Re: Roberts in Wilkes Co. N.C. around 1800 By Rhodene Frederick May 29, 2001 at 06:49:13",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
+        "community"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f3ffa1410354d371",
+      "title": "Redeem a YouTube gift card or code - Google Help",
+      "url": "https://support.google.com/youtube/answer/7259382?hl=en",
+      "summary": "Use a YouTube gift card or code to make purchases on YouTube. When redeemed, your gift card or code will increase your Google Play balance. You can then use the balance to pay for: YouTube Premium",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video",
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8f0d0e2f04819623",
+      "title": "Returns Policy - Express",
+      "url": "https://www.express.com/g/returns-policy",
+      "summary": "Express reserves the right to revise these returns & exchanges policies at any time with or without notice. As of August 1, 2025, any order placed on or after this date is subject to the changed policy.",
+      "discovery_channel": "developer",
+      "query": "Project Aria developer smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
+        "policy"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3c0533e33c30078c",
+      "title": "Sam's Club Liquidators FAQ",
+      "url": "https://help.samsclub.com/app/answers/detail/a_id/4076/~/sams-club-liquidators-faq",
+      "summary": "No, but we strongly encourage you to schedule a pickup time as soon as possible. We know many liquidators are responsible for more than one club and try to coordinate for all loads around the same time, but please do not allow a load to remain at a club for an extended period of time.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3bef868dc4585c83",
+      "title": "Set up supervised kid accounts - YouTube Help - Google Help",
+      "url": "https://support.google.com/youtube/answer/10314074?hl=en",
+      "summary": "Parents who decide their child under 13 (or the relevant age in their country/region) is ready to explore YouTube can set up a supervised account. When a parent sets up a supervised account, they select a content setting that limits the videos and music children under 13 can play.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video",
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "afa29eccc1082d0f",
+      "title": "Students & Graduates | Express & Bonobos",
+      "url": "https://careers.express.com/students-graduates",
+      "summary": "STUDENTS Start living your professional dreams even before you graduate. Our Summer Internship Program is a paid, full-time program with positions at our corporate office in Columbus, OH and our New York Office. The 10-week program is a unique opportunity for full-time college students to work side-by-side with some of the best talent in the retail industry. We have a broad spectrum of ...",
+      "discovery_channel": "developer",
+      "query": "Project Aria developer smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
+        "retail"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "de57f47b010a9c6b",
+      "title": "The operation couldn’t be completed. (com.facebook.sdk error 2.) ios6",
+      "url": "https://stackoverflow.com/questions/15831610/the-operation-couldn-t-be-completed-com-facebook-sdk-error-2-ios6",
+      "summary": "Another potential cause for this error: Attempting to get permission for a Facebook app in sandbox mode when the Facebook user is not listed in the app's admins, developers or testers.",
+      "discovery_channel": "broad_web",
+      "query": "Meta NameTag smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "sdk"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e6efe4f9eb4ea977",
+      "title": "Women's Dress Tops & Blouses - Express",
+      "url": "https://www.express.com/womens-clothing/tops/shirts-blouses/cat1910067",
+      "summary": "Shop women's dress tops and blouses at Express. Discover a wide range of stylish casual to dressy tops for the office or everyday looks.",
+      "discovery_channel": "developer",
+      "query": "Project Aria developer smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5d42b1384069bfbb",
+      "title": "Women's Skirts: Denim Skirts, Mini Skirts, & More - Express",
+      "url": "https://www.express.com/womens-clothing/bottoms/skirts/cat2011",
+      "summary": "Shop skirts for women in mini, midi, and statement styles for every occasion. Discover women's skirts that pair effortlessly with your favorite tops.",
+      "discovery_channel": "developer",
+      "query": "Project Aria developer smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "73198f72723f1c72",
+      "title": "2027 Mini Crossword Calendar - The New York Times Store",
+      "url": "https://store.nytimes.com/products/2027-mini-crossword-calendar",
+      "summary": "The Times has teamed up with Workman Publishing, creator of the Page-A-Day format, to offer a collection of calendars that showcase the daily delight of The New York Times, from News to Games to Cooking.. The 2027 Mini Crossword Calendar contains over 300 clever constructions, with weekends combined on one page. It is 100% recyclable, plastic-free and printed on FSC-certified paper.",
       "discovery_channel": "broad_web",
       "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
@@ -1252,16 +1077,347 @@
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
-      "attribution_required": true,
+      "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "retail",
+        "research"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "992e3ab2c1807299",
+      "title": "A Practical Guide to Fall Protection - Fine Homebuilding",
+      "url": "https://www.finehomebuilding.com/project-guides/roofing/a-practical-guide-to-fall-protection",
+      "summary": "A Practical Guide to Fall Protection Working safe on the job site can be as simple as avoiding risks, or as involved as installing a system of guardrails, ropes, and harnesses. Learn how to implement the options that match the requirements of your projects.",
+      "discovery_channel": "research",
+      "query": "Project Aria smart glasses research",
+      "source": "Bing web RSS",
+      "source_lane": "research",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "research"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "65ead9634dff8c03",
+      "title": "Add 90 days to a given date using Python 3 - I keep getting errors",
+      "url": "https://stackoverflow.com/questions/58188350/add-90-days-to-a-given-date-using-python-3-i-keep-getting-errors",
+      "summary": "I have searched for solutions and can't seem to find anything that DOESN't start with today's date but just any given date. This exercise is utilizing 'import datetime' and returns the new date 90 days from a given date.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "887bea1ee9f14adc",
+      "title": "Adding Insulation to Basement Walls - Fine Homebuilding",
+      "url": "https://www.finehomebuilding.com/project-guides/foundations-and-masonry-work/adding-insulation-to-basement-walls",
+      "summary": "Learn the dos and don'ts of installing insulation in basement walls. How to choose and install the best insulation for several types of basement walls.",
+      "discovery_channel": "research",
+      "query": "Project Aria smart glasses research",
+      "source": "Bing web RSS",
+      "source_lane": "research",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "research"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "cb2d581da193614e",
+      "title": "Air-Seal an Attic Series: Sealing Wire & Plumbing Penetrations",
+      "url": "https://www.finehomebuilding.com/project-guides/insulation/air-seal-attic-series-sealing-wire-plumbing-penetrations",
+      "summary": "Even the smallest holes can add up to serious energy losses in the average home. In this video, Mike shows which sealants work best, and shares some good tips in for sealing wire and plumbing penetrations.",
+      "discovery_channel": "research",
+      "query": "Project Aria smart glasses research",
+      "source": "Bing web RSS",
+      "source_lane": "research",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video",
+        "research"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "9e137ad4af6ff6de",
+      "title": "All Events in",
+      "url": "https://allevents.in/london",
+      "summary": "Looking for fun things to do in London? Explore our events guide for London and discover best of concerts, festivals, exhibitions and more for today,tomorrow or weekend.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "9fefc2544d140eb4",
+      "title": "All Events in Ahmedabad, Today and Upcoming Events in Ahmedabad",
+      "url": "https://allevents.in/ahmedabad/all",
+      "summary": "All events in Ahmedabad, Find information and tickets of upcoming events in Ahmedabad like parties, concerts, meets,shows, sports, club, reunion, Performance",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a93b3049b45418e3",
+      "title": "All Events in Berryville, Today and Upcoming Events in Berryville",
+      "url": "https://allevents.in/berryville/all",
+      "summary": "All events in Berryville, Find information and tickets of upcoming events in Berryville like parties, concerts, meets,shows, sports, club, reunion, Performance",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "09a2befec59a4e72",
+      "title": "All Events in Calgary, Today and Upcoming Events in Calgary",
+      "url": "https://allevents.in/calgary/all",
+      "summary": "All events in Calgary, Find information and tickets of upcoming events in Calgary like parties, concerts, meets,shows, sports, club, reunion, Performance",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e444c853629f2a08",
+      "title": "All Events in Portsmouth, OH, Today and Upcoming Events in Portsmouth, OH",
+      "url": "https://allevents.in/portsmouth-oh/all",
+      "summary": "All Upcoming events in Portsmouth, OH Find out what's on in Portsmouth, There are countless events in Portsmouth from genres like comedy, art, food to festivals; you can find your pick and have the best time of your life. Check out some amazing free events in Portsmouth to take away all the fun experiences.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "9da41dbea3188511",
+      "title": "All Events in Rustenburg, Today and Upcoming Events in Rustenburg",
+      "url": "https://allevents.in/rustenburg/all",
+      "summary": "All events in Rustenburg, Find information and tickets of upcoming events in Rustenburg like parties, concerts, meets,shows, sports, club, reunion, Performance",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b1166b18fa3efea6",
+      "title": "An Off-Center Footer - Is This A Problem - Fine Homebuilding",
+      "url": "https://www.finehomebuilding.com/forum/an-off-center-footer-is-this-a-problem",
+      "summary": "I am building a deck. The footers are 36″ deep, 12″ wide and resting an “Big Foot” plastic footer forms at the base measuring 32″ across. I am using 6X6 posts […]",
+      "discovery_channel": "research",
+      "query": "Project Aria smart glasses research",
+      "source": "Bing web RSS",
+      "source_lane": "research",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "research",
         "community"
       ],
-      "primary_type": "retail",
+      "primary_type": "research",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1271,250 +1427,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "2988156be0d30925",
-      "title": "Free month of Tinder Gold using promo code UCI2019 - Reddit",
-      "url": "https://www.reddit.com/r/Tinder/comments/dkc98k/free_month_of_tinder_gold_using_promo_code_uci2019/",
-      "summary": "To find where to input promo code, log into Tinder on computer (using Tinder.com), go to \"My Profile\" and under \"Account Settings\" you'll see \"promo code\" - type in UCI2019.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "7467e398c4e5102b",
-      "title": "gnome - Firefox fails to start in Ubuntu 22.04 - Ask Ubuntu",
-      "url": "https://askubuntu.com/questions/1471538/firefox-fails-to-start-in-ubuntu-22-04",
-      "summary": "I tried to start Firefox in Ubuntu with the firefox command in the terminal, but nothing happened and I got this message: ... I removed Firefox with sudo snap remove firefox and I reinstalled it with sudo snap install firefox.",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "62389e39d7a89338",
-      "title": "How can I delay a specific program on startup? - Ask Ubuntu",
-      "url": "https://askubuntu.com/questions/28685/how-can-i-delay-a-specific-program-on-startup",
-      "summary": "How to delay a program such as cairo-dock (No openGL) or Firefox? Sometimes programs crash when started with other startup apps. I want programs to start 10 seconds late to avoid a crash.",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "2e06c61779eb8233",
-      "title": "How do I know what version of Firefox I have? - Ask Ubuntu",
-      "url": "https://askubuntu.com/questions/86708/how-do-i-know-what-version-of-firefox-i-have",
-      "summary": "Where is the menu in firefox so I can check what my firefox version is?",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "55a7ebfb1ca215e3",
-      "title": "How to Politely Ask for Money for a Wedding Gift - The Knot",
-      "url": "https://www.theknot.com/content/asking-for-money-wedding-gifts",
-      "summary": "Complete with example wording for monetary gifts, learn how to tactfully ask for cash instead of gifts for a wedding, based on expert etiquette advice.",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "bf5fc0412feda4db",
-      "title": "How to start firefox in fullscreen mode? - Ask Ubuntu",
-      "url": "https://askubuntu.com/questions/36287/how-to-start-firefox-in-fullscreen-mode",
-      "summary": "How do I start Firefox 4 in fullscreen mode (the one activated by pressing F11)?",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "fc3dee2c5cab794b",
-      "title": "I don't understand what's so good about Firefox - Reddit",
-      "url": "https://www.reddit.com/r/browsers/comments/14wm17j/i_dont_understand_whats_so_good_about_firefox/",
-      "summary": "I use Firefox Beta most of the time right now with Chrome and Edge as backups. I wasn't impressed with the current state of other competing browsers (Vivaldi, Opera, Brave, etc.) but, admittedly, I am always interested to see what better may come out...either new browsers or versions of existing browsers. Reply reply More replies mornaq •",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "a29a127082e1bca9",
-      "title": "IFA | Institutul de Fizica Atomica",
-      "url": "https://www.ifa-mg.ro/",
-      "summary": "Institutul de Fizică Atomică are plăcerea de a vă invita să participaţi la un eveniment cu dublă semnificație: aniversarea a 70 de ani de la înființarea IFA și ceremonia de semnare a Acordului-cadru dintre CEA (Comisariatul pentru Energie Atomică și Energii Alternative, Franța) și IFA..",
-      "discovery_channel": "broad_web",
-      "query": "IFA 2026 smart glasses; IFA smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "45d9387c7752a426",
-      "title": "Insert a table of contents | Microsoft Support",
-      "url": "https://support.microsoft.com/en-us/word/training/insert-a-table-of-contents",
-      "summary": "Use a table of contents to help readers find information in your document. Word builds an automatic table of contents from the headings in your document, and you can update it when your document changes.",
+      "id": "1d0cbbfa993a916d",
+      "title": "appetizers - faccirestaurant.com",
+      "url": "https://faccirestaurant.com/wp-content/uploads/2024/12/Lunch-Menu.pdf",
+      "summary": "an course. One day while practicing Italian with me, she said la tua facci but meant to say la tua faccia Italian for your face. When I heard facci instead of faccia, I started laughing and thought i was cute. Ever since that day I called her Facci. In 2010 when I was thinking about a name for my new restaurant, the idea of calling my place ...",
       "discovery_channel": "broad_web",
       "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
@@ -1541,27 +1457,27 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "46cf77a0d9b13f37",
-      "title": "Lenovo warranty promo code : r/LenovoLegion - Reddit",
-      "url": "https://www.reddit.com/r/LenovoLegion/comments/157w5zo/lenovo_warranty_promo_code/",
-      "summary": "15 votes, 19 comments. Bought 3 years ultimate support and 3 years of accidental damage protection using promo code REPAIR15 (another code but worse…",
+      "id": "f94e50802c88e4f2",
+      "title": "appetizers - faccirestaurant.com",
+      "url": "https://faccirestaurant.com/wp-content/uploads/2024/12/Dinner-Menu.pdf",
+      "summary": "What does “Facci” mean? In the year 1997, I met my wife, Pilar, who is originally from Peru. She wanted to be able to communicate with my family in Italy, therefore began an intensive Italian course. One day while practicing Italian with me, she said la tua facci but meant to say la tua faccia Italian for your face. When I heard facci instead of faccia, I started laughing and thought it ...",
       "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
+      "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
-      "attribution_required": true,
+      "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "community"
+        "news"
       ],
-      "primary_type": "community",
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1571,27 +1487,27 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "40aae4f27a268fde",
-      "title": "MITSUBISHI PROMO CODE : r/MitsubishiOutlander - Reddit",
-      "url": "https://www.reddit.com/r/MitsubishiOutlander/comments/subuxo/mitsubishi_promo_code/",
-      "summary": "MITSUBISHI PROMO CODE I was thinking to extend my My Mitsubishi Connect and looking for a promo code to use. Anyone has one, Pls share. Thanks",
+      "id": "5352814eae38609c",
+      "title": "Best Events & Things To Do In McAllen Today | AllEvents",
+      "url": "https://allevents.in/mcallen/today",
+      "summary": "Enjoy fun events in McAllen today! Don't wait for the weekend, enjoy to the fullest with things to do in McAllen today. You will find endless events and activities today to keep you busy.",
       "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
+      "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
-      "attribution_required": true,
+      "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "community"
+        "news"
       ],
-      "primary_type": "community",
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1601,27 +1517,27 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "d4637e5d77e6f9e2",
-      "title": "Promo code for anyone who needs it! : r/Backmarket - Reddit",
-      "url": "https://www.reddit.com/r/Backmarket/comments/1d65but/promo_code_for_anyone_who_needs_it/",
-      "summary": "It just reset for this month! Say thanks! You now have $25.00 to spend on Back Market with this code: 2af89794f9653e20 Choose from thousands of…",
+      "id": "0554323ff0fb895c",
+      "title": "Brunch - Facci Ristorante",
+      "url": "https://faccirestaurant.com/brunch/",
+      "summary": "As a friendly reminder Facci Ristorante enforces a smart casual dress code. Please note that no men’s sleeveless shirts are permitted.",
       "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
+      "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
-      "attribution_required": true,
+      "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "community"
+        "news"
       ],
-      "primary_type": "community",
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1631,28 +1547,27 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "48c5762cb178c959",
-      "title": "Promo code TRIPLE20 : r/walmart - Reddit",
-      "url": "https://www.reddit.com/r/walmart/comments/1alnmbw/promo_code_triple20/",
-      "summary": "Does anyone know who these “select customers only” are, that qualify for the promo code TRIPLE20? I’ve searched and googled but nothing and nowhere…",
+      "id": "3565dad0eb17f637",
+      "title": "Calculate the number of days between today and specific date using DAX ...",
+      "url": "https://stackoverflow.com/questions/35527035/calculate-the-number-of-days-between-today-and-specific-date-using-dax-in-powerp",
+      "summary": "I have a date column in my data model. I want to calculate the # of days between today and the date in the column using DAX. Thoughts?",
       "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
+      "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
-      "attribution_required": true,
+      "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "retail",
-        "community"
+        "news"
       ],
-      "primary_type": "retail",
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1662,10 +1577,70 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "2337ba0563147b39",
-      "title": "r/MozillaFirefox - Reddit",
-      "url": "https://www.reddit.com/r/MozillaFirefox/",
-      "summary": "The latest news and developments on Mozilla Firefox and Mozilla, a global non-profit that strives to promote openness, innovation and opportunity on the web. This is an unofficial community.",
+      "id": "494704e7974c5164",
+      "title": "Calculating days between today and a date field in an Access table",
+      "url": "https://stackoverflow.com/questions/27322617/calculating-days-between-today-and-a-date-field-in-an-access-table",
+      "summary": "Hi I'm trying to calculate the number of days between a date field in my current access table and todays date. Here is what I have: DAYS ON REPORT: DateDiff(\"d\",[REPORTDATE],[DATE()]) The problem ...",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "d8f373fd76cdc8f2",
+      "title": "cocktail list - faccirestaurant.com",
+      "url": "https://faccirestaurant.com/wp-content/uploads/2025/01/Drinks-Menu.pdf",
+      "summary": "What does “Facci” mean? In the year 1997, I met my wife, Pilar, who is originally from Peru. She wanted to be able to communicate with my family in Italy, therefore began an intensive Italian course. One day while practicing Italian with me, she said la tua facci but meant to say la tua faccia Italian for your face.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4fdf00759d2e5c6d",
+      "title": "Connecticut nudes thread #Connecticut #nudes : r/Connecticut - Reddit",
+      "url": "https://www.reddit.com/r/Connecticut/comments/53m2o7/connecticut_nudes_thread_connecticut_nudes/",
+      "summary": "324K subscribers in the Connecticut community. \"...We welcome you with cordial hospitality, and if you remain, we will try to furnish better weather…",
       "discovery_channel": "broad_web",
       "query": "ENGO smart glasses",
       "source": "Bing web RSS",
@@ -1692,14 +1667,14 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "5c40bcf34c1b5d71",
-      "title": "The Wedding Speech Order Guide to Easily Follow",
-      "url": "https://www.theknot.com/content/best-time-for-speeches-at-wedding-reception",
-      "summary": "Choosing the wedding speech order is a major part of completing this task, since it's important to get the wedding toasts and speeches checked off before the dancing and festivities begin. To help you nail it down, we've outlined the traditional order of speeches at a wedding, along with some options for more modern wedding speech orders and ideas.",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
+      "id": "0b84c4ae70aa2146",
+      "title": "Create Seamless Transitions for Tile Floors - Fine Homebuilding",
+      "url": "https://www.finehomebuilding.com/project-guides/tiling/installing-floor-trim",
+      "summary": "Learn how to install tile baseboards and edge trim to give your tile floors a professional and polished finish.",
+      "discovery_channel": "research",
+      "query": "Project Aria smart glasses research",
       "source": "Bing web RSS",
-      "source_lane": "research_radar",
+      "source_lane": "research",
       "materiality_score": 2,
       "keyword_hits": [],
       "status": "candidate",
@@ -1710,9 +1685,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "news"
+        "research"
       ],
-      "primary_type": "news",
+      "primary_type": "research",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1722,42 +1697,224 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "b4b26ad4b2c1c383",
-      "title": "These DIY Wedding Signs Bring Artsy to a New Level - The Knot",
-      "url": "https://www.theknot.com/content/pretty-diy-wedding-signs",
-      "summary": "Are DIY wedding signs a smart way to save money? Save our roundup of artsy wedding sign ideas, complete with cost factors and tips to keep top of mind.",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "a4979e6324587c97",
-      "title": "Vivid Seats Promo Code - Working for Both New and Existing Users",
-      "url": "https://www.reddit.com/r/ValidPromo/comments/10dhd3x/vivid_seats_promo_code_working_for_both_new_and/",
-      "summary": "Get up to $20 off any ticket purchase with the latest Vivid Seats promo code Reddit. There is currently a $10 off code and a $20 off code. The $10 off code is for existing users while the $20 off code is just for new users. If you want to get the max discount, make a new Vivid Seats account. And now there is a 5% off coupon code available without a minimum required. Be sure to find it there.",
+      "id": "ad64ea6a8a822e25",
+      "title": "Crossword Constructor Resource Guide - The New York Times",
+      "url": "https://www.nytimes.com/2021/11/08/crosswords/crossword-constructor-resource-guide.html",
+      "summary": "Some may require a payment or donation. The New Yorker Crossword publishes a new puzzle every Monday, Wednesday and Friday. USA Today has a daily full-length and mini crossword.",
       "discovery_channel": "broad_web",
       "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "64d714b576f44d34",
+      "title": "Excel sum values if column is within <90 days - Stack Overflow",
+      "url": "https://stackoverflow.com/questions/76536883/excel-sum-values-if-column-is-within-90-days",
+      "summary": "I have an excel table with quantities of produce sold on various dates. I would like to sum the values of the quantities in the dates columns only if the produce was sold within the last 90 days. I...",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "96ae7c6b90f80634",
+      "title": "Facci-Dine-In-2024-Balto",
+      "url": "https://faccirestaurant.com/wp-content/uploads/2024/04/Facci-Dinner-Menu.pdf",
+      "summary": "What does “Facci” mean? In the year 1997, I met my wife, Pilar, who is originally from Peru. She wanted to be able to communicate with my family in Italy, therefore began an intensive Italian course. One day while practicing Italian with me, she said la tua facci but meant to say la tua faccia Italian for your face.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e548d224388b24f8",
+      "title": "Happy Hour - Facci Ristorante",
+      "url": "https://faccirestaurant.com/happy-hour/",
+      "summary": "As a friendly reminder Facci Ristorante enforces a smart casual dress code. Please note that no men’s sleeveless shirts are permitted.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "be120245df584814",
+      "title": "How do you size exterior columns? - Fine Homebuilding",
+      "url": "https://www.finehomebuilding.com/forum/how-do-you-size-exterior-columns",
+      "summary": "I've done a fair amt of work with interior and exterior columns, mostly the simpler Tuscan style, and I've read just enough of Palladio to keep me confused. The modern shorthand version is that you need about one inch of diameter for each foot of height. Palladio also moidifies this by what is used for plinths and by how often you repeat the coloumn to create the definition of space in the ...",
+      "discovery_channel": "research",
+      "query": "Project Aria smart glasses research",
+      "source": "Bing web RSS",
+      "source_lane": "research",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "research",
+        "community"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "898182f8ec3f31ec",
+      "title": "How to Install a New Construction Window the Right Way",
+      "url": "https://www.finehomebuilding.com/2011/09/20/window-flashing-new-construction-best-practice-tyvek-method",
+      "summary": "In this video you'll see a carpenter setting an Anderson 100 series window utilizing DuPont Tyvek products. Builder Matt Risinger considers this the best practice method for installing a flanged window in new construction. Learn more about window flashing here.",
+      "discovery_channel": "research",
+      "query": "Project Aria smart glasses research",
+      "source": "Bing web RSS",
+      "source_lane": "research",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video",
+        "research"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "04da7529a2a2cc8e",
+      "title": "How to Solve the New York Times Crossword",
+      "url": "https://www.nytimes.com/article/how-to-solve-a-crossword-puzzle.html",
+      "summary": "One of the easiest types of clues to solve. Mini crossword: A 5x5 crossword offered by The New York Times. For comparison, the size of a Times daily crossword is 15x15 and the Sunday crossword is ...",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "0bad278713cff247",
+      "title": "How would I know if nudes of me are floating around on the ... - Reddit",
+      "url": "https://www.reddit.com/r/AskWomen/comments/2zl7er/how_would_i_know_if_nudes_of_me_are_floating/",
+      "summary": "I once gave a sketchy dude some nudes that featured my face and I'm always paranoid about finding them somewhere on the Internet in the future. I occasionally Google my full name and run a reverse image search on my face, but I haven't found anything.",
+      "discovery_channel": "broad_web",
+      "query": "ENGO smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1770,8 +1927,282 @@
       "attribution_required": true,
       "relationship": "irrelevant",
       "content_types": [
-        "model",
         "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c7169288fab2af9d",
+      "title": "Is nudes allowed to be on Youtube? : r/youtube - Reddit",
+      "url": "https://www.reddit.com/r/youtube/comments/45l6yj/is_nudes_allowed_to_be_on_youtube/",
+      "summary": ".. Which say: Nudity and sexual content If a video is intended to be sexually provocative, it is less likely to be acceptable for YouTube. What is and isn’t allowed Sexually explicit content like pornography is not allowed. Videos containing fetish content will be removed or age-restricted depending on the severity of the act in question. In most cases, violent, graphic, or humiliating ...",
+      "discovery_channel": "broad_web",
+      "query": "ENGO smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video",
+        "community"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ac2b6d0c8af27359",
+      "title": "Jazeera Airways - Jazeera Travel Agent Payment Portal 1.0",
+      "url": "https://webapp.jazeeraairways.com/",
+      "summary": "J9 Travel Agent Payment Portal Domain",
+      "discovery_channel": "research",
+      "query": "Meta NameTag biometrics",
+      "source": "Bing web RSS",
+      "source_lane": "research",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "research"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8a73c1f97cb0fd9f",
+      "title": "Log In - Pinterest",
+      "url": "https://www.pinterest.com/login/",
+      "summary": "Discover recipes, home ideas, style inspiration and other ideas to try.",
+      "discovery_channel": "research",
+      "query": "Project Aria smart glasses research",
+      "source": "Bing web RSS",
+      "source_lane": "research",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "research"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "d7a97257214713ff",
+      "title": "Log In? - Fine Homebuilding",
+      "url": "https://www.finehomebuilding.com/forum/log-in",
+      "summary": "* What ever happened to the Log In button? I emailed Andy about this, but have yet to get a responce from Taunton. Here’s my problem: The draftsman that works […]",
+      "discovery_channel": "research",
+      "query": "Project Aria smart glasses research",
+      "source": "Bing web RSS",
+      "source_lane": "research",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "research",
+        "community"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "44612a57020f9aea",
+      "title": "Login - Fine Homebuilding",
+      "url": "https://www.finehomebuilding.com/forum/login",
+      "summary": "Login button missing in Firefox only account and clicking account button says you need an account",
+      "discovery_channel": "research",
+      "query": "Project Aria smart glasses research",
+      "source": "Bing web RSS",
+      "source_lane": "research",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "research",
+        "community"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "01fa3d93c59300b0",
+      "title": "Lost 60 Lbs. in 90 days - M/46/6'0\" 289-230 (Lots of Words)",
+      "url": "https://www.reddit.com/r/loseit/comments/2e7obd/lost_60_lbs_in_90_days_m4660_289230_lots_of_words/",
+      "summary": "Lost 60 Lbs. in 90 days - M/46/6'0\" 289-230 (Lots of Words) BEFORE/AFTER PICTURES I apologize for the potato quality. PROLOGUE Before I begin, one caveat – what I did is NOT the sane or balanced way to approach a healthy weight loss nor is it preparing me for a long-term mind shift that is necessary for sustained maintenance. I know this.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "review",
+        "community"
+      ],
+      "primary_type": "review",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "dd28b73215203d4d",
+      "title": "Mini Crossword Books With Pencil Set - The New York Times Store",
+      "url": "https://store.nytimes.com/products/mini-crossword-books-with-pencils",
+      "summary": "Only got a minute of free time? That's all you need to complete a New York Times mini crossword puzzle. Challenge yourself while on the go with this set of two compact books, each with 150 mini puzzles, and write your answers with our Times-branded crossword pencils.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a011a2b441864fc5",
+      "title": "Never share your nudes with anyone, men are putting them up on ... - Reddit",
+      "url": "https://www.reddit.com/r/TwoXChromosomes/comments/hyrjwp/never_share_your_nudes_with_anyone_men_are/",
+      "summary": "Never share your nudes with anyone, men are putting them up on websites sorted by location and by college, even including names",
+      "discovery_channel": "broad_web",
+      "query": "ENGO smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6d48b5d564675a08",
+      "title": "New York Times Games Subscription",
+      "url": "https://help.nytimes.com/360052272251-New-York-Times-Games-Subscription",
+      "summary": "Learn more about what is included in a New York Times Games subscription. With a New York Times Games subscription, you have access to all of The New York Times games and puzzles. Many games can be played on a web browser or on your mobile device with the New York Times Games app (for iOS and Android). Crossplay is available only as a standalone mobile app, which you can download from the ...",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model",
+        "tool"
       ],
       "primary_type": "model",
       "routing_targets": [
@@ -1783,40 +2214,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "a71840b23c248404",
-      "title": "Wedding Venues With Prices in Omaha, NE - The Knot",
-      "url": "https://www.theknot.com/marketplace/wedding-reception-venues-omaha-ne",
-      "summary": "Discover and contact top wedding venues in Omaha on The Knot, featuring reviews and essential info for your perfect celebration.",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "632f77638a14e787",
-      "title": "Why do people like Firefox so much? I see no reason how it's ... - Reddit",
-      "url": "https://www.reddit.com/r/browsers/comments/vngkty/why_do_people_like_firefox_so_much_i_see_no/",
-      "summary": "Very nice feature. Besides Vivaldi, my main browser, I use Firefox as my second browser because of multi-account containers and to support at least some Firefox. Find it a shame that Firefox's decisions have scared so many people away. But Firefox still suits me quite well overall, especially to counter Google's Chromium monopoly.",
+      "id": "b1ec82afa5377787",
+      "title": "Nudes - Reddit",
+      "url": "https://www.reddit.com/r/Nudes/top/",
+      "summary": "r/Nudes: A NSFW sub for self-posted nude amateur images and gifs.",
       "discovery_channel": "broad_web",
       "query": "ENGO smart glasses",
       "source": "Bing web RSS",
@@ -1843,12 +2244,494 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "3dfe2b3b7290c659",
-      "title": "Worthpoint Users Experience? : r/Flipping - Reddit",
-      "url": "https://www.reddit.com/r/Flipping/comments/10iq84i/worthpoint_users_experience/",
-      "summary": "Worthpoint can also be useful for learning the terminology for things, since you can see the titles that other sellers have used and how they write up the item description. They have articles about different articles that don't really give a whole lot of deep info, but they're a good starting point.",
+      "id": "b45b1c4bf3e92b84",
+      "title": "Nudes - Reddit",
+      "url": "https://www.reddit.com/r/Nudes/wiki/index/",
+      "summary": "r/Nudes is a NSFW sub and therefore 18+ ... No minors! No non-consensual posts! This should go without saying! Violation of this rule will lead to a lifetime ban. As we are r/Nudes, each image or gif should therefore include some form of nudity, at least half a gif or video should have nudity. This means no lingerie, see-through clothes or hand ...",
+      "discovery_channel": "broad_web",
+      "query": "ENGO smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video",
+        "policy",
+        "community"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "7f88180796a57dd2",
+      "title": "Nudes : r/Wv_NSFW - Reddit",
+      "url": "https://www.reddit.com/r/Wv_NSFW/comments/mid1y1/nudes/",
+      "summary": "Trying to find nudes of locals in my area",
+      "discovery_channel": "broad_web",
+      "query": "ENGO smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "dbbc3e83b3a229af",
+      "title": "Online Order - Facci Ristorante",
+      "url": "https://faccirestaurant.com/online-order/",
+      "summary": "3 Great Maryland Locations With three vibrant locations in Maple Lawn, Turf Valley, and Baltimore’s Inner Harbor, Facci is owner Gino Palma’s modern love letter to his roots in coastal Italy—bringing a new, exciting energy to authentic, old-world dishes.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "36957075fc634770",
+      "title": "Powershell - Where LastLogonDate is over 90 days from today",
+      "url": "https://stackoverflow.com/questions/37603837/powershell-where-lastlogondate-is-over-90-days-from-today",
+      "summary": "I'm looking to use the Search-ADAccount cmdlet to get all users where the LastLogonDate is over 90 days from today's date. This script is to be ran each day and the requirements are to use Search-ADAccount and LastLogonDate that is over 90 days from today's date.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4558d05837bcb1af",
+      "title": "Private Parties & Catering - Facci Ristorante",
+      "url": "https://faccirestaurant.com/events-catering/",
+      "summary": "Experience authentic Italian cuisine in a vibrant harbor-front setting at Facci Ristorante in Baltimore’s Inner Harbor. Join us for lunch, dinner, or happy hour and enjoy our modern take on traditional dishes. Reserve your table today!",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "93cf700deabf8aab",
+      "title": "r/JEE - Reddit",
+      "url": "https://www.reddit.com/r/JEE/",
+      "summary": "A subreddit for Joint Entrance Examination (JEE), an engineering entrance assessment conducted for admission to various engineering colleges in India. A wholesome community for discussion, advice, memes & fun.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b27db8ed3059df79",
+      "title": "Saturday, December 19, 2026 The Crossword puzzle — The New York Times",
+      "url": "https://www.nytimes.com/crosswords/game/daily/",
+      "summary": "In 2014, we introduced the Mini Crossword — followed by Spelling Bee, Letter Boxed, Tiles, Wordle, Connections and more.",
       "discovery_channel": "broad_web",
       "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "7dda6613ae01f3d2",
+      "title": "Sign In | Allevents.in",
+      "url": "https://allevents.in/pages/sign-in",
+      "summary": "Scan tickets, track check-ins, and manage your event live.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "64b23f1352e7fb10",
+      "title": "Sometimes the best is a simple nude :) : r/Nudes - Reddit",
+      "url": "https://www.reddit.com/r/Nudes/comments/193y9ld/sometimes_the_best_is_a_simple_nude/",
+      "summary": "4K votes, 127 comments. 2.3M subscribers in the Nudes community. A NSFW sub for self-posted nude amateur images and gifs.",
+      "discovery_channel": "broad_web",
+      "query": "ENGO smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "fb614ee398647b39",
+      "title": "Support Center | AllEvents.in",
+      "url": "https://support.allevents.in/",
+      "summary": "How to sell tickets? AllEvents.in self-help and support page for event seekers and event organizers. Find information on how to get started & manage events.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "781a9f43c3a91bec",
+      "title": "The Mini Archive — Past Puzzles — The New York Times",
+      "url": "https://www.nytimes.com/crosswords/archive/mini",
+      "summary": "All the fun of the larger New York Times Crossword, but you can solve it in seconds.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "59bc876a1a465a3e",
+      "title": "The Mini Crossword - The New York Times Help Center",
+      "url": "https://help.nytimes.com/360025912452-The-Mini-Crossword",
+      "summary": "The Mini Crossword is a smaller ver sion of The New York Times Crossword puzzle and is av ailable to anyone with a New York Times subscription that includes access to Games—All Access, Home Delivery, and Games subscriptions.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "62b5df5e28bc39b1",
+      "title": "The New York Times Crossword Puzzle - help.nytimes.com",
+      "url": "https://help.nytimes.com/360052406391-The-New-York-Times-Crossword-Puzzle",
+      "summary": "How to Solve The New York Times Crossword is a guide that includes various ways to tackle a puzzle and includes 13 free Mini puzzles to help you learn each concept. NYT Daily Wordplay Column Wordplay is a crossword column where you can read about the trickiest clues of the daily crossword and feature notes from the puzzle makers.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "rumor"
+      ],
+      "primary_type": "rumor",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6e212149a926ab0a",
+      "title": "Thursday, December 17, 2026 The Mini puzzle — The New York Times",
+      "url": "https://www.nytimes.com/crosswords/game/mini",
+      "summary": "All the fun of the larger New York Times Crossword, but you can solve it in seconds.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "7fe91c5e577f7082",
+      "title": "Upscale Italian Dining in Baltimore | Facci Ristorante",
+      "url": "https://faccirestaurant.com/italiansummer/",
+      "summary": "Experience authentic Italian cuisine in a vibrant harbor-front setting at Facci Ristorante in Baltimore’s Inner Harbor. Join us for lunch, dinner, or happy hour and enjoy our modern take on traditional dishes. Reserve your table today!",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f2aca03adb138eec",
+      "title": "Upscale Italian Dining in Ellicott City | Facci Ristorante",
+      "url": "https://faccirestaurant.com/turf-valley/",
+      "summary": "Experience authentic Italian cuisine in a vibrant setting at Facci Ristorante in Ellicott City. Join us for lunch, dinner, or happy hour and enjoy our modern take on traditional dishes. Reserve your table today!",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "eb301b5a0eabf847",
+      "title": "Will you date a girl who loves taking nude pics : r/Nudes - Reddit",
+      "url": "https://www.reddit.com/r/Nudes/comments/1drgxj5/will_you_date_a_girl_who_loves_taking_nude_pics/",
+      "summary": "2.3M subscribers in the Nudes community. A NSFW sub for self-posted nude amateur images and gifs.",
+      "discovery_channel": "broad_web",
+      "query": "ENGO smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
