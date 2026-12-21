@@ -1,6 +1,6 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-21T12:25:33.215415+00:00`
+Generated: `2026-12-21T12:30:14.895638+00:00`
 
 - Intake files inspected: **150**
 - Candidates retained in this review window/history: **4999**
@@ -12,9 +12,9 @@ Generated: `2026-12-21T12:25:33.215415+00:00`
 - `catalog_review`: 7
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 594
+- `needs_editorial_verification`: 545
 - `rejected_noise`: 3254
-- `source_review`: 54
+- `source_review`: 103
 - `watching`: 54
 
 ## Action queue
@@ -28,6 +28,7 @@ Generated: `2026-12-21T12:25:33.215415+00:00`
 | high | needs_editorial_verification | direct | [Xiaomi's AI Glasses Pro Brings 4K Video and Eye Tracking, Outpacing Meta's Specs Ahead of Dec. 10 Launch - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE4xd0g1NlBJdzVVY2hCYkRTUy1aaXkyZXA0bE9oMHQtX3I2YzZYdEhUUzdhNENNVE0zdnBDRzluUmZ6X3d0dGF4LW9qUHQwaGw2QUZ3cU9USVFMOTcwbVlqc25KSG12OElETGJrR0FDbTRpLVlaN0E?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence |
 | high | needs_editorial_verification | direct | [[After Using It] Samsung AI Glasses Launch in 10 Days …From interpretation and translation to filming, we handle it all - 뉴스웍스](https://news.google.com/rss/articles/CBMibEFVX3lxTFBXVFRIU0hpbHZfSlZlNW5Xd2h1NUFvaG1BVFgwdTBIS0lkdC1WMHZPQ081NkQyYlRQcTRDVnJicWJqeERXWk5fdGRodVBacWNRYmRyVkk4dU4tUEp3aUNDUG5lTjBTQndfTEhFSA?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Android XR “XREAL AURA” December 2026 Update Released - jetstream.blog](https://news.google.com/rss/articles/CBMiakFVX3lxTE13U2NGQVFtTTJvQVVzTG03YkdkRF9JMmdGdlU5X1RyVW0yZTFqWkRGakY0ZFc3dHVmYWczRjRVWFlHb1NKREw4OW00SXVHVDM5WFQ0NDFrRnVvOV84OGtISG94VGFrNEJxSFE?oc=5) | reachable (200) | research_news_review, model_catalog_review |
+| high | needs_editorial_verification | direct | [Apple’s 2027 Launch Plans: Six New iPhones, AI Glasses and Camera AirPods - The Hans India](https://news.google.com/rss/articles/CBMisgFBVV95cUxOTTFVcDdNeE1kVmpSb280bkxtdUJ0OWE0alhvYld1bnI4NjlUWERHaVZMNTk1bVotUXlOTDlRSDk3UXU4Zk80aWYxMHpwUUpYTGJObU1RR1ExbWd2ZDJSSV9oaUd0VUlkUFZRcUxHRjVaazBNZjJXUFNKWDNzdk14aWRnY3pOVk40UDVBdHZ6aGc1UUxlYTZBVmhsTVhzZ3loT242SWFJbVl6VENjYjJNQTd30gG3AUFVX3lxTE40bk52enBXbGUxNzJDcFp4ZWRLSV9vMXhYMllCQ1NsVkdfeVktc256V0FJdjFGRll0S0FvNUhodWxkNjd0UFlveDE3VXVMYWF0T083aWpnUGRjTmVlZi1kZDlWZ0VRMDRGVkNGX0NaMldhbEVSNktVVXdxTV8zWGtGR2hUc1B2c0VXQVFBRHdEeklJVUJDZnJrRHBCZDRjeTQtUk5UWGQ0WVZFdnZCMzB1c2VRV3B2dw?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1736](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1736) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1737](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1737) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1738](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1738) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
@@ -270,7 +271,6 @@ Generated: `2026-12-21T12:25:33.215415+00:00`
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2179](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2179) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2180](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2180) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2182](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2182) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2184](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2184) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 
 ## Meaning of states
 
