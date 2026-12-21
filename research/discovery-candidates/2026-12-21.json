@@ -1,39 +1,45 @@
 {
   "schema": 3,
-  "discovered_utc": "2026-12-21T15:28:38.012500+00:00",
-  "candidate_count": 79,
-  "classifier_irrelevant_count": 70,
+  "discovered_utc": "2026-12-21T15:46:40.167410+00:00",
+  "candidate_count": 89,
+  "classifier_irrelevant_count": 72,
   "precision_rejected_count": 0,
   "channel_counts": {
-    "adjacent": 8,
-    "broad_web": 63,
-    "developer": 7,
-    "manufacturer_catalog": 1
+    "adjacent": 18,
+    "broad_web": 57,
+    "community": 7,
+    "developer": 14,
+    "research": 1,
+    "retail": 8
   },
   "relationship_counts": {
-    "direct": 1,
+    "direct": 6,
     "enabling": 0,
-    "adjacent": 8,
+    "adjacent": 11,
     "speculative": 0,
-    "irrelevant": 70
+    "irrelevant": 72
   },
   "type_counts": {
-    "model": 6,
-    "review": 1,
-    "news": 51,
-    "tool": 11,
-    "sdk": 8,
+    "model": 10,
+    "video": 6,
+    "news": 43,
+    "research": 6,
+    "tool": 19,
+    "sdk": 16,
     "policy": 4,
-    "retail": 1,
-    "teardown": 10,
-    "community": 6
+    "retail": 6,
+    "community": 7
   },
   "routing_counts": {
-    "adjacent_radar": 8,
+    "adjacent_radar": 11,
+    "deep_research": 2,
     "development_hacking": 4,
-    "model_catalog_review": 2,
-    "reject_noise": 70,
-    "research_news_review": 9
+    "model_catalog_review": 1,
+    "policy_privacy": 2,
+    "reject_noise": 72,
+    "report_card_evidence": 1,
+    "research_news_review": 17,
+    "retail_rebrand_review": 5
   },
   "policy": {
     "collection": "high recall across ordinary search surfaces",
@@ -47,15 +53,114 @@
   "collector_errors": [],
   "candidates": [
     {
-      "id": "903c622247aed50c",
-      "title": "Manufacturer catalog lead: inmo go3 christmas gift bundles",
-      "url": "https://www.inmoxr.com/blogs/news/inmo-go3-christmas-gift-bundles",
-      "summary": "Same-domain catalog/developer link discovered from https://www.inmoxr.com/",
-      "discovery_channel": "manufacturer_catalog",
-      "query": "",
-      "source": "https://www.inmoxr.com/",
+      "id": "ceb2ce6dc6987935",
+      "title": "DEXTUNE on X: \"OpenSource-Ai-Glasses AI glasses you can customize at ...",
+      "url": "https://x.com/dextune/status/2124503174795198740",
+      "summary": "OpenSource-Ai-Glasses AI glasses you can customize at the system level This standalone platform runs embedded Linux and provides a C/C++ SDK for accessing hardware and building your own applications. It supports 1080P recording, live RTSP video streaming and an optional monocular display.",
+      "discovery_channel": "broad_web+retail",
+      "query": "AI glasses; AI glasses site:targetoptical.com; AI glasses site:visionexpress.com",
+      "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 3,
+      "keyword_hits": [
+        "sdk"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "video",
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "research_news_review",
+        "report_card_evidence",
+        "development_hacking"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: ai glasses",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "fd22fba6cbe9c7c5",
+      "title": "Vuzix on X: \"Full-color AI glasses that look like the frames you ...",
+      "url": "https://x.com/Vuzix/status/2127494814169993239",
+      "summary": "Full-color AI glasses that look like the frames you already wear. The Vuzix Ultralite Color™ OEM platform is a sub-40-gram reference design for brands building their own AI smart glasses. $VUZI Read the full breakdown from @techday:",
+      "discovery_channel": "broad_web+retail",
+      "query": "AI glasses; AI glasses site:targetoptical.com; AI glasses site:visionexpress.com",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "oem"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "tool"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "research_news_review",
+        "development_hacking"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: ai glasses, smart glasses, vuzix",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "068e877d33aaa96a",
+      "title": "Alexandr Wang on X: \"we’re rolling out muse to the glasses! just ask ...",
+      "url": "https://x.com/alexandr_wang/status/2133594146409775551",
+      "summary": "Same Muse, new frames. Muse on AI glasses is starting to roll out in Beta (US Only). Want in? Just ask your Muse about it 👀",
+      "discovery_channel": "broad_web+retail",
+      "query": "AI glasses; AI glasses site:targetoptical.com; AI glasses site:visionexpress.com",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: ai glasses",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3bbe721f5a7a4492",
+      "title": "Meta Brings Muse AI Agent to Smart Glasses in US Beta",
+      "url": "https://x.com/i/trending/2133307566969286725",
+      "summary": "Meta launched a US-only beta of its personal AI agent Muse for Ray-Ban and Oakley smart glasses, including Gen 2 and Gen 3 models, plus Audio and HSTN/Vanguard versions. Users set a custom wake word like 'Hey Cooper' for full conversation context, phone unlock, and cross-device continuity, though some features like music and navigation aren't available yet. Product lead David Woodland called ...",
+      "discovery_channel": "broad_web+retail",
+      "query": "AI glasses; AI glasses site:targetoptical.com; AI glasses site:visionexpress.com",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -66,65 +171,29 @@
       "relationship": "direct",
       "content_types": [
         "model",
-        "sdk"
+        "policy"
       ],
       "primary_type": "model",
       "routing_targets": [
         "research_news_review",
         "model_catalog_review",
-        "development_hacking"
+        "policy_privacy"
       ],
       "triage_priority": "normal",
       "publication_eligible": true,
-      "publication_gate_reason": "known smart-glasses source",
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: smart glasses",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "86b420828760194a",
-      "title": "How to use the Microsoft News Bar app to get free, quality news",
-      "url": "https://www.pcworld.com/article/399004/how-to-use-the-microsoft-news-bar-app-to-get-free-quality-news.html",
-      "summary": "Microsoft’s just-announced Microsoft News Bar, as well as its legacy Microsoft News app, are both excellent, curated sources of free quality news from top sources. If you’re unwilling...",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
+      "id": "5546df5c82b2b9d8",
+      "title": "Meta Rolls Out Personal AI Agent Muse to Smart Glasses in...",
+      "url": "https://x.com/i/trending/2133302124977258855",
+      "summary": "Meta's Muse personal AI agent is now in open beta for U.S. users of Ray-Ban Meta and Oakley smart glasses, letting people use a custom wake word like 'Hey Cooper' for seamless, hands-free chats. Conversations continue across glasses, the app, and other devices, with features like phone unlock for sensitive data. While some capabilities like music and calling aren't ready yet, early users ...",
+      "discovery_channel": "broad_web+retail",
+      "query": "AI glasses; AI glasses site:targetoptical.com; AI glasses site:visionexpress.com",
       "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
+      "source_lane": "research_radar",
       "materiality_score": 2,
-      "keyword_hits": [
-        "announced"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "model",
-        "tool"
-      ],
-      "primary_type": "model",
-      "routing_targets": [
-        "research_news_review",
-        "model_catalog_review",
-        "development_hacking",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "6c0cee760139631c",
-      "title": "Download the MSN Mobile app | MSN - explore.microsoft.com",
-      "url": "https://explore.microsoft.com/en-us/msn/mobile",
-      "summary": "With MSN, you’ll stay informed, productive and entertained. Follow your favorite magazine. Track your local weather and favorite stocks. And get to know Copilot, your AI companion. Take a few seconds when first opening the app to select your areas of interest.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -132,28 +201,59 @@
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "adjacent",
+      "relationship": "direct",
       "content_types": [
-        "tool"
+        "tool",
+        "policy"
       ],
       "primary_type": "tool",
       "routing_targets": [
         "research_news_review",
         "development_hacking",
-        "adjacent_radar"
+        "policy_privacy"
       ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: smart glasses",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "be6e23a00aa46540",
-      "title": "Microsoft News - Free download and install on Windows | Microsoft Store",
-      "url": "https://apps.microsoft.com/detail/9wzdncrfhvfw?hl=en-US&gl=US",
-      "summary": "Microsoft News delivers breaking news and trusted, in-depth reporting from the world's best journalists. - Our editors curate the most trusted, important, interesting and trending news - You choose which topics matter most to you.",
+      "id": "dd3f01a76da4358f",
+      "title": "Orange | AI + AR Smart Glasses (@OrangeVisionCo) / X",
+      "url": "https://x.com/OrangeVisionCo",
+      "summary": "AI glasses shipments grew 263% in the first half of 2026, Counterpoint reports, and 96% of them focus on audio and AI without a display. Meta made AI glasses mainstream, and Samsung's first pair arrives next month.",
+      "discovery_channel": "broad_web+retail",
+      "query": "AI glasses; AI glasses site:targetoptical.com; AI glasses site:visionexpress.com",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: ai glasses, smart glasses",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "673b1e525f651f7e",
+      "title": "Explore the World — World Factbook",
+      "url": "https://worldfactbook.co/",
+      "summary": "Comprehensive country profiles and world data, world facts, news, blog and newsletter",
       "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
+      "query": "hearable AI interface",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -179,12 +279,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "87a1d6c4c389fed6",
-      "title": "Microsoft Source",
-      "url": "https://news.microsoft.com/source/",
-      "summary": "The latest news and stories about how technology is helping people around the world solve problems, innovate and do more each day.",
+      "id": "ce6d1e722030fa09",
+      "title": "International News | Latest World News, Videos & Photos",
+      "url": "https://abcnews.com/International",
+      "summary": "Get the latest international news and world events from Asia, Europe, the Middle East, and more. See world news photos and videos at ABCNews.com.",
       "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
+      "query": "hearable AI interface",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -210,10 +310,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "9e5e312cdc7cdede",
-      "title": "MSN APK for Android Download - APKPure.com",
-      "url": "https://apkpure.com/microsoft-start-news-more/com.microsoft.amp.apps.bingnews/",
-      "summary": "Search and browse top stories and breaking news happening nearby. The MSN app keeps you informed, productive, and entertained with tailored content, real-time weather, stock tracking, short videos and more.",
+      "id": "6ce1ccd5a9fa5dc7",
+      "title": "Microsoft Corp (MSFT) Stock Price and Data - Business Insider",
+      "url": "https://www.businessinsider.com/markets/stocks/msft-stock",
+      "summary": "Microsoft sells productivity, security, business, and developer software alongside Azure cloud infrastructure and platform services. Commercial customers pay through subscriptions, software ...",
       "discovery_channel": "adjacent",
       "query": "electrochromic eyeglass lenses",
       "source": "Bing web RSS",
@@ -228,12 +328,15 @@
       "attribution_required": false,
       "relationship": "adjacent",
       "content_types": [
-        "tool"
+        "tool",
+        "sdk",
+        "retail"
       ],
       "primary_type": "tool",
       "routing_targets": [
         "research_news_review",
         "development_hacking",
+        "retail_rebrand_review",
         "adjacent_radar"
       ],
       "triage_priority": "low",
@@ -242,12 +345,144 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "0a7803eef791eb5f",
-      "title": "News Bar (Beta) - Free download and install on Windows | Microsoft Store",
-      "url": "https://apps.microsoft.com/detail/9p7glmhlw7x6?hl=en-US&gl=US",
-      "summary": "The News Bar brings you the latest news from the Microsoft News network of over 4500 of the world's most respected journalism brands. In addition, you can configure it to provide you with up to date information throughout the day on your favorite stocks.",
+      "id": "cfe715e9e525754b",
+      "title": "Microsoft Corp. (MSFT) Historical Prices - The Wall Street Journal",
+      "url": "https://www.wsj.com/market-data/stock/msft/historical-prices",
+      "summary": "Microsoft Corp. historical stock charts and prices, analyst ratings, financials, and today’s real-time MSFT stock price.",
       "discovery_channel": "adjacent",
       "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "research",
+        "retail"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "research_news_review",
+        "retail_rebrand_review",
+        "deep_research",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3ed64f8b72557248",
+      "title": "Microsoft Corp. (MSFT) Stock Price Today - The Wall Street Journal",
+      "url": "https://www.wsj.com/market-data/stock/msft",
+      "summary": "View the latest Microsoft Corp. (MSFT) stock price, news, historical charts, analyst ratings and financial information from The Wall Street Journal.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "research",
+        "retail"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "research_news_review",
+        "retail_rebrand_review",
+        "deep_research",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "240cbb7e0d5eb68d",
+      "title": "MSFT Stock Price (XNAS) & Analyst Rating | Morningstar",
+      "url": "https://www.morningstar.com/stocks/xnas/msft/quote",
+      "summary": "See Microsoft Corp (MSFT) stock price (XNAS), Morningstar's analyst take & fair value estimate, plus dividends, financials and news to help you invest smarter.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "research_news_review",
+        "retail_rebrand_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6c28bcdf4c0ac106",
+      "title": "MSFT: Microsoft Corp Stock Price Quote - NASDAQ GS - Bloomberg",
+      "url": "https://www.bloomberg.com/quote/MSFT:US",
+      "summary": "Stock analysis for Microsoft Corp (MSFT:NASDAQ GS) including stock price, stock chart, company news, key statistics, fundamentals and company profile.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "research_news_review",
+        "retail_rebrand_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "2f0d8f4147d80f4e",
+      "title": "WORLD Definition & Meaning - Merriam-Webster",
+      "url": "https://www.merriam-webster.com/dictionary/world",
+      "summary": "The meaning of WORLD is the earthly state of human existence. How to use world in a sentence.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -273,12 +508,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "b46e200b47929534",
-      "title": "Stay Up to Date With News and Interests | Microsoft Support",
-      "url": "https://support.microsoft.com/en-us/windows/experience/stay-up-to-date-with-news-and-interests",
-      "summary": "The news and interests feature in Windows 10 is designed to keep you informed and updated right from the Windows taskbar. With this feature, you can easily access weather updates, news, and other interests without needing to switch between apps or websites.",
+      "id": "454eb75a381ccf66",
+      "title": "World Map / World Atlas / Atlas of the World Including Geography Facts ...",
+      "url": "https://www.worldatlas.com/",
+      "summary": "Well-researched and entertaining content on geography (including world maps), science, current events, and more.",
       "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
+      "query": "hearable AI interface",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -304,12 +539,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "8339efe0ecf3646a",
-      "title": "Top free News & weather Apps on PC | Microsoft Store",
-      "url": "https://www.microsoft.com/en-us/store/top-free/apps/pc?category=news+%26+weather",
-      "summary": "Find Top free News & weather Apps on PC . Explore Microsoft Store for great apps, games, laptops, PCs, and other devices.",
+      "id": "95899a1a733881fc",
+      "title": "World News | Latest Top Stories | Reuters",
+      "url": "https://www.reuters.com/world/",
+      "summary": "Follow the latest international and world news, breaking stories and global current events from your trusted online news source.",
       "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
+      "query": "hearable AI interface",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -335,30 +570,91 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "cf6419db60bc5f5e",
-      "title": "App keeps crashing : r/duckduckgo - Reddit",
-      "url": "https://www.reddit.com/r/duckduckgo/comments/18ctvh6/app_keeps_crashing/",
-      "summary": "DuckDuckGo is a private alternative to Google search, as well as free browsers for mobile & desktop devices. Unlike Chrome, DuckDuckGo browsers have privacy built-in with best-in-class tracker blocking that stop cookies & creepy ads that follow you around, & more. We also have privacy extensions for most browsers. We've been an independent company since our founding in 2008. Join the tens of ...",
+      "id": "b45914d4f3b4dc93",
+      "title": "World news: Latest news, breaking news, today's news stories from ...",
+      "url": "https://www.cbsnews.com/world/",
+      "summary": "Latest world news, breaking news and today's news stories updated daily from the CBS News team.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3924c08702791246",
+      "title": "Thomas Howard Wood 1909-1990 - Ancestry®",
+      "url": "https://www.ancestry.com/genealogy/records/thomas-howard-wood-24-8bv5c4",
+      "summary": "Research genealogy for Thomas Howard Wood of Marshall County, Kentucky, as well as other members of the Wood family, on Ancestry®.",
       "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
+      "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 4,
       "keyword_hits": [
-        "privacy"
+        "research"
       ],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
-      "attribution_required": true,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "research",
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "28f34c14cee8d1a5",
+      "title": "\"I finally was able\" or \"I was finally able\"?",
+      "url": "https://english.stackexchange.com/questions/38374/i-finally-was-able-or-i-was-finally-able",
+      "summary": "Is one form wrong or more correct than the other? Or do they have different meanings? I'm a non-native speaker trying to figure it out.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
         "tool",
-        "sdk",
-        "policy",
-        "community"
+        "sdk"
       ],
       "primary_type": "tool",
       "routing_targets": [
@@ -370,18 +666,394 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "ad91cbf12d355297",
-      "title": "DuckDuckGo - Official Site",
-      "url": "https://duckduckgo.com/",
-      "summary": "The Internet privacy company that empowers you to seamlessly take control of your personal information online, without any tradeoffs.",
+      "id": "6b3b751fad91bd33",
+      "title": "\"One Big Beautiful Bill\" Act Update | Philadelphia, PA",
+      "url": "https://cafe.cfma.org/discussion/one-big-beautiful-bill-act-update-1",
+      "summary": "Unlocking tax credit opportunities, key insights, and practical impacts for your businessThursday, August 14, 2025 | 1:00 -2:00 PM ETRegistration URL: https://b",
       "discovery_channel": "developer",
       "query": "Everysight Maverick SDK",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 4,
-      "keyword_hits": [
-        "privacy"
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
       ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6c600448ba66a31f",
+      "title": "Andy White - New Album 2021: This garden is only temporary",
+      "url": "https://www.andywhite.com/",
+      "summary": "Andy White, Belfast-born singer-songwriter, poet and author's official home page. On the 30th anniversary of his debut album Rave On Andy White, October 2016, a 12 CD box set was released on Floating World Records and from this website.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "released"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "16c25fd66442db0b",
+      "title": "CDR Thomas Howard Wood (1930-2010) - Find a Grave Memorial",
+      "url": "https://www.findagrave.com/memorial/51676523/thomas_howard-wood",
+      "summary": "Mr. Wood attended the U.S. Naval Reserve Officer Candidate School, Kent State University, where he graduated with a Bachelor of Arts, and the U.S. Naval Destroyer Engineering School. He was a Commander in the U.S. Navy and served during the Vietnam War.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "88ea7bcdd1c943db",
+      "title": "Cover Crop Termination And Timing - extension.entm.purdue.edu",
+      "url": "https://extension.entm.purdue.edu/newsletters/pestandcrop/article/cover-crop-termination-and-timing/",
+      "summary": "Recent collaborative research conducted across soybean producing states has shown that terminating cereal rye up to the soybean cotyledon stage resulted in significant improvements in waterhemp suppression while not impacting soybean yield.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "research"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "research"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e6b67f2283d9883e",
+      "title": "Discussion Posts - Connection Cafe - CFMA",
+      "url": "https://cafe.cfma.org/browse/allrecentposts",
+      "summary": "Showing 1 to 1000 of 1000 threads (1000+ total posts)",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ed231e44aa3c37c0",
+      "title": "Kelley Blue Book Report: Annual New-Vehicle Price Gains Slow in April ...",
+      "url": "https://mediaroom.kbb.com/2026-05-12-Kelley-Blue-Book-Report-Annual-New-Vehicle-Price-Gains-Slow-in-April-as-Market-Hits-Headwinds",
+      "summary": "The average transaction price (ATP) for a new vehicle purchased in April was higher than March and above year-ago levels, according to data released today by Kelley Blue Book, a Cox Automotive...",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "released"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model",
+        "retail"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "bd03e11db9fbc65f",
+      "title": "Strategies and Considerations for Termination of Cereal Rye Cover Crop",
+      "url": "https://badgercropnetwork.com/strategies-and-considerations-for-termination-of-cereal-rye-cover-crop/",
+      "summary": "According to research conducted in Pennsylvania, roller-crimpers can be used effectively for cereal rye termination after the boot stage (Figure 4).",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "research"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "research"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5ee8de5dacc67fc6",
+      "title": "Term for person who forgets directions or routes",
+      "url": "https://english.stackexchange.com/questions/43972/term-for-person-who-forgets-directions-or-routes",
+      "summary": "What do we call a person who easily forgets directions or routes? I googled but couldn't find any appropriate term.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8e4b41f71608ebf0",
+      "title": "This podcast is only temporary - Andy White",
+      "url": "https://www.andywhite.com/news-item/this-podcast-is-only-temporary/",
+      "summary": "The new series of This podcast is only temporary tells the story of the writing and recording of Rave on Andy White, released on 10 October 1986. In the final episode Andy takes an instant diversion around 'debut' and 'sophomore' albums and dives into 80s Belfast with 'The Walking Wounded', written as a poem along with the initial Religious ...",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "released"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c509d5e5454dfc15",
+      "title": "Thomas Howard Wood (1717–1800) - FamilySearch.org",
+      "url": "https://ancestors.familysearch.org/en/KCQC-77Y/thomas-wood-1767",
+      "summary": "Discover life events, stories and photos about Thomas Howard Wood (1717–1800) of Eno, Orange, North Carolina, United States.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "bea727080fbab1c3",
+      "title": "Thomas Howard Wood (1909-1981) - Find a Grave Memorial",
+      "url": "https://www.findagrave.com/memorial/133745794/thomas_howard-wood",
+      "summary": "Thomas Howard Wood V Birth 5 Feb 1909 Alabama, USA Death 26 Dec 1981 (aged 72) Toledo, Lucas County, Ohio, USA",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ef891d0e49f1c610",
+      "title": "Thomas Howard Wood Profiles | Facebook",
+      "url": "https://www.facebook.com/public/Thomas-Howard-Wood/",
+      "summary": "View the profiles of people named Thomas Howard Wood. Join Facebook to connect with Thomas Howard Wood and others you may know. Facebook gives people the...",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "bf92b3a08048c629",
+      "title": "Thomas Howard Wood, 62 - Austin, TX - Has Court or Arrest Records",
+      "url": "https://www.mylife.com/thomas-wood/e946539751362",
+      "summary": "Thomas maintains relationships with many people -- family, friends, associates, & neighbors -- including Guy Dawes, Lynda Chiu, Harry Hubbard, Nestor Hensler and Jeremy Pickell.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
       "evidence_class": "secondary",
@@ -404,225 +1076,27 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "c63f8ae03316f25e",
-      "title": "Startpage vs Duckduckgo? : r/privacy - Reddit",
-      "url": "https://www.reddit.com/r/privacy/comments/mzpb84/startpage_vs_duckduckgo/",
-      "summary": "DuckDuckGo is the most reputable, but it tends to not have very good search results. It works for finding websites and for finding stuff that may be censored by Google, but it does not work as well for searching within specific websites (e.g. Reddit, forums) or finding an answer to a detailed question.",
+      "id": "568073a1c74a45de",
+      "title": "Thomas Howard Wood, 83 - Grand Rapids, MI - Has Court or Arrest Records",
+      "url": "https://www.mylife.com/thomas-wood/e946534924248",
+      "summary": "Previous to Thomas's current city of Grand Rapids, MI, Thomas Wood lived in Greensboro NC. Thomas also answers to Thomas Howard Wood and Thomas H Wood, and perhaps a couple of other names.",
       "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 4,
-      "keyword_hits": [
-        "privacy"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk",
-        "policy",
-        "community"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "2d4a4033bbbce48c",
-      "title": "Why does DuckDuckGo has an AI chat? : r/duckduckgo - Reddit",
-      "url": "https://www.reddit.com/r/duckduckgo/comments/1ccy5kh/why_does_duckduckgo_has_an_ai_chat/",
-      "summary": "DuckDuckGo is a private alternative to Google search, as well as free browsers for mobile & desktop devices. Unlike Chrome, DuckDuckGo browsers have privacy built-in with best-in-class tracker blocking that stop cookies & creepy ads that follow you around, & more.",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 4,
-      "keyword_hits": [
-        "privacy"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk",
-        "policy",
-        "community"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "33efbf614f3a666a",
-      "title": "Barry Manilow - Nashville Guru",
-      "url": "https://nashvilleguru.com/event-listings/barry-manilow",
-      "summary": "See Barry Manilow at Nashville's Bridgestone Arena on Saturday, August 1, 2026! The concert starts at 7:00pm. Review Bridgestone's policies and tips on where to park. If you're looking for places to eat and drink before or after the show, check out our guide for the best spots near Bridgestone.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "review"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "review"
-      ],
-      "primary_type": "review",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "f2374090aea2226c",
-      "title": "Barry Manilow adds arena shows to 2026 tour, Nashville stop",
-      "url": "https://www.tennessean.com/story/entertainment/music/2026/01/13/barry-manilow-concert-50-year-bridgestone-arena-march-tickets-nashville/88151179007/",
-      "summary": "Grammy, Tony and Emmy Award-winner Barry Manilow is headed to Nashville. The crooner announced Jan. 12 new U.S. tour dates, including a concert at Bridgestone Arena on March 7.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "announced"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "model"
-      ],
-      "primary_type": "model",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "456b2de7c96ea971",
-      "title": "BARRY MANILOW ANNOUNCES SIX NEW ARENA SHOWS IN MARCH 2026",
-      "url": "https://barrymanilow.com/barry-manilow-announces-six-new-arena-shows-in-march-2026/",
-      "summary": "January 13, 2026: Music icon Barry Manilow has announced six new arena shows in March 2026. The GRAMMY®, TONY®, and EMMY® Award winner will bring his high-energy, hit-packed concert to Charlotte, Norfolk, Baltimore, Cincinnati, Nashville and Lexington, marking his final concerts in these cities.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "announced"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "model"
-      ],
-      "primary_type": "model",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "5736d31049977444",
-      "title": "Buy MacBook Air, 13″, M5 Chip, 10-core CPU, 8-core GPU ... - Apple",
-      "url": "https://www.apple.com/in/shop/buy-mac/macbook-air/13-inch-midnight-m5-chip-10-core-cpu-8-core-gpu-16gb-memory-512gb-storage",
-      "summary": "Buy the 13″ MacBook Air laptop in Midnight with the M5 chip, 16GB memory and 512GB storage. Get free shipping when you order at apple.com.",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "shipping"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "model"
-      ],
-      "primary_type": "model",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "6711d958f233b558",
-      "title": "Is Duck Duck Go Worth It? : r/browsers - Reddit",
-      "url": "https://www.reddit.com/r/browsers/comments/17h7dqf/is_duck_duck_go_worth_it/",
-      "summary": "I use the DuckDuckGo Windows and Android browsers. They make money by putting ads at the top of the search results, it's not a scam because there is a lot of money to made through advertising. Lately, the quality of the search results has been substandard, and hopefully they can fix that.",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
+      "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 3,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
-      "attribution_required": true,
+      "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
         "tool",
         "sdk",
-        "community"
+        "policy"
       ],
       "primary_type": "tool",
       "routing_targets": [
@@ -634,44 +1108,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "909bd33e4c0ad336",
-      "title": "What search engine you prefer? : r/browsers - Reddit",
-      "url": "https://www.reddit.com/r/browsers/comments/1av23gk/what_search_engine_you_prefer/",
-      "summary": "DuckDuckGo does seem to get the majority of it's results from Bing, but they also have their own web crawler that creates some \"homemade\" results to mix in there sometimes, and they also use hundreds of specialty sources for searches where they might be relevant.",
+      "id": "757373a6490eeff4",
+      "title": "Thomas Howard Wood, b.1936 d.1993 - Ancestry®",
+      "url": "https://www.ancestry.com/genealogy/records/ma-anta-24-3qx97d",
+      "summary": "Born in Los Angeles, California on 7 Nov 1936 to Vincent H. WOOD and Thomas Howard Wood.Thomas Howard Wood passed away on 6 Aug 1993 in Yakima, Washington, USA.",
       "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk",
-        "community"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "fd380f4b5733d061",
-      "title": "有什么替代百度的搜索引擎？ - 知乎",
-      "url": "https://www.zhihu.com/question/328647737",
-      "summary": "好了好了，大家都说Bing 我说两个私密搜索吧 一个是Duck Duck Go DuckDuckGo 创立于 2008 年，创始人是毕业于麻省理工的 Gabriel Weinberg。 谈到这个奇怪的网站名字，Weinberg 表示是受启发于儿童玩的追逐游戏「duck, duck, goose」，并没有其他深意或隐喻。",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
+      "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 3,
@@ -697,15 +1139,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "fdbcd24f9a87308a",
-      "title": "0 New VWs® For Sale Phoenix AZ - Volkswagen North Scottsdale",
-      "url": "https://www.vwnorthscottsdale.com/new-vehicles/",
-      "summary": "With new Volkswagen vehicles in stock, Volkswagen North Scottsdale has what you're searching for. Browse our Volkswagens for sale in Phoenix today!",
-      "discovery_channel": "broad_web",
-      "query": "Volkswagen Smart Glasses",
+      "id": "89951aac9e59f48a",
+      "title": "Thomas Howard, 3rd Duke of Norfolk - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Howard,_3rd_Duke_of_Norfolk",
+      "summary": "Through his mother Katherine Woodville, Elizabeth's father was a first cousin to Howard's first wife. [6] On 4 May 1513, he was appointed Lord High Admiral, a position previously held by his brother, Edward Howard, who had died on 25 April, to combat the French navy.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 2,
+      "materiality_score": 3,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -715,9 +1157,10 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "retail"
+        "tool",
+        "sdk"
       ],
-      "primary_type": "retail",
+      "primary_type": "tool",
       "routing_targets": [
         "reject_noise"
       ],
@@ -727,15 +1170,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "3b48c561a54b6de0",
-      "title": "Aluminum Extrusions | McMaster-Carr",
-      "url": "https://www.mcmaster.com/products/aluminum-extrusions",
-      "summary": "Choose from our selection of aluminum extrusions, including T-slotted framing rails, T-slotted framing structural brackets, and more. Same and Next Day Delivery.",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
+      "id": "c16935301a78a853",
+      "title": "Thomas Wood - Howard Kennedy",
+      "url": "https://www.howardkennedy.com/people/thomas-wood",
+      "summary": "Prior to joining Howard Kennedy, Thomas spent six years working in business development roles. His experience includes raising venture capital, marketing and selling financially distressed businesses, and valuing intellectual property for tax planning and asset-backed lending.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 2,
+      "materiality_score": 3,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -745,9 +1188,10 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "news"
+        "tool",
+        "sdk"
       ],
-      "primary_type": "news",
+      "primary_type": "tool",
       "routing_targets": [
         "reject_noise"
       ],
@@ -757,16 +1201,18 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "323913df824d38fe",
-      "title": "AM BEST",
-      "url": "https://web.ambest.com/home",
-      "summary": "AM Best is the largest credit rating agency in the world specializing in the insurance industry. AM Best does business in over 100 countries.",
+      "id": "1b28bc58e7b8c8ad",
+      "title": "Tour - andywhite.com",
+      "url": "https://www.andywhite.com/tour/",
+      "summary": "The Melbourne launch of Andy's poetry book Written to be Read Quickly went well and Andy is setting sail for Ireland to read in No Alibis bookstore in Belfast and Volume Records and Books in Dun Laoghaire. before Christmas. Two Italian dates follow and then, in the new year, Andy tours the UK in support of his new studio album a love story and the vinyl reissue of his classic 1990 album ...",
       "discovery_channel": "broad_web",
-      "query": "best smart glasses",
+      "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
+      "materiality_score": 3,
+      "keyword_hits": [
+        "launch"
+      ],
       "status": "candidate",
       "disposition": "collected",
       "evidence_class": "secondary",
@@ -775,9 +1221,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "news"
+        "model"
       ],
-      "primary_type": "news",
+      "primary_type": "model",
       "routing_targets": [
         "reject_noise"
       ],
@@ -787,10 +1233,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "a023c1e362761fbc",
-      "title": "Aviation puzzles on TheJigsawPuzzles.com",
-      "url": "https://thejigsawpuzzles.com/Aviation-jigsaw-puzzle",
-      "summary": "Aviation free online jigsaw puzzles on TheJigsawPuzzles.com. Play full screen, enjoy Puzzle of the Day and thousands more.",
+      "id": "a1533da6b0ee1455",
+      "title": "#InstagramStories @danitechrts #Granada @davidbisbal # ...",
+      "url": "https://www.facebook.com/fanclubdavidbisbalfrance/videos/instagramstoriesdanitechrts-granadadavidbisbalmesientovivotour2023/846568416815836/",
+      "summary": "󰟝 #InstagramStories @danitechrts #Granada @davidbisbal #MesientoVivoTour2023 #InstagramStories@danitechrts#Granada@davidbisbal#MesientoVivoTour2023 Andrea Olivera and 15 others 󰍸 16 󰤦 Last viewed on: Nov 11, 2025 Pages 󱙿 Public figure 󱙿 Musician/band 󱙿 Fan Club Bisbal Addict France 󱙿 Videos 󱙿 #InstagramStories ...",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
@@ -799,10 +1245,10 @@
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
       "gr_conclusion_authorized": false,
-      "attribution_required": false,
+      "attribution_required": true,
       "relationship": "irrelevant",
       "content_types": [
         "news"
@@ -817,10 +1263,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "093845236300c135",
-      "title": "Barry Manilow - 2026 Tour Dates & Concert Schedule - Live Nation",
-      "url": "https://www.livenation.com/artist/K8vZ9171u5V/barry-manilow-events",
-      "summary": "Find concert tickets for Barry Manilow upcoming 2026 shows. Explore Barry Manilow tour schedules, latest setlist, videos, and more on livenation.com.",
+      "id": "4ddb3f2eb31e01d5",
+      "title": "2026 Best Resale Value Awards: Top Cars, Trucks, and SUVs",
+      "url": "https://www.kbb.com/awards/best-resale-value-cars-trucks-suvs/",
+      "summary": "Kelley Blue Book's Best Resale Value Awards are annual recognitions for the brands and vehicles that do the best job of retaining value.",
       "discovery_channel": "broad_web",
       "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
@@ -847,12 +1293,42 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "4a01712c2d2c3e79",
-      "title": "Barry Manilow Nashville concerts 2026-2027 | SeatGeek",
-      "url": "https://seatgeek.com/barry-manilow-tickets/nashville",
-      "summary": "Scroll up for the full list of Barry Manilow tour dates and locations, including Barry Manilow concerts in Nashville. If Barry Manilow is playing tonight in Nashville, you can buy tickets at the top of this page.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
+      "id": "87be210e067f57b8",
+      "title": "Aiden Chaoyang He on X: \"Preview of Teamily AI Glass The same agent ...",
+      "url": "https://x.com/AidenChaoyangHe/status/2123431651510505771",
+      "summary": "Preview of Teamily AI Glass The same agent. The same identity. The same memory. The same social relationships. Now with new senses and physical capabilities. We are building Teamily AI Glass, powered by our Video Agent. It enables an egocentric AI agent that can see what you see, hear what you hear, and collaborate with you in real time. This marks a major milestone toward realizing the ...",
+      "discovery_channel": "broad_web+retail",
+      "query": "AI glasses; AI glasses site:targetoptical.com; AI glasses site:visionexpress.com",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e2891dfa4f6bce0b",
+      "title": "Alex | AI & Crypto on X: \"A GUY HANDED HIS GLASSES TO A ROBOT GIRL ...",
+      "url": "https://x.com/sshttai/status/2123717687805141498",
+      "summary": "A GUY HANDED HIS GLASSES TO A ROBOT GIRL. WHAT SHE DID NEXT MADE THE WHOLE CROWD SMILE! At a robotics expo, a visitor took off his glasses and gave them to a robot girl standing in front of a crowd. She did not just hold them. She put them on, straightened up and posed for the people around her.…",
+      "discovery_channel": "broad_web+retail",
+      "query": "AI glasses; AI glasses site:targetoptical.com; AI glasses site:visionexpress.com",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -877,160 +1353,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "bf0de2e9c0258958",
-      "title": "Barry Manilow Setlist at Bridgestone Arena, Nashville",
-      "url": "https://www.setlist.fm/setlist/barry-manilow/2026/bridgestone-arena-nashville-tn-1b48f598.html",
-      "summary": "Get the Barry Manilow Setlist of the concert at Bridgestone Arena, Nashville, TN, USA on August 1, 2026 from the The Last Concerts Tour and other Barry Manilow Setlists for free on setlist.fm!",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "99a3b7e13ff30f2e",
-      "title": "Barry Manilow: The Last Nashville Concert - Bridgestone Arena",
-      "url": "https://www.bridgestonearena.com/events/detail/barry-manilow-the-last-nashville-concert",
-      "summary": "The Barry Manilow concert originally scheduled for March 7, 2026 at Bridgestone Arena has been rescheduled to Saturday, August 1. All previously purchased tickets will be honored at the new date.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "9931fd3169e65b5d",
-      "title": "Barry Manilow: The Last Nashville Concert at Bridgestone Arena",
-      "url": "https://nashvillemusiccalendar.com/show/barry-manilow-at-bridgestone-arena/",
-      "summary": "About This Show Join Barry Manilow for his last Nashville concert. Sing along to iconic hits in this unforgettable farewell performance.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "242a2960c1be85f8",
-      "title": "Best Drywall Repair Near Me - December 2026: Find Nearby Drywall ... - Yelp",
-      "url": "https://www.yelp.com/nearme/drywall-repair",
-      "summary": "Find the best Drywall Repair near you on Yelp - see all Drywall Repair open now.Explore other popular Home Services near you from over 7 million businesses with over 142 million reviews and opinions from Yelpers.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "teardown"
-      ],
-      "primary_type": "teardown",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "cbc35293060cae69",
-      "title": "BEST Synonyms & Antonyms - 236 words | Thesaurus.com",
-      "url": "https://www.thesaurus.com/browse/best",
-      "summary": "Find 236 different ways to say BEST, along with antonyms, related words, and example sentences at Thesaurus.com.",
-      "discovery_channel": "broad_web",
-      "query": "best smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "dd9a4d032b2fd0f2",
-      "title": "Buy Mac - Apple (IN)",
-      "url": "https://www.apple.com/in/shop/buy-mac",
-      "summary": "Today at Apple Join us to discover the best of Mac. Get started or explore what’s new in free sessions at the Apple Store.",
+      "id": "dc1ba9d80af2bda8",
+      "title": "All Dog Breed Information | Purina US",
+      "url": "https://www.purina.com/dogs/dog-breeds",
+      "summary": "Choosing the right breed is the first step to a happy, healthy home, and we're here to help you find the perfect match for your family. From playful pups to loyal companions, our breed profiles are packed with expert-backed insights on temperament, health, grooming, and more.",
       "discovery_channel": "broad_web",
       "query": "smartglasses",
       "source": "Bing web RSS",
@@ -1057,10 +1383,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "e43a8b4e9ca461b9",
-      "title": "Buy MacBook Air, 13-inch - Apple (AE)",
-      "url": "https://www.apple.com/ae/shop/buy-mac/macbook-air/13-inch",
-      "summary": "MacBook Air. Now with the M5 chip. Built for AI. Lightweight, with all-day battery life. Buy now with fast, free delivery at apple.com.",
+      "id": "cb1db129895dc128",
+      "title": "American Kennel Club",
+      "url": "https://www.akc.org/",
+      "summary": "The AKC is the recognized and trusted expert in breed, health and training information for dogs.",
       "discovery_channel": "broad_web",
       "query": "smartglasses",
       "source": "Bing web RSS",
@@ -1087,372 +1413,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "354c5c04be49035a",
-      "title": "Cars & Bikes puzzles on TheJigsawPuzzles.com",
-      "url": "https://thejigsawpuzzles.com/Cars-and-Bikes-jigsaw-puzzle",
-      "summary": "Cars & Bikes free online jigsaw puzzles on TheJigsawPuzzles.com. Play full screen, enjoy Puzzle of the Day and thousands more.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "18192c30fe046d79",
-      "title": "Castles puzzles on TheJigsawPuzzles.com",
-      "url": "https://thejigsawpuzzles.com/Castles-jigsaw-puzzle",
-      "summary": "Castles free online jigsaw puzzles on TheJigsawPuzzles.com. Play full screen, enjoy Puzzle of the Day and thousands more.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "6b07adbedafcf832",
-      "title": "Dowel Pins | McMaster-Carr",
-      "url": "https://www.mcmaster.com/products/dowel-pins/",
-      "summary": "Choose from our selection of dowel pins, including over 11,400 products in a wide range of styles and sizes. Same and Next Day Delivery.",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "96e97e39a0cd1be4",
-      "title": "Drywall Repair Services | Hole in the Wall",
-      "url": "https://www.holeinthewall.com/drywall-repair/",
-      "summary": "Hole in the Wall Drywall Repair is the ultimate fixer-upper for damaged drywall, from pesky water spots to unexpected holes, plumbing re-pipes, and more. With a mission to deliver top-notch customer service and quality, you can trust us to bring your walls back to life with a flawless finish.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "teardown"
-      ],
-      "primary_type": "teardown",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "32d2475cb3ba1d30",
-      "title": "Drywall Repair Services | The Patch Boys",
-      "url": "https://www.thepatchboys.com/services/drywall-repair/",
-      "summary": "Whether you’re dealing with a minor dent or ding from moving furniture or a full-blown series of holes left behind after plumbing, electrical, or other home repairs, The Patch Boys can make your drywall look pristine and new again in less time and with less mess. There’s no one-size-fits-all approach for fixing drywall damage.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "teardown"
-      ],
-      "primary_type": "teardown",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "6e8b856d6177921b",
-      "title": "Drywall Repair | Expert Drywall Contractors | The Patch Boys",
-      "url": "https://www.thepatchboys.com/",
-      "summary": "Our team handles ceiling repairs of all kinds, including water damaged sections, cracked plaster and drywall, damage stains, crumbling popcorn ceilings, and more. Ceiling damage is fixable with the right professional, and we have the expertise you need for seamless and lasting results.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "teardown"
-      ],
-      "primary_type": "teardown",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "7b7f7c392f4bb024",
-      "title": "Drywall Repair | PatchMaster",
-      "url": "https://patchmaster.com/drywall-repair/",
-      "summary": "PatchMaster specializes in making it disappear. We provide professional drywall repair for small and large holes, cracks, nail pops, damaged drywall, access openings, and other wall and ceiling damage.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "teardown"
-      ],
-      "primary_type": "teardown",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "d986eb5c8ce30881",
-      "title": "Drywall Repair, Installation, & Finishing Services - Mr. Handyman",
-      "url": "https://www.mrhandyman.com/residential/handyman-services/drywall-and-ceiling-services/drywall-patching-and-repair/",
-      "summary": "Whether you nicked the wall moving furniture or need to cover a hole, the drywall professionals at Mr. Handyman ® can repair it all. We arrive on time, in uniform, and ready to do the job correctly. Yes! You can text me service reminders and other messages.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "teardown"
-      ],
-      "primary_type": "teardown",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "1f803d779ec4c7d2",
-      "title": "English ↔ French Translator with EXAMPLES | Collins",
-      "url": "https://www.collinsdictionary.com/translator",
-      "summary": "FREE Translations with Audio. French to English, English to French, to Spanish, to German, and many other languages. Example sentences, synonyms and various meanings from Collins Dictionary.",
-      "discovery_channel": "broad_web",
-      "query": "translation smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "54371bdee4a6028a",
-      "title": "Great Sightings puzzles on TheJigsawPuzzles.com",
-      "url": "https://thejigsawpuzzles.com/great-sightings-jigsaw-puzzle",
-      "summary": "Great Sightings free online jigsaw puzzles on TheJigsawPuzzles.com. Play full screen, enjoy Puzzle of the Day and thousands more.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "c6f0e2afa8c40ee6",
-      "title": "How Do You Get a Urinary Tract Infection (UTI)? - GoodRx",
-      "url": "https://www.goodrx.com/conditions/urinary-tract-infection/how-do-you-get-a-uti",
-      "summary": "If you’ve ever had one, you’ve probably wondered how and why it happens. A UTI happens when germs get into your urethra (the tube that carries urine out of your body) and travel to your bladder, causing an infection.",
+      "id": "26f5587c9828604f",
+      "title": "Andy White | andywhite.com",
+      "url": "https://www.andywhite.com/album/andy-white/",
+      "summary": "Andy's first post-compilation solo album, recorded in Dublin with a crack Irish band including Liam O Maonlai on vocals and Kieran Kennedy on electric guitar, includes 3 extra songs & 2 video clips. Mixed by John Leckie. Andy White is also available as part of Andy's Studio Albums 1986–2016 twelve-album box set, available through our web store. Tracklisting Let Me Be Free Sunrise Come With ...",
       "discovery_channel": "broad_web",
       "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "1f9889a95133f7f4",
-      "title": "How Does a Male Get a UTI? Causes of UTIs in Men - MedicineNet",
-      "url": "https://www.medicinenet.com/how_does_a_male_get_a_uti/article.htm",
-      "summary": "Urinary tract infections (UTIs) in men are less common, but they can occur when E. coli bacteria enters the urinary tract through the urethra. Learn about causes and risk factors.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "3065bc3659600543",
-      "title": "How to Patch and Repair Drywall - Lowe's",
-      "url": "https://www.lowes.com/n/how-to/patch-and-repair-drywall/",
-      "summary": "There are several ways to fix drywall surface defects, from small to large dents. Learn how to fix holes in drywall with our helpful, step-by-step guide. We also include some finishing tips. Want to Try Repairing Drywall? Product costs, availability and item numbers may vary online or by market.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1466,7 +1432,7 @@
       "relationship": "irrelevant",
       "content_types": [
         "model",
-        "teardown"
+        "video"
       ],
       "primary_type": "model",
       "routing_targets": [
@@ -1478,12 +1444,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "851ac93b514e228d",
-      "title": "How to Patch and Repair Drywall - The Home Depot",
-      "url": "https://www.homedepot.com/c/ah/how-to-patch-and-repair-drywall/9ba683603be9fa5395fab90db38ddbf",
-      "summary": "Knowing how to patch and repair drywall is a project you can do yourself. Cracks, dents and holes in drywall can show up anytime. Find out how fix a hole in the wall with drywall joint compound, a little sanding and paint.",
+      "id": "e68c14de491538a8",
+      "title": "Andy’s new poetry book ‘Written to be Read Quickly’",
+      "url": "https://www.andywhite.com/news-item/andys-new-poetry-collection-launch/",
+      "summary": "You will find photos here and Andy has put videos about both editions on Instagram and Facebook. Here’s the word from the publisher: Written to be Read Quickly is a volume of new and selected poems by Belfast singer-songwriter Andy White. As the title suggests, Andy’s poetry is fast moving.",
       "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
+      "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1496,9 +1462,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "teardown"
+        "model"
       ],
-      "primary_type": "teardown",
+      "primary_type": "model",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1508,10 +1474,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "d9c0d493c2cbc830",
-      "title": "Kostenlose Puzzles - Puzzlespiele auf TheJigsawPuzzles.com - Spiele ...",
-      "url": "https://de.thejigsawpuzzles.com/?1",
-      "summary": "Tausende kostenlose Puzzles die dich umhauen werden! Puzzle des Tages, Puzzles im Vollbildmodus und vieles mehr.",
+      "id": "3d77d632ffe29379",
+      "title": "Daniel Gonzalez Suarez (@danitechrts) - Instagram",
+      "url": "https://www.instagram.com/danitechrts/",
+      "summary": "See photos and videos from friends on Instagram, and discover other accounts you'll love.",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
@@ -1538,10 +1504,250 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "8c8e5025531565c6",
-      "title": "MacBook Air (M2, 2022) - 技術仕様 - Apple サポート (日本)",
-      "url": "https://support.apple.com/ja-jp/111867",
-      "summary": "MacBook Air (M2, 2022) - 技術仕様 キーボードとトラックパッド バックライトMagic Keyboard： 12個のファンクションキー（フルハイト）、4つの矢印キー（逆T字型配列）を含むJIS配列準拠キーボード（カスタマイズ構成オプションで米国仕様のUSキーボードを選択可能） Touch ID 環境光センサー カーソルを ...",
+      "id": "acf2f0d68d980ce2",
+      "title": "DANITE (@daniteofficial) • Instagram photos and videos",
+      "url": "https://www.instagram.com/daniteofficial/",
+      "summary": "Alien shxt!",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ae88f1f8950d3f39",
+      "title": "danite (@truly.danite) | TikTok",
+      "url": "https://www.tiktok.com/@truly.danite",
+      "summary": "danite Follow Message 81Following 79Followers 2028Likes 24 dmv 🇪🇷 ig: danite.t Videos Short dramas Reposts Favorites Liked Latest Popular Oldest 1116 12.1K 1246 1423 1511 1464 2324 1361 1578 740 604 1837 1108 1620",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ef48b166ecfa95e8",
+      "title": "Danite - Wikipedia",
+      "url": "https://en.m.wikipedia.org/wiki/Danite",
+      "summary": "After the 1838 Missouri Mormon War, the term \"Danite\" was often connected with Latter Day Saint peacekeeping, including the Nauvoo, Illinois police, the bodyguards of Joseph Smith, and the \"whistling and whittling brigades\".",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "922e80408d30a836",
+      "title": "DANITE - YouTube",
+      "url": "https://www.youtube.com/@daniteofficial",
+      "summary": "DANITE Es un proyecto musical y artístico visual de World Music, que abarca un universo de sonidos ancestrales y post-contemporáneos. Juega con los recursos visuales y sonoros, generando una ...",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4d027cd4b71195db",
+      "title": "DANITE cutr - YouTube",
+      "url": "https://www.youtube.com/@DANITE-cutr",
+      "summary": "Share your videos with friends, family, and the world",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "2fcb61738fde7da5",
+      "title": "DANITE Definition & Meaning - Merriam-Webster",
+      "url": "https://www.merriam-webster.com/dictionary/Danite",
+      "summary": "Get Word of the Day daily email! The meaning of DANITE is a member of the Hebrew tribe of Dan.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e8849b1b50358e12",
+      "title": "Danitetv (@danite.tv) | TikTok",
+      "url": "https://www.tiktok.com/@danite.tv",
+      "summary": "Danite is a Gospel Promoter/ Streamer/Videographer 🎥 4r Booking📞: 07015793129.Watch Danitetv's popular videos: \"Call and respond by ...\", \"Where this man dey a...\". Join 130.9K followers on TikTok for more 1millionviews, goviral, highlighteveryone content.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "7bea90982f8eab0f",
+      "title": "Dantes (@doaenel) / X",
+      "url": "https://x.com/doaenel",
+      "summary": "Seeing what happens to the human brain after 24 hours straight of League of Legends solo queue. Right now, I’m 1100 LP.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "2b4b414dfde6fa76",
+      "title": "Dog - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dog",
+      "summary": "The dog (Canis familiaris or Canis lupus familiaris) is a domesticated descendant of wolves. Also called the domestic dog, it was selectively bred during the Late Pleistocene by hunter-gatherers. Dogs and the gray wolf share a common ancestor. [4] Dogs were the first species to be domesticated over 14,000 years ago, before the development of agriculture, though genetic studies suggest the ...",
       "discovery_channel": "broad_web",
       "query": "smartglasses",
       "source": "Bing web RSS",
@@ -1568,10 +1774,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "12030033ec924d07",
-      "title": "MacBook Air 13-inch and MacBook Air 15-inch - Apple",
-      "url": "https://www.apple.com/macbook-air/",
-      "summary": "MacBook Air laptop with the superfast M5 chip. Lightweight, with all-day battery life. Built for AI and Apple Intelligence.",
+      "id": "0d505d22a56b63a9",
+      "title": "Dog breed - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dog_breed",
+      "summary": "Because of their adaptability and usefulness to humans, dogs are the most abundant carnivore species worldwide. [2] A dog breed will consistently produce the physical traits, movement and temperament that were developed over decades of selective breeding.",
       "discovery_channel": "broad_web",
       "query": "smartglasses",
       "source": "Bing web RSS",
@@ -1598,10 +1804,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "41ce4344147701e0",
-      "title": "MacBook Air 13‑inch and MacBook Air 15‑inch - Apple (AU)",
-      "url": "https://www.apple.com/au/macbook-air/",
-      "summary": "MacBook Air laptop with the superfast M5 chip. Lightweight, with all-day battery life. Built for AI and Apple Intelligence.",
+      "id": "5c69eb43eee13732",
+      "title": "Dog Breeds - Types Of Dogs - American Kennel Club",
+      "url": "https://www.akc.org/dog-breeds/",
+      "summary": "People have been breeding dogs since prehistoric times. The earliest dog breeders used wolves to create domestic dogs. From the beginning, humans purposefully bred dogs to perform various...",
       "discovery_channel": "broad_web",
       "query": "smartglasses",
       "source": "Bing web RSS",
@@ -1628,10 +1834,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "393bd2932f2bbcaa",
-      "title": "MacBook Air 13″ and MacBook Air 15″ - Apple (IN)",
-      "url": "https://www.apple.com/in/macbook-air/",
-      "summary": "MacBook Air laptop with the superfast M5 chip. Lightweight, with all-day battery life. Built for AI and Apple Intelligence.",
+      "id": "0b685e5c0bb6eae3",
+      "title": "Dog Breeds | Petfinder",
+      "url": "https://www.petfinder.com/dogs-and-puppies/breeds/",
+      "summary": "Explore all dog breeds and find the perfect match.",
       "discovery_channel": "broad_web",
       "query": "smartglasses",
       "source": "Bing web RSS",
@@ -1658,10 +1864,100 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "208d5e5921c9acef",
-      "title": "MANILOW: The Last Nashville Concert - Ticketmaster",
-      "url": "https://www.ticketmaster.com/manilow-the-last-nashville-concert-nashville-tennessee-03-07-2026/event/1B006427DF0BDE68",
-      "summary": "Buy MANILOW: The Last Nashville Concert tickets at the Bridgestone Arena in Nashville, TN for Mar 07, 2026 at Ticketmaster.",
+      "id": "d21ca2f23feeac95",
+      "title": "Dog | Types, Breeds, Photos, Domestication, Physical Traits, & Facts ...",
+      "url": "https://www.britannica.com/animal/dog",
+      "summary": "dog, (Canis lupus familiaris), domestic mammal of the family Canidae (order Carnivora). It is a subspecies of the gray wolf (Canis lupus) and is related to foxes and jackals. The dog is one of the two most ubiquitous and most popular domestic animals in the world (the cat is the other).",
+      "discovery_channel": "broad_web",
+      "query": "smartglasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3f629469e11bde59",
+      "title": "Dogs | Healthy Pets, Healthy People | CDC",
+      "url": "https://www.cdc.gov/healthy-pets/about/dogs.html",
+      "summary": "Dogs can have many positive effects on the lives of their owners. They influence social, emotional, and cognitive development in children, promote an active lifestyle, and provide companionship. They have also been able to detect oncoming epileptic seizures or the presence of certain cancers.",
+      "discovery_channel": "broad_web",
+      "query": "smartglasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8807c2c6590c16c2",
+      "title": "Find Your Perfect Dog from 200+ Types of Dogs - The Spruce Pets",
+      "url": "https://www.thesprucepets.com/types-of-dog-breeds-4688776",
+      "summary": "Explore 340 breeds and discover the perfect dog for your lifestyle. There are over 340 types of dog breeds, with the American Kennel Club recognizing 200 purebred dogs, divided into seven groups based on their original purpose.",
+      "discovery_channel": "broad_web",
+      "query": "smartglasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e0a8c571a715ad13",
+      "title": "Instant Cash Offer - Kelley Blue Book",
+      "url": "https://www.kbb.com/instant-cash-offer/",
+      "summary": "Trade in or sell your car with an official offer based on Kelley Blue Book® Values. Get a free offer in minutes and find out what you can get for your car today.",
       "discovery_channel": "broad_web",
       "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
@@ -1688,10 +1984,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "5c98efc6a5165664",
-      "title": "Mar 07, 2026: Barry Manilow at Bridgestone Arena Nashville, Tennessee ...",
-      "url": "https://www.concertarchives.org/concerts/barry-manilow-ce5647de-365d-4232-bcd5-cc326cd23840",
-      "summary": "Barry Manilow info along with concert photos, videos, setlists, and more.",
+      "id": "b9dc7cddc847122c",
+      "title": "Kelley Blue Book Announces 2026 Best Resale Value Award Winners",
+      "url": "https://mediaroom.kbb.com/2026-03-19-Kelley-Blue-Book-Announces-2026-Best-Resale-Value-Award-Winners",
+      "summary": "To help new-car buyers understand the importance of resale value so they can shop smart, Kelley Blue Book, a Cox Automotive brand, today announces the 2026 model-year brand, category and top 10 winners of the 24th annual Best Resale Value Awards, recognizing vehicles for their projected retained value through the initial five-year ownership period.",
       "discovery_channel": "broad_web",
       "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
@@ -1718,12 +2014,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "e31c7a4ee681fdac",
-      "title": "Material Certificates | McMaster-Carr",
-      "url": "https://www.mcmaster.com/info-certificates",
-      "summary": "Material certificates included with over 48,000 aluminum, stainless steel, and other metal alloy products. Same and Next Day Delivery.",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
+      "id": "99c26de2841b7d39",
+      "title": "Meta Platforms - 維基百科，自由的百科全書 - zh.wikipedia.org",
+      "url": "https://zh.wikipedia.org/zh-tw/Meta_Platforms",
+      "summary": "Meta Platforms, Inc. （商業名稱： Meta；舊稱 Facebook, Inc.）是一家總部位於 美國 加利福尼亞州 門洛公園 的跨國科技公司。 公司經營 Facebook 、 Instagram 、 Messenger 、 WhatsApp 與 Threads 等社交及通訊應用，並從事 虛擬實境 裝置、智慧眼鏡與 人工智慧 的研發。",
+      "discovery_channel": "broad_web+research",
+      "query": "Meta NameTag smart glasses; Meta NameTag biometrics",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1748,12 +2044,42 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "77526d9c83cee96d",
-      "title": "Materials | McMaster-Carr",
-      "url": "https://www.mcmaster.com/products/materials",
-      "summary": "Choose from our selection of materials, including steel, aluminum, and more. Same and Next Day Delivery.",
+      "id": "b0ebf2c0de46d5ac",
+      "title": "Out There | andywhite.com",
+      "url": "https://www.andywhite.com/album/out-there/",
+      "summary": "Award-winning album featuring 'James Joyce's Grave' and 'Speechless'. Copies of Out There on CD and vinyl have sold out, although cassettes are still available. However, Out There is also available as part of Andy's Studio Albums 1986–2016 twelve-CD box set, available through our web store.",
       "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3eec11eb5d61a715",
+      "title": "Quick Values | B2B KBB - Kelley Blue Book B2B",
+      "url": "https://b2b.kbb.com/solutions/quick-values/",
+      "summary": "Quick Values Kelley Blue Book’s Quick Values℠ delivers auto values that are reliable and easily accessible. The self-service site is simple to use for instant access to industry-relevant values.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1778,12 +2104,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "a96e2857c7d0ad46",
-      "title": "McMaster-Carr",
-      "url": "https://www.mcmaster.com/",
-      "summary": "McMaster-Carr is the complete source for everything in your plant. 98% of the products ordered ship from stock and deliver same or next day.",
+      "id": "9dcb9cbc1a727612",
+      "title": "Rave On Andy White | andywhite.com",
+      "url": "https://www.andywhite.com/album/rave-on-andy-white/",
+      "summary": "The album which started it all. Recorded in a field in County Antrim, Andy played Religious Persuasion on a roof in Belfast for BBC's Whistle Test, the Melody Maker headline read \"Yer Man's Brilliant\", and Andy went on the road with his acoustic guitar. Features singles 'Reality Row' and 'Vision of You'. We've run out of the CD edition, although there are vinyl copies in our web store (above ...",
       "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
+      "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1808,70 +2134,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "1f7c30d8754b1456",
-      "title": "Metals | McMaster-Carr",
-      "url": "https://www.mcmaster.com/products/metals",
-      "summary": "Choose from our selection of metals, including aluminum, steel, and more. Same and Next Day Delivery.",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "560738d4e28cab38",
-      "title": "O-Rings | McMaster-Carr",
-      "url": "https://www.mcmaster.com/products/o-rings/",
-      "summary": "Choose from our selection of oil-resistant O-rings, chemical-resistant O-rings, and more. Same and Next Day Delivery.",
-      "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "539d84d7c47dc58b",
-      "title": "PatchMaster | The Drywall Repair Specialists®",
-      "url": "https://patchmaster.com/",
-      "summary": "Choose PatchMaster for expert, efficient, and affordable drywall repairs. HOW WE DO IT? Not happy? We’re not happy! If you are not happy, we are not happy! At PatchMaster we pride ourselves on creating happy customers.",
+      "id": "3d3631dac078fe2a",
+      "title": "Roller Crimping Cereal Rye – Outcroppings: Important crop news from the ...",
+      "url": "https://blog.uvm.edu/outcropn/2024/05/28/roller-crimping-cereal-rye/",
+      "summary": "Rolling and crimping cereal rye is a strategy for cover crop termination in no-till systems, but the timing of rolling and crimping is crucial for success. Now is a good time to monitor the grow stage of your cereal rye. Rye should be rolled when plants reach anthesis (flowering).",
       "discovery_channel": "broad_web",
       "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
@@ -1886,9 +2152,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "teardown"
+        "news"
       ],
-      "primary_type": "teardown",
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1898,12 +2164,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "a1a6408dea1a94c0",
-      "title": "Puzzle des Tages Puzzles auf TheJigsawPuzzles.com",
-      "url": "https://de.thejigsawpuzzles.com/puzzle-of-the-day-jigsaw-puzzle",
-      "summary": "Puzzle des Tages free online jigsaw puzzles on TheJigsawPuzzles.com. Play full screen, enjoy Puzzle of the Day and thousands more.",
+      "id": "cadbaee451e46a6f",
+      "title": "Roller-Crimping Rye at Anthesis | Organic Squash Systems Trial",
+      "url": "https://blogs.cornell.edu/osqsys/2021/07/26/59/",
+      "summary": "Anthesis stages can be determined using using Zadok’s growth scale. We rated the rye at several spots through our field and aimed to crimp when the average Zadok stage was about 67. This would ensure that the smallest rye was at least at 61.",
       "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
+      "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1928,12 +2194,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "46cbd05475d3ad17",
-      "title": "Puzzle of the Day puzzles (page 6) on TheJigsawPuzzles.com",
-      "url": "https://thejigsawpuzzles.com/Puzzle-of-the-Day-jigsaw-puzzle?page=6",
-      "summary": "Puzzle of the Day free online jigsaw puzzles on TheJigsawPuzzles.com. Play full screen, enjoy Puzzle of the Day and thousands more.",
+      "id": "af84c55ddf7e2059",
+      "title": "Rolling Cereal Rye: Tips for Success - Cover Crop Strategies",
+      "url": "https://www.covercropstrategies.com/articles/2336-rolling-cereal-rye-tips-for-success",
+      "summary": "Success with this “organic no-till” system is dependent upon a few important factors. First and foremost is the growth stage of cereal rye at the time of termination: it must have reached anthesis, or pollen shed, in order to be effectively killed using a roller-crimper.",
       "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
+      "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1958,12 +2224,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "0a67a4b392ca0834",
-      "title": "Puzzle of the Day puzzles on TheJigsawPuzzles.com",
-      "url": "https://thejigsawpuzzles.com/puzzle-of-the-day-jigsaw-puzzle",
-      "summary": "Puzzle of the Day free online jigsaw puzzles on TheJigsawPuzzles.com. Play full screen, enjoy Puzzle of the Day and thousands more.",
+      "id": "275f098dfa22ff48",
+      "title": "Rolling Cereal Rye: Tips for Success - Guest Blog by Dana Jokela",
+      "url": "https://practicalfarmers.org/resources/articles/rolling-cereal-rye-tips-for-success-guest-blog-by-dana-jokela/",
+      "summary": "First and foremost is the growth stage of cereal rye at the time of termination: it must have reached anthesis, or pollen shed, in order to be effectively killed using a roller-crimper.",
       "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
+      "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1988,12 +2254,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "67c322a208660b2b",
-      "title": "Raw Materials | McMaster-Carr",
-      "url": "https://www.mcmaster.com/products/raw-materials/",
-      "summary": "Choose from our selection of raw materials, including aluminum, steel, and more. Same and Next Day Delivery.",
+      "id": "c2a1ca4b383ae75d",
+      "title": "Sell My Car - Kelley Blue Book",
+      "url": "https://www.kbb.com/sell-my-car/",
+      "summary": "How does Kelley Blue Book calculate the value of my car? Kelley Blue Book (KBB) delivers trusted car valuations by leveraging a powerful blend of data and analytics.",
       "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
+      "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -2018,12 +2284,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "e7600e464e90a012",
-      "title": "Screws | McMaster-Carr",
-      "url": "https://www.mcmaster.com/products/screws/",
-      "summary": "Choose from our selection of socket head screws, rounded head screws, hex head screws, and more. Same and Next Day Delivery.",
+      "id": "6fe40db99afab72c",
+      "title": "Sell Your Car with Kelley Blue Book - The Trusted Experts",
+      "url": "https://www.kbb.com/sell-your-car/",
+      "summary": "When selling your car independently or with Kelley Blue Book’s Private Seller Exchange, follow these to complete the transaction safely and smoothly.",
       "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
+      "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -2048,12 +2314,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "f9d5d63256104457",
-      "title": "Springs | McMaster-Carr",
-      "url": "https://www.mcmaster.com/products/springs/",
-      "summary": "Choose from our selection of compression springs, extension springs, and more. Same and Next Day Delivery.",
+      "id": "820be704ab0ff9b3",
+      "title": "Side-by-Side UTV Values & Pricing | Kelley Blue Book",
+      "url": "https://www.kbb.com/motorcycles/side-by-side-utv/",
+      "summary": "KBB.com has the Side-by-Side UTV values and pricing you're looking for. And with over 40 years of knowledge about motorcycle values and pricing, you can rely on Kelley Blue Book.",
       "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
+      "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -2078,10 +2344,160 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "aefa37bbe7cf43cd",
-      "title": "Take a tour of MacBook Air - Apple Support",
-      "url": "https://support.apple.com/guide/macbook-air/take-a-tour-of-macbookair-apd7e765329d/mac",
-      "summary": "Take a tour of MacBook Air Before you get started with your MacBook Air, here’s a quick introduction to its buttons, features, and ports.",
+      "id": "8581c688ff5109a0",
+      "title": "Studio Albums 1986–2016 (2016) 12 x CD - Andy White Shop",
+      "url": "https://www.andywhite.com/shop/albums/70-box-set-studio-albums-19862016.html",
+      "summary": "Studio Albums 1986–2016 - Andy White (2016) - 12 x CD Andy White's box set of the first twelve studio albums, from Rave on to Imaginary Lovers. Each album has been remastered and the sleeves redesigned as miniature record covers.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "17727cdc2e74d48f",
+      "title": "Studio Albums 1986–2016 - Andy White",
+      "url": "https://www.andywhite.com/album/studio-albums-1986-2016-box-set/",
+      "summary": "On the thirtieth anniversary of his debut Rave On Andy White’s, Studio Albums 1986–2016 collects together all twelve of Andy’s studio albums, including the new and previously-unreleased Imaginary Lovers. The albums have been remastered from the original tapes or mixes, have the original UK release track-lists, and the covers are either replicas of the vinyl sleeves, or have been ...",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "0148266009485b97",
+      "title": "Termination with Rolling and Crimping - Southern Cover Crops",
+      "url": "https://southerncovercrops.org/cover-crop-resource-guide/row-crops/coastal-plain/terminating-cover-crops/how-should-i-terminate-my-cover-crop/termination-with-rolling-and-crimping/",
+      "summary": "The optimal time to terminate small grains with a roller/crimper is at anthesis (lefthand photo) to the soft dough stage (righthand photo). Anthesis can be determined by looking for pollen-containing structures on the plants.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "86dd00f640da9012",
+      "title": "Time is a Buffalo in the Art of War - Andy White",
+      "url": "https://www.andywhite.com/album/time-is-a-buffalo-in-the-art-of-war/",
+      "summary": "Andy’s new album takes over from where his previous release The Guilty & The Innocent left off. It zooms out to come to terms with the big picture we’re all faced with — socially, politically, personally. The album’s subtitle is, “It’s our world, and this is how I see it”.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "de0e35a9b5d7b9c9",
+      "title": "Timing of Roll-Crimping a Cereal Rye Cover Crop",
+      "url": "https://practicalfarmers.org/resources/research-reports/timing-of-roll-crimping-a-cereal-rye-cover-crop/",
+      "summary": "Fred Abels, Jon Bakehouse, Keith Gorham and Kevin Veenstra investigated whether when they roll-crimp a rye cover crop (at Anthesis vs. at Grain-Filling) affected yield of soybeans no-till drilled into the rye cover crop prior to termination.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "research"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6e1e2037ecbc392f",
+      "title": "Types of Dogs: All Breeds From A-Z - A-Z Animals",
+      "url": "https://a-z-animals.com/pets/dogs/",
+      "summary": "Looking for a dog for work, sport, or play? Understand the different types of dogs to find your perfect fit.",
       "discovery_channel": "broad_web",
       "query": "smartglasses",
       "source": "Bing web RSS",
@@ -2108,10 +2524,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "36a917929aa86c4f",
-      "title": "The 10 Best Drywall Repair Contractors Near Me (with Free Estimates)",
-      "url": "https://www.thumbtack.com/k/drywall-repair/near-me",
-      "summary": "Drywall repair involves fixing holes, dents, or cracks in walls and ceilings. Local pros handle patching and smoothing to keep your home looking clean and prevent further damage. Courtney L. says, \"He was great. I was in a rush to get the ceiling and two walls done before my cabinets came.",
+      "id": "0784fed15e742e45",
+      "title": "Understanding Ideal Timing of Roller Crimping Cereal Rye Cover Crops",
+      "url": "https://www.covercropstrategies.com/articles/3219-understanding-ideal-timing-of-roller-crimping-cereal-rye-cover-crops",
+      "summary": "The cooperators chose to investigate the effect of two different roll-crimp timings (Anthesis vs. Grain-Filling) on soybean yield in this system.",
       "discovery_channel": "broad_web",
       "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
@@ -2126,9 +2542,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "teardown"
+        "news"
       ],
-      "primary_type": "teardown",
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
@@ -2138,12 +2554,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "7a25cb8877578bd5",
-      "title": "Urinary Tract Infection (UTI) in Males - Medscape",
-      "url": "https://emedicine.medscape.com/article/231574-overview",
-      "summary": "Males have a much lower incidence of urinary tract infections (UTIs) compared with females, but frequency increases with age. Most cases are considered complicated, meaning involvement beyond...",
+      "id": "0fd6d71d81b21e53",
+      "title": "What are my best options for terminating a cereal rye cover crop this ...",
+      "url": "https://blog-crop-news.extension.umn.edu/2023/04/what-are-my-best-options-for.html",
+      "summary": "Field experiments were conducted at Lamberton and Rosemount, MN, in 2022 to evaluate various mechanical and chemical options for cereal rye cover crop termination in the spring.",
       "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
+      "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -2168,225 +2584,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "9fba1504941b6751",
-      "title": "Urinary Tract Infection (UTI): Causes, Symptoms & Treatment",
-      "url": "https://my.clevelandclinic.org/health/diseases/9135-urinary-tract-infections",
-      "summary": "Urinary tract infections are very common and may affect your urethra, kidneys and bladder. Inflammation often causes changes to your pee and peeing habits, including pain around the area.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
+      "id": "0ae951070f214807",
+      "title": "formulieren.zevenaar.nl",
+      "url": "http://formulieren.zevenaar.nl/zorg-jeugd-en-inkomen",
+      "summary": "formulieren.zevenaar.nl",
+      "discovery_channel": "adjacent+community",
+      "query": "AI smart glasses real world test reddit; AI wearable camera",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "d307fb08d8e14e87",
-      "title": "Urinary Tract Infection (UTI): Symptoms, Causes, and Treatments",
-      "url": "https://www.healthline.com/health/urinary-tract-infection-adults",
-      "summary": "A urinary tract infection (UTI) is caused by microbes — usually bacteria — that infect organs in your urinary system, including the bladder, urethra, ureters, or kidneys.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "07f2e51a38f6ef8c",
-      "title": "Urine Infection In Men (UTIs): Causes, Symptoms, and Treatment - Patient",
-      "url": "https://patient.info/mens-health/urine-infection-in-men",
-      "summary": "Most urine infections in men are caused by germs (bacteria) which come from your own bowel. They cause no harm in your bowel but can cause infection if they get into other parts of your body. Some bacteria lie around your back passage (anus) after you pass a stool (faeces).",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "59cb014ed8648722",
-      "title": "UTI in Men: Causes, Symptoms, Treatment, and Prevention",
-      "url": "https://www.healthline.com/health/mens-health/uti-in-men-2",
-      "summary": "What causes UTIs in men? A UTI happens when a bacterium or virus enters your urinary tract through your urethra. For males, this is the tube that drains urine from your bladder through your penis.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "4d89a7af0fc72772",
-      "title": "UTIs in Men: Causes, Symptoms & Treatment Guide",
-      "url": "https://www.medicoverhospitals.in/articles/urinary-tract-infections-in-men",
-      "summary": "UTIs in men are usually caused by bacteria like E. coli entering through the urethra. Poor hygiene, an enlarged prostate, kidney stones, or using a catheter can raise the risk. Urinary tract infection and sex, especially anal sex, may also introduce bacteria.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "11051d6291c12a96",
-      "title": "UTIs in Men: Symptoms, Causes & Treatment - sesamecare.com",
-      "url": "https://sesamecare.com/blog/utis-in-men-what-you-need-to-know",
-      "summary": "Learn the symptoms and causes of UTIs in men, how they’re diagnosed and treated, and when to seek medical care.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "ea1d2420611a0583",
-      "title": "UTIs in Men: Symptoms, Causes & Treatment - WebMD",
-      "url": "https://www.webmd.com/men/urinary-tract-infection-in-men",
-      "summary": "The cause of a UTI in men depends heavily on age, STDs drive most cases under 50, while prostate problems take over as the leading cause after that.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "f0e6b7a7fe734cfc",
-      "title": "VVNG.com - Victor Valley News -Breaking News in the High Desert",
-      "url": "https://www.vvng.com/",
-      "summary": "At VVNG, we’re dedicated to keeping the Victor Valley informed with essential, community-driven journalism. Our newsroom works tirelessly to bring you the latest stories that matter—news that fosters awareness, engagement, and connection in the High Desert.",
-      "discovery_channel": "broad_web",
-      "query": "new smart glasses 2026",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
+      "materiality_score": 1,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -2408,15 +2614,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "a101d7c471ce8d28",
-      "title": "Welcome to MacBook Air Getting Started Guide - Apple Support",
-      "url": "https://support.apple.com/guide/macbook-air/welcome/mac",
-      "summary": "The MacBook Air Getting Started Guide provides everything you need to quickly set up and start using your new MacBook Air.",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
+      "id": "b2c1558b47b7df10",
+      "title": "Gemeente Zevenaar",
+      "url": "https://belastingen.zevenaar.nl/view/LOGIN",
+      "summary": "U bent ondernemer en ingeschreven bij de Kamer van Koophandel (KvK). Log in met eHerkenning. Meer informatie leest u op eHerkenning.nl.",
+      "discovery_channel": "adjacent+community",
+      "query": "AI smart glasses real world test reddit; AI wearable camera",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 2,
+      "materiality_score": 1,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -2426,9 +2632,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "news"
+        "community"
       ],
-      "primary_type": "news",
+      "primary_type": "community",
       "routing_targets": [
         "reject_noise"
       ],
@@ -2438,15 +2644,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "1585a985692761c9",
-      "title": "欢迎使用 MacBook Air 入门指南 - 官方 Apple 支持 (中国)",
-      "url": "https://support.apple.com/zh-cn/guide/macbook-air/welcome/mac",
-      "summary": "MacBook Air 概述 浏览 MacBook Air 妙控键盘 触控板 给电池充电 设置 Mac macOS 使用入门 设置账户 Mac 新手？ 个性化 Mac 从 Windows 转而使用 Mac？ 提示、技巧和快捷键 Mac 必备 App 无障碍功能使用入门 连接显示器和配件 连接外接显示器 连接配件 转换器和线缆 迁移、备份 ...",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
+      "id": "fec7cc3c1f290747",
+      "title": "IconViewer - Zevenaar",
+      "url": "https://kaarten.zevenaar.nl/iconviewer/index.html?website=Zevenaar",
+      "summary": "Hierboven kun je zien welke verschillende categorieën en verschillende kaarten er zijn. Je kiest een kaart door erop te klikken. Je kunt in de kaart zoeken naar een adres met de loep rechtsboven. Wil je in- of uitzoomen? Dat kan met de +knop en de -knop. Als Web-App opgestart.",
+      "discovery_channel": "adjacent+community",
+      "query": "AI smart glasses real world test reddit; AI wearable camera",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 2,
+      "materiality_score": 1,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -2456,9 +2662,130 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "tool"
+        "tool",
+        "community"
       ],
       "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "92a3b4042fd4db86",
+      "title": "KaartViewer - Menu",
+      "url": "https://kaarten.zevenaar.nl/",
+      "summary": "Inloggen Kaartviewer",
+      "discovery_channel": "adjacent+community",
+      "query": "AI smart glasses real world test reddit; AI wearable camera",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f1dcaf9416748665",
+      "title": "Openforms - formulieren-test.zevenaar.nl",
+      "url": "https://formulieren-test.zevenaar.nl/test-prefill-personen/overzicht",
+      "summary": "We gebruiken cookies om onze website en dienstverlening te verbeteren. U kunt hier uw voorkeurenbeheren. Alles toestaan Alles weigeren",
+      "discovery_channel": "adjacent+community",
+      "query": "AI smart glasses real world test reddit; AI wearable camera",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "15b2f9a6c84f6f7a",
+      "title": "Proclaimer - Gemeente Zevenaar",
+      "url": "https://www.zevenaar.nl/proclaimer",
+      "summary": "Dit is de officiële website van de gemeente Zevenaar. De gemeente Zevenaar is verantwoordelijk voor de inhoud van deze website, en doet er alles aan deze actueel en juist te houden. Kom je toch iets tegen dat niet correct is of verouderd, neem dan contact met ons op.",
+      "discovery_channel": "adjacent+community",
+      "query": "AI smart glasses real world test reddit; AI wearable camera",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a460256c1d4e731d",
+      "title": "www.zevenaar.nl",
+      "url": "http://www.zevenaar.nl/lentebad/instructiebad_42269/",
+      "summary": "/lentebad/instructiebad_42269",
+      "discovery_channel": "adjacent+community",
+      "query": "AI smart glasses real world test reddit; AI wearable camera",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
       "routing_targets": [
         "reject_noise"
       ],
