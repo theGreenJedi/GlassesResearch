@@ -1,25 +1,26 @@
 # Question Discovery — Latest
 
-Generated: **2026-12-20T15:43:01+00:00**
+Generated: **2026-12-21T19:51:06+00:00**
 
 - Published evidence-backed answers: **234** (minimum **1000**, no ceiling)
 - Remaining to minimum: **766**
-- Canonical registry size: **424** (not the published count)
-- Unanswered research candidates: **128**
-- Observations this run: **47**
-- New distinct questions: **1**
+- Canonical registry size: **426** (not the published count)
+- Unanswered research candidates: **130**
+- Observations this run: **49**
+- New distinct questions: **2**
 
 ## Source health
 
-- github_issues: ok — 26 observations
+- github_issues: ok — 29 observations
 - stackexchange: ok — 20 observations
 - reddit_rss: unavailable — all Reddit RSS feeds failed: https://www.reddit.com/r/smartglasses/new/.rss?limit=100: 404 Client Error: Not Found for url: https://www.reddit.com/r/smartglasses/new/.rss?limit=100
-- google_search_console: ok — 1 observations
+- google_search_console: ok — 0 observations
 - approved_feed: ok — 0 observations
 
 ## New questions
 
-- **Q-000424** — rby camera glasses or a drone, would an optional offline lookup of the venue's own published policy (for example, whether a museum, gym, campus, or park actually bans camera glasses or drones) be useful context for users?
+- **Q-000425** — DAT iOS 1.2.0: no Wi-Fi Aware pairing ever starts on Ray-Ban Meta Gen 1 (iOS 26.7.3), the SDK goes straight to the hotspot; and does Wi-Fi Aware raise the stream bitrate?
+- **Q-000426** — Is Wi-Fi Aware streaming supported on Ray-Ban Meta Gen 1, or only on newer glasses?
 
 ## Research queue (first 20)
 
