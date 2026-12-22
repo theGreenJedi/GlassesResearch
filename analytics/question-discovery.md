@@ -1,13 +1,13 @@
 # Question Discovery — Latest
 
-Generated: **2026-12-21T19:51:06+00:00**
+Generated: **2026-12-22T17:35:50+00:00**
 
 - Published evidence-backed answers: **234** (minimum **1000**, no ceiling)
 - Remaining to minimum: **766**
-- Canonical registry size: **426** (not the published count)
-- Unanswered research candidates: **130**
+- Canonical registry size: **427** (not the published count)
+- Unanswered research candidates: **131**
 - Observations this run: **49**
-- New distinct questions: **2**
+- New distinct questions: **1**
 
 ## Source health
 
@@ -19,8 +19,7 @@ Generated: **2026-12-21T19:51:06+00:00**
 
 ## New questions
 
-- **Q-000425** — DAT iOS 1.2.0: no Wi-Fi Aware pairing ever starts on Ray-Ban Meta Gen 1 (iOS 26.7.3), the SDK goes straight to the hotspot; and does Wi-Fi Aware raise the stream bitrate?
-- **Q-000426** — Is Wi-Fi Aware streaming supported on Ray-Ban Meta Gen 1, or only on newer glasses?
+- **Q-000427** — Could you please add ChatGPT support for the second-generation Xiaomi AI Glasses Pro?
 
 ## Research queue (first 20)
 
