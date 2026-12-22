@@ -1,27 +1,36 @@
 {
   "schema": 3,
-  "discovered_utc": "2026-12-22T19:28:14.146826+00:00",
-  "candidate_count": 1,
-  "precision_rejected_count": 228,
+  "discovered_utc": "2026-12-22T22:51:43.801145+00:00",
+  "candidate_count": 2,
+  "precision_rejected_count": 214,
   "relationship_counts": {
     "direct": 0,
     "enabling": 0,
-    "adjacent": 1,
+    "adjacent": 2,
     "speculative": 0,
     "irrelevant": 0
   },
   "type_counts": {
-    "optics": 1,
-    "policy": 1
+    "tool": 1,
+    "sdk": 1,
+    "rumor": 1
   },
   "routing_counts": {
-    "adjacent_radar": 1,
-    "policy_privacy": 1,
-    "research_news_review": 1,
-    "research_optics": 1
+    "adjacent_radar": 2,
+    "development_hacking": 1,
+    "research_news_review": 2,
+    "watching": 1
   },
   "publication_policy": "discover broadly, classify, triage, verify, route, then publish; collection never authorizes publication",
   "collector_errors": [
+    {
+      "url": "https://news.google.com/rss/search?q=AI%20glasses+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=smart%20glasses%20privacy+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
     {
       "url": "https://brilliant.xyz/blog",
       "error": "HTTP Error 404: Not Found"
@@ -29,17 +38,17 @@
   ],
   "candidates": [
     {
-      "id": "2cbbe5f8ab89b94c",
-      "title": "Motorola’s Moto AI Pin surfaces in two colors with an automatic lens cover for privacy - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtVm1ibmNDeGtEcGI4MVhRR29iTVFUUE5nY2VCYl9sYVVjY3lfcGptcDFIN2FCa183R3ZzYVc3cWFLTmZLNkRTOXFBMm5SaGpxWmpwMTFkanNjUXN6ZkQ5Q1JCOWU4X2FGUEE?oc=5",
-      "source": "Google News: AI wearable camera",
-      "source_lane": "adjacent_hci",
-      "published": "Tue, 22 Dec 2026 17:56:00 GMT",
-      "summary": "Motorola’s Moto AI Pin surfaces in two colors with an automatic lens cover for privacy Android Authority",
+      "id": "8d05ce8b080437da",
+      "title": "Android XR Catalyst Program Showcases Apps - App Developer Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeTNGWlR1Rlc4c0lVSll6VzVpdE1kbzJIRmx4dVZmS1pQRzN5WEtJS00zZWNMaDNiV1BFWGc1MlE5UlFCNEloaU5XcHc0bllBb1pRLWNzZndMTm9DTS1vX2tvczBuWEFCRzBmdWFpYXpiRXh1YVhvUGpMcVpqM1k5QXFR?oc=5",
+      "source": "Google News: AR glasses",
+      "source_lane": "core_glasses",
+      "published": "Tue, 22 Dec 2026 22:00:47 GMT",
+      "summary": "Android XR Catalyst Program Showcases Apps App Developer Magazine",
       "materiality_score": 2,
       "keyword_hits": [
-        "ai",
-        "privacy"
+        "android xr",
+        "developer"
       ],
       "status": "candidate",
       "evidence_class": "secondary",
@@ -48,14 +57,48 @@
       "attribution_required": false,
       "relationship": "adjacent",
       "content_types": [
-        "optics",
-        "policy"
+        "tool",
+        "sdk"
       ],
-      "primary_type": "optics",
+      "primary_type": "tool",
       "routing_targets": [
         "research_news_review",
-        "research_optics",
-        "policy_privacy",
+        "development_hacking",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "disposition": "collected",
+      "site_action": "none_pending_editorial_review",
+      "institution_test": "review durability"
+    },
+    {
+      "id": "31dabc4c29f9d6db",
+      "title": "Leaked Motorola Moto AI Pin uses a physical cover to block the camera - 9to5Google",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcU01eC1sME5kcnNFQndnNklFc042azdkM2ZObTRKYjkyZnhhcUY4LTNZSFZGdS1lbTFwb1phaXV6VDBYLWMtRnpxcy1QNjZKU3QyNWxpSnV2bEVCU2EwV0pSNXJ3R2JaQ1ZYNlJpdzZOcmU4VHZ4NTBCV0h4SFM4OEdFcmVrbkVkeUhoMXl0VmxTbGJDY0s4NnJqUU42Sk1GQlNJeXItUDUtZGVka0xQRFcxbVdDdEc2aTFGT3FaWE5QUQ?oc=5",
+      "source": "Google News: Android XR wearable",
+      "source_lane": "adjacent_hci",
+      "published": "Tue, 22 Dec 2026 16:58:00 GMT",
+      "summary": "Leaked Motorola Moto AI Pin uses a physical cover to block the camera 9to5Google",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "ai",
+        "camera"
+      ],
+      "status": "candidate",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "rumor"
+      ],
+      "primary_type": "rumor",
+      "routing_targets": [
+        "research_news_review",
+        "watching",
         "adjacent_radar"
       ],
       "triage_priority": "low",
