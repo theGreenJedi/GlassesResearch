@@ -1,14 +1,14 @@
 # GlassesResearch Analytics — Latest
 
-Generated automatically: **2026-12-22T13:30:39+00:00**
+Generated automatically: **2026-12-23T13:08:09+00:00**
 
 > **Interpretation rule:** Google Search Console measures search discovery; Cloudflare Web Analytics/RUM measures browser-side page loads; Cloudflare HTTP edge traffic is infrastructure traffic and must not be treated as a count of human readers.
 
 ## Executive summary
 
-- **Google, latest final 7 days (2026-12-14 → 2026-12-20):** 28 impressions, 1 clicks, 3.57% CTR, average position 27.1.
-- **7-day change:** impressions -66.7%; clicks n/a.
-- **Rolling 28 days:** 244 impressions, 1 clicks, 0.41% CTR, average position 58.5.
+- **Google, latest final 7 days (2026-12-15 → 2026-12-21):** 31 impressions, 1 clicks, 3.23% CTR, average position 11.0.
+- **7-day change:** impressions -65.2%; clicks n/a.
+- **Rolling 28 days:** 236 impressions, 1 clicks, 0.42% CTR, average position 57.7.
 - **Milestone:** organic Google clicks appeared after a previous zero-click week.
 
 ## Practical Answers — search discovery
@@ -26,10 +26,7 @@ _No rows yet._
 | Item | Clicks | Impressions | CTR | Position |
 |---|---:|---:|---:|---:|
 | iristick.g3 | 1 | 1 | 100.00% | 30.0 |
-| eye tracking smart glasses | 0 | 2 | 0.00% | 90.5 |
-| multimodal ai glasses | 0 | 1 | 0.00% | 96.0 |
 | open source smart glasses | 0 | 1 | 0.00% | 95.0 |
-| smart glasses eye tracking | 0 | 2 | 0.00% | 84.0 |
 
 ## Google — top pages
 
@@ -37,30 +34,30 @@ _No rows yet._
 |---|---:|---:|---:|---:|
 | https://glassesresearch.org/models/catalog/gls-0119/ | 1 | 1 | 100.00% | 30.0 |
 | http://glassesresearch.org/ | 0 | 1 | 0.00% | 1.0 |
-| https://glassesresearch.org/docs/ABOUT/ | 0 | 1 | 0.00% | 1.0 |
+| https://glassesresearch.org/ | 0 | 1 | 0.00% | 4.0 |
+| https://glassesresearch.org/docs/ABOUT/ | 0 | 2 | 0.00% | 1.5 |
 | https://glassesresearch.org/docs/COMPARISON_ENGINE/ | 0 | 5 | 0.00% | 5.6 |
-| https://glassesresearch.org/docs/TOOLS/ | 0 | 1 | 0.00% | 1.0 |
-| https://glassesresearch.org/docs/community-research/cyanbridge/ | 0 | 2 | 0.00% | 5.0 |
-| https://glassesresearch.org/docs/faq/ | 0 | 1 | 0.00% | 1.0 |
-| https://glassesresearch.org/guides/open-source-smart-glasses/ | 0 | 1 | 0.00% | 95.0 |
-| https://glassesresearch.org/hacking/ | 0 | 1 | 0.00% | 87.0 |
-| https://glassesresearch.org/hacking/OPEN_HACKING_RESOURCE_LEDGER/ | 0 | 1 | 0.00% | 1.0 |
+| https://glassesresearch.org/docs/EVENTS/ | 0 | 1 | 0.00% | 8.0 |
+| https://glassesresearch.org/docs/FEEDS/ | 0 | 1 | 0.00% | 3.0 |
+| https://glassesresearch.org/docs/OPEN_RESEARCH/ | 0 | 1 | 0.00% | 6.0 |
+| https://glassesresearch.org/docs/RESEARCH_NEWS/ | 0 | 1 | 0.00% | 5.0 |
+| https://glassesresearch.org/docs/TOOLS/ | 0 | 2 | 0.00% | 4.0 |
 
 ## Cloudflare Web Analytics — browser traffic
 
-- Rolling 24h: **32 browser pageviews**, **19 RUM visits**.
-- Rolling 7d: **600 browser pageviews**, **300 RUM visits**.
+- Rolling 24h: **20 browser pageviews**, **13 RUM visits**.
+- Rolling 7d: **182 browser pageviews**, **131 RUM visits**.
 - Browser-side RUM is the preferred Cloudflare signal for readership; it is still not a unique-person count.
 
 ### Paths readers are finding — rolling 7 days
 
 | Destination | Observed browser pageviews |
 |---|---:|
-| Practical Answers | 200 |
+| Practical Answers | 6 |
 | Buying and use-case guides | 0 |
-| Model research | 100 |
-| Find & Compare | 0 |
-| Follow verified work | 0 |
+| Model research | 21 |
+| Find & Compare | 9 |
+| Follow verified work | 2 |
 
 These are minimum counts from RUM's returned popular paths, **not a session funnel** or proof a reader moved between pages. Cloudflare Web Analytics does not provide custom journey events; do not invent conversion rates.
 
@@ -68,47 +65,46 @@ These are minimum counts from RUM's returned popular paths, **not a session funn
 
 | Path | Pageviews | RUM visits |
 |---|---:|---:|
-| / | 7 | 5 |
-| /hacking/OPEN_HACKING_RESOURCE_LEDGER/ | 2 | 2 |
-| /guides/offline-smart-glasses/ | 1 | 0 |
-| /models/catalog/gls-0025/ | 1 | 0 |
-| /models/QwenGlasses/ | 1 | 1 |
-| /docs/ABOUT/ | 1 | 1 |
+| / | 3 | 3 |
+| /models/catalog/gls-0171/ | 2 | 2 |
+| /models/catalog/ | 2 | 0 |
+| /research/finder-zero-count-audit-2026-08-28 | 1 | 1 |
+| /docs/TECHNOLOGY_PRIMERS/ | 1 | 1 |
+| /models/catalog/gls-0004/ | 1 | 0 |
 | /docs/INDUSTRY_TIMELINE/ | 1 | 1 |
-| /models/catalog/gls-0006/ | 1 | 0 |
-| /docs/faq/06-ai-cameras-audio/ | 1 | 1 |
 | /docs/COMPARISON_ENGINE/ | 1 | 0 |
+| /resources/COMMUNITY_AND_DEVELOPMENT/ | 1 | 1 |
+| /models/catalog/gls-0173/ | 1 | 0 |
 
 ### Top referrers — rolling 24h
 
 | Referrer | Pageviews | RUM visits |
 |---|---:|---:|
-| (direct / none) | 15 | 15 |
-| glassesresearch.org | 13 | 0 |
-| www.google.com | 2 | 2 |
+| (direct / none) | 10 | 10 |
+| glassesresearch.org | 7 | 0 |
+| www.bing.com | 2 | 2 |
 | chatgpt.com | 1 | 1 |
-| www.bing.com | 1 | 1 |
 
 ## Cloudflare edge traffic
 
-- Rolling 24h: **17,619 requests**, **2,605 HTTP visits**, **286.4 MB** served.
-- Rolling 7d: **109,932 requests**, **23,293 HTTP visits**, **1826.6 MB** served.
+- Rolling 24h: **12,738 requests**, **3,707 HTTP visits**, **189.5 MB** served.
+- Rolling 7d: **106,225 requests**, **23,127 HTTP visits**, **1740.6 MB** served.
 - These figures can contain bots, scanners, crawlers and owner/development traffic; do **not** equate them with unique human readers.
 
 ### Top countries by request count — rolling 24h
 
 | Country | Requests | HTTP visits |
 |---|---:|---:|
-| US | 10,670 | 2,146 |
-| SG | 1,897 | 32 |
-| GB | 585 | 12 |
-| JP | 446 | 9 |
-| MX | 417 | 14 |
-| CN | 406 | 18 |
-| CO | 353 | 4 |
-| CA | 347 | 71 |
-| IN | 291 | 12 |
-| NL | 278 | 9 |
+| US | 7,138 | 2,119 |
+| FR | 1,572 | 1,196 |
+| SG | 827 | 6 |
+| JP | 509 | 13 |
+| MX | 443 | 21 |
+| GB | 343 | 9 |
+| NL | 328 | 11 |
+| FI | 233 | 1 |
+| CO | 157 | 1 |
+| CN | 150 | 4 |
 
 ## What to watch
 
