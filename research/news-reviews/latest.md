@@ -1,20 +1,20 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-22T22:53:03.032826+00:00`
+Generated: `2026-12-23T00:35:45.736766+00:00`
 
-- Intake files inspected: **159**
-- Candidates retained in this review window/history: **5336**
+- Intake files inspected: **161**
+- Candidates retained in this review window/history: **5415**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 1140
+- `adjacent_radar`: 1179
 - `catalog_review`: 12
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 592
-- `rejected_noise`: 3492
-- `source_review`: 34
+- `needs_editorial_verification`: 564
+- `rejected_noise`: 3529
+- `source_review`: 65
 - `watching`: 62
 
 ## Action queue
@@ -22,7 +22,6 @@ Generated: `2026-12-22T22:53:03.032826+00:00`
 | Priority | State | Relationship | Candidate | Source check | Routes |
 |---|---|---|---|---|---|
 | high | needs_editorial_verification | direct | [CyanBridge v2.6.1](https://github.com/FerSaiyan/Alternative-HeyCyan-App-and-SDK/releases/tag/v2.6.1) | reachable (200) | research_news_review, development_hacking |
-| high | needs_editorial_verification | direct | [Xiaomi AI Glasses Pro Launch with 4K Video and Eye Tracking - Geeky Gadgets](https://news.google.com/rss/articles/CBMia0FVX3lxTFBQY2tsTUFuNUlGSXdMYXR6aGFxdEUzczVESnVBMlpVdEc2VW1qZ3MxUzlFLUdFYlJIVXUyMTlNQldNTmxYemIyREs0U0lGNDNKaVhWWUxHd0l4ak0zRVFVRXNLeHUyUGlFaWpz?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence |
 | high | needs_editorial_verification | direct | [Xiaomi AI Glasses Pro Launch With 4K Video And Eye Tracking, But India Is Still Waiting - Smartprix](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMFdwdWJpb1pLUWppY1oyUFdCWjFyWC1Udzg2Nnd2QldXRWdYZ1lySDR2clZTTTZWalZ1bENFY1EwbjdmQW9nRU9ZSlN3NWllek9nc0h5Z29qYmlZT2x4ZmV3MnEybVJHRnhXWWdkbWZxSnJnWG52U1MyRG02SXZvOXZhSWFFUklWTGV5em1pdXU2cDZtWXJsdGJfeE9wWURfM294dW9zakpkQVZMRDJGMTdzcXVrSDhUNENv?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence |
 | high | needs_editorial_verification | direct | [[After Using It] Samsung AI Glasses Launch in 10 Days …From interpretation and translation to filming, we handle it all - 뉴스웍스](https://news.google.com/rss/articles/CBMibEFVX3lxTFBXVFRIU0hpbHZfSlZlNW5Xd2h1NUFvaG1BVFgwdTBIS0lkdC1WMHZPQ081NkQyYlRQcTRDVnJicWJqeERXWk5fdGRodVBacWNRYmRyVkk4dU4tUEp3aUNDUG5lTjBTQndfTEhFSA?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Android XR “XREAL AURA” December 2026 Update Released - jetstream.blog](https://news.google.com/rss/articles/CBMiakFVX3lxTE13U2NGQVFtTTJvQVVzTG03YkdkRF9JMmdGdlU5X1RyVW0yZTFqWkRGakY0ZFc3dHVmYWczRjRVWFlHb1NKREw4OW00SXVHVDM5WFQ0NDFrRnVvOV84OGtISG94VGFrNEJxSFE?oc=5) | reachable (200) | research_news_review, model_catalog_review |
@@ -271,6 +270,7 @@ Generated: `2026-12-22T22:53:03.032826+00:00`
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2221](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2221) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2222](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2222) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2223](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2223) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2224](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2224) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 
 ## Meaning of states
 
