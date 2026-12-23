@@ -1,39 +1,42 @@
 {
   "schema": 3,
-  "discovered_utc": "2026-12-23T21:24:16.292997+00:00",
-  "candidate_count": 8,
-  "precision_rejected_count": 223,
+  "discovered_utc": "2026-12-23T22:05:28.694809+00:00",
+  "candidate_count": 2,
+  "precision_rejected_count": 212,
   "relationship_counts": {
-    "direct": 4,
+    "direct": 0,
     "enabling": 0,
-    "adjacent": 3,
-    "speculative": 1,
+    "adjacent": 0,
+    "speculative": 2,
     "irrelevant": 0
   },
   "type_counts": {
     "model": 2,
-    "review": 1,
-    "news": 1,
-    "tool": 2,
-    "sdk": 2,
-    "optics": 1,
-    "policy": 4,
-    "community": 2,
-    "rumor": 3
+    "rumor": 2
   },
   "routing_counts": {
-    "adjacent_radar": 3,
-    "community_evidence_review": 2,
-    "development_hacking": 2,
     "model_catalog_review": 2,
-    "policy_privacy": 4,
-    "report_card_evidence": 1,
-    "research_news_review": 8,
-    "research_optics": 1,
-    "watching": 3
+    "research_news_review": 2,
+    "watching": 2
   },
   "publication_policy": "discover broadly, classify, triage, verify, route, then publish; collection never authorizes publication",
   "collector_errors": [
+    {
+      "url": "https://news.google.com/rss/search?q=smart%20glasses%20rumor+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=HeyCyan%20glasses+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=RayNeo%20glasses+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=Lucyd%20glasses+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
     {
       "url": "https://brilliant.xyz/blog",
       "error": "HTTP Error 404: Not Found"
@@ -41,101 +44,17 @@
   ],
   "candidates": [
     {
-      "id": "a5277810afb2de22",
-      "title": "Mentra 3.6.0-dev.2271",
-      "url": "https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2271",
-      "source": "direct-feed",
-      "source_lane": "research_radar",
-      "published": "2026-12-23T17:53:42Z",
-      "summary": "Mentra 3.6.0-dev.2271 — development build. Mentra App downloads Android phone APK — install the Mentra App Android App Bundle (AAB) Install on iPhone / share install link macOS ZIP — registered Apple Silicon Macs Glasses and developer downloads Mentra Live glasses APK (ASG) Glasses OTA manifest Mentra Engine package Mentra Bluetooth SDK for iOS Release manifest and SHA-256 checksums Bluetooth example apps React Native example APK Native Android example APK React Native ElevenLabs audio example APK Native iOS example IPA (unsigned) Source: 6b55bdc . Downloads are hosted on Mentra's artifact CDN.",
-      "materiality_score": 6,
-      "keyword_hits": [
-        "bluetooth",
-        "developer",
-        "release",
-        "sdk"
-      ],
-      "status": "candidate",
-      "evidence_class": "primary_artifact",
-      "delegated_action": "record_attributed_evidence",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "direct",
-      "content_types": [
-        "model",
-        "tool",
-        "sdk",
-        "community"
-      ],
-      "primary_type": "model",
-      "routing_targets": [
-        "research_news_review",
-        "model_catalog_review",
-        "development_hacking",
-        "community_evidence_review"
-      ],
-      "triage_priority": "high",
-      "publication_eligible": true,
-      "publication_gate_reason": "known smart-glasses source",
-      "disposition": "collected",
-      "site_action": "none_pending_editorial_review",
-      "institution_test": "likely durable"
-    },
-    {
-      "id": "b2378b407f937746",
-      "title": "Mentra 3.6.0-dev.2272",
-      "url": "https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2272",
-      "source": "direct-feed",
-      "source_lane": "research_radar",
-      "published": "2026-12-23T19:54:30Z",
-      "summary": "Mentra 3.6.0-dev.2272 — development build. Mentra App downloads Android phone APK — install the Mentra App Android App Bundle (AAB) Install on iPhone / share install link macOS ZIP — registered Apple Silicon Macs Glasses and developer downloads Mentra Live glasses APK (ASG) Glasses OTA manifest Mentra Engine package Mentra Bluetooth SDK for iOS Release manifest and SHA-256 checksums Bluetooth example apps React Native example APK Native Android example APK React Native ElevenLabs audio example APK Native iOS example IPA (unsigned) Source: 6e5719c . Downloads are hosted on Mentra's artifact CDN.",
-      "materiality_score": 6,
-      "keyword_hits": [
-        "bluetooth",
-        "developer",
-        "release",
-        "sdk"
-      ],
-      "status": "candidate",
-      "evidence_class": "primary_artifact",
-      "delegated_action": "record_attributed_evidence",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "direct",
-      "content_types": [
-        "model",
-        "tool",
-        "sdk",
-        "community"
-      ],
-      "primary_type": "model",
-      "routing_targets": [
-        "research_news_review",
-        "model_catalog_review",
-        "development_hacking",
-        "community_evidence_review"
-      ],
-      "triage_priority": "high",
-      "publication_eligible": true,
-      "publication_gate_reason": "known smart-glasses source",
-      "disposition": "collected",
-      "site_action": "none_pending_editorial_review",
-      "institution_test": "likely durable"
-    },
-    {
-      "id": "600fba8d09a94d6f",
-      "title": "Leaked Moto AI Pin Pairs Qira Assistant With a 16MP 4K Camera - and an Automatic Mechanical Privacy Cover - Gadget Review",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWFk1S1ZRNjhveVhlSjd2eG1oeE1ZQUZEUVVsZjRtQ3NPY3kwRENSWDZPLVZwY1FkTnlBZE1SaDJJS044d1BWcGR2dHFtRi1ILUVTbDZkLUhtZVR5aWU4Z1FYSnM2eHJuUkY5THc3Nk0xLU9JTTZuTnM3RUU1d0poS2ZZTFY5T0Z5U3hLNGdrTzhIYmhwazNwUkRmb21Pb2l5cnBybTMxb1ctVHFyMjBuLVpnd191RUdRWjFCSVZxWDlxdzdTNWFERFV0QlM?oc=5",
-      "source": "Google News: smart glasses review",
+      "id": "e5242f1082351733",
+      "title": "Apple may launch smart glasses and camera-equipped AirPods in 2027 - WION",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOREttRHpocWpIbDg0bi1vNE1nanE1VktqNFBwWEpEMmhValhlOTNWR3daOG9MMGJUWXVJNHpQWk9uVEptakdpdzk5UlBnaFdOUkJPSHVQa194OXRZZHRsdlRBMVJNcGdxSEl2MGFUOTlxa3J0cEd2U3FmZHFjZDladlhqQWhoQk1pdldLQjYzajQ3QTVtSUtQWGdCdmpCVndaR0xiRF9TNWo1bDY1UFM3SnkwNTlUUdIBuwFBVV95cUxOVWJzdE94M0hBa1hEVGhLcWN0bzR0emtOOFprYXpWZkhVS290T0pYc3ZxaU9wM2UzV3JtOE1wZDJrVTlhV2FqdmZaRGZsLTlGM0xPUlk4aUdjNWl1a3k2U09NVWhsTDRSM0NrOWlZRWpDdklKY2ZiVG1GOEdwel93RzVld3JSNW93ZGdiSFZqMXY3TFEwTDZGV3ZHdmctWDJvNVNncV93WUJxYVFHUHVHY1JMaFJLZmVzVG9n?oc=5",
+      "source": "Google News: smart glasses",
       "source_lane": "core_glasses",
-      "published": "Wed, 23 Dec 2026 19:52:14 GMT",
-      "summary": "Leaked Moto AI Pin Pairs Qira Assistant With a 16MP 4K Camera - and an Automatic Mechanical Privacy Cover Gadget Review",
-      "materiality_score": 4,
+      "published": "Wed, 23 Dec 2026 16:58:00 GMT",
+      "summary": "Apple may launch smart glasses and camera-equipped AirPods in 2027 WION",
+      "materiality_score": 5,
       "keyword_hits": [
-        "ai",
         "camera",
-        "privacy",
-        "review"
+        "launch"
       ],
       "status": "candidate",
       "evidence_class": "secondary",
@@ -144,200 +63,56 @@
       "attribution_required": false,
       "relationship": "speculative",
       "content_types": [
-        "review",
-        "policy",
+        "model",
         "rumor"
       ],
-      "primary_type": "review",
+      "primary_type": "model",
       "routing_targets": [
         "research_news_review",
         "watching",
-        "report_card_evidence",
-        "policy_privacy"
+        "model_catalog_review"
       ],
       "triage_priority": "normal",
       "publication_eligible": false,
-      "publication_gate_reason": "future/rumor signals: leaked",
+      "publication_gate_reason": "future/rumor signals: may launch",
       "disposition": "collected",
       "site_action": "none_pending_editorial_review",
-      "institution_test": "review durability"
+      "institution_test": "likely durable"
     },
     {
-      "id": "3c969ddc117d12e5",
-      "title": "Meta smart AI glasses could face Dutch ban over privacy concerns - Global News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16bVpUWW5CYVROVklBTGR3V2hPak14ZHFPRDZHRk55UmpNd0lBTlg1dzBsV09JYXRMMF9OdVdOSXFwZnR4b1lsMkhPNTZOdkF6ZjNKUDMxZmtxMEJQTWJ4NEpJZm9CdkNJTnR4OGw0OElIT1IzdnI0akpKeXNtWVU?oc=5",
-      "source": "Google News: smart glasses security",
+      "id": "e0343ee648723a78",
+      "title": "Apple expected to launch 18 new products in 2027 - TechTimes Vietnam",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR0Rkd2hOZmoyTE1sbS1TYms1U21SZi1USkVVZGZTUnpZcnVvU3l1eDN1b0M1V1otNnlxX1ptZnBobkRsdzQxNVdmTmUyc0NMZkRpMVNCOGEwWWRBWDhDc2RCS0dEZG14b0hsbW5HcWZqUHJkV1JHTkMwcTBkcXVuampIMy1MNF91ZDZ3RlVxYWkyR2NYNk5xU2J6dHFyMDJPNHVnRm1R?oc=5",
+      "source": "Google News: new smart glasses",
       "source_lane": "core_glasses",
-      "published": "Wed, 23 Dec 2026 14:40:01 GMT",
-      "summary": "Meta smart AI glasses could face Dutch ban over privacy concerns Global News",
-      "materiality_score": 2,
+      "published": "Wed, 23 Dec 2026 13:35:03 GMT",
+      "summary": "Apple expected to launch 18 new products in 2027 TechTimes Vietnam",
+      "materiality_score": 4,
       "keyword_hits": [
-        "ai",
-        "privacy"
+        "launch"
       ],
       "status": "candidate",
       "evidence_class": "secondary",
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "direct",
+      "relationship": "speculative",
       "content_types": [
-        "policy"
-      ],
-      "primary_type": "policy",
-      "routing_targets": [
-        "research_news_review",
-        "policy_privacy"
-      ],
-      "triage_priority": "normal",
-      "publication_eligible": true,
-      "publication_gate_reason": "explicit smart-glasses/eyewear signals: ai glasses",
-      "disposition": "collected",
-      "site_action": "none_pending_editorial_review",
-      "institution_test": "review durability"
-    },
-    {
-      "id": "bc55c09bc14c580a",
-      "title": "Meta’s AI Glasses Face a Dutch Ban as Privacy Fight Widens - Periskopi",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVHNtX2s4OFkxWnhhZV83OU84OEpfYUpucnJJcDd0bUFSTnUzOWRSNTRDYUw4RElCVEhuY2g3a1gtdmZ5ODBFV01Cb0NFSzVRUDQyeEtDYktuZkhSeFhyOWRqQmhoaWVLV2tXMXFVaGhLV016cDBmWnRObmR3R2ZLRUF6SQ?oc=5",
-      "source": "Google News: smart glasses privacy",
-      "source_lane": "core_glasses",
-      "published": "Wed, 23 Dec 2026 14:50:28 GMT",
-      "summary": "Meta’s AI Glasses Face a Dutch Ban as Privacy Fight Widens Periskopi",
-      "materiality_score": 2,
-      "keyword_hits": [
-        "ai",
-        "privacy"
-      ],
-      "status": "candidate",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "direct",
-      "content_types": [
-        "policy"
-      ],
-      "primary_type": "policy",
-      "routing_targets": [
-        "research_news_review",
-        "policy_privacy"
-      ],
-      "triage_priority": "normal",
-      "publication_eligible": true,
-      "publication_gate_reason": "explicit smart-glasses/eyewear signals: ai glasses",
-      "disposition": "collected",
-      "site_action": "none_pending_editorial_review",
-      "institution_test": "review durability"
-    },
-    {
-      "id": "ad3e22bd9e658910",
-      "title": "Leaked Moto AI Pin Pairs Qira Assistant With a 16MP 4K Camera – and an Automatic Mechanical Privacy Cover - Yahoo Tech",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQVBXOTFlVktQaW4yb3o5aTRvNW9pNEROYkVCdHhTb1p3d3hJalVqZnJKWE1JZFh1OEdRcEpjRlFOUFNfSFVuUkdfSjVZQllfeHUzbEFLb3E5bFdMbmlnbktzemQzSzBKc0M2Z3RUN1pGazBzZW54TV84NFRNUE81R2NGMHF4T2Zy?oc=5",
-      "source": "Google News: AI wearable camera",
-      "source_lane": "adjacent_hci",
-      "published": "Wed, 23 Dec 2026 19:52:14 GMT",
-      "summary": "Leaked Moto AI Pin Pairs Qira Assistant With a 16MP 4K Camera – and an Automatic Mechanical Privacy Cover Yahoo Tech",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "ai",
-        "camera",
-        "privacy"
-      ],
-      "status": "candidate",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "policy",
+        "model",
         "rumor"
       ],
-      "primary_type": "policy",
+      "primary_type": "model",
       "routing_targets": [
         "research_news_review",
         "watching",
-        "policy_privacy",
-        "adjacent_radar"
+        "model_catalog_review"
       ],
-      "triage_priority": "low",
+      "triage_priority": "normal",
       "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "publication_gate_reason": "future/rumor signals: expected to",
       "disposition": "collected",
       "site_action": "none_pending_editorial_review",
-      "institution_test": "review durability"
-    },
-    {
-      "id": "9a3842f799b06e94",
-      "title": "Motorola's AI Pin is back with an automatic camera cover. Can it work? - Yahoo Tech",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc3ZNdVBqWXFCVm5ZVHItaWNtQlFxaDc5eVV5SnA4RzIwVV9hZGFZVGhNMkNTbTNINllBNVM1ZXN4RVYtaDV2NXBvRGFvMWYzX1BrYm1XdkNjNXFnaXdqVnI3M0hTbENUdUNHV05zYkctSEpjcGloOHhmQnFsT2E1RzZPSVVRaC1WNEdCRDBZdXhSQQ?oc=5",
-      "source": "Google News: AI wearable camera",
-      "source_lane": "adjacent_hci",
-      "published": "Tue, 22 Dec 2026 21:34:14 GMT",
-      "summary": "Motorola's AI Pin is back with an automatic camera cover. Can it work? Yahoo Tech",
-      "materiality_score": 2,
-      "keyword_hits": [
-        "ai",
-        "camera"
-      ],
-      "status": "candidate",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "disposition": "collected",
-      "site_action": "none_pending_editorial_review",
-      "institution_test": "review durability"
-    },
-    {
-      "id": "80197da051ec1c48",
-      "title": "Motorola’s Leaked Moto AI Pin Combines a 4K Camera With an Automatic Lens Cover - TechEBlog -",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FbS1yMmRfaFJwdlpUclRZdFFjanV5YVBJZkVVNGhCaENncFFiNHk1VkJwckFNTUtPNUxpSzdIMmZmQUxOank3WTVBOXhLQWdTNTk5SjRtTzVLY2FrSVowamUwb3dqejg2ZWZPUw?oc=5",
-      "source": "Google News: AI wearable camera",
-      "source_lane": "adjacent_hci",
-      "published": "Wed, 23 Dec 2026 19:08:11 GMT",
-      "summary": "Motorola’s Leaked Moto AI Pin Combines a 4K Camera With an Automatic Lens Cover TechEBlog -",
-      "materiality_score": 2,
-      "keyword_hits": [
-        "ai",
-        "camera"
-      ],
-      "status": "candidate",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "optics",
-        "rumor"
-      ],
-      "primary_type": "optics",
-      "routing_targets": [
-        "research_news_review",
-        "watching",
-        "research_optics",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "disposition": "collected",
-      "site_action": "none_pending_editorial_review",
-      "institution_test": "review durability"
+      "institution_test": "likely durable"
     }
   ]
 }
