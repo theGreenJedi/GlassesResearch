@@ -1,42 +1,40 @@
 {
   "schema": 3,
-  "discovered_utc": "2026-12-23T03:11:19.073113+00:00",
-  "candidate_count": 76,
-  "classifier_irrelevant_count": 55,
+  "discovered_utc": "2026-12-23T07:23:29.230609+00:00",
+  "candidate_count": 96,
+  "classifier_irrelevant_count": 54,
   "precision_rejected_count": 0,
   "channel_counts": {
-    "adjacent": 31,
-    "broad_web": 37,
-    "community": 10,
-    "developer": 8
+    "adjacent": 40,
+    "broad_web": 39,
+    "developer": 17,
+    "research": 2
   },
   "relationship_counts": {
-    "direct": 0,
+    "direct": 2,
     "enabling": 0,
-    "adjacent": 21,
+    "adjacent": 40,
     "speculative": 0,
-    "irrelevant": 55
+    "irrelevant": 54
   },
   "type_counts": {
-    "model": 9,
-    "review": 8,
-    "video": 2,
-    "news": 28,
-    "research": 2,
-    "tool": 9,
-    "sdk": 9,
-    "retail": 10,
-    "teardown": 2,
+    "model": 7,
+    "review": 1,
+    "video": 3,
+    "news": 57,
+    "tool": 19,
+    "sdk": 17,
+    "policy": 2,
+    "retail": 9,
     "community": 16
   },
   "routing_counts": {
-    "adjacent_radar": 21,
-    "community_evidence_review": 1,
-    "deep_research": 2,
-    "model_catalog_review": 2,
-    "reject_noise": 55,
-    "report_card_evidence": 4,
-    "research_news_review": 21
+    "adjacent_radar": 40,
+    "community_evidence_review": 10,
+    "development_hacking": 2,
+    "reject_noise": 54,
+    "report_card_evidence": 1,
+    "research_news_review": 42
   },
   "policy": {
     "collection": "high recall across ordinary search surfaces",
@@ -47,52 +45,24 @@
     "community": "attributed experience lead; never canonical specification evidence by itself",
     "watch_pages": "once a high-value source is discovered, retain it as a durable watch while measuring broad-query recall separately"
   },
-  "collector_errors": [],
+  "collector_errors": [
+    {
+      "channel": "manufacturer_catalog",
+      "url": "https://dumall.baidu.com/product/902971303493639",
+      "error": "<urlopen error _ssl.c:1130: The handshake operation timed out>"
+    }
+  ],
   "candidates": [
     {
-      "id": "516d881b2d71c550",
-      "title": "Login - MyHyundai",
-      "url": "https://owners.hyundaiusa.com/us/en/login",
-      "summary": "MyHyundai is your place to join, research, browse and learn about all the features and services of your Hyundai vehicle.",
-      "discovery_channel": "adjacent",
-      "query": "wearable eye tracking",
+      "id": "39fcd9ec031b64bb",
+      "title": "Meta AI - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.facebook.stella&hl=en-US",
+      "summary": "The Meta AI app is the required companion app for managing your AI glasses from Meta, importing and sharing media, and more. Meta AI is built with Muse Spark, the latest natively multimodal...",
+      "discovery_channel": "broad_web+research",
+      "query": "Meta NameTag smart glasses; Meta NameTag biometrics",
       "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
+      "source_lane": "research_radar",
       "materiality_score": 2,
-      "keyword_hits": [
-        "research"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "research"
-      ],
-      "primary_type": "research",
-      "routing_targets": [
-        "research_news_review",
-        "deep_research",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "d57c55d07f3cf30d",
-      "title": "2027 IONIQ 5 | Electric SUV, Overview | Hyundai USA",
-      "url": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-5",
-      "summary": "Get to know the 2027 IONIQ 5 electric SUV, winner of 3 World Car Awards featuring power up to 320 hp, EPA-est. 303 mile range, available HTRAC AWD, & more!",
-      "discovery_channel": "adjacent",
-      "query": "wearable eye tracking",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -100,31 +70,30 @@
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "adjacent",
+      "relationship": "direct",
       "content_types": [
-        "model"
+        "tool"
       ],
-      "primary_type": "model",
+      "primary_type": "tool",
       "routing_targets": [
         "research_news_review",
-        "model_catalog_review",
-        "adjacent_radar"
+        "development_hacking"
       ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: ai glasses",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "42cec2cb8a4a4956",
-      "title": "5 backpacks **REI, Camelbak, Lowepro**, one slingbag, one messenger bag ...",
-      "url": "http://www.jlaforums.com/viewtopic.php?t=674954320",
-      "summary": "The REI backpack is size S women, the camera Lowepro is unisex, size M, Camelbak is universal fit, same for the slingshot and the messenger bag If bought separately, here are the prices:",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
+      "id": "f113b24835824163",
+      "title": "xbx a01+ - xreal.com",
+      "url": "https://www.xreal.com/support/xbxa01",
+      "summary": "XREAL Support is your starting point for setup, guides, and troubleshooting. Find tutorials, FAQs, user guides, manual downloads, and product resources.",
+      "discovery_channel": "broad_web",
+      "query": "XREAL xbx a01+",
       "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
+      "source_lane": "research_radar",
+      "materiality_score": 2,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -132,119 +101,24 @@
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "adjacent",
+      "relationship": "direct",
       "content_types": [
         "news"
       ],
       "primary_type": "news",
       "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
+        "research_news_review"
       ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: xreal",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "3acebdfc184ae8ec",
-      "title": "Archived Stories on ColumbiaMagazine.com",
-      "url": "https://www.columbiamagazine.com/storiesarchive.php",
-      "summary": "Visit ColumbiaMagazine's Directory of Churches Addresses, times, phone numbers and more for churches in Adair County",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "f4660c411543b319",
-      "title": "Chandigarh Videos | Watch Chandigarh News Video Online",
-      "url": "https://m.timesofindia.com/videos/chandigarh",
-      "summary": "Checkout latest Chandigarh Videos, Chandigarh News Video at Times of India. Watch trending Chandigarh Videos Online Today & stay updated",
-      "discovery_channel": "adjacent",
-      "query": "wearable haptics interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "video"
-      ],
-      "primary_type": "video",
-      "routing_targets": [
-        "research_news_review",
-        "report_card_evidence",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "278621720aef97c8",
-      "title": "Coburg Area Fall Color: Wild cherry leaves - columbiamagazine.com",
-      "url": "https://www.columbiamagazine.com/photoarchive.php?photo_id=69804",
-      "summary": "If you have photos you'd like to share with ColumbiaMagazine readers, please email .jpg files to photos@columbiamagazine.com. Please include your name, an email address or phone number, the date the photo was taken, and the location and names of anyone in the photos ...",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "1913266bc7cb316a",
-      "title": "FORUM|KTFAlways.com - Frank Villa",
-      "url": "https://www.ktfalways.com/forum/",
-      "summary": "Forum Home Forum Frank26 Daily Posts FAQ Conference Calls Foreign Currencies",
+      "id": "32e2ee5556ddc4a0",
+      "title": "Adele Anna Hoepker – Maryville Forum",
+      "url": "https://www.maryvilleforum.com/2026/11/06/adele-anna-hoepker/",
+      "summary": "Adele Anna Hoepker 1924-2026 Adele Anna Hoepker passed away in Tekahma, Nebraska on October 25, 2026, at the age of 102. Born on March 28, 1924, in Syracuse, Nebraska to Ben and Sophie (Bottcher) Hoepker. Adele graduated High School from Hopkins, Missouri and was also a long time resident in Maryville, Missouri. She was baptized as one of Jehovah’s Witnesses on October 13, 1940. She enjoyed ...",
       "discovery_channel": "adjacent",
       "query": "wearable AI interface",
       "source": "Bing web RSS",
@@ -259,13 +133,11 @@
       "attribution_required": false,
       "relationship": "adjacent",
       "content_types": [
-        "research",
         "community"
       ],
-      "primary_type": "research",
+      "primary_type": "community",
       "routing_targets": [
         "research_news_review",
-        "deep_research",
         "community_evidence_review",
         "adjacent_radar"
       ],
@@ -275,355 +147,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "06db31e56a0a291c",
-      "title": "Free Omegle Alternative — Talk to Strangers Online | OpenTalk",
-      "url": "https://opentalk.club/",
-      "summary": "Free random video chat with people around the world — no signup, no install. The modern Omegle alternative. Free to chat, no ads. Optional Premium for gender and region filters.",
-      "discovery_channel": "adjacent",
-      "query": "wearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "video"
-      ],
-      "primary_type": "video",
-      "routing_targets": [
-        "research_news_review",
-        "report_card_evidence",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "d5d0809c0ae42fb6",
-      "title": "Grandchildren at special event for Raydean Burton",
-      "url": "https://www.columbiamagazine.com/mobile.php?fn=marticle&sid=137209",
-      "summary": "Retirement party honors Raydean Burton Raydean Burton was honored Tuesday on her retirement after 15 years of service in the Adair County Sheriff’s Office. She began working with the team when the Courthouse was moved to the new Judicial Center. In her career, Raydean worked under four different Sheriffs. Her coworkers and family surprised her with the special event and a keepsake plaque for ...",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "55a115b1495d1fdd",
-      "title": "Hyundai",
-      "url": "https://autoservice.hyundaiusa.com/campaign993",
-      "summary": "What will Hyundai do? In response to increasing thefts targeting certain Hyundai vehicles without push-button ignitions and immobilizing anti-theft devices, Hyundai has introduced a free anti-theft software upgrade for affected customers. All of the nearly 4 million vehicles involved are now eligible to receive the software upgrade. How will it work? The software upgrade modifies certain ...",
-      "discovery_channel": "adjacent",
-      "query": "wearable eye tracking",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "2e43546046b6e354",
-      "title": "Hyundai - Recalls",
-      "url": "https://autoservice.hyundaiusa.com/campaignhome",
-      "summary": "Information on the repair remedy; Your preferred Hyundai dealer will complete the repairs FREE OF CHARGE Schedule an appointment online to help minimize any inconvenience",
-      "discovery_channel": "adjacent",
-      "query": "wearable eye tracking",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "teardown"
-      ],
-      "primary_type": "teardown",
-      "routing_targets": [
-        "research_news_review",
-        "report_card_evidence",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "2e7596ea3812eb86",
-      "title": "Hyundai - Recalls",
-      "url": "https://sweb.autoservice.hyundaiusa.com/campaignhome",
-      "summary": "What is a VIN? A unique 17-character serial number used to identify individual motor vehicles. Where do I find my VIN? - Driver's side dashboard - Inside driver's side door jamb - Vehicle insurance card - Vehicle title record (pink slip)",
-      "discovery_channel": "adjacent",
-      "query": "wearable eye tracking",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "teardown"
-      ],
-      "primary_type": "teardown",
-      "routing_targets": [
-        "research_news_review",
-        "report_card_evidence",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "d73274c34959c222",
-      "title": "Hyundai Electric Vehicle - Hyundai USA Service & Maintenance",
-      "url": "https://service.hyundaiusa.com/en/electric-vehicles.html",
-      "summary": "Keep your electric vehicle performing at its best with Hyundai factory-trained technicians. Our experts provide a full range of EV maintenance services. Schedule your EV service today!",
-      "discovery_channel": "adjacent",
-      "query": "wearable eye tracking",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "7849cc8aea7a5e70",
-      "title": "Hyundai Home | EV Charging Ecosystem | Hyundai USA",
-      "url": "https://www.hyundaiusa.com/us/en/hyundai-home",
-      "summary": "The Hyundai Home energy ecosystem is a service that enables customers to order and arrange for the installation of solar panels, home energy storage unit (s), and a home EV charger. This ecosystem complements Hyundai’s new lineup of IONIQ EVs.",
-      "discovery_channel": "adjacent",
-      "query": "wearable eye tracking",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "efbb3e73958782bb",
-      "title": "Hyundai Warning Lights Vehicle - Hyundai USA Service ... - Hyundai Service",
-      "url": "https://service.hyundaiusa.com/en/warning-lights.html",
-      "summary": "Your Hyundai is always ready to let you know when something needs attention. Whether it’s a door left ajar, a check-engine alert, or some other attention-getting icon, the dashboard warning lights are how your vehicle communicates with you when something might be amiss. But what do all those warning lights mean?",
-      "discovery_channel": "adjacent",
-      "query": "wearable eye tracking",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "c220e4d7b5bad3fe",
-      "title": "Introducing In-Car Wi-Fi Hotspot - MyHyundai",
-      "url": "https://owners.hyundaiusa.com/us/en/resources/technology-and-navigation/in-car-wifi-hotspot",
-      "summary": "Owners of eligible Hyundai 2023 IONIQ 5 vehicles that have received the 2023 Map Update will receive an automatic email invitation once their vehicles are eligible for the Wi-Fi Hotspot trial. Simply click on the link in the email and follow the instructions to accept the Terms and Conditions.",
-      "discovery_channel": "adjacent",
-      "query": "wearable eye tracking",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "7ccfb3df1f70b86d",
-      "title": "NACS Adapter Giveaway FAQS - MyHyundai",
-      "url": "https://owners.hyundaiusa.com/us/en/resources/general-information/hyundai-nacs-giveaway-faqs",
-      "summary": "NACS Giveaway FAQs Tesla Supercharger Station FAQs Adapters (NACS/CCS) & 25MY IONIQ 5 (NACS) FAQs Miscellaneous EV FAQs Complimentary NACS Adapter Offer Q&A Timing 1. When does the offer begin? End? The offer is available starting from April 16 th, 2025 – May 30 th, 2025. Eligible owners must redeem this offer by placing an order within sixty (60) days of receipt of the invitation to ...",
-      "discovery_channel": "adjacent",
-      "query": "wearable eye tracking",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "model"
-      ],
-      "primary_type": "model",
-      "routing_targets": [
-        "research_news_review",
-        "model_catalog_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "1d41347df06f4639",
-      "title": "News for Columbia, KY and Adair County on ColumbiaMagazine.com",
-      "url": "https://www.columbiamagazine.com/",
-      "summary": "News for Columbia, KY 42728, and Adair County, Kentcky, updated all day every day.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "133fb66e07574095",
-      "title": "RCB Squad 2027: Royal Challengers Bengaluru Players, Captain & Prices",
-      "url": "https://m.timesofindia.com/sports/cricket/ipl/teams/rajasthan-royals",
-      "summary": "Get the RCB squad 2027, Royal Challengers Bengaluru players list, captain, retention details, player prices and latest IPL auction updates.",
+      "id": "c2560f6ad6ac08bc",
+      "title": "Calculator for determining the lethality and chemical changes in UHT ...",
+      "url": "https://www.dairyscience.info/uht-t/",
+      "summary": "Calculator for determining the lethality (F, B* values) and chemical changes (C* value) for UHT processes using the trapezoid and Simpson's rules The calculator calculates the the F, B* and C* values in heated products using pasted time-temperature values or keyboard inputs. Users can enter their own data for reference temperature and Z value for determination of the F value of their choice ...",
       "discovery_channel": "adjacent",
       "query": "wearable haptics interface",
       "source": "Bing web RSS",
@@ -651,10 +178,573 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "f59b4ca458ae9f3f",
-      "title": "Snow Plan - Adair County Schools 2015/16 - columbiamagazine.com",
-      "url": "https://www.columbiamagazine.com/index.php?sid=79307",
-      "summary": "Snow Plan - Adair County Schools 2015/16 GO or NO GO, how Adair County School District will handle severe weather situations for the coming year.",
+      "id": "9667245f8d8373ed",
+      "title": "Charges filed in Maryville fatal crash – Maryville Forum",
+      "url": "https://www.maryvilleforum.com/2026/11/19/charges-filed-in-maryville-fatal-crash/",
+      "summary": "MARYVILLE, Mo. — A Burlington Junction woman has been charged with involuntary manslaughter and endangering the welfare of a child in connection with a fatal collision in September. Cheyene S. Reeves, 29, was charged with first-degree involuntary manslaughter — a class C felony — and two ...",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "research_news_review",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1d3c1b7e04bdfc72",
+      "title": "City plans new water treatment plant by 2027 | News | Maryville Forum",
+      "url": "https://www.maryvilleforum.com/news/city-plans-new-water-treatment-plant-by-2027/article_4b847aba-343f-11ef-8811-736497e8313b.html",
+      "summary": "MARYVILLE, Mo. — The city of Maryville is targeting August 2027 to have a new, nearly $50 million water treatment plant up and running at Mozingo Lake.",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "research_news_review",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b5bfc74e53a3dc40",
+      "title": "Clint Eastwood - Biography - IMDb",
+      "url": "https://m.imdb.com/name/nm0000142/bio/",
+      "summary": "Clint Eastwood. Actor: Million Dollar Baby. Clinton Eastwood Jr. was born May 31, 1930 in San Francisco, to Clinton Eastwood Sr., a bond salesman and later manufacturing executive for Georgia-Pacific Corporation, and Ruth Wood (née Margret Ruth Runner), a housewife turned IBM clerk. He grew up in nearby Piedmont. At school Clint took interest in music and mechanics, but was an otherwise bored ...",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "d9b33556a47f84c5",
+      "title": "Clint Eastwood - IMDb",
+      "url": "https://m.imdb.com/name/nm0000142/",
+      "summary": "Clint Eastwood. Actor: Million Dollar Baby. Clinton Eastwood Jr. was born May 31, 1930 in San Francisco, to Clinton Eastwood Sr., a bond salesman and later manufacturing executive for Georgia-Pacific Corporation, and Ruth Wood (née Margret Ruth Runner), a housewife turned IBM clerk. He grew up in nearby Piedmont. At school Clint took interest in music and mechanics, but was an otherwise bored ...",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "01be925eca6f7e9c",
+      "title": "Clint Eastwood - Movies, Children & Facts - Biography",
+      "url": "https://www.biography.com/actors/clint-eastwood",
+      "summary": "Clint Eastwood made his name as a popular TV and film actor, and went on to become the Academy Award-winning director of such features as 'Unforgiven' and 'Million Dollar Baby.'",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8068aa1ab2e2e665",
+      "title": "Clint Eastwood - Wikipedia",
+      "url": "https://en.m.wikipedia.org/wiki/Clint_Eastwood",
+      "summary": "Clinton Eastwood Jr. (born May 31, 1930) is an American retired actor and filmmaker. After achieving success in the Western TV series Rawhide, Eastwood rose to international fame with his role as the \"Man with No Name\" in Sergio Leone 's Dollars Trilogy of spaghetti Westerns during the mid-1960s and as antihero cop Harry Callahan in the five Dirty Harry films throughout the 1970s and 1980s ...",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "48ad99135197ab3d",
+      "title": "Clint Eastwood - Wikipedia, la enciclopedia libre",
+      "url": "https://es.m.wikipedia.org/wiki/Clint_Eastwood",
+      "summary": "Clint Eastwood nació en San Francisco, California, hijo de Clinton Eastwood sénior. (1906-1970), trabajador del sector de la metalurgia, y Margaret Ruth (Runner) Eastwood (1909-2006), empleada de una fábrica de IBM. 7 8 Pesó 5,2 kg al nacer, motivo por el que las enfermeras del hospital lo llamaron «Sansón». 9 1011 Tiene ascendencia ...",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "7544ba9a64e7227c",
+      "title": "Clint Eastwood Dead: 'Dirty Harry' Actor, 'Unforgiven' Director",
+      "url": "https://variety.com/2026/film/news/clint-eastwood-dead-dirty-harry-oscar-winning-director-1236983344/",
+      "summary": "Clint Eastwood, 'Dirty Harry' star and 'Unforgiven' director and one of Hollywood's top actors and directors for more than seven decades, has died.",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "d53092f6632514de",
+      "title": "Clint Eastwood | Biography, Movies, & Facts | Britannica",
+      "url": "https://www.britannica.com/biography/Clint-Eastwood",
+      "summary": "Clint Eastwood is an iconic actor and director who has left an indelible mark on Hollywood with his versatile performances and acclaimed films that have entertained audiences for decades.",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4c73e1cb4c02b3e7",
+      "title": "Clint Eastwood – Wikipedia",
+      "url": "https://de.m.wikipedia.org/wiki/Clint_Eastwood",
+      "summary": "Clint Eastwood wurde 1930 in San Francisco als Sohn des Buchhalters Clinton Eastwood Sr. (1906–1970) und dessen Ehefrau Margaret Ruth Runner (1909–2006) geboren. Er hat schottische, englische, irische und niederländische Vorfahren. Während der Depressionszeit war der Vater gezwungen, als Tankwart zu arbeiten; auf der Suche nach Arbeit zog er mit seiner Familie durchs Land. Eastwood lebte ...",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f514cbbb9ca7c64b",
+      "title": "Clint Eastwood — Wikipédia",
+      "url": "https://fr.m.wikipedia.org/wiki/Clint_Eastwood",
+      "summary": "Clint Eastwood [kl ɪ nt iːstwʊd]N 1, né le 31 mai 1930 à San Francisco (Californie), est un acteur, réalisateur, compositeur et producteur de cinéma américain. Autodidacte, il entre grâce à des amis au studio Universal où il interprète d’abord de petits rôles dans des séries B, puis l’un des rôles phares d'une longue série, Rawhide. Il est alors remarqué par Sergio Leone ...",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "68e50f2b9458db6b",
+      "title": "eMarket",
+      "url": "https://emarket.olx.ua/uk/home/",
+      "summary": "Вас вітає інтернет магазин гаджетів та аксесуарів! Магазин працює з 2016 року.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6b40995f53da237f",
+      "title": "Europe",
+      "url": "https://europe.olx.ua/uk/home/?page=2",
+      "summary": "Вживані товари , запчастини ! Дивитись всі наші оголошення !. Ноутбук HP ENVY x360 15-aq002no 15.6\" сенсорний FullHD 8GB RAM/256GB SSD i5-6200! no610",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5fe9d09422d17b14",
+      "title": "Francis Gerard Mattson – Maryville Forum",
+      "url": "https://www.maryvilleforum.com/2026/12/07/francis-gerard-mattson/",
+      "summary": "Francis Gerard Mattson, Conception Junction, Missouri, passed away December 4, 2026, at his home. Francis was born on October 19, 1962, in Maryville to Joe and Marian (Zirfas) Mattson. He grew up on the family farm and graduated salutatorian from Jefferson High School in 1981. Francis was very sharp ...",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "research_news_review",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f920ed5d8a172f9c",
+      "title": "Gospel Song Lyrics",
+      "url": "https://www.lyrics.com/style/Gospel",
+      "summary": "Styles » Gospel Song Lyrics Gospel music is a genre of Christian music that originated in the African American community in the late 19th and early 20th centuries. It is characterized by its use of vocal harmonies, call and response, and the incorporation of African rhythms and melodies. Gospel music is often performed in churches and is used as a means of spiritual expression and worship ...",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "research_news_review",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5a67171bf428c2db",
+      "title": "Hillsong Worship - Faithfulness Lyrics | Lyrics.com",
+      "url": "https://www.lyrics.com/lyric-lf/16696493/Hillsong+Worship/Faithfulness",
+      "summary": "Faithfulness Lyrics by Hillsong Worship- including song video, artist biography, translations and more: VERSE 1: From rising sun, till Kingdom come Your faithful love is unfailing Though shadows turn and tempe…",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "video"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "research_news_review",
+        "report_card_evidence",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f308c09aa8f381d4",
+      "title": "Houston Texans - ClutchFans",
+      "url": "https://bbs.clutchfans.net/forums/houston-texans.17/",
+      "summary": "The place to talk about J.J. Watt and the NFL's Houston Texans",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8cdf10c73c20ef38",
+      "title": "iFriend.lviv",
+      "url": "https://ifriend.olx.ua/uk/home/",
+      "summary": "OLX.ua — купівля/продаж товарів на сервісі оголошень України. Велика база оголошень у ...",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "01a29823fe2e6e96",
+      "title": "Jazz Song Lyrics",
+      "url": "https://www.lyrics.com/genre/Jazz",
+      "summary": "Jazz Song Lyrics Jazz music is a genre that originated in African-American communities in the United States in the late 19th and early 20th centuries. It is characterized by its improvisational style, syncopated rhythms, and use of brass and woodwind instruments. Jazz has been influential in the development of many other genres of music.",
       "discovery_channel": "adjacent",
       "query": "hearable AI interface",
       "source": "Bing web RSS",
@@ -682,12 +772,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "3fb34749505a332c",
-      "title": "The Donald",
-      "url": "https://patriots.win/new",
-      "summary": "The Donald is a never-ending rally of patriots dedicated to the 45th President of the United States, Donald J. Trump.",
+      "id": "678ad74e3e725b5c",
+      "title": "KievElectro",
+      "url": "https://kievelectro.olx.ua/uk/home/",
+      "summary": "НЕ ОФОРМЛЯЙТЕ ОЛХ ДОСТАВКУ, НЕ УТОЧНИВШИ НАЯВНІСТЬ І АКТУАЛЬНУ ЦІНУ !! Дякую!!! Я вітаю вас на своїй сторінці KievElectro.",
       "discovery_channel": "adjacent",
-      "query": "wearable AI interface",
+      "query": "electrochromic eyeglass lenses",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -713,15 +803,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "77e2dfbfb27090f0",
-      "title": "American Express - Official Site",
-      "url": "https://www.americanexpress.com/",
-      "summary": "American Express offers world-class Charge and Credit Cards, Gift Cards, Rewards, Travel, Personal Savings, Business Services, Insurance and more.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
+      "id": "4c0dab4377ff4fc6",
+      "title": "Lyrics containing the term: Boobs",
+      "url": "https://www.lyrics.com/lyrics/Boobs",
+      "summary": "Lyrics.com » Search results for: Boobs Found 5,208 lyrics and 3 artists matching Boobs. Browse the results, then refine the list by year, genre, style, gender, or sort order. Search type Within Lyrics Lyrics Exact Match Titles Exact Match Year",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
       "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -729,12 +819,582 @@
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "irrelevant",
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8fca9c1ce1740790",
+      "title": "Lyrics containing the term: cinderella",
+      "url": "https://www.lyrics.com/lyrics/cinderella",
+      "summary": "Lyrics.com » Search results for: cinderella Found 7,621 lyrics and 25 artists matching cinderella. Browse the results, then refine the list by year, genre, style, gender, or sort order. Search type Within Lyrics Lyrics Exact Match Titles Exact Match Year Apply Decade",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3cbd2a4c075e4c1e",
+      "title": "Lyrics containing the term: Queen",
+      "url": "https://www.lyrics.com/lyrics/Queen",
+      "summary": "Lyrics.com » Search results for: Queen Found 180,818 lyrics and 138 artists matching Queen. Browse the results, then refine the list by year, genre, style, gender, or sort order. Search type Within Lyrics Lyrics Exact Match Titles Exact Match Year",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "204e1f4c8c66a9d2",
+      "title": "Lyrics containing the term: search",
+      "url": "https://www.lyrics.com/lyrics/search",
+      "summary": "A list of lyrics, artists and songs that contain the term \"search\" - from the Lyrics.com website.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8b57d426efe344cd",
+      "title": "Lyrics containing the term: walking",
+      "url": "https://www.lyrics.com/lyrics/walking",
+      "summary": "A list of lyrics, artists and songs that contain the term \"walking\" - from the Lyrics.com website.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "cde7fda4574e738b",
+      "title": "Lyrics containing the term: warm",
+      "url": "https://www.lyrics.com/lyrics/warm",
+      "summary": "Lyrics.com » Search results for: warm Found 231,989 lyrics and 67 artists matching warm. Browse the results, then refine the list by year, genre, style, gender, or sort order. Search type Within Lyrics Lyrics Exact Match Titles Exact Match Year",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "22fe51fa7ca480b9",
+      "title": "Lyrics.com",
+      "url": "https://www.lyrics.com/",
+      "summary": "The world’s song lyric library Every song has words worth finding. Explore lyrics, artists, albums, translations, and music videos assembled by a worldwide community of music lovers.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
       "content_types": [
         "tool",
-        "sdk"
+        "community"
       ],
       "primary_type": "tool",
+      "routing_targets": [
+        "research_news_review",
+        "development_hacking",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "282c99300f20ddd4",
+      "title": "Microsoft Community",
+      "url": "https://www.answers.microsoft.com/ja-jp/msoffice/forum/all/ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¹ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â©ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¤ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚Â°ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â·/668daab6-3e75-46a2-af99-896c67b3dd31",
+      "summary": "Microsoft Community",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "research_news_review",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "fb3d04b45a373f1f",
+      "title": "Microsoft Community",
+      "url": "https://www.answers.microsoft.com/ja-jp/outlook_com/forum/all/ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¨ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¿ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â·ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¦ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¹Ã…â€œÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¼ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â«/e7c32c21-cbda-456c-a400-7675d3bfaf0f",
+      "summary": "Microsoft Community",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "research_news_review",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e634ac9b7dcb0274",
+      "title": "Obituaries | Maryville Forum",
+      "url": "https://www.maryvilleforum.com/times-tribune/obituaries/",
+      "summary": "Funeral homes often submit obituaries as a service to the families they are assisting. However, we will be happy to accept obituaries from family members pending proper verification of the death. Go to form",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "research_news_review",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8d1245230a52139d",
+      "title": "Personal life of Clint Eastwood - Wikipedia",
+      "url": "https://en.m.wikipedia.org/wiki/Personal_life_of_Clint_Eastwood",
+      "summary": "Clint Eastwood has had numerous casual and serious relationships of varying length and intensity over his life, many of which overlapped. He has eight known children by six women, [1][2] only half of whom were contemporaneously acknowledged. Eastwood refuses to confirm his exact number of offspring, [3] and there have been wide discrepancies in the media regarding the number. His biographer ...",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "bfaf50eada7360a6",
+      "title": "School, family honor teacher’s legacy | News | Maryville Forum",
+      "url": "https://www.maryvilleforum.com/news/school-family-honor-teacher-s-legacy/article_2e0bfa6a-9a63-11e4-82c0-f768af4f1b85.html",
+      "summary": "The family of the late Marj Hansen stands in front of a wooden play loft donated to Eugene Field Elementary School in Hansen’s honor. Pictured front row, left to right, are Kaitlin McDonald, Kayla McDonald, Jennifer Collins Hansen, Ashley Reynolds and Debbie McDonald. Pictured back row, left to right, are Korryn McDonald, Mick McDonald, Justin Hansen (holding Van Hansen), Paul Hansen, Heath ...",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "research_news_review",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8cd942b7c6430ddf",
+      "title": "НАЦІОНАЛЬНА ЕЛЕКТРОННА БІРЖА",
+      "url": "https://neb.olx.ua/uk/home/",
+      "summary": "OLX.ua — купівля/продаж товарів на сервісі оголошень України. Велика база оголошень у ...",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a44915544679f49b",
+      "title": "Оголошення OLX.ua: сервіс оголошень України — купівля/продаж бу та ...",
+      "url": "https://www.olx.ua/uk/",
+      "summary": "Усі онлайн-оголошення України на OLX - тут ви знайдете те, що шукали! Натиснувши на кнопку Подати оголошення, ви зможете розмістити оголошення на будь-яку тематику легко й швидко. За допомогою сервісу OLX ви зможете ...",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "0d091a1df2231a00",
+      "title": "Оренда комерційної нерухомості Рівне - ціна на OLX",
+      "url": "https://www.olx.ua/uk/nedvizhimost/kommercheskaya-nedvizhimost/arenda-kommercheskoy-nedvizhimosti/rovno/",
+      "summary": "Оренда комерційної нерухомості Рівне: здати або зняти приміщення в оренду швидко і вигідно через оголошення на сервісі OLX.ua Рівне!",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "dba1cb40c87da157",
+      "title": "Ручні інструменти, садові та електроінструменти з Німеччини Parkside",
+      "url": "https://germanytools.olx.ua/uk/home/",
+      "summary": "Якісний ручний, електроінструмент та товари для дому з Німеччини Відправка Новою ...",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3401574e1ce9f60a",
+      "title": "Стаття: Як відновити акаунт на OLX",
+      "url": "https://help.olx.ua/olxuahelp/s/article/%D1%8F%D0%BA-%D0%B2%D1%96%D0%B4%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D0%B8-%D0%B0%D0%BA%D0%BA%D0%B0%D1%83%D0%BD%D1%82-%D0%BD%D0%B0-olx-V1",
+      "summary": "Купуйте та продавайте безпечно 🤗 Пишуть про «обов'язкову верифікацію»? У Viber чи Telegram погрожують заблокувати профіль без верифікації? Це шахраї: OLX не надсилає такі запити в месенджерах. Деталі — у статті Шахрайські ...",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "dfa514ae40806a93",
+      "title": "Стаття: Як зв'язатися зі службою підтримки OLX",
+      "url": "https://help.olx.ua/olxuahelp/s/article/%D1%8F%D0%BA-%D0%B7%D0%B2%D1%8F%D0%B7%D0%B0%D1%82%D0%B8%D1%81%D1%8F-%D0%B7%D1%96-%D1%81%D0%BB%D1%83%D0%B6%D0%B1%D0%BE%D1%8E-%D0%BF%D1%96%D0%B4%D1%82%D1%80%D0%B8%D0%BC%D0%BA%D0%B8-olx-V4",
+      "summary": "Ми від вас на відстані в пару кліків! 💙 Перейдіть у Центр підтримки: Щоб знайти нас в застосунку OLX чи мобільному браузері — натисніть «Допомога» в розділі «Налаштування та інше»:",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f36cee7972cda370",
+      "title": "Buying stuff from Amazon : r/Denmark - Reddit",
+      "url": "https://www.reddit.com/r/Denmark/comments/whi3pi/buying_stuff_from_amazon/",
+      "summary": "As you know there is no Amazon in Denmark (in most of the Nordic countries). However sometimes I found it to be useful to order from it: even though I don't like making Jeff Bezos richer, stuff can be expensive here, and Amazon can be cheap. I am considering getting a Prime membership, but I am not sure from which country. I'm guessing it depends on both the selection and shipping costs (which ...",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 4,
+      "keyword_hits": [
+        "shipping"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model",
+        "tool",
+        "sdk",
+        "retail",
+        "community"
+      ],
+      "primary_type": "model",
       "routing_targets": [
         "reject_noise"
       ],
@@ -744,77 +1404,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "0dbfa5a8f854ec85",
-      "title": "American Express Credit Cards, Rewards, Travel and Business Services",
-      "url": "https://www.americanexpress.com/en-gb/account/login",
-      "summary": "American Express offers world-class Charge and Credit Cards, Gift Cards, Rewards, Travel, Personal Savings, Business Services, Insurance and more.",
+      "id": "9680f7c50e2ce900",
+      "title": "Learn Chess Online: Lessons, Openings and more - Chess.com",
+      "url": "https://www.chess.com/learn",
+      "summary": "Take lessons from chess masters, improve endgame play, practice positions, explore chess openings, or analyze and review games.",
       "discovery_channel": "developer",
       "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "daa782261bd225b3",
-      "title": "Balance Transfer Credit Cards - American Express",
-      "url": "https://www.americanexpress.com/us/credit-cards/category/balance-transfer/",
-      "summary": "Explore American Express Balance Transfer Cards. Learn how to simplify and save on interest with a Balance Transfer Card. Apply today. Terms apply.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "d1a7be17e9614478",
-      "title": "Brooklyn Park MN Real Estate & Homes For Sale - Zillow",
-      "url": "https://www.zillow.com/brooklyn-park-mn/",
-      "summary": "Zillow has 177 homes for sale in Brooklyn Park MN. View listing photos, review sales history, and use our detailed real estate filters to find the perfect place.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
+      "materiality_score": 4,
       "keyword_hits": [
         "review"
       ],
@@ -827,233 +1425,9 @@
       "relationship": "irrelevant",
       "content_types": [
         "review",
-        "retail"
-      ],
-      "primary_type": "review",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "2fc288296b4afe2b",
-      "title": "Colorado Springs CO Real Estate & Homes For Sale - Zillow",
-      "url": "https://www.zillow.com/colorado-springs-co/",
-      "summary": "Zillow has 3239 homes for sale in Colorado Springs CO. View listing photos, review sales history, and use our detailed real estate filters to find the perfect place.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "review"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "review",
-        "retail"
-      ],
-      "primary_type": "review",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "f5a3541ec0bd0cc6",
-      "title": "Hudson NH Real Estate & Homes For Sale - Zillow",
-      "url": "https://www.zillow.com/hudson-nh/",
-      "summary": "Zillow has 32 homes for sale in Hudson NH. View listing photos, review sales history, and use our detailed real estate filters to find the perfect place.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "review"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "review",
-        "retail"
-      ],
-      "primary_type": "review",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "4c226de0b2ab3986",
-      "title": "Lehigh Acres FL Real Estate & Homes For Sale - Zillow",
-      "url": "https://www.zillow.com/lehigh-acres-fl/",
-      "summary": "Zillow has 5495 homes for sale in Lehigh Acres FL. View listing photos, review sales history, and use our detailed real estate filters to find the perfect place.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "review"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "review",
-        "retail"
-      ],
-      "primary_type": "review",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "4223d823cf6cafb4",
-      "title": "Log In to My Account | American Express Australia",
-      "url": "https://www.americanexpress.com/en-au/account/login",
-      "summary": "Access your American Express account to manage cards, view transactions, and explore exclusive benefits.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
         "tool",
         "sdk"
       ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "b719b5b3d65884e3",
-      "title": "Log In to My Account | American Express Canada",
-      "url": "https://www.americanexpress.com/en-ca/account/login",
-      "summary": "Log In to My Account | American Express Canada Log In to My Account",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "77055dfc30268b58",
-      "title": "Managing Deceased Card Member Accounts | AMEX US - American Express",
-      "url": "https://www.americanexpress.com/us/help/deceased-cardmembers.html",
-      "summary": "Letting us know We understand that this is a difficult time and we will do our best to make this process as easy as possible. The first step is contacting us. Please note that anyone may notify us of the passing of a Card Member. When you call, please be prepared to provide the following information: Date of Death Executor, trustee or attorney contact information Your relationship to the Card ...",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "e68c30ef6fb05119",
-      "title": "Norwood MA Real Estate & Homes For Sale - Zillow",
-      "url": "https://www.zillow.com/norwood-ma/",
-      "summary": "Zillow has 27 homes for sale in Norwood MA. View listing photos, review sales history, and use our detailed real estate filters to find the perfect place.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "review"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "review",
-        "retail"
-      ],
       "primary_type": "review",
       "routing_targets": [
         "reject_noise"
@@ -1064,74 +1438,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "7cdc89a8879a1773",
-      "title": "ON Real Estate - Ontario Homes For Sale | Zillow",
-      "url": "https://www.zillow.com/on/",
-      "summary": "Zillow has 46240 homes for sale in Ontario. View listing photos, review sales history, and use our detailed real estate filters to find the perfect place.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "review"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "review",
-        "retail"
-      ],
-      "primary_type": "review",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "bf92ecd9ba0c7610",
-      "title": "One App - American Express",
-      "url": "https://www.americanexpress.com/de-de/account/login",
-      "summary": "One App - American Express ... One App",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "79379f36b558913a",
-      "title": "Paying tax on eBay purchases",
-      "url": "https://www.ebay.com/help/buying/paying-items/paying-tax-ebay-purchases?id=4771",
-      "summary": "Many countries and jurisdictions around the world apply some type of tax on consumer purchases, including items bought on eBay. Whether the tax is included in the listing price, added at checkout, charged at the border, or paid directly by the buyer depends on the seller's status, the order price, the item's location, and your shipping address.",
+      "id": "818d0e5a8ae5a444",
+      "title": "17,604 Customer Reviews of americantrucks.com - Sitejabber",
+      "url": "https://www.smartcustomer.com/reviews/americantrucks.com",
+      "summary": "American Trucks is an online retailer for aftermarket truck parts and accessories. Many reviewers praise the huge product selection, easy-to-use website, and helpful customer service. Shipping is often faster than expected, with several customers receiving orders in 2-4 days or even next day.",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
@@ -1161,30 +1471,30 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "5068d4ea77db977f",
-      "title": "Portsmouth VA Real Estate & Homes For Sale - Zillow",
-      "url": "https://www.zillow.com/portsmouth-va/",
-      "summary": "Zillow has 390 homes for sale in Portsmouth VA. View listing photos, review sales history, and use our detailed real estate filters to find the perfect place.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
+      "id": "e4d6f29f15a67ee8",
+      "title": "Amazon driver left this big tote with our packages in it on ... - Reddit",
+      "url": "https://www.reddit.com/r/mildlyinteresting/comments/zbqc9s/amazon_driver_left_this_big_tote_with_our/",
+      "summary": "Former Amazon delivery worker here- the majority of our packages for the day are handed off to us in these totes, which are grouped by area. If I had a bunch of small packages on a single stop or several stops tightly grouped together, I'd sometimes use the tote to carry them. Aaaaaaaand sometimes you forget the tote.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 3,
-      "keyword_hits": [
-        "review"
-      ],
+      "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
       "gr_conclusion_authorized": false,
-      "attribution_required": false,
+      "attribution_required": true,
       "relationship": "irrelevant",
       "content_types": [
-        "review",
-        "retail"
+        "tool",
+        "sdk",
+        "retail",
+        "community"
       ],
-      "primary_type": "review",
+      "primary_type": "tool",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1194,43 +1504,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "b7472261034cabac",
-      "title": "San Mateo CA Real Estate & Homes For Sale - Zillow",
-      "url": "https://www.zillow.com/san-mateo-ca/",
-      "summary": "Zillow has 76 homes for sale in San Mateo CA. View listing photos, review sales history, and use our detailed real estate filters to find the perfect place.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "review"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "review",
-        "retail"
-      ],
-      "primary_type": "review",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "5b24bf9a2230c20c",
-      "title": "Tracking your item - eBay",
-      "url": "https://www.ebay.com/help/buying/shipping-delivery/tracking-item?id=4027",
-      "summary": "You can follow your package online all the way to your shipping address when the seller uploads tracking information.",
+      "id": "81b8ee67f943791d",
+      "title": "American Trucks Service Center",
+      "url": "https://servicecenter.americantrucks.com/hc/en-us",
+      "summary": "Can I change or cancel my order? Do you price match? What are the current discounts and promotions? How do I start a return? What is your return policy? I have not received my return tag. How long does it normally take? Where is my refund? My product is missing hardware, what do I do? Am I responsible for return shipping?",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
@@ -1247,7 +1524,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "model"
+        "model",
+        "policy",
+        "retail"
       ],
       "primary_type": "model",
       "routing_targets": [
@@ -1259,12 +1538,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "4515201ce437f128",
-      "title": "vindicate - Wiktionary, the free dictionary",
-      "url": "https://en.m.wiktionary.org/wiki/vindicate",
-      "summary": "vindicate (third-person singular simple present vindicates, present participle vindicating, simple past and past participle vindicated) (transitive) To clear of an accusation, suspicion or criticism.",
+      "id": "6426b36007036dbf",
+      "title": "Ar (Einheit) – Wikipedia",
+      "url": "https://de.wikipedia.org/wiki/Ar_(Einheit)",
+      "summary": "Im Jahr 1868 wurde die Maßeinheit unter der Bezeichnung Ar auch in Deutschland amtlich eingeführt: Die entsprechende Norddeutsche Maß- und Gewichtsordnung trat 1872 für das gesamte Deutsche Reich in Kraft.",
       "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
+      "query": "AR glasses SDK developer",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 3,
@@ -1290,10 +1569,453 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "dba546d3bccf8f83",
-      "title": "2704 S Marshall St, Philadelphia, PA 19148 - Zillow",
-      "url": "https://www.zillow.com/homedetails/2704-S-Marshall-St-Philadelphia-PA-19148/10398375_zpid/",
-      "summary": "This 960 square feet Townhouse home has 3 bedrooms and 2 bathrooms. It is located at 2704 S Marshall St, Philadelphia, PA.",
+      "id": "687f559d4ba4bb64",
+      "title": "ARD.de – TV, Radio, Streams, News, Sport und alles zur ARD",
+      "url": "https://www.ard.de/",
+      "summary": "Die ganze ARD: Fernsehen, Livestreams, Radio, Podcasts, Nachrichten, Sport und Kinderkanal. Zudem Infos über den Medienverbund und ARD-Pressemeldungen.",
+      "discovery_channel": "developer",
+      "query": "AR glasses SDK developer",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "03cdbcc87b585243",
+      "title": "Buying & Returning Shoes? : r/amazon - Reddit",
+      "url": "https://www.reddit.com/r/amazon/comments/4fqn8w/buying_returning_shoes/",
+      "summary": "All things Amazon: Amazon.com, Amazon Prime, Prime Video, AWS, Kindle, Echo, and more!",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video",
+        "tool",
+        "sdk",
+        "retail",
+        "community"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4dfd9b18a5ac3e6e",
+      "title": "Can I download Chess.com on my PC?",
+      "url": "https://support.chess.com/en/articles/9856568-can-i-download-chess-com-on-my-pc",
+      "summary": "Learn how to download the Chess.com app on your computer using Google Chrome.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "00da52fecf810be1",
+      "title": "Cancelling membership to get black friday sale offer - Chess.com",
+      "url": "https://www.chess.com/forum/view/help-support/cancelling-membership-to-get-black-friday-sale-offer",
+      "summary": "On social media I read about the Black Friday offer, half the price for a diamond membership (I think it was Instagram). Since my membership would have ended anyways on December 3rd, I made sure that it will not auto-renew itself and canceled it. But where do I find the Black Friday offer? Or can diamond...",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
+        "retail",
+        "community"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "00828c3e63fc1ab8",
+      "title": "Chess.com - Play Chess Online",
+      "url": "https://link.chess.com/download/app",
+      "summary": "Join millions of players on the world’s most popular chess site. Play online, learn chess, and improve your skills.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "80bbb79e77ebbc98",
+      "title": "go.chess.com",
+      "url": "https://go.chess.com/jouer_fr",
+      "summary": "Chess mysteries await!",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "0c1a72108ec41f8e",
+      "title": "Home - Appenzell Ausserrhoden",
+      "url": "https://ar.ch/",
+      "summary": "Versteigerung „AR“-Kontrollschilder Appenzell Ausserrhoden versteigert attraktive „AR“-Kontrollschildnummern über das Internet. Hier gelangen Sie zum Steigerungsportal des Strassenverkehrsamtes. Mehr erfahren",
+      "discovery_channel": "developer",
+      "query": "AR glasses SDK developer",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e0b8995709edd4e0",
+      "title": "How do I delete my Chess.com account?",
+      "url": "https://support.chess.com/en/articles/9829268-how-do-i-delete-my-chess-com-account",
+      "summary": "Learn how to permanently delete your Chess.com account and all associated data. This is not the same as just closing your account!",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c9a5b9bb5734da5f",
+      "title": "Nakamura Sets All-Time Chess.com Blitz Rating Record",
+      "url": "https://www.chess.com/news/view/hikaru-nakamura-chesscom-blitz-rating-record",
+      "summary": "Hikaru Nakamura broke his own Chess.com rating record on December 9, reaching 3506.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "7ca26dab6a329a8b",
+      "title": "Results & Standings - XTX Markets London Chess Classic 2026 | Masters",
+      "url": "https://www.chess.com/events/2026-xtx-markets-london-chess-classic-masters/results",
+      "summary": "XTX Markets London Chess Classic 2026 | Masters: see the current results and standings, updated live.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "99fbdb814ac932ea",
+      "title": "Richard Portnow cause of death released after 'Sopranos' star dies at 79",
+      "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/22/richard-portnow-cause-of-death/93344844007/",
+      "summary": "A cause of death has been released Richard Portnow, two days after the actor's death. Portnow, the actor who played Uncle Junior's lawyer on \"The Sopranos,\" died by suicide, according to the Los ...",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "released"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a1023d8fd8ee0619",
+      "title": "Sindarov Reveals Team Behind World Title, Including ... - Chess.com",
+      "url": "https://www.chess.com/news/view/sindarov-world-championship-team-shevchenko-video",
+      "summary": "Meet the team behind Javokhir Sindarov’s world title, including Kirill Shevchenko, in Chess.com’s exclusive video from his training camp.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video",
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "7814db57b31cacb2",
+      "title": "Was ist Augmented Reality? So funktioniert AR - einfach erklärt",
+      "url": "https://www.chip.de/ratgeber/software/was-ist-augmented-reality-so-funktioniert-ar-einfach-erklaert_904433f6-c194-402f-8a55-557d7f413882.html",
+      "summary": "In diesem Artikel erfahren Sie, was es mit AR auf sich hat und einfach erklärt, wie es funktioniert.",
+      "discovery_channel": "developer",
+      "query": "AR glasses SDK developer",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e113b9c460c5a7ad",
+      "title": "What's it like becoming an Amazon delivery driver (not Flex)?",
+      "url": "https://www.reddit.com/r/AmazonFlexDrivers/comments/bq3y9c/whats_it_like_becoming_an_amazon_delivery_driver/",
+      "summary": "Flex is the Amazon delivery job that requires using your personal vehicle. DSP drivers and Amazon Delivery Associates drive the same blue vans, if they have enough. DSPs sometimes have to rent vans from U-Haul. The difference between DSP drivers and Amazon drivers is important.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
+        "retail",
+        "community"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f884a8bfe69d9401",
+      "title": "'Sopranos' actor Richard Portnow dies at age 79 - ABC News",
+      "url": "https://abcnews.com/GMA/Culture/sopranos-actor-richard-portnow-dies-suicide-79/story?id=139108634",
+      "summary": "Actor Richard Portnow, known for his role as Harold \"Mel\" Melvoin in \"The Sopranos,\" has died at age 79, according to his niece.",
       "discovery_channel": "broad_web",
       "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
@@ -1320,12 +2042,42 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "9672b53e5176e62f",
-      "title": "338 Boundless Ln, Canton, GA 30114 | Zillow",
-      "url": "https://www.zillow.com/homedetails/338-Boundless-Ln-Canton-GA-30114/2055684929_zpid/",
-      "summary": "338 Boundless Ln, Canton, GA 30114 is currently not for sale. The 2,788 Square Feet single family home is a 5 beds, 4 baths property. This home was built in 2024 and last sold on 2026-11-01 for $625,000. View more property details, sales history, and Zestimate data on Zillow.",
+      "id": "c4d9217ae84a6ac2",
+      "title": "Aftermarket Truck Parts & Accessories | AmericanTrucks",
+      "url": "https://www.americantrucks.com/",
+      "summary": "At AmericanTrucks, we’ve helped truck enthusiasts do both since 2017. We carry truck parts and accessories from hundreds of brands for F-150, Silverado, Ram, Sierra and more.",
       "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4123e1f5c0705412",
+      "title": "All Inventory in Twin Falls, ID | Twin Falls Volkswagen",
+      "url": "https://www.twinfallsvw.com/all-vehicles/",
+      "summary": "Browse every vehicle on the lot at Twin Falls Volkswagen on Blue Lakes Blvd in Twin Falls, Idaho. Filter by model, price and features, then book a test drive.",
+      "discovery_channel": "broad_web",
+      "query": "Volkswagen Smart Glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1350,40 +2102,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "b270297d3d0be69f",
-      "title": "about rhode | rhode skin",
-      "url": "https://www.rhodeskin.com/en-gb/collections/lips",
-      "summary": "Bring rhode everywhere with our ready-to-wear formulas and signature Lip Case. Designed to throw in your purse, makeup bag, or suitcase for skincare anytime, anywhere.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "7404b819dbaae07c",
-      "title": "Book flights with confidence | Google Flights",
-      "url": "https://www.google.com/flights/",
-      "summary": "Find cheap flights and airline tickets. Google Flights helps you compare and track airfares on hundreds of airlines to help you find the best flight deals.",
+      "id": "89dfc832090c9086",
+      "title": "All Secret Pets in Bubblegum Simulator Infinity - VG247",
+      "url": "https://www.vg247.com/bubblegum-simulator-infinity-secret-pets",
+      "summary": "The below table lists all Secret pets in Bubblegum Simulator Infinity, including their rarity and how you can unlock them! As you can see, these rare pets are very limited at the...",
       "discovery_channel": "broad_web",
       "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
@@ -1410,10 +2132,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "ac7954b4e3f29ed3",
-      "title": "Contact eBay | eBay",
-      "url": "https://www.ebay.com/help/account/default/contacting-ebay-customer-service?id=4379",
-      "summary": "You can also get in touch with us by searching for the eBay Help article that deals with your issue. If you can’t find the answer you need in the article, scroll to the bottom of the page and choose a contact option. When you do this, your contact is directed to an agent who is an expert in dealing with issues like yours.",
+      "id": "c40d34fe95af811f",
+      "title": "American Truck Sales & Salvage",
+      "url": "https://www.americantruck.com/",
+      "summary": "We specialize in commercial trucks, cab & chassis and trailers. We carry a large variety of construction equipment & machinery. Our salvage and parts help keep your fleet on the road. At American we focus on having a quality selection, as well as serving our customers many diverse needs.",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
@@ -1440,10 +2162,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "aa76642115b7d43a",
-      "title": "Contacting Customer Service - eBay.ca",
-      "url": "https://www.ca.ebay.com/help/account/contact-customer-support.html",
-      "summary": "Use one of the contact methods provided on the Contact eBay tab in the Help & Contact area. Different contact phone numbers will direct you to different Customer Service teams, depending on your specific issue or question. Use the phone number and passcode provided on the Contact eBay tab in the Help & Contact area.",
+      "id": "62a5743e7c582e7b",
+      "title": "American Truck Source | New Dealership in Georgetown, TX",
+      "url": "https://www.americantrucksource.com/",
+      "summary": "American Truck Source sells and services vehicles in the greater Georgetown TX area.",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
@@ -1470,10 +2192,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "0f65e07e29e8ed3d",
-      "title": "Customer Service - eBay",
-      "url": "https://www.ebay.com/help/home",
-      "summary": "Find answers to your buying, selling, and account questions, or contact us for more help.",
+      "id": "59d446dc2fac9915",
+      "title": "American Trucks",
+      "url": "https://americantrucks.us/",
+      "summary": "American Trucks provides reliable truck dispatch services, finding top-paying loads, managing paperwork, and optimizing routes. We offer 24/7 support to help truckers maximize profits and stay on the road. Time: 24/7 Dispatch. Hi there! Have a question? Chat with us.",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
@@ -1500,12 +2222,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "ec5d8cfb1860baef",
-      "title": "eBay Customer Service Live Agent Call",
-      "url": "https://community.ebay.com/forum/ask-a-mentor-57913/topic/ebay-customer-service-live-agent-call-465093/",
-      "summary": "eBay Customer Service Live Agent Call I'm trying to contact a live agent. I called 1.810.345.6174 at 9:10 AM PST, but the automated system tells me I'm calling outside business hours. The chatbot also doesn't offer an option to speak with a real person. Can someone help?",
+      "id": "079544b0c714c162",
+      "title": "Ancient Kraken | BGS Community Content Wiki | Fandom",
+      "url": "https://bgs-community-content.fandom.com/wiki/Ancient_Kraken",
+      "summary": "The Ancient Kraken is a Ultra Secret pet in BGS that can be hatched by opening a Fusion Egg. There is another version of this pet that can be obtained by hatching a King Egg. That version is the rarest secret pet in BGS.This is the best kraken in the game.",
       "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
+      "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1530,10 +2252,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "d988b2f003014985",
-      "title": "Find flight deals with AI in Google Flights - Travel Help",
-      "url": "https://support.google.com/travel/answer/16497283?hl=en",
-      "summary": "Find flight deals with AI in Google Flights With AI-powered Flight Deals in Google Flights, you can discover great travel bargains tailored to your needs. Simply describe your ideal trip in your own words, whether it's a destination, travel dates, or just a general idea like a \"weekend beach escape\" and our AI will search for deals for you.",
+      "id": "f691f209256ea9c4",
+      "title": "BGSI Rare Pet Values | BGSI.IO",
+      "url": "https://bgsi.io/pets/rare",
+      "summary": "Browse rare Bubble Gum Simulator Infinity pets, values and demand. Compare 203 BGSI pets and open each pet for stats, owners and value history.",
       "discovery_channel": "broad_web",
       "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
@@ -1560,10 +2282,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "d394dd38595aac75",
-      "title": "How can I get my travel agency listed on Google Flights and how do the ...",
-      "url": "https://support.google.com/google-ads/thread/46396959/how-can-i-get-my-travel-agency-listed-on-google-flights-and-how-do-the-fares-availability-map-over?hl=en",
-      "summary": "How can I get my travel agency listed on Google Flights and how do the fares / availability map over I work for a physical agency and want to present this as an option to increase revenue for the company but don't know how to get listed on Google Flights or how the fares / availability would map over. Can you point me in the right direction?",
+      "id": "c8ccc38bd4ffcdb4",
+      "title": "Category:Rare Pets | Bubble Gum Simulator Wiki | Fandom",
+      "url": "https://bubble-gum-simulator.fandom.com/wiki/Category:Rare_Pets",
+      "summary": "This category has a full list of all the rare pets.",
       "discovery_channel": "broad_web",
       "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
@@ -1578,9 +2300,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "model"
+        "news"
       ],
-      "primary_type": "model",
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1590,10 +2312,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "01855410f25c2da8",
-      "title": "Is there a way to contact eBay management or higher department of ...",
-      "url": "https://community.ebay.com/forum/selling-57920/topic/is-there-a-way-to-contact-ebay-management-or-higher-department-of-customer-service-116345/",
-      "summary": "Is there a way to contact eBay management or higher department of customer service? I need help with an issue that can't be resolved by normal means and will require someone from the technical department or a higher management that can help us. Do you have any idea how to archive this? Feels impossible to get better help than the standard \"Agent\"",
+      "id": "fd23c3b310428d7c",
+      "title": "Customer Portal",
+      "url": "https://orders.americantrucks.com/",
+      "summary": "Customer Portal. Connection lost. Reconnecting…",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
@@ -1608,66 +2330,6 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "baa25c99cff5b422",
-      "title": "Is there an actual customer service phone number to talk to a human ...",
-      "url": "https://community.ebay.com/forum/ask-a-mentor-57913/topic/is-there-an-actual-customer-service-phone-number-to-talk-to-a-human-being-at-ebay-415422/",
-      "summary": "There are no direct phone numbers to customer service as they are working from home. You can contact customer service using this link and ask for a call back: eBay Customer Service Customer service is open from 5am to 9pm Pacific Time.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "263fbeeb692440b3",
-      "title": "peptide lip boost - unscented | rhode skin",
-      "url": "https://www.rhodeskin.com/products/peptide-lip-boost-unscented",
-      "summary": "A plumping lip mask that enhances volume instantly and over time. Our thick, balmy formula provides a tingly-yet-comfy sensation for an immediate plumping effect.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
         "news"
       ],
       "primary_type": "news",
@@ -1680,310 +2342,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "e24f344ec19b57c1",
-      "title": "peptide lip tint - sweet pea | rhode skin",
-      "url": "https://www.rhodeskin.com/products/peptide-lip-tint-sweet-pea",
-      "summary": "Meet Peptide Lip Tint in Sweet Pea, a limited edition shade handpicked by our community. It’s a nourishing formula with a hint of tint and pearl that hydrates and replenishes lips while leaving a glossy, high-shine finish. Smells like fresh berries and jasmine. Size: 10ml / .3 fl oz.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "2be3fada142b72a0",
-      "title": "peptide lip tint - toast | rhode skin",
-      "url": "https://www.rhodeskin.com/products/peptide-lip-tint-toast",
-      "summary": "Meet Lip Tint. Sheer-but-buildable color that melts onto lips for a hint of tint and rich, glossy finish. The nourishing, fragrance-free formula leaves lips feeling hydrated and visibly plump.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "e48a49cb537b60b8",
-      "title": "peptide lip treatment rhode vanilla",
-      "url": "https://www.rhodeskin.com/en-gb/products/peptide-lip-treatment-rhode-vanilla",
-      "summary": "Lip care is skin care. Peptide Lip Treatment is a nourishing formula that hydrates and replenishes lips while leaving a glossy, high-shine finish. Size: 10ml / .3 fl oz. The complete collection is now available in our improved formula. Same nourishing gloss you know and love, with a lasting smooth texture.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "model"
-      ],
-      "primary_type": "model",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "ebc7c73fabe579ec",
-      "title": "peptide lip treatment unscented - rhode skin",
-      "url": "https://www.rhodeskin.com/products/peptide-lip-treatment",
-      "summary": "Lip care is skin care. Peptide Lip Treatment is a nourishing formula that hydrates and replenishes lips while leaving a glossy, high-shine finish. Size: 10ml / .3 fl oz. The complete collection is now available in our improved formula. Same nourishing gloss you know and love, with a lasting smooth texture.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "model"
-      ],
-      "primary_type": "model",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "ea4220681c302365",
-      "title": "peptide present cinnamon roll - rhode skin",
-      "url": "https://www.rhodeskin.com/products/peptide-present-cinnamon-roll",
-      "summary": "Peptide Lip Tint lemontini sold out sweet pea - pearly warm pink jelly bean - shimmery sheer pink pretzel - shimmery warm mauve salty tan - soft mauve cinnamon roll sold out pbj - warm berry brown espresso - rich brown Peptide Lip Treatment passionfruit jelly sold out rhode vanilla - clear glaze",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "18a15cb5c1774c94",
-      "title": "rhode skin by hailey rhode bieber",
-      "url": "https://www.rhodeskin.com/",
-      "summary": "Skincare essentials developed by Hailey Rhode Bieber. Designed to nourish your skin barrier, giving instant dewy glow and improving the look of skin over time.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "160bd196c69da8be",
-      "title": "Seller Help - eBay",
-      "url": "https://www.ebay.com/help/selling/selling-tools/seller-help?id=4996",
-      "summary": "Seller Help is available to all sellers who have listed or sold an item within the past 120 days, and can be used to request defect, late shipment, or feedback removals.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "model"
-      ],
-      "primary_type": "model",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "1e030ec3d48dbc3a",
-      "title": "Shop – rhode",
-      "url": "https://www.rhodeskin.com/en-au/collections/shop",
-      "summary": "BUY lip tint - $35.00 BUY lip tint - $35.00 BUY lip tint - $35.00 BUY lip tint - $35.00 BUY lip tint - $35.00",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "9c1e4ea13f39df38",
-      "title": "the peptide lip combo | rhode skin",
-      "url": "https://www.rhodeskin.com/products/the-peptide-lip-combos",
-      "summary": "Curate your lip combo for an effortless, everyday look. Includes 2 full-size products: Peptide Lip Shape and Peptide Lip Tint in shades of your choice.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "22089b31e1b0d091",
-      "title": "Track flights and prices - Computer - Travel Help - Google Help",
-      "url": "https://support.google.com/travel/answer/6235879?hl=en-GB&co=GENIE.Platform%3DDesktop",
-      "summary": "Go to Google Flights. At the top, choose the number of stops, the cabin class and how many tickets you need. Choose your departure airport and destination. To track prices for this route, turn on Track prices. You can track prices for your searched dates or, if your travel dates are flexible, 'Any dates'.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "ea652916ea6dab91",
-      "title": "Travel Analytics Center Homepage - Google Help",
-      "url": "https://support.google.com/travelanalytics/answer/15594008?hl=en",
-      "summary": "Google Flights Learn more about TAC's Google Flights reports. Available to Google Flights partners, these reports help you maximize your potential on Google Flights, discover profitable opportunities, refine your participation strategy, and boost bookings and revenue.",
+      "id": "a5a453bfc84370da",
+      "title": "Egg | BGSI.IO",
+      "url": "https://bgsi.io/egg/series-7-egg",
+      "summary": "Series 7 Egg in Bubble Gum Simulator Infinity (BGSI): hatch chances and values for every pet, including Stellar Doggy, Stellar Bear, Creepy Dominus, King Overlord. See costs and release info on BGSI.IO.",
       "discovery_channel": "broad_web",
       "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
@@ -2010,12 +2372,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "aee51c227598ee35",
-      "title": "Travel Help - Google Help",
-      "url": "https://support.google.com/travel/?hl=en",
-      "summary": "Browse help topics Flights Find plane tickets on Google Flights Track flights & prices How to find the best fares with Google Flights Filter flight prices by bag fees How to change or cancel your flight Understanding your flight and booking options",
+      "id": "dfbb6c9408f1f5a6",
+      "title": "English – PikPak Blog",
+      "url": "https://blog.mypikpak.com/tag/eng/feed/",
+      "summary": "In PikPak Android 2.0, we’re introducing the brand-new “Browse and Collect” feature. Now, you can browse websites directly within PikPak, and PikPak will automatically detect videos, images, audio, and downloadable files on the page — allowing you to save them to your cloud drive with just one tap.",
       "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
+      "query": "new smart glasses 2026",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -2040,40 +2402,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "7df7633435647ea5",
-      "title": "Understanding your flight and booking options - Google Help",
-      "url": "https://support.google.com/travel/answer/11583641?hl=en",
-      "summary": "Google Flights partners with over 300 airlines, online travel agencies and aggregators to help you decide how to get to your destination and how to buy your ticket.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "3905919bc4db1608",
-      "title": "why does ebay no longer have customer service or at least chat with ...",
-      "url": "https://community.ebay.com/forum/ask-a-mentor-57913/topic/why-does-ebay-no-longer-have-customer-service-or-at-least-chat-with-agent-69999/",
-      "summary": "does anyone know why ebay doesnt have customer service anymore or at least the option to chat with a live agent? Furthermore, every time it says to send an email, they dont respond.",
+      "id": "f0977631cdfd27e2",
+      "title": "Find New, Used & Certified Trucks, Cars, SUVs, Minivans & Vans Near You ...",
+      "url": "https://trucks.com/",
+      "summary": "Explore new, used, and certified pre-owned (CPO) vehicles near you... Find great deals on trucks, cars, SUVs, minivans, vans, commercial trucks, and commercial vans.",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
@@ -2088,9 +2420,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "community"
+        "news"
       ],
-      "primary_type": "community",
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
@@ -2100,15 +2432,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "7304754fe4aa0430",
-      "title": "2012 凌志 LEXUS CT200H - GoCar",
-      "url": "https://gocar.hk/carpost/5995",
-      "summary": ",2012,凌志,CT200H,後驅,白色,混動, 2012年｜三字牌簿｜80,000+km, 混動系統全面重生：大電+細電已完成更換 尾期改款升級：新款前後包圍｜LED頭尾燈 內籠保持靚仔｜Keyless｜藍牙音響｜泊車鏡頭 冷氣凍力十足｜機件運作順暢",
-      "discovery_channel": "adjacent+community",
-      "query": "smart glasses community database; smart contact lens research",
+      "id": "c4f39fcb47b5e22c",
+      "title": "New.Jade.Valentine.Lucy.Lotus.F... Shared by 1h3r**gtoq | PikPak",
+      "url": "https://mypikpak.com/s/VOkHctvRtY0ohb-tZDwtXlYTo2",
+      "summary": "New.Jade.Valentine.Lucy.Lotus.First.Lap.Dance.Bisexual.Tomboy.Daughter.Meets.... available for high-speed download on PikPak and streaming across multiple devices.",
+      "discovery_channel": "broad_web",
+      "query": "new smart glasses 2026",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 1,
+      "materiality_score": 2,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -2118,9 +2450,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "community"
+        "model"
       ],
-      "primary_type": "community",
+      "primary_type": "model",
       "routing_targets": [
         "reject_noise"
       ],
@@ -2130,15 +2462,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "3e4b6fae604b29c9",
-      "title": "2013 迷你 MINI Cooper Automatic Soda - GoCar",
-      "url": "https://gocar.hk/carpost/3929",
-      "summary": ",2013,迷你,Cooper,前驅,藍色,汽油, 行貨、44xxxkm、牌費到6月, 自動波、4座位、1598c.c. 罕有TWO TONE天藍色 特式雙天窗、布坐椅 泊車鏡頭、泊車感應",
-      "discovery_channel": "adjacent+community",
-      "query": "smart glasses community database; smart contact lens research",
+      "id": "0fe1a9ae94ec5b67",
+      "title": "Ordering & Payments – American Trucks Service Center",
+      "url": "https://servicecenter.americantrucks.com/hc/en-us/sections/27350741657101-Ordering-Payments",
+      "summary": "What are the current discounts and promotions? Do you offer a discount for Military and First Responders? Where can I find my installation guide? Can I pick up my order? Do you offer gift cards? What payment methods do you accept? Do you have a Dealer program? What are your hours of operation? What is Install Connect? Do you offer rebates?",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 1,
+      "materiality_score": 2,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -2148,9 +2480,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "community"
+        "news"
       ],
-      "primary_type": "community",
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
@@ -2160,15 +2492,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "34e356029dc45ad8",
-      "title": "2016 SMART SMART Smart Forfour Turbo - GoCar",
-      "url": "https://gocar.hk/carpost/1013",
-      "summary": ",2016,SMART,Smart Forfour,後驅,黃色,汽油,2首,46000公里 新車質素 天窗 泊車鏡頭 cruise control 斜坡防溜後 胎壓感應 急剎輔助 強側風矯正 可裝拆低音喇叭",
-      "discovery_channel": "adjacent+community",
-      "query": "smart glasses community database; smart contact lens research",
+      "id": "916b609a62a7e279",
+      "title": "Pets | Bubble Gum Simulator INFINITY Wiki | Fandom",
+      "url": "https://bgs-infinity.fandom.com/wiki/Pets",
+      "summary": "Common Pets Common is the lowest rarity of pets. These pets have base chances ranging from 67% to 25% (Excluding Non-Hatchable Pets). The chances of hatching these pets are unaffected by any Luck boosts. There are currently 140 Common pets in the game, with 111 of these being LIMITED.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 1,
+      "materiality_score": 2,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -2178,9 +2510,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "community"
+        "news"
       ],
-      "primary_type": "community",
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
@@ -2190,15 +2522,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "1d9fc3a05468967e",
-      "title": "2017 保時捷 PORSCHE Macan - GoCar",
-      "url": "https://gocar.hk/carpost/723",
-      "summary": ",2017,保時捷,Macan,四驅,黑色,汽油,出廠年份: 2017,首次登記年份:23-11-2017 容積: 1984c.c. 座位:5 顏色: 黑色 首數:1 行貨 25000km 原廠保養紀錄 全原裝 換檔撥片軚盤 功能跑車方向盤 電尾門 後座冷暖空調 藍牙系統 輪軚監察 Keyless Sport mode 四驅系統 大玻璃天窗",
-      "discovery_channel": "adjacent+community",
-      "query": "smart glasses community database; smart contact lens research",
+      "id": "e1d621c34f9ce3d6",
+      "title": "Proton Translate: private translation with no logs",
+      "url": "https://translate.proton.me/",
+      "summary": "Proton Translate is a private translator for text, images, and documents. Your translations aren't stored or used to train AI.",
+      "discovery_channel": "broad_web",
+      "query": "translation smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 1,
+      "materiality_score": 2,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -2208,9 +2540,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "community"
+        "news"
       ],
-      "primary_type": "community",
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
@@ -2220,15 +2552,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "c82ffbc9d1db409e",
-      "title": "2019 勞斯萊斯 ROLLS ROYCE Dawn - GoCar",
-      "url": "https://gocar.hk/carpost/1789",
-      "summary": "HK$4,680,000 出廠年份 2019 行駛里程 10,000 km 排量 6,592 cc 首數 0 車廠: 勞斯萊斯 車身顔色: 藍色 型號: Dawn 首次登記: 2019 座位數: 4 牌簿有效期: - 能源類型: 汽油 貨源: 行貨 傳動: 自動波 粵Z上牌紀錄: - 驅動形式: 後驅 牌费參考: 車輛及駕駛牌照服務費用 更多詳情: 展开製造年份 : 2019 登記年份 : 2019 手數 ...",
-      "discovery_channel": "adjacent+community",
-      "query": "smart glasses community database; smart contact lens research",
+      "id": "8c7db94f2500079d",
+      "title": "R.I.P. Richard Portnow, Uncle Junior’s lawyer from",
+      "url": "https://www.avclub.com/rip-richard-portnow-the-sopranos-barton-fink-private-parts-seinfeld",
+      "summary": "R.I.P. Richard Portnow, Uncle Junior’s lawyer from The Sopranos The tough, sharp-witted character actor known for Barton Fink, Private Parts, and countless memorable roles was 79 years old.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 1,
+      "materiality_score": 2,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -2238,9 +2570,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "community"
+        "news"
       ],
-      "primary_type": "community",
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
@@ -2250,15 +2582,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "39ec13efa9b87ee2",
-      "title": "2023 平治 MERCEDES BENZ EQB250 - GoCar",
-      "url": "https://gocar.hk/carpost/698",
-      "summary": ",2023,平治,EQB250,前驅,白色,電動,♦️行貨,♦️1首 ♦️22000KM ♦️泊車輔助系統連360度鏡頭 ♦️AMG LINE (950) ♦️18\"AMG 5幅輕合金輪圈 (RQQ) ♦️MBUX智能多媒體系統 (548) ♦️全景式天幕天窗 (413) ♦️車廂氣氛燈 (877) ♦️全數碼化電子儀錶板 (458) ♦️智能手機整合系統 (14U) ♦️智能電話無線充電系統 ...",
-      "discovery_channel": "adjacent+community",
-      "query": "smart glasses community database; smart contact lens research",
+      "id": "49e28034a6403b02",
+      "title": "Rarest BGSI Pets by Hatch Chance | eggvalues.com",
+      "url": "https://eggvalues.com/bubble-gum-simulator-infinity/guides/rarest-pets/",
+      "summary": "Some Bubble Gum Simulator Infinity pets are rare because few players hatch them, and the odds say exactly how rare. This page ranks pets by the published hatch chances in the game wiki's own data, lowest chance first.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 1,
+      "materiality_score": 2,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -2268,9 +2600,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "community"
+        "news"
       ],
-      "primary_type": "community",
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
@@ -2280,15 +2612,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "eb8f30d6bcd3cd1e",
-      "title": "2024 SMART SMART #1 brabus - GoCar",
-      "url": "https://gocar.hk/carpost/2048",
-      "summary": "車廠: SMART 車身顔色: 灰色 型號: #1 brabus 首次登記: 2024-04 座位數: 5 牌簿有效期: 2025-04 能源類型: 電動 貨源: 行貨 傳動: 自動波 粵Z上牌紀錄: - 驅動形式: 四驅 牌费參考: 車輛及駕駛牌照服務費用 更多詳情: 展开行貨 1字 2024/04 落地 黑色底 (灰色PPF) 5000公里 玻璃鍍膜 12.8吋觸控螢幕 導航 360鏡頭 續航400 ...",
-      "discovery_channel": "adjacent+community",
-      "query": "smart glasses community database; smart contact lens research",
+      "id": "ace69de89c08715a",
+      "title": "Richard Portnow - IMDb",
+      "url": "https://m.imdb.com/name/nm0692466/",
+      "summary": "Richard Portnow. Actor: Trumbo. A veteran of stage, film and television with a variety of characters to his credit, Richard Portnow was named one of the \"Actors We Love\" by the actors' trade newspaper Back Stage West. \"Portnow knows exactly how to hook an audience with every character.\"",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 1,
+      "materiality_score": 2,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -2298,9 +2630,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "community"
+        "news"
       ],
-      "primary_type": "community",
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
@@ -2310,15 +2642,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "2b1dd7ef9e28122d",
-      "title": "gocar.hk",
-      "url": "https://gocar.hk/api/n/getFilter",
-      "summary": "{\"bodyType\":[\"開篷車\",\"房跑車\",\"掀背車\",\"MPV\",\"SUV\",\"房車\",\"跑車\",\"Wagon\",\"GT\",\"VAN\",\"K-car\",\"Crossover\",\"農夫車\"],\"brand\":[\"豐田\",\"本田 ...",
-      "discovery_channel": "adjacent+community",
-      "query": "smart glasses community database; smart contact lens research",
+      "id": "f7ca48810cc0bd61",
+      "title": "Richard Portnow - Wikipedia",
+      "url": "https://en.m.wikipedia.org/wiki/Richard_Portnow",
+      "summary": "Richard Portnow (January 26, 1947 – December 20, 2026) was an American actor known for such films and television series as Good Morning, Vietnam, Barton Fink, Kindergarten Cop, Sister Act, Bogus, Law Abiding Citizen, Private Parts, The Sopranos, Trumbo, Find Me Guilty, and Boston Legal.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 1,
+      "materiality_score": 2,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -2328,10 +2660,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "sdk",
-        "community"
+        "policy"
       ],
-      "primary_type": "sdk",
+      "primary_type": "policy",
       "routing_targets": [
         "reject_noise"
       ],
@@ -2341,15 +2672,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "ab1dfc49cb6a53c7",
-      "title": "二手車 - GoCar",
-      "url": "https://gocar.hk/",
-      "summary": "豐田 本田 特斯拉 寶馬 平治 比亞迪 日產 起亞 保時捷 福士 奧迪 凌志 8萬以下 8萬-10萬 10萬-15萬 15萬-20萬 20萬-30萬 30萬-40萬 40萬以上 掀背車 房車 旅行車 房跑車 SUV 跑車 MPV 開篷車 農夫車",
-      "discovery_channel": "adjacent+community",
-      "query": "smart glasses community database; smart contact lens research",
+      "id": "fb16ebb67e5a8f38",
+      "title": "Richard Portnow Dead: 'Sopranos' Actor Was 79 - Variety",
+      "url": "https://variety.com/2026/tv/people-news/richard-portnow-dead-sopranos-actor-1236982012/",
+      "summary": "Richard Portnow, who most notably appeared on “The Sopranos” as lawyer Harold “Mel” Melvoin, died Sunday in Los Angeles. He was 79.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 1,
+      "materiality_score": 2,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -2359,9 +2690,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "community"
+        "news"
       ],
-      "primary_type": "community",
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
@@ -2371,15 +2702,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "81c24d783250d7af",
-      "title": "找靚車 - GoCar",
-      "url": "https://gocar.hk/buy?brand=%E6%9C%AC%E7%94%B0",
-      "summary": "豐田 本田 特斯拉 寶馬 平治 比亞迪 日產 起亞 保時捷 福士 奧迪 凌志 現代 鈴木 富士 富豪 萬事得 積架 迷你 越野路華 瑪莎拉蒂 標緻 福特 MG 快意 SMART 阿士頓馬田 法拉利 賓利 林寶堅尼 勞斯萊斯 蓮花 麥拿倫 三菱 雷諾 無限 愛快 Jeep 先進 五十鈴 極品 Bugatti 車系",
-      "discovery_channel": "adjacent+community",
-      "query": "smart glasses community database; smart contact lens research",
+      "id": "9bfbebd457e8d9cd",
+      "title": "Richard Portnow dead: ‘The Sopranos’ actor was 79",
+      "url": "https://ew.com/richard-portnow-dead-sopranos-character-actor-79-12404592",
+      "summary": "Richard Portnow, character actor known for The Sopranos, dies at 79 Portnow appeared in some of the most acclaimed films of the 1990s, including “Seven,” “Barton Fink,” and “Fear and ...",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 1,
+      "materiality_score": 2,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -2389,9 +2720,309 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "community"
+        "news"
       ],
-      "primary_type": "community",
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "66ac55d1597c2b28",
+      "title": "Richard Portnow Obituary (1947-2026) · West Hollywood, California ...",
+      "url": "https://memoritree.com/memorial/richard-portnow",
+      "summary": "Richard Portnow, the character actor known as Harold Melvoin on The Sopranos, died December 20, 2026, at his West Hollywood home. He was 79.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b4d27a0ac89b8cfa",
+      "title": "Secret Pet Bounty | Bubble Gum Simulator Wiki | Fandom",
+      "url": "https://bubble-gum-simulator.fandom.com/wiki/Secret_Pet_Bounty",
+      "summary": "The Secret Pet Bounty is a feature in Bubble Gum Simulator. It allows the player to hatch limited Secret Pets from a specific egg. The Secret Bounty board is located in the Starter Area. The bounty and chosen egg refresh daily at 0:00 UTC. The following Secret pets can be obtained from Secret...",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "92461b06beaae6b1",
+      "title": "Seven Seas | Bubble Gum Simulator INFINITY Wiki | Fandom",
+      "url": "https://bgs-infinity.fandom.com/wiki/Seven_Seas",
+      "summary": "This egg costs 25 to hatch, and contains the following Pets: Seven Seas (also known as World 3) is the third world in Bubble Gum Simulator INFINITY. This world requires the player to unlock Zen in The Overworld, and costs 2.5B to access. Seven Seas has 7 Zones. This world contains 6 Eggs.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c87117f352356eb0",
+      "title": "Sopranos star Richard Portnow dies from self-inflicted gunshot wound at ...",
+      "url": "https://www.the-sun.com/entertainment/17480436/sopranos-star-richard-portnow-dies/",
+      "summary": "THE Sopranos star Richard Portnow died from a self-inflicted gunshot wound just days before Christmas, a medical examiner has confirmed. The veteran actor, 79, was found dead at his home in West Hollywood, California, on Sunday.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "21fe2ad5f6b560a4",
+      "title": "Trucks for Sale - American Truck Centers",
+      "url": "https://www.americantruckcenters.com/inventory/trucks",
+      "summary": "We're a full-service commercial truck dealership, offering trucks sales, financing, parts, and service. Serving Denver, Kansas City & Oklahoma City.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "142f5f2b3f4c7e66",
+      "title": "Twin Falls Volkswagen | New & Used Volkswagen Dealer in Twin Falls",
+      "url": "https://www.twinfallsvw.com/",
+      "summary": "Buy a new Volkswagen or a quality used car at Twin Falls Volkswagen in Twin Falls, ID. Financing available, schedule expert VW service today!",
+      "discovery_channel": "broad_web",
+      "query": "Volkswagen Smart Glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1941db3371c034d4",
+      "title": "Volkswagen Dealer in Idaho Falls, ID | New & Used Car Dealer",
+      "url": "https://www.tetonvw.com/",
+      "summary": "Discover why Teton Volkswagen is the top choice for VW drivers in Idaho Falls, ID. We offer new and used VW's, a world class service center, and genuine VW parts and accessories.",
+      "discovery_channel": "broad_web",
+      "query": "Volkswagen Smart Glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4be547c58b87a49b",
+      "title": "What is the rarest hatchable pet in the Seven Sseas?",
+      "url": "https://www.supercheats.com/roblox-bubble-gum-simulator-infinity/questions/449477/what-is-the-rarest-hatchable-pet-in",
+      "summary": "Answers For more questions for Roblox Bubble Gum Simulator INFINITY check out the question page where you can search or ask your own question.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5a0a6bb3152cd474",
+      "title": "Интернет-портал META.UA — Почта, Погода, Рейтинги и Новости",
+      "url": "https://meta.ua/",
+      "summary": "META.UA — почта, погода, ТВ-программа, переводчик, рейтинги, тренды и полезные сервисы для ежедневного использования",
+      "discovery_channel": "broad_web+research",
+      "query": "Meta NameTag smart glasses; Meta NameTag biometrics",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "300d54a4193d718d",
+      "title": "‘Sopranos’ Actor Richard Portnow’s Cause of Death Confirmed",
+      "url": "https://people.com/sopranos-richard-portnow-cause-of-death-confirmed-12406047",
+      "summary": "The Sopranos Actor Richard Portnow’s Cause of Death Revealed Portnow, who also appeared in ‘Kindergarten Cop’ and ‘Sister Act’, died at his West Hollywood, Calif., home on Sunday, Dec. 20",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
