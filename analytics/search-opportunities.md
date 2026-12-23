@@ -1,6 +1,6 @@
 # GlassesResearch Search Opportunities
 
-Google Search Console page/query pairs for **2026-11-23 → 2026-12-20**.
+Google Search Console page/query pairs for **2026-11-24 → 2026-12-21**.
 
 > This is an evidence tool, not a keyword-chasing list. Improve a page only when the query genuinely matches the research the page should contain.
 
@@ -9,7 +9,7 @@ Google Search Console page/query pairs for **2026-11-23 → 2026-12-20**.
 | Page | Query | Impressions | Clicks | CTR | Position |
 |---|---|---:|---:|---:|---:|
 | https://glassesresearch.org/models/catalog/gls-0137/ | chamelo dusk classic | 1 | 0 | 0.00% | 5.0 |
-| https://glassesresearch.org/research/populated/XREAL/ | xreal sdk | 9 | 0 | 0.00% | 26.4 |
+| https://glassesresearch.org/research/populated/XREAL/ | xreal sdk | 7 | 0 | 0.00% | 27.1 |
 | https://glassesresearch.org/models/catalog/ | lunettes connectées | 1 | 0 | 0.00% | 16.0 |
 | https://glassesresearch.org/models/catalog/gls-0119/ | iristick.g3 | 1 | 1 | 100.00% | 30.0 |
 
