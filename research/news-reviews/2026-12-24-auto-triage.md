@@ -1,20 +1,20 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-24T16:47:45.854796+00:00`
+Generated: `2026-12-24T17:51:19.559319+00:00`
 
-- Intake files inspected: **173**
-- Candidates retained in this review window/history: **5798**
+- Intake files inspected: **175**
+- Candidates retained in this review window/history: **5861**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 1294
+- `adjacent_radar`: 1314
 - `catalog_review`: 12
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 575
-- `rejected_noise`: 3797
-- `source_review`: 44
+- `needs_editorial_verification`: 562
+- `rejected_noise`: 3838
+- `source_review`: 59
 - `watching`: 72
 
 ## Action queue
@@ -24,8 +24,7 @@ Generated: `2026-12-24T16:47:45.854796+00:00`
 | high | needs_editorial_verification | direct | [CyanBridge v2.7.0](https://github.com/FerSaiyan/Alternative-HeyCyan-App-and-SDK/releases/tag/v2.7.0) | reachable (200) | research_news_review, report_card_evidence, development_hacking |
 | high | needs_editorial_verification | direct | [CyanBridge v2.6.1](https://github.com/FerSaiyan/Alternative-HeyCyan-App-and-SDK/releases/tag/v2.6.1) | reachable (200) | research_news_review, development_hacking |
 | high | needs_editorial_verification | direct | [Xiaomi AI Glasses Pro Launch with 4K Video and Eye Tracking - Geeky Gadgets](https://news.google.com/rss/articles/CBMia0FVX3lxTFBQY2tsTUFuNUlGSXdMYXR6aGFxdEUzczVESnVBMlpVdEc2VW1qZ3MxUzlFLUdFYlJIVXUyMTlNQldNTmxYemIyREs0U0lGNDNKaVhWWUxHd0l4ak0zRVFVRXNLeHUyUGlFaWpz?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence |
-| high | needs_editorial_verification | direct | [Xiaomi AI Glasses Pro Launch With 4K Video And Eye Tracking, But India Is Still Waiting - Smartprix](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMFdwdWJpb1pLUWppY1oyUFdCWjFyWC1Udzg2Nnd2QldXRWdYZ1lySDR2clZTTTZWalZ1bENFY1EwbjdmQW9nRU9ZSlN3NWllek9nc0h5Z29qYmlZT2x4ZmV3MnEybVJHRnhXWWdkbWZxSnJnWG52U1MyRG02SXZvOXZhSWFFUklWTGV5em1pdXU2cDZtWXJsdGJfeE9wWURfM294dW9zakpkQVZMRDJGMTdzcXVrSDhUNENv?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence |
-| high | needs_editorial_verification | direct | [Android XR “XREAL AURA” December 2026 Update Released - jetstream.blog](https://news.google.com/rss/articles/CBMiakFVX3lxTE13U2NGQVFtTTJvQVVzTG03YkdkRF9JMmdGdlU5X1RyVW0yZTFqWkRGakY0ZFc3dHVmYWczRjRVWFlHb1NKREw4OW00SXVHVDM5WFQ0NDFrRnVvOV84OGtISG94VGFrNEJxSFE?oc=5) | reachable (200) | research_news_review, model_catalog_review |
+| high | needs_editorial_verification | direct | [Apple's Upcoming Smart Glasses Face a Growing Privacy Backlash Before They Even Launch - Gadget Review](https://news.google.com/rss/articles/CBMitAFBVV95cUxOVWpva05lV2hJQzE2MjZsRFJSS19sRFRyY2cxZ0RLTXdnT0prdTNEUEhfSm4wMUNiMFVMOWFpLTZiODhZbGl1V2hnR0R3OGsxUlNhcklpWnREZWM2NTBtOXlpUjJTTU41SktCR2xkRDRjb2FxUG9WNzR3MmFFTHc2OFZWZHY1WHZXdFVFakJQdHgzWGtPUmlvUEJFeUNuMGg0STcwaWgxUnNJNlpwU2RKc1Q4OFA?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence, policy_privacy |
 | high | needs_editorial_verification | direct | [Apple’s 2027 Launch Plans: Six New iPhones, AI Glasses and Camera AirPods - The Hans India](https://news.google.com/rss/articles/CBMisgFBVV95cUxOTTFVcDdNeE1kVmpSb280bkxtdUJ0OWE0alhvYld1bnI4NjlUWERHaVZMNTk1bVotUXlOTDlRSDk3UXU4Zk80aWYxMHpwUUpYTGJObU1RR1ExbWd2ZDJSSV9oaUd0VUlkUFZRcUxHRjVaazBNZjJXUFNKWDNzdk14aWRnY3pOVk40UDVBdHZ6aGc1UUxlYTZBVmhsTVhzZ3loT242SWFJbVl6VENjYjJNQTd30gG3AUFVX3lxTE40bk52enBXbGUxNzJDcFp4ZWRLSV9vMXhYMllCQ1NsVkdfeVktc256V0FJdjFGRll0S0FvNUhodWxkNjd0UFlveDE3VXVMYWF0T083aWpnUGRjTmVlZi1kZDlWZ0VRMDRGVkNGX0NaMldhbEVSNktVVXdxTV8zWGtGR2hUc1B2c0VXQVFBRHdEeklJVUJDZnJrRHBCZDRjeTQtUk5UWGQ0WVZFdnZCMzB1c2VRV3B2dw?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1895](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1895) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1899](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1899) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
@@ -269,6 +268,7 @@ Generated: `2026-12-24T16:47:45.854796+00:00`
 | high | needs_editorial_verification | direct | [Samsung Restricts Its Own AI Glasses at Chip Sites Four Days After Launch - Seoul Economic Daily](https://news.google.com/rss/articles/CBMinwFBVV95cUxNa3pzbUI3Z3d3eklDOFpyUDlWRkU1ZklHVUE0YW5IamFzMmdvLWsxUmxDeDY5ZVFCd2hlZ1NyRFRBTU5nMjF1c1ZkWnJqdXdwSWN4cG5faHl4dk91dDcwR1Z2REh1R2xVTVFIbWhiWDFFNHZyaUZtVmVDTHpKS2pKS2tYb0c1eGJDeE5nVUFGY0NsMDU2VEVoZDVVbFcyMGs?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Xiaomi Watch 6 unveiled with 1,200mAh battery, Xiaomi AI Glasses also launch - GSMArena.com news - GSMArena.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxPdkxWMUhiMEMzV0ZxX2V0eDNlZUx1VnJUZjZIRW9GZmxSbjE0eXFuVTNvZFMwSWxRZUlDMWpiV0NxWWY4NFNfb1U0UVlRODBoNXByWlcwSXRLcnlKU3BfdGdrVG9TR0hIbnZiTkpfS1p6NGNkVzFHR3NJU3hjRkt4NjFBTzhsYVZYeTRHSzZRRzRKbTZFa3NjNUtYZm15dkdaV3ItRHhDODBSX0phckpXM013aXjSAbABQVVfeXFMUFZadFl5V1ZES25RTzVfc1Y2UzFiQ3N6ci1wUm1NQVpfYjBoUzJmOHVoZy1WcFdldXZUbTBfRkhJd3c4X2U5SmF4dWkyV2xzX05pUGkxNjhTV2c3X3dwSEtkNkxVUk9CbnhBdWR4WjBkbFo2elVlLVB0TW5FV0wxTTNueDJkZUhscWtzTWpnV01aa2Q5VWZqamIyWEs5eEpSazdjcURfbVoxcVhzN2Q4SFc?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence |
 | high | needs_editorial_verification | direct | [Apple to Launch Over 22 Products in 2027: iPhone 20 Pro, AI Glasses, Macs and More - The Hans India](https://news.google.com/rss/articles/CBMivgFBVV95cUxORG92NGJMZnZzRE1UOEVZZWJQc1lQRkMzWmJGd0JGSFBPeGIyRkQ2UUNCMktzZnF3T3RDMHZTbzFzQ085cWN4MlNxNnRJN0luYWtyRVdUQUktSUxZMEt1VlZfYW5IYXY5ekEzNkdLUVVDY0VkRWE2MnVGdlp6LTJlQXRxeWprRXM3eFA3NFdNNlJDMVdRY3IteW43bXZleWxPa01ZTEdiRDlNTTFtMXRrQ0loVGlaY3N4RngxWENn0gHDAUFVX3lxTFA2TXZRUXAwRVpwcEwzR3l4bktwRjBtYVlKQWtGVE4wUkw5Nkx6dHRkS0pIM2hSX0tET3c1anljUmI1LXRvRTVvMmpzWGN1UzhDek04UXZqQmpxb2tLRlVRS2o5dGVaV2hObDhibkxZQUp3a210V1htU2hCc21fTUNVa3BSc0ZubWRxMGRYb29VdGZvdV9WTmMzSWFIOHZNUnRiNElGSEgzSmtqWDZZaHN3cF9sQkwxZW5hNDVUT19IOWxFYw?oc=5) | reachable (200) | research_news_review, model_catalog_review |
+| high | needs_editorial_verification | direct | [Apple’s Upcoming Smart Glasses Face a Growing Privacy Backlash Before They Even Launch - Yahoo](https://news.google.com/rss/articles/CBMilAFBVV95cUxQbm03d2tEMDZaaXY1MjlxMEpXS2tWaGpjQm1zY0VaUWNSSGhDZ2NFYXJxRlVHblFpeV95TDktaXFRMUQ1cEZwblZZMkpkYms4TWdqNUgwUDhEYjFfOFc3cnNCLWlkbVVHWVRqaHkzY054WDNWLWxBMTQ5cVpFaWJmbnR3Q1JHblQ4dUtiSFdHeGFJVS1z?oc=5) | reachable (200) | research_news_review, model_catalog_review, policy_privacy |
 | high | needs_editorial_verification | direct | [First update — Xreal Aura's first patch solves early issues post-launch - Android Central](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTnAwY0hiZ3NGeU9BS1JSd2ZPejNYNnBlanVPSlhnVEhSM0lVYVNLMVhOcHlSVnJ2cHRYNDVHRVd1bW9OemI5WVlRWVdnOWZsSm5LVUdDd296bF9jcVVyTElfbWFSTWVtcjlOcHJSOVFKS0dMTnBmVUZNMXhfdjN4Z1ZSalkzZkpjTC04WkhfU1AwMDFJQ3JKemhBbExWc05SVjkzWW0yZFJ5YW5YTWVkell0Sk9jZUFHa0FwblZNYUhpamUyckN0Y2FiS0ZjMGhT?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [First update — Xreal Aura's first patch solves early issues post-launch - Yahoo Tech](https://news.google.com/rss/articles/CBMiigFBVV95cUxOTWtTX3M0dFhGZ2JPYndGNFJfNlo4X3RKejFxUDBZQlRaaVhXOG9tRjkyM0VGMmI4aktkcWdaZ05WWGl5NUM0N2ZISGpZNXhRVFFkY09xam0xQTZqWWo1dDI0UjJ1M0h4ZjRSMDVPdHNNQVFPcXpKcWhwa0twYTlaYmYzMTJHRjlkWnc?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 
