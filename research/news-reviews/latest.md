@@ -1,49 +1,36 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-24T02:47:14.279163+00:00`
+Generated: `2026-12-24T09:29:15.656314+00:00`
 
-- Intake files inspected: **171**
-- Candidates retained in this review window/history: **5745**
+- Intake files inspected: **169**
+- Candidates retained in this review window/history: **5663**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 1295
+- `adjacent_radar`: 1257
 - `catalog_review`: 12
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 570
-- `rejected_noise`: 3742
-- `source_review`: 52
-- `watching`: 70
+- `needs_editorial_verification`: 553
+- `rejected_noise`: 3715
+- `source_review`: 53
+- `watching`: 69
 
 ## Action queue
 
 | Priority | State | Relationship | Candidate | Source check | Routes |
 |---|---|---|---|---|---|
+| high | needs_editorial_verification | direct | [CyanBridge v2.7.0](https://github.com/FerSaiyan/Alternative-HeyCyan-App-and-SDK/releases/tag/v2.7.0) | reachable (200) | research_news_review, report_card_evidence, development_hacking |
 | high | needs_editorial_verification | direct | [CyanBridge v2.6.1](https://github.com/FerSaiyan/Alternative-HeyCyan-App-and-SDK/releases/tag/v2.6.1) | reachable (200) | research_news_review, development_hacking |
 | high | needs_editorial_verification | direct | [Xiaomi AI Glasses Pro Launch with 4K Video and Eye Tracking - Geeky Gadgets](https://news.google.com/rss/articles/CBMia0FVX3lxTFBQY2tsTUFuNUlGSXdMYXR6aGFxdEUzczVESnVBMlpVdEc2VW1qZ3MxUzlFLUdFYlJIVXUyMTlNQldNTmxYemIyREs0U0lGNDNKaVhWWUxHd0l4ak0zRVFVRXNLeHUyUGlFaWpz?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence |
 | high | needs_editorial_verification | direct | [Xiaomi AI Glasses Pro Launch With 4K Video And Eye Tracking, But India Is Still Waiting - Smartprix](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMFdwdWJpb1pLUWppY1oyUFdCWjFyWC1Udzg2Nnd2QldXRWdYZ1lySDR2clZTTTZWalZ1bENFY1EwbjdmQW9nRU9ZSlN3NWllek9nc0h5Z29qYmlZT2x4ZmV3MnEybVJHRnhXWWdkbWZxSnJnWG52U1MyRG02SXZvOXZhSWFFUklWTGV5em1pdXU2cDZtWXJsdGJfeE9wWURfM294dW9zakpkQVZMRDJGMTdzcXVrSDhUNENv?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence |
 | high | needs_editorial_verification | direct | [Android XR “XREAL AURA” December 2026 Update Released - jetstream.blog](https://news.google.com/rss/articles/CBMiakFVX3lxTE13U2NGQVFtTTJvQVVzTG03YkdkRF9JMmdGdlU5X1RyVW0yZTFqWkRGakY0ZFc3dHVmYWczRjRVWFlHb1NKREw4OW00SXVHVDM5WFQ0NDFrRnVvOV84OGtISG94VGFrNEJxSFE?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Apple’s 2027 Launch Plans: Six New iPhones, AI Glasses and Camera AirPods - The Hans India](https://news.google.com/rss/articles/CBMisgFBVV95cUxOTTFVcDdNeE1kVmpSb280bkxtdUJ0OWE0alhvYld1bnI4NjlUWERHaVZMNTk1bVotUXlOTDlRSDk3UXU4Zk80aWYxMHpwUUpYTGJObU1RR1ExbWd2ZDJSSV9oaUd0VUlkUFZRcUxHRjVaazBNZjJXUFNKWDNzdk14aWRnY3pOVk40UDVBdHZ6aGc1UUxlYTZBVmhsTVhzZ3loT242SWFJbVl6VENjYjJNQTd30gG3AUFVX3lxTE40bk52enBXbGUxNzJDcFp4ZWRLSV9vMXhYMllCQ1NsVkdfeVktc256V0FJdjFGRll0S0FvNUhodWxkNjd0UFlveDE3VXVMYWF0T083aWpnUGRjTmVlZi1kZDlWZ0VRMDRGVkNGX0NaMldhbEVSNktVVXdxTV8zWGtGR2hUc1B2c0VXQVFBRHdEeklJVUJDZnJrRHBCZDRjeTQtUk5UWGQ0WVZFdnZCMzB1c2VRV3B2dw?oc=5) | reachable (200) | research_news_review, model_catalog_review |
-| high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1841](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1841) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1842](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1842) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1844](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1844) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1845](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1845) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1850](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1850) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1895](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1895) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1899](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1899) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1918](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1918) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1995](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1995) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1832](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1832) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1835](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1835) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1837](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1837) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1839](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1839) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1840](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1840) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1843](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1843) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1846](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1846) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1847](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1847) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1851](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1851) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1852](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1852) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1853](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1853) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1854](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1854) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
@@ -271,6 +258,19 @@ Generated: `2026-12-24T02:47:14.279163+00:00`
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2259](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2259) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2262](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2262) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2267](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2267) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2268](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2268) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2269](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2269) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2270](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2270) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2271](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2271) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2272](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2272) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2275](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2275) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Samsung Electronics to Launch Display-Equipped AI Glasses in October Next Year; Developing Under Codename 'Haean' - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE5UR1RSZ01uR0hua0g3QVc2ZGlaVmlvWlRSMWxva3FiS01xV1lSVnc0ZExrTlBjYzYwLVJIalZsRkxMandlQ3JoTGRiSmFRZmRUWlZnT3VnSERKX0VJSGhUUXVxcWlWY1kxbUFpckNheVRQVERZemc?oc=5) | reachable (200) | research_news_review, model_catalog_review |
+| high | needs_editorial_verification | direct | [Samsung eyes October 2027 launch for Android XR smart glasses with built-in display - varindia](https://news.google.com/rss/articles/CBMiswFBVV95cUxNVVVDMm5pS0dieUtzVi1ZXzhUenpmdkFKX1REWGFPaDQ0VlB5bGVURy1qSzJCbU5FUG1HLUFad2s3YWRRbEhTWW1OQlBPMnNlOG1CaXA2YUFSYmpMRElfYkdmSmE3d1hwVXNldDBOS1VCWENQeklDSHNScHFaY0VUNWpheG9wQ3N3cU1hZlJhMnh2bm10NUhDaUg2a1FHVTB2SXlhUTRzSlphWGJ5cGUwRnQzbw?oc=5) | reachable (200) | research_news_review, model_catalog_review |
+| high | needs_editorial_verification | direct | [Samsung Restricts Its Own AI Glasses at Chip Sites Four Days After Launch - Seoul Economic Daily](https://news.google.com/rss/articles/CBMinwFBVV95cUxNa3pzbUI3Z3d3eklDOFpyUDlWRkU1ZklHVUE0YW5IamFzMmdvLWsxUmxDeDY5ZVFCd2hlZ1NyRFRBTU5nMjF1c1ZkWnJqdXdwSWN4cG5faHl4dk91dDcwR1Z2REh1R2xVTVFIbWhiWDFFNHZyaUZtVmVDTHpKS2pKS2tYb0c1eGJDeE5nVUFGY0NsMDU2VEVoZDVVbFcyMGs?oc=5) | reachable (200) | research_news_review, model_catalog_review |
+| high | needs_editorial_verification | direct | [Xiaomi Watch 6 unveiled with 1,200mAh battery, Xiaomi AI Glasses also launch - GSMArena.com news - GSMArena.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxPdkxWMUhiMEMzV0ZxX2V0eDNlZUx1VnJUZjZIRW9GZmxSbjE0eXFuVTNvZFMwSWxRZUlDMWpiV0NxWWY4NFNfb1U0UVlRODBoNXByWlcwSXRLcnlKU3BfdGdrVG9TR0hIbnZiTkpfS1p6NGNkVzFHR3NJU3hjRkt4NjFBTzhsYVZYeTRHSzZRRzRKbTZFa3NjNUtYZm15dkdaV3ItRHhDODBSX0phckpXM013aXjSAbABQVVfeXFMUFZadFl5V1ZES25RTzVfc1Y2UzFiQ3N6ci1wUm1NQVpfYjBoUzJmOHVoZy1WcFdldXZUbTBfRkhJd3c4X2U5SmF4dWkyV2xzX05pUGkxNjhTV2c3X3dwSEtkNkxVUk9CbnhBdWR4WjBkbFo2elVlLVB0TW5FV0wxTTNueDJkZUhscWtzTWpnV01aa2Q5VWZqamIyWEs5eEpSazdjcURfbVoxcVhzN2Q4SFc?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence |
+| high | needs_editorial_verification | direct | [Apple to Launch Over 22 Products in 2027: iPhone 20 Pro, AI Glasses, Macs and More - The Hans India](https://news.google.com/rss/articles/CBMivgFBVV95cUxORG92NGJMZnZzRE1UOEVZZWJQc1lQRkMzWmJGd0JGSFBPeGIyRkQ2UUNCMktzZnF3T3RDMHZTbzFzQ085cWN4MlNxNnRJN0luYWtyRVdUQUktSUxZMEt1VlZfYW5IYXY5ekEzNkdLUVVDY0VkRWE2MnVGdlp6LTJlQXRxeWprRXM3eFA3NFdNNlJDMVdRY3IteW43bXZleWxPa01ZTEdiRDlNTTFtMXRrQ0loVGlaY3N4RngxWENn0gHDAUFVX3lxTFA2TXZRUXAwRVpwcEwzR3l4bktwRjBtYVlKQWtGVE4wUkw5Nkx6dHRkS0pIM2hSX0tET3c1anljUmI1LXRvRTVvMmpzWGN1UzhDek04UXZqQmpxb2tLRlVRS2o5dGVaV2hObDhibkxZQUp3a210V1htU2hCc21fTUNVa3BSc0ZubWRxMGRYb29VdGZvdV9WTmMzSWFIOHZNUnRiNElGSEgzSmtqWDZZaHN3cF9sQkwxZW5hNDVUT19IOWxFYw?oc=5) | reachable (200) | research_news_review, model_catalog_review |
+| high | needs_editorial_verification | direct | [First update — Xreal Aura's first patch solves early issues post-launch - Android Central](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTnAwY0hiZ3NGeU9BS1JSd2ZPejNYNnBlanVPSlhnVEhSM0lVYVNLMVhOcHlSVnJ2cHRYNDVHRVd1bW9OemI5WVlRWVdnOWZsSm5LVUdDd296bF9jcVVyTElfbWFSTWVtcjlOcHJSOVFKS0dMTnBmVUZNMXhfdjN4Z1ZSalkzZkpjTC04WkhfU1AwMDFJQ3JKemhBbExWc05SVjkzWW0yZFJ5YW5YTWVkell0Sk9jZUFHa0FwblZNYUhpamUyckN0Y2FiS0ZjMGhT?oc=5) | reachable (200) | research_news_review, model_catalog_review |
+| high | needs_editorial_verification | direct | [First update — Xreal Aura's first patch solves early issues post-launch - Yahoo Tech](https://news.google.com/rss/articles/CBMiigFBVV95cUxOTWtTX3M0dFhGZ2JPYndGNFJfNlo4X3RKejFxUDBZQlRaaVhXOG9tRjkyM0VGMmI4aktkcWdaZ05WWGl5NUM0N2ZISGpZNXhRVFFkY09xam0xQTZqWWo1dDI0UjJ1M0h4ZjRSMDVPdHNNQVFPcXpKcWhwa0twYTlaYmYzMTJHRjlkWnc?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 
 ## Meaning of states
 
