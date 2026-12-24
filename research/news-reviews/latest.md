@@ -1,9 +1,9 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-24T10:59:18.130072+00:00`
+Generated: `2026-12-24T12:00:27.812596+00:00`
 
-- Intake files inspected: **170**
-- Candidates retained in this review window/history: **5720**
+- Intake files inspected: **171**
+- Candidates retained in this review window/history: **5721**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
@@ -12,9 +12,9 @@ Generated: `2026-12-24T10:59:18.130072+00:00`
 - `catalog_review`: 12
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 558
+- `needs_editorial_verification`: 556
 - `rejected_noise`: 3756
-- `source_review`: 50
+- `source_review`: 53
 - `watching`: 70
 
 ## Action queue
@@ -26,7 +26,6 @@ Generated: `2026-12-24T10:59:18.130072+00:00`
 | high | needs_editorial_verification | direct | [Xiaomi AI Glasses Pro Launch with 4K Video and Eye Tracking - Geeky Gadgets](https://news.google.com/rss/articles/CBMia0FVX3lxTFBQY2tsTUFuNUlGSXdMYXR6aGFxdEUzczVESnVBMlpVdEc2VW1qZ3MxUzlFLUdFYlJIVXUyMTlNQldNTmxYemIyREs0U0lGNDNKaVhWWUxHd0l4ak0zRVFVRXNLeHUyUGlFaWpz?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence |
 | high | needs_editorial_verification | direct | [Xiaomi AI Glasses Pro Launch With 4K Video And Eye Tracking, But India Is Still Waiting - Smartprix](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMFdwdWJpb1pLUWppY1oyUFdCWjFyWC1Udzg2Nnd2QldXRWdYZ1lySDR2clZTTTZWalZ1bENFY1EwbjdmQW9nRU9ZSlN3NWllek9nc0h5Z29qYmlZT2x4ZmV3MnEybVJHRnhXWWdkbWZxSnJnWG52U1MyRG02SXZvOXZhSWFFUklWTGV5em1pdXU2cDZtWXJsdGJfeE9wWURfM294dW9zakpkQVZMRDJGMTdzcXVrSDhUNENv?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence |
 | high | needs_editorial_verification | direct | [Android XR “XREAL AURA” December 2026 Update Released - jetstream.blog](https://news.google.com/rss/articles/CBMiakFVX3lxTE13U2NGQVFtTTJvQVVzTG03YkdkRF9JMmdGdlU5X1RyVW0yZTFqWkRGakY0ZFc3dHVmYWczRjRVWFlHb1NKREw4OW00SXVHVDM5WFQ0NDFrRnVvOV84OGtISG94VGFrNEJxSFE?oc=5) | reachable (200) | research_news_review, model_catalog_review |
-| high | needs_editorial_verification | direct | [Apple’s 2027 Launch Plans: Six New iPhones, AI Glasses and Camera AirPods - The Hans India](https://news.google.com/rss/articles/CBMisgFBVV95cUxOTTFVcDdNeE1kVmpSb280bkxtdUJ0OWE0alhvYld1bnI4NjlUWERHaVZMNTk1bVotUXlOTDlRSDk3UXU4Zk80aWYxMHpwUUpYTGJObU1RR1ExbWd2ZDJSSV9oaUd0VUlkUFZRcUxHRjVaazBNZjJXUFNKWDNzdk14aWRnY3pOVk40UDVBdHZ6aGc1UUxlYTZBVmhsTVhzZ3loT242SWFJbVl6VENjYjJNQTd30gG3AUFVX3lxTE40bk52enBXbGUxNzJDcFp4ZWRLSV9vMXhYMllCQ1NsVkdfeVktc256V0FJdjFGRll0S0FvNUhodWxkNjd0UFlveDE3VXVMYWF0T083aWpnUGRjTmVlZi1kZDlWZ0VRMDRGVkNGX0NaMldhbEVSNktVVXdxTV8zWGtGR2hUc1B2c0VXQVFBRHdEeklJVUJDZnJrRHBCZDRjeTQtUk5UWGQ0WVZFdnZCMzB1c2VRV3B2dw?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1895](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1895) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1899](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1899) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1918](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1918) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
@@ -271,6 +270,7 @@ Generated: `2026-12-24T10:59:18.130072+00:00`
 | high | needs_editorial_verification | direct | [Apple to Launch Over 22 Products in 2027: iPhone 20 Pro, AI Glasses, Macs and More - The Hans India](https://news.google.com/rss/articles/CBMivgFBVV95cUxORG92NGJMZnZzRE1UOEVZZWJQc1lQRkMzWmJGd0JGSFBPeGIyRkQ2UUNCMktzZnF3T3RDMHZTbzFzQ085cWN4MlNxNnRJN0luYWtyRVdUQUktSUxZMEt1VlZfYW5IYXY5ekEzNkdLUVVDY0VkRWE2MnVGdlp6LTJlQXRxeWprRXM3eFA3NFdNNlJDMVdRY3IteW43bXZleWxPa01ZTEdiRDlNTTFtMXRrQ0loVGlaY3N4RngxWENn0gHDAUFVX3lxTFA2TXZRUXAwRVpwcEwzR3l4bktwRjBtYVlKQWtGVE4wUkw5Nkx6dHRkS0pIM2hSX0tET3c1anljUmI1LXRvRTVvMmpzWGN1UzhDek04UXZqQmpxb2tLRlVRS2o5dGVaV2hObDhibkxZQUp3a210V1htU2hCc21fTUNVa3BSc0ZubWRxMGRYb29VdGZvdV9WTmMzSWFIOHZNUnRiNElGSEgzSmtqWDZZaHN3cF9sQkwxZW5hNDVUT19IOWxFYw?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [First update — Xreal Aura's first patch solves early issues post-launch - Android Central](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTnAwY0hiZ3NGeU9BS1JSd2ZPejNYNnBlanVPSlhnVEhSM0lVYVNLMVhOcHlSVnJ2cHRYNDVHRVd1bW9OemI5WVlRWVdnOWZsSm5LVUdDd296bF9jcVVyTElfbWFSTWVtcjlOcHJSOVFKS0dMTnBmVUZNMXhfdjN4Z1ZSalkzZkpjTC04WkhfU1AwMDFJQ3JKemhBbExWc05SVjkzWW0yZFJ5YW5YTWVkell0Sk9jZUFHa0FwblZNYUhpamUyckN0Y2FiS0ZjMGhT?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [First update — Xreal Aura's first patch solves early issues post-launch - Yahoo Tech](https://news.google.com/rss/articles/CBMiigFBVV95cUxOTWtTX3M0dFhGZ2JPYndGNFJfNlo4X3RKejFxUDBZQlRaaVhXOG9tRjkyM0VGMmI4aktkcWdaZ05WWGl5NUM0N2ZISGpZNXhRVFFkY09xam0xQTZqWWo1dDI0UjJ1M0h4ZjRSMDVPdHNNQVFPcXpKcWhwa0twYTlaYmYzMTJHRjlkWnc?oc=5) | reachable (200) | research_news_review, model_catalog_review |
+| high | needs_editorial_verification | direct | [Gentle Monster's AI glasses draw crowds on launch day - Aju Press](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwOHluWFdabnB6OXlUeFF3eW13eFoyekZnSjBGNDlHYmpGUU1VSlM4d1pqcExSUTQ2Ynh0MnJPX1ZzT1RiaEJVc0pIeTBHLThBc2ZZWmFJLVNLWXc?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 
 ## Meaning of states
 
