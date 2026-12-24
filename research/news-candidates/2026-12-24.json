@@ -1,0 +1,158 @@
+{
+  "schema": 3,
+  "discovered_utc": "2026-12-24T02:41:41.810653+00:00",
+  "candidate_count": 3,
+  "precision_rejected_count": 186,
+  "relationship_counts": {
+    "direct": 1,
+    "enabling": 0,
+    "adjacent": 1,
+    "speculative": 1,
+    "irrelevant": 0
+  },
+  "type_counts": {
+    "model": 2,
+    "video": 1,
+    "tool": 1,
+    "sdk": 1,
+    "community": 1,
+    "rumor": 1
+  },
+  "routing_counts": {
+    "adjacent_radar": 1,
+    "community_evidence_review": 1,
+    "development_hacking": 1,
+    "model_catalog_review": 2,
+    "report_card_evidence": 1,
+    "research_news_review": 3,
+    "watching": 1
+  },
+  "publication_policy": "discover broadly, classify, triage, verify, route, then publish; collection never authorizes publication",
+  "collector_errors": [
+    {
+      "url": "https://news.google.com/rss/search?q=upcoming%20smart%20glasses+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=Qualcomm%20AR1%20glasses+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://brilliant.xyz/blog",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "ecaaec71eddad999",
+      "title": "Mentra 3.6.0-dev.2275",
+      "url": "https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2275",
+      "source": "direct-feed",
+      "source_lane": "research_radar",
+      "published": "2026-12-23T22:41:14Z",
+      "summary": "Mentra 3.6.0-dev.2275 — development build. Mentra App downloads Android phone APK — install the Mentra App Android App Bundle (AAB) Install on iPhone / share install link macOS ZIP — registered Apple Silicon Macs Glasses and developer downloads Mentra Live glasses APK (ASG) Glasses OTA manifest Mentra Engine package Mentra Bluetooth SDK for iOS Release manifest and SHA-256 checksums Bluetooth example apps React Native example APK Native Android example APK React Native ElevenLabs audio example APK Native iOS example IPA (unsigned) Source: c877fc2 . Downloads are hosted on Mentra's artifact CDN.",
+      "materiality_score": 6,
+      "keyword_hits": [
+        "bluetooth",
+        "developer",
+        "release",
+        "sdk"
+      ],
+      "status": "candidate",
+      "evidence_class": "primary_artifact",
+      "delegated_action": "record_attributed_evidence",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "direct",
+      "content_types": [
+        "model",
+        "tool",
+        "sdk",
+        "community"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review",
+        "development_hacking",
+        "community_evidence_review"
+      ],
+      "triage_priority": "high",
+      "publication_eligible": true,
+      "publication_gate_reason": "known smart-glasses source",
+      "disposition": "collected",
+      "site_action": "none_pending_editorial_review",
+      "institution_test": "likely durable"
+    },
+    {
+      "id": "56cbf81caa6c7066",
+      "title": "Apple May Launch 18+ Products in 2027, Including iPhone 20 Pro - Dainik Jagran MP CG",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQnE2OXJkSnNBWVZab1paVkY0NklhSHByZTRSMk41WWh2MjdlaGpOX182TEZDaUo0MGt6UU1fejBkRXdVX0VGREdaRUk4X3RuazN4LUF2ZkRaUmVVNS1UOG5qa2Y2Q2lvczJYY0lKUm5zd0hRZ1hRaEV1akFkcFRFUXhKWFRSV21HbHY2cTU3UFFYVjlrSUcwa0VmSU9mVWd4Zl92aVN4MDIwR0VkUnlNVV9PMGFoR2ViQkE?oc=5",
+      "source": "Google News: new smart glasses",
+      "source_lane": "core_glasses",
+      "published": "Wed, 23 Dec 2026 18:30:11 GMT",
+      "summary": "Apple May Launch 18+ Products in 2027, Including iPhone 20 Pro Dainik Jagran MP CG",
+      "materiality_score": 4,
+      "keyword_hits": [
+        "launch"
+      ],
+      "status": "candidate",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "speculative",
+      "content_types": [
+        "model",
+        "rumor"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "watching",
+        "model_catalog_review"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": false,
+      "publication_gate_reason": "future/rumor signals: may launch",
+      "disposition": "collected",
+      "site_action": "none_pending_editorial_review",
+      "institution_test": "likely durable"
+    },
+    {
+      "id": "f91c8cf948083cb5",
+      "title": "Motorola is working on an AI Pin with a 16MP camera and 4K video recording - Smartprix",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdGJOYlZHbmhZNzdiRHJwVjBmLUVkMXkyNjd3dE1nV2xxRWlDaE5QbVhBcExNMDdJdjJwelZKZ2FQYlQ1ckkzWUJfNTBlbmlHZEd2dzNyS0h4VjFMSHg2MDQ2SGdQSmd5YUYyc3FXYWQtT2UzQjRXNDhwcVRWWE50YWFiemF6MVNINl9aYy0zWENBcm9neEN4bGVtRl9zdDJ5Tk5TV0pOMGl4STA?oc=5",
+      "source": "Google News: AI wearable camera",
+      "source_lane": "adjacent_hci",
+      "published": "Wed, 23 Dec 2026 14:04:22 GMT",
+      "summary": "Motorola is working on an AI Pin with a 16MP camera and 4K video recording Smartprix",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "ai",
+        "camera"
+      ],
+      "status": "candidate",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "video"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "research_news_review",
+        "report_card_evidence",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "disposition": "collected",
+      "site_action": "none_pending_editorial_review",
+      "institution_test": "review durability"
+    }
+  ]
+}
