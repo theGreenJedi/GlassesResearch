@@ -1,30 +1,36 @@
 {
   "schema": 3,
-  "discovered_utc": "2026-12-24T02:45:25.038410+00:00",
-  "candidate_count": 1,
-  "precision_rejected_count": 211,
+  "discovered_utc": "2026-12-24T09:28:01.348037+00:00",
+  "candidate_count": 5,
+  "precision_rejected_count": 213,
   "relationship_counts": {
-    "direct": 0,
+    "direct": 2,
     "enabling": 0,
-    "adjacent": 0,
+    "adjacent": 2,
     "speculative": 1,
     "irrelevant": 0
   },
   "type_counts": {
     "model": 1,
+    "video": 1,
+    "news": 1,
+    "tool": 1,
+    "sdk": 1,
+    "hack": 1,
+    "policy": 2,
     "rumor": 1
   },
   "routing_counts": {
+    "adjacent_radar": 2,
+    "development_hacking": 2,
     "model_catalog_review": 1,
-    "research_news_review": 1,
+    "policy_privacy": 2,
+    "report_card_evidence": 1,
+    "research_news_review": 5,
     "watching": 1
   },
   "publication_policy": "discover broadly, classify, triage, verify, route, then publish; collection never authorizes publication",
   "collector_errors": [
-    {
-      "url": "https://news.google.com/rss/search?q=Volkswagen%20Smart%20Glasses+when:2d&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
     {
       "url": "https://brilliant.xyz/blog",
       "error": "HTTP Error 404: Not Found"
@@ -32,13 +38,54 @@
   ],
   "candidates": [
     {
-      "id": "4698817679c4e2ff",
-      "title": "Nothing Phone (4c) Leaks in First Image, Could Launch in India Around New Year - Smartprix",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSTBibGwtcEl1RE5GNWtoMnpEaENwQW5paG40QmVRYml2dEpLZVFVbzlLcVJaN1ltdHQzWURfeTZVR2R5SDJNejV0OWtIMkZLVE9hTFhlVVd4T3Fod1FLQ19TU1A2UW4xREdLaEZSU3FIaTNmdFZkeVdmUVdhX2dVRTJGb0hXTVpRSExUVE1INE1IZnM0dWxNdzdLTWEzLVNzTndscnhEX2lTZlAz?oc=5",
-      "source": "Google News: upcoming smart glasses",
+      "id": "7f2aa26867cdac36",
+      "title": "CyanBridge v2.7.0",
+      "url": "https://github.com/FerSaiyan/Alternative-HeyCyan-App-and-SDK/releases/tag/v2.7.0",
+      "source": "direct-feed",
+      "source_lane": "research_radar",
+      "published": "2026-12-24T04:01:42Z",
+      "summary": "Highlights Gemini Live says hello first, and pauses the glasses' video while it speaks so its voice stays clear. Walking Aid uses live video by default, gives fuller descriptions and reads bus signs by itself. Your glasses' assistant button can open Gemini or your phone's own assistant, even with the screen locked. Clearer spoken cues when you ask a question with the glasses' button. iPhone: live video and media sync on more glasses, plus translator, captions and meeting notes. CyanBridge 2.7.0 makes Gemini Live and Walking Aid better with live video, opens your phone's assistant straight from your glasses, and brings the iPhone app much closer to Android. Recommended installation: Google Play For most users, the recommended way to install and update CyanBridge is through Google Play: Download CyanBridge from Google Play Google Play gives you automatic updates and Play Protect checks. Version 2.7.0 may reach you gradually as the Play rollout progresses. The APKs below are for people wh",
+      "materiality_score": 8,
+      "keyword_hits": [
+        "ai",
+        "available",
+        "battery",
+        "release",
+        "sdk",
+        "update"
+      ],
+      "status": "candidate",
+      "evidence_class": "primary_artifact",
+      "delegated_action": "record_attributed_evidence",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "direct",
+      "content_types": [
+        "video",
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "research_news_review",
+        "report_card_evidence",
+        "development_hacking"
+      ],
+      "triage_priority": "high",
+      "publication_eligible": true,
+      "publication_gate_reason": "known smart-glasses source",
+      "disposition": "collected",
+      "site_action": "none_pending_editorial_review",
+      "institution_test": "review durability"
+    },
+    {
+      "id": "294276e596d36dca",
+      "title": "iPhone 20 Pro, Smart Glasses, A Robot For Your Home: Everything Apple May Launch In 2027 - Gizbot",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVzhDcTFwNFhiWE9POEpjS0JDQlZoOUh4Z05fUFZjMVd5bHpUUWtodEYzdmhxQjV0eFVBNnZqM0FUVEdhbEJnUWZxU25SdUgzOG9qTTZrd1FWTkpHT292MFRIT0otSXZXN1dxbDczX1RiMW5iRWxfYlpKdjk1c0Z2cVRLR2FWcHZMNEVnMkNQOEk0cGJsNnV0VFlseV9iQkViTmRiQk1hZDN3aE44amdBVk10SWUtNmU1NFp0b0RsYkpHSmZwa1E2V0xhSXBsQQ?oc=5",
+      "source": "Google News: smartglasses",
       "source_lane": "core_glasses",
-      "published": "Wed, 23 Dec 2026 19:04:22 GMT",
-      "summary": "Nothing Phone (4c) Leaks in First Image, Could Launch in India Around New Year Smartprix",
+      "published": "Thu, 24 Dec 2026 03:15:18 GMT",
+      "summary": "iPhone 20 Pro, Smart Glasses, A Robot For Your Home: Everything Apple May Launch In 2027 Gizbot",
       "materiality_score": 4,
       "keyword_hits": [
         "launch"
@@ -61,10 +108,116 @@
       ],
       "triage_priority": "normal",
       "publication_eligible": false,
-      "publication_gate_reason": "future/rumor signals: could launch",
+      "publication_gate_reason": "future/rumor signals: may launch",
       "disposition": "collected",
       "site_action": "none_pending_editorial_review",
       "institution_test": "likely durable"
+    },
+    {
+      "id": "21ac33ede40944cf",
+      "title": "Meta's AI Smart Glasses May Face Ban In This Country Over Privacy Concerns - Times Now",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNC1RbTVZNlo2a1Y2ZjRSRkV3dm1BTGpFazFkekIxMlJEODY1MGVXZlBldXppekNONldfZC1NamhFQUVqMW1LMDB3NF9VQ2ZYTUVkWFI4RTNrWmNQN196OF9zUURKaXBHendtei1VUVloLVN1M3l5eDNLNGpjSG5kbDBIZmxvbFotQ2lmVklBRUIwZk5VejR6NGdDR04xYU80U3pIaHRmTzdDU3lObGs2MW02cFNHSnR3WmUxT3YwdzJDRTVJZlgzN1Z5aHZQQkhnRlN2OFVB0gHbAUFVX3lxTFA4Vnkya0ZNWmxhYWIyeEtSU2t4UXVuX3ltQXFhZXpyc2t2ZFJBZi1GbUE0TzJ3MU5maHkwS3hBVlcwV1dybi1kQm5uOXBLcDA5MVJSR3ROTGpYMDI1cFc3NTZ2Mjk3aWdvM2p4ZTFZdXFsWHpJQml0ZG5xcXJvX3ktOFZHcjkxeHVGSTVHcWYyRFpxOW5EcDRhaDJYNVlwRjJVOUNuUzVTYXF2ZnoyYnZUWllEQ01BeHRDcjhPa2pJSVhCdWM0dDRabW5ZTkVBX0lENEhFdTE1ZjVmZw?oc=5",
+      "source": "Google News: smart glasses privacy",
+      "source_lane": "core_glasses",
+      "published": "Thu, 24 Dec 2026 05:57:18 GMT",
+      "summary": "Meta's AI Smart Glasses May Face Ban In This Country Over Privacy Concerns Times Now",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "ai",
+        "privacy"
+      ],
+      "status": "candidate",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "policy"
+      ],
+      "primary_type": "policy",
+      "routing_targets": [
+        "research_news_review",
+        "policy_privacy"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: smart glasses",
+      "disposition": "collected",
+      "site_action": "none_pending_editorial_review",
+      "institution_test": "review durability"
+    },
+    {
+      "id": "a9d8ca1f6a434247",
+      "title": "Motorola Is Preparing the Portable 4K Moto AI Pin Camera with an Automatic Privacy Shutter and Qira AI Integration - Root-Nation.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY1VLOFQ1LXVHLVluUXRZdW9xcW9kQVZMMUxMMnRaQVE0V0o0WnBzcGFRVlFvU1dzSkYteG9ZWDJwUU9EdmFwWTlBaHhSMTRiRG5wV1JvRTNaQWd5QU95dWk5YkFhWFBnbm12ZUdPWlRIV3RETU9UUXdYeklLMFJfQi16NlF3dlVfdy12UWRJRkYwN1RwTFJkN3AyaHl1ZFJ3TXN1aVo2TGZaRE9TNjJvekQxTDZ4UGZMa20w?oc=5",
+      "source": "Google News: AI wearable camera",
+      "source_lane": "adjacent_hci",
+      "published": "Thu, 24 Dec 2026 06:30:11 GMT",
+      "summary": "Motorola Is Preparing the Portable 4K Moto AI Pin Camera with an Automatic Privacy Shutter and Qira AI Integration Root-Nation.com",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "ai",
+        "camera",
+        "privacy"
+      ],
+      "status": "candidate",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "hack",
+        "policy"
+      ],
+      "primary_type": "hack",
+      "routing_targets": [
+        "research_news_review",
+        "development_hacking",
+        "policy_privacy",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "disposition": "collected",
+      "site_action": "none_pending_editorial_review",
+      "institution_test": "review durability"
+    },
+    {
+      "id": "96b8c567b1981391",
+      "title": "Sure, Why Not, Have a Motorola AI Necklace With a 4K Camera - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVDJPQlR0dW1NdFZEVkNrMnNyeDVNYzZib3ZiRkFOdVkzWlBHUmN6WmZDS2dqVUtPdEljSkpLSFhCVlYyY0VzTFhyU0N0Q05QSGF5Q0E3NnYycm5IMTI5WWJXenV0WkwyeDh6YnlDQ2gyc0MyWmRmMUljV044WWRVUEhiUFZCc0RrMGh6azhFWWtlOUhQOTk0cGNid1NFVUhPX1pxckJmQ1VLSzJhY2ZhTkc5OExEQQ?oc=5",
+      "source": "Google News: AI wearable camera",
+      "source_lane": "adjacent_hci",
+      "published": "Wed, 23 Dec 2026 17:55:31 GMT",
+      "summary": "Sure, Why Not, Have a Motorola AI Necklace With a 4K Camera NewsBreak: Local News & Alerts",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "ai",
+        "camera"
+      ],
+      "status": "candidate",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "disposition": "collected",
+      "site_action": "none_pending_editorial_review",
+      "institution_test": "review durability"
     }
   ]
 }
