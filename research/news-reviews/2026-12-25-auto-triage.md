@@ -1,21 +1,21 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-25T21:19:03.044482+00:00`
+Generated: `2026-12-25T23:05:58.173607+00:00`
 
 - Intake files inspected: **182**
-- Candidates retained in this review window/history: **6100**
+- Candidates retained in this review window/history: **6147**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 1359
+- `adjacent_radar`: 1378
 - `catalog_review`: 12
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 519
-- `rejected_noise`: 4064
-- `source_review`: 64
-- `watching`: 78
+- `needs_editorial_verification`: 499
+- `rejected_noise`: 4097
+- `source_review`: 80
+- `watching`: 77
 
 ## Action queue
 
@@ -29,8 +29,6 @@ Generated: `2026-12-25T21:19:03.044482+00:00`
 | high | needs_editorial_verification | direct | [Apple’s 2027 Launch Plans: Six New iPhones, AI Glasses and Camera AirPods - The Hans India](https://news.google.com/rss/articles/CBMisgFBVV95cUxOTTFVcDdNeE1kVmpSb280bkxtdUJ0OWE0alhvYld1bnI4NjlUWERHaVZMNTk1bVotUXlOTDlRSDk3UXU4Zk80aWYxMHpwUUpYTGJObU1RR1ExbWd2ZDJSSV9oaUd0VUlkUFZRcUxHRjVaazBNZjJXUFNKWDNzdk14aWRnY3pOVk40UDVBdHZ6aGc1UUxlYTZBVmhsTVhzZ3loT242SWFJbVl6VENjYjJNQTd30gG3AUFVX3lxTE40bk52enBXbGUxNzJDcFp4ZWRLSV9vMXhYMllCQ1NsVkdfeVktc256V0FJdjFGRll0S0FvNUhodWxkNjd0UFlveDE3VXVMYWF0T083aWpnUGRjTmVlZi1kZDlWZ0VRMDRGVkNGX0NaMldhbEVSNktVVXdxTV8zWGtGR2hUc1B2c0VXQVFBRHdEeklJVUJDZnJrRHBCZDRjeTQtUk5UWGQ0WVZFdnZCMzB1c2VRV3B2dw?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1918](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1918) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1995](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1995) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1910](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1910) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1911](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1911) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1912](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1912) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1914](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1914) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1916](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1916) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
@@ -245,7 +243,6 @@ Generated: `2026-12-25T21:19:03.044482+00:00`
 | high | needs_editorial_verification | direct | [Apple’s Upcoming Smart Glasses Face a Growing Privacy Backlash Before They Even Launch - Yahoo](https://news.google.com/rss/articles/CBMilAFBVV95cUxQbm03d2tEMDZaaXY1MjlxMEpXS2tWaGpjQm1zY0VaUWNSSGhDZ2NFYXJxRlVHblFpeV95TDktaXFRMUQ1cEZwblZZMkpkYms4TWdqNUgwUDhEYjFfOFc3cnNCLWlkbVVHWVRqaHkzY054WDNWLWxBMTQ5cVpFaWJmbnR3Q1JHblQ4dUtiSFdHeGFJVS1z?oc=5) | reachable (200) | research_news_review, model_catalog_review, policy_privacy |
 | high | needs_editorial_verification | direct | [First update — Xreal Aura's first patch solves early issues post-launch - Android Central](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTnAwY0hiZ3NGeU9BS1JSd2ZPejNYNnBlanVPSlhnVEhSM0lVYVNLMVhOcHlSVnJ2cHRYNDVHRVd1bW9OemI5WVlRWVdnOWZsSm5LVUdDd296bF9jcVVyTElfbWFSTWVtcjlOcHJSOVFKS0dMTnBmVUZNMXhfdjN4Z1ZSalkzZkpjTC04WkhfU1AwMDFJQ3JKemhBbExWc05SVjkzWW0yZFJ5YW5YTWVkell0Sk9jZUFHa0FwblZNYUhpamUyckN0Y2FiS0ZjMGhT?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [First update — Xreal Aura's first patch solves early issues post-launch - Yahoo Tech](https://news.google.com/rss/articles/CBMiigFBVV95cUxOTWtTX3M0dFhGZ2JPYndGNFJfNlo4X3RKejFxUDBZQlRaaVhXOG9tRjkyM0VGMmI4aktkcWdaZ05WWGl5NUM0N2ZISGpZNXhRVFFkY09xam0xQTZqWWo1dDI0UjJ1M0h4ZjRSMDVPdHNNQVFPcXpKcWhwa0twYTlaYmYzMTJHRjlkWnc?oc=5) | reachable (200) | research_news_review, model_catalog_review |
-| high | needs_editorial_verification | direct | [Google and Samsung’s AI glasses reach stores, but Canada is not in initial launch - NetNewsLedger](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMGFUbi13SHlBVGloMHVzNVRRTkx1NUtoMlZQdkhxdFJualpyS1k3Mzd0NjBVZmtMbnlKMno5eGt2ME5iYmo2dkxHYUh0QUg2NFM0VnVVemVWVkh6aVJLcThWcWpFVzNaa0ZZQnJvaUljaDRtaVZXU05HbUhCT0NCemFnbmlZamdST1JaSXViMTF0QkpjS3psWHZ6UVFpR3VMZXFhY291NXdReGdhSy1jQkE2TERMaE0tOExYZmhB?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Meta Muse AI Glasses Launch Beta with Personalized Voice Tasks - The Cryptonomist](https://news.google.com/rss/articles/CBMia0FVX3lxTE1Ua25HUXVob2VuODdDUmdIbUl4dGtTTnFzS3Q4bVh6RlhrZ2VVODRLSmh0X2RGSkJ5N0tZeDdqdDZidTlCbDgydldJbnppcE9OaEhBaXhPejI4N01KY2t5M0Jhd002WUNPSnJR?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Samsung and Google launch AI glasses in South Korea. - Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE1wMVVRTzJzM0ItTWNpOU5IU255bnZaSVh6UlpFR2FSREJNVUdpeTAxb2hpT0N2YlZMdURram1MWTQzZ0haeFA3N3haLXl1ajVOV2lUSWJURUhqUVNuTjhaaTBvZmsza2kwZlB0MzgydnY5YnphVXdZaUwtVQ?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Samsung Intelligent Eyewear Gets Its Second Software Update, Two Weeks After Launch - Talk Android](https://news.google.com/rss/articles/CBMijwFBVV95cUxPWUxtWTNmWVZxN3g4elpXS1Z2cmNPMkppUWpiMWxYY3JfRlFveGRuMFB3NDdRWmtkb0ktQ1FiTE0tTmxITFlWMzJDdVdXVW82bHBiYkFhOVJvSE9YR2dFYTRGZmJFQ1Y4WHR1d01IeFV6Vmx3WGlxRjV5SDQ2a19kMENQUUpudzRXTVo5TkVsOA?oc=5) | reachable (200) | research_news_review, model_catalog_review |
@@ -271,6 +268,9 @@ Generated: `2026-12-25T21:19:03.044482+00:00`
 | high | needs_editorial_verification | direct | [Dutch court bans sale of Meta smart glasses - DW.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSmRpaVZNMVQzVy04X2JrYzFTek5MTE4xR1lTbXFNOXY3VjZDTExEbkdxamx0U3BDd1ZncTc4aW02SXYzUVNaUUFLWDl1eHhWTGdUUDJmVXd2bExNY0dlZlhYWmR0S014eWtoNXNsaVp2a0N0aF9LRGdGR1ZxRWdPS3lZVWZBaEk?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Dutch court halts sales of Ray-Ban Meta camera glasses over recording light - Arageek](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcm5fMm9rR0lyOXBtMXBVZWtlYlp2ODAyWWlWS1U5Zk1DaGk5YndSQTBRWW5iaFV5SXhuM09OcTlvQWNDSWVoZ0g1dHk1VzJacG85R1hfNUJCVXNnamxQTXNyRUtaSXhaZ2hpY1BMOUcxYnYtdTJtQ2lHQTVPbDVGdVA4R2pvcHdpem91ajJOeXc0QlZZc3duM051S2lpZlhETmFIcQ?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Dutch court orders ban on sales of Meta smart glasses over privacy concerns - Jurist.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ1U2QmE1U2lUZnFtWC0teGpaSXpoc1Q0dHF3Y2FrWkFNZzB5VEdIMmhyeTI0Y3BqRUZnNmdTemtrb2NmellTNFdZSmxTMkpYSWFrazZnY0dwYlJfMXY5MUkxaVJRQ2VCZmlrYmxaMlJHVHNHVnE5M000WWpfaHNDYU91aGlqeEo0NzZpSGhkb19wY2R1UE9RYU9HM2RxbldxZkI2ZDZGWWM0MWhWTW40V3dR?oc=5) | reachable (200) | research_news_review, policy_privacy |
+| high | needs_editorial_verification | direct | [Dutch court orders Meta to halt smart glasses sales over privacy concerns - https://internationalfinance.com/](https://news.google.com/rss/articles/CBMitwFBVV95cUxPQXhHM2FONnRMOWR5VmhESFlmYUJJXy1qUG1jUlRlamh5bXBkQnZvR1FmbENpQXYwRjJndFBhaWZyVURsR1M5MlBoWndUV0dCVTFLOVptZmZYMmJWWk9kSHdNTGdGa2NCUmQ2aExGdU5lUzNxZG1ZdmhiQzlmVU9HY3NMNjFTVk9Pa01pV2FBSDVacUdaTk10OC05NFdMbVBSWFR0QjZkVEI2UGdzRVpKT0VnRXYyT1E?oc=5) | reachable (200) | research_news_review, policy_privacy |
+| high | needs_editorial_verification | direct | [Facebook to launch smart glasses in collaboration with Ray-Ban - TechPana](https://news.google.com/rss/articles/CBMiyAJBVV95cUxPRnUyRXFUbnBkSjVOWnJnek9qeWJUanpjV1Z1S0hRMlpkYllLZ2JIYjRIb2JwTFRqdUtDSWlTd1NONVhfdFg5bWZrMTBEblBXOVRDSTk3dWdsMHlfQ2F6X2VMV1l6M3NERm1lNnpvUGZGOHl5UDR0blppVDVrNmN6RzZkU3VhMzBncFMzSElGUkFRNG5tUEJaVG5SNHFhd1h2cG1WNUFYaEhmazAwNHNteUpUaVlJV2d6OVVhbVJGaWZtRm9Oel9EaWV2VkxRZl85Wm1zRHNWUFJSdDFEV2V0Qllkb3dNd0UyOFpyRXc5dFBhTmhSZzI5VkNVVTk1V2JEZ0w0VDFGM2EyeVZ6UjJNVlhrMWF0eElJejVmTUVhbzN6RjZTQ3oyVkdTRE1ZTXlKeVJaZGRyazA1RlQ0dDNqT2syMFBGMjBo?oc=5) | reachable (200) | research_news_review, model_catalog_review, policy_privacy |
+| high | needs_editorial_verification | direct | [Immersive Wire 2d ago How to track privacy in smart glasses](https://www.immersivewire.com/p/how-to-track-smart-glasses-privacy) | reachable (200) | research_news_review, policy_privacy |
 
 ## Meaning of states
 
