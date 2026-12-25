@@ -1,6 +1,6 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-25T11:10:30.351145+00:00`
+Generated: `2026-12-25T11:52:17.959909+00:00`
 
 - Intake files inspected: **178**
 - Candidates retained in this review window/history: **5989**
