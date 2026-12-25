@@ -1,6 +1,6 @@
 # GlassesResearch Search Opportunities
 
-Google Search Console page/query pairs for **2026-11-25 → 2026-12-22**.
+Google Search Console page/query pairs for **2026-11-26 → 2026-12-23**.
 
 > This is an evidence tool, not a keyword-chasing list. Improve a page only when the query genuinely matches the research the page should contain.
 
@@ -8,8 +8,9 @@ Google Search Console page/query pairs for **2026-11-25 → 2026-12-22**.
 
 | Page | Query | Impressions | Clicks | CTR | Position |
 |---|---|---:|---:|---:|---:|
+| https://glassesresearch.org/docs/report-cards/LINEAGE_LENOVO_THINKREALITY_A6/ | lenovo thinkreality a6 | 1 | 0 | 0.00% | 4.0 |
 | https://glassesresearch.org/models/catalog/gls-0137/ | chamelo dusk classic | 1 | 0 | 0.00% | 5.0 |
-| https://glassesresearch.org/research/populated/XREAL/ | xreal sdk | 6 | 0 | 0.00% | 26.7 |
+| https://glassesresearch.org/research/populated/XREAL/ | xreal sdk | 4 | 0 | 0.00% | 27.8 |
 | https://glassesresearch.org/models/catalog/ | lunettes connectées | 1 | 0 | 0.00% | 16.0 |
 | https://glassesresearch.org/models/catalog/gls-0119/ | iristick.g3 | 1 | 1 | 100.00% | 30.0 |
 
