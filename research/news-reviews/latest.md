@@ -1,20 +1,20 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-25T03:15:25.594392+00:00`
+Generated: `2026-12-25T08:45:36.361487+00:00`
 
-- Intake files inspected: **176**
-- Candidates retained in this review window/history: **5971**
+- Intake files inspected: **178**
+- Candidates retained in this review window/history: **6038**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 1341
+- `adjacent_radar`: 1358
 - `catalog_review`: 11
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 548
-- `rejected_noise`: 3942
-- `source_review`: 49
+- `needs_editorial_verification`: 551
+- `rejected_noise`: 3977
+- `source_review`: 61
 - `watching`: 76
 
 ## Action queue
@@ -265,8 +265,8 @@ Generated: `2026-12-25T03:15:25.594392+00:00`
 | high | needs_editorial_verification | direct | [Samsung's chip division prepares security rules for AI smart glasses - Yonhap News Agency](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uc19WeVZ1b2ludTBENm9UVkdvdFloUnY1c1FXZUYxbk0wQzcycW91VGpGazJPYWFLTHFQZElRTzJsS2JTVlZneVRtZlVxamdwUU1DS1puWTAwZw?oc=5) | reachable (200) | research_news_review |
 | high | needs_editorial_verification | direct | [Xiaomi AI Glasses Pro: Price, Specs and India Launch Chances - Geekman](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OZXJPOUc0QzZqT2NEQ3dVQTlfMzFiQUtZYzVNc3VOMXBIZXg1d0l0VXNFSHg2cnlBRnlQNDlpVHpsQ0tfVTIwUjZkRDk4eUdYZFZ4RGR6U2xFd1dGNzNRR3ctZEVqOXlz?oc=5) | reachable (200) | research_news_review, model_catalog_review, retail_rebrand_review |
 | high | needs_editorial_verification | direct | [Xiaomi Unveils Xiaomi 18 Smartphone Series and AI Glasses Pro in China as Pro Model Confirms January 2027 India Launch - nokiapoweruser.com](https://news.google.com/rss/articles/CBMi3wFBVV95cUxON3AtelRFeUJGaU11eEFKYUJ0OEVBM2NYUnNIMFk3Nm0wOVh0Q1ZNTlNISzB1ckRTM2w4azVsWFVETm5sUncyWW1SV0ZuOG44b1g2elJVOS1jc1Q1b21laUZQXzN5LWpDMW95V29jdXNYU0NzcVJCb0xtanBiZTNwYmZ0ZkV0MVRQdGtUNGNBcnRobzVsYlpCeEdnWHh4VkpPdWliakJnY2pvRWZfaXl1QjYwaU4zaVZfZFRvNFBRN21TY01Kek9TSjZxWjFydnd2akpIWUlOQVdMZXNuYThN?oc=5) | reachable (200) | research_news_review, model_catalog_review |
-| high | needs_editorial_verification | direct | [9to5Mac 12h ago Smart glasses backlash continues, with ban ahead of Apple Glasses launch Coverage Apple](https://9to5mac.com/2026/12/24/smart-glasses-backlash-continues-with-ban-ahead-of-apple-glasses-launch/) | reachable (200) | research_news_review, policy_privacy |
-| high | needs_editorial_verification | direct | [AI Glasses and Smart Glasses: Ray-Ban, Oakley \| Meta Store](https://www.meta.com/ai-glasses/) | reachable (200) | research_news_review, policy_privacy |
+| high | needs_editorial_verification | direct | [9to5Mac 19h ago Smart glasses backlash continues, with ban ahead of Apple Glasses launch Coverage Apple](https://9to5mac.com/2026/12/24/smart-glasses-backlash-continues-with-ban-ahead-of-apple-glasses-launch/) | reachable (200) | research_news_review, policy_privacy |
+| high | needs_editorial_verification | direct | [AI Glasses Face Sales Ban in Netherlands Over Hidden Camera Fears - 조선일보](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWEdDcW1iWklLcHU2VVM4R0hrSUhvdU4yS3RFOGN5YzhCZU5IanJubFRxZlR0bzVoMlVROWRscWI0XzRhbFNCWmNfUDZ1ejBYZE1IUmNxQkdHeDBiZDRIaW05a3NDSjFtRWZHa3QxQTFpR0p6ZmFaVllZR2FsWmhOc2lUQVdUQWY5?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Amazon to launch Alexa-powered mobile devices in 2027, also hints at new smart glasses - Digit](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd0hiYm9ELTFqZmNfZ0stWW8yZW9DZ2wzcUUwRy1tVFRkZ09lZElXVkZ3czNFSHBuRzhySGg0OUI3Q2RLX2VFSTlRSGRZamhZRlAwVWlDQ1hKc2tqa1RkX3NuNGZfa2czYmNJWGlZa3RXT0FVOFhPSS0wZVFfNjhEZExtU084a0l6MGFkcGNKQWx6VXhSWGdEMXQxclNXYVJpVUU0OF9uOEkycFNrUjVRYThqOWJXUkRFdGZpNjBHa2xUZ9IByAFBVV95cUxPbjZZMzViSGE0UGNxWDVUOVdoYVQ1UVVXZ0V3c3FaYUJOV2c4VTdJa1ZPdjNmM29Vb09KU1IyUDJmaGt2NksyeWFlVUdDYlRmZmFLTzNsTTc5TEdNN1RRN1JIR2lTR2N2bzVLRGVSWjZCTFdFaTZ3MHA3ZVJIVTU4Q0trRHdYR3Zvc1pTTEFfZ2tpOWlRZDZSdy1tYl9nS1hqVjVuWjZUSFA2bUJ0QnBmOFJkLUU0eXlHNm43RXA5S1dBVlp5N0NSVg?oc=5) | reachable (200) | research_news_review, model_catalog_review, retail_rebrand_review |
 | high | needs_editorial_verification | direct | [Apple Could Preview Its First Smart Glasses at WWDC 2027 Before a Late-Year Launch - Android Headlines](https://news.google.com/rss/articles/CBMilAFBVV95cUxQLXh6dE5iVlVqT2llVHhWV2plQW5ka25ZVjZEQlh5Q051SmVhVEpzMEFRMjVSejcwakUtcGxKV24zTXdnUXk3VUd0WUNwcmN2bXZKalZUekdNWVFqMkFza1VSRFQ1R0hZRW9VMTA4a0p1eXplRUVBVHE4QjFVSERWdjEwNHc5bU9NZWVqaG1WWm12Y1hD?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Apple plans 1st smart glasses launch for 2027 debut - NewsBytes](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVTFtcjZxQ0EyMnhXa2tHbnRnWU5leDdfRjNzaFpOQTctcWh0WlkyellCRy1TS1lJMmJXLThabnpJTlBjMWoxblBpcXFGTWRnb3o5WUpmSGZ6a2lFdFhtWEVmaUJtc3FNSlBObHhtU09ZY2hGbklqUlg3T281NmNTcEQ1dDBpcWx6NU52SVM2VnlFVldfck00RnlmSXNUSFE?oc=5) | reachable (200) | research_news_review, model_catalog_review |
