@@ -1,9 +1,9 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-26T10:40:26.573538+00:00`
+Generated: `2026-12-26T11:20:22.403809+00:00`
 
-- Intake files inspected: **186**
-- Candidates retained in this review window/history: **6314**
+- Intake files inspected: **187**
+- Candidates retained in this review window/history: **6315**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
@@ -14,7 +14,7 @@ Generated: `2026-12-26T10:40:26.573538+00:00`
 - `editorial_watch`: 1
 - `needs_editorial_verification`: 512
 - `rejected_noise`: 4231
-- `source_review`: 59
+- `source_review`: 60
 - `watching`: 78
 
 ## Action queue
@@ -231,6 +231,7 @@ Generated: `2026-12-26T10:40:26.573538+00:00`
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2271](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2271) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2272](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2272) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2275](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2275) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2289](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2289) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Samsung Electronics to Launch Display-Equipped AI Glasses in October Next Year; Developing Under Codename 'Haean' - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE5UR1RSZ01uR0hua0g3QVc2ZGlaVmlvWlRSMWxva3FiS01xV1lSVnc0ZExrTlBjYzYwLVJIalZsRkxMandlQ3JoTGRiSmFRZmRUWlZnT3VnSERKX0VJSGhUUXVxcWlWY1kxbUFpckNheVRQVERZemc?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Samsung eyes October 2027 launch for Android XR smart glasses with built-in display - varindia](https://news.google.com/rss/articles/CBMiswFBVV95cUxNVVVDMm5pS0dieUtzVi1ZXzhUenpmdkFKX1REWGFPaDQ0VlB5bGVURy1qSzJCbU5FUG1HLUFad2s3YWRRbEhTWW1OQlBPMnNlOG1CaXA2YUFSYmpMRElfYkdmSmE3d1hwVXNldDBOS1VCWENQeklDSHNScHFaY0VUNWpheG9wQ3N3cU1hZlJhMnh2bm10NUhDaUg2a1FHVTB2SXlhUTRzSlphWGJ5cGUwRnQzbw?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Samsung Restricts Its Own AI Glasses at Chip Sites Four Days After Launch - Seoul Economic Daily](https://news.google.com/rss/articles/CBMinwFBVV95cUxNa3pzbUI3Z3d3eklDOFpyUDlWRkU1ZklHVUE0YW5IamFzMmdvLWsxUmxDeDY5ZVFCd2hlZ1NyRFRBTU5nMjF1c1ZkWnJqdXdwSWN4cG5faHl4dk91dDcwR1Z2REh1R2xVTVFIbWhiWDFFNHZyaUZtVmVDTHpKS2pKS2tYb0c1eGJDeE5nVUFGY0NsMDU2VEVoZDVVbFcyMGs?oc=5) | reachable (200) | research_news_review, model_catalog_review |
@@ -270,7 +271,6 @@ Generated: `2026-12-26T10:40:26.573538+00:00`
 | high | needs_editorial_verification | direct | [Got Smart Glasses for Christmas? What the Dutch Meta Ban Means in Australia - The Original PC Doctor](https://news.google.com/rss/articles/CBMiigFBVV95cUxQM3MtdmFVYXdmSThTV1JQLTdPOUlSYmNaRjZmeU5jM3Jtbi14ejVLWjMwUC0zWWdQLWdjd29BN2NhWlRuaTl4WnlCSjhHaHN3Rm8tWUo1QWRjYk13SjBaRDNsT1hRR3paM1FkenV0VFY2czRzVkdScHZJOE5BUFlZcUtMUGR0S0dCcEE?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Immersive Wire 2d ago How to track privacy in smart glasses](https://www.immersivewire.com/p/how-to-track-smart-glasses-privacy) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Immersive Wire Nov 23, 2026 Dutch regulator advises against buying AI smart glasses](https://www.immersivewire.com/p/dutch-regulator-advises-against-buying-ai-smart-glasses) | reachable (200) | research_news_review, policy_privacy |
-| high | needs_editorial_verification | direct | [Justiça da Holanda proíbe venda de óculos inteligentes da Meta - band.com.br](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWDBwMjdNWWoxU3ZqRHRJdGl0S2pfWHlMYjE5bVdaOWlaX3lqUGRpR2tsSi1aRUVxYTBDTU94NUxMWkhsbTVRTUVuWXZyR082bUR0N1c3cVktem9nekd0cGVuc1BTdlZhSUZVTFBaM0NjOUhvYnlmR09yb1ZkY0Z6NFE3UjZWX2dRLXlKa3RVUnFidkE2a1dTZWZZREtzNXp4X282Tw?oc=5) | reachable (200) | research_news_review, policy_privacy |
 
 ## Meaning of states
 
