@@ -1,38 +1,27 @@
 {
   "schema": 3,
-  "discovered_utc": "2026-12-26T03:08:07.631612+00:00",
-  "candidate_count": 1,
-  "precision_rejected_count": 206,
+  "discovered_utc": "2026-12-26T07:48:06.697395+00:00",
+  "candidate_count": 2,
+  "precision_rejected_count": 203,
   "relationship_counts": {
-    "direct": 0,
+    "direct": 1,
     "enabling": 0,
-    "adjacent": 0,
-    "speculative": 1,
+    "adjacent": 1,
+    "speculative": 0,
     "irrelevant": 0
   },
   "type_counts": {
     "model": 1,
-    "rumor": 1
+    "policy": 1
   },
   "routing_counts": {
+    "adjacent_radar": 1,
     "model_catalog_review": 1,
-    "research_news_review": 1,
-    "watching": 1
+    "policy_privacy": 1,
+    "research_news_review": 2
   },
   "publication_policy": "discover broadly, classify, triage, verify, route, then publish; collection never authorizes publication",
   "collector_errors": [
-    {
-      "url": "https://news.google.com/rss/search?q=prescription%20lens%20technology%20eyewear+when:2d&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "url": "https://news.google.com/rss/search?q=wearable%20haptics%20interface+when:2d&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "url": "https://news.google.com/rss/search?q=wearable%20accessibility%20interface+when:2d&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
     {
       "url": "https://brilliant.xyz/blog",
       "error": "HTTP Error 404: Not Found"
@@ -40,40 +29,73 @@
   ],
   "candidates": [
     {
-      "id": "a153bb0a0e1654ac",
-      "title": "Apple expected to launch 18 new products in 2027, including smart glasses, camera-equipped AirPods and iPhone 20 Pro - Gizmochina",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOc3lieWhRYktPY3RxWDlnTjNCMnFRMnh5YlVwQjZiMjNHMlJFNW9XRTNoMVZBSmVBazViaXRERjdmUV9YamhFVUUxY0RPZ2JhbUpVY2RqSVp5NWVublJkakhIN2M5c1dmTGxHV01MUG9GRVJjdXJSOEZadTNKTjk3R2dJMEEySWtFN0p6UVY0OHkzWFduUlBscnc4SkpZVHFNYjhXNncyWnUwRnIyeHJVLXdHcHBFRTlnclpjWElZYXhteHNqYmgxSWc3SWdmVzhVaUhlTTZqUlZEdlRpNTlsZ1FoOWhyOWRh?oc=5",
-      "source": "Google News: new smart glasses",
-      "source_lane": "core_glasses",
-      "published": "Sat, 26 Dec 2026 02:28:14 GMT",
-      "summary": "Apple expected to launch 18 new products in 2027, including smart glasses, camera-equipped AirPods and iPhone 20 Pro Gizmochina",
-      "materiality_score": 5,
+      "id": "c56b8fb32aeaca70",
+      "title": "🧠 The next generation of brain-computer interfaces could be as simple as wearing headphones. Independent researcher Adam Cohen Hillel has released twsim, an open-source simulator for designing ultrasound-based brain-sensing headsets. The technolog - X",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmNkNkZ3BTakZFZEEwLUxXTDZINnhxUEc0YXB0QWZJa0R6S3U0NTREZ19oSXppdHZ2Qkk1Nm4yV0wtaG1abjk2WG5Xcy1aeE5mczZUTUU1ek50b0hYb3M0c3dSbmNWVVc1WFJBeg?oc=5",
+      "source": "Google News: wearable human computer interface",
+      "source_lane": "adjacent_hci",
+      "published": "Sat, 26 Dec 2026 03:45:00 GMT",
+      "summary": "🧠 The next generation of brain-computer interfaces could be as simple as wearing headphones. Independent researcher Adam Cohen Hillel has released twsim, an open-source simulator for designing ultrasound-based brain-sensing headsets. The technolog X",
+      "materiality_score": 6,
       "keyword_hits": [
-        "camera",
-        "launch"
+        "brain-computer",
+        "released"
       ],
       "status": "candidate",
       "evidence_class": "secondary",
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "speculative",
+      "relationship": "adjacent",
       "content_types": [
-        "model",
-        "rumor"
+        "model"
       ],
       "primary_type": "model",
       "routing_targets": [
         "research_news_review",
-        "watching",
-        "model_catalog_review"
+        "model_catalog_review",
+        "adjacent_radar"
       ],
       "triage_priority": "normal",
       "publication_eligible": false,
-      "publication_gate_reason": "future/rumor signals: expected to",
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
       "disposition": "collected",
       "site_action": "none_pending_editorial_review",
       "institution_test": "likely durable"
+    },
+    {
+      "id": "ce7839dfbb38a694",
+      "title": "Netherlands Becomes First Country to Ban Meta AI Glasses Over Privacy Concerns - https://ascendants.in/",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUnFVVE5iTkpFN1hQYjFIUmxpS3VCbEV0VEVoZGUtN1pzZmt5cktrVjRuNGsySllXVlA2WXBXNGdiejdhVmZNa081SEowWG9SUnRsUC1uQmlOMHlrbXZEQmdCdzI1NF9Pc0N1d290dG9paUhHcE5ReHJ6TDhOYnVtbUx4cVNfd0dPRkE?oc=5",
+      "source": "Google News: AI wearable camera",
+      "source_lane": "adjacent_hci",
+      "published": "Sat, 26 Dec 2026 07:26:38 GMT",
+      "summary": "Netherlands Becomes First Country to Ban Meta AI Glasses Over Privacy Concerns https://ascendants.in/",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "ai",
+        "privacy"
+      ],
+      "status": "candidate",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "policy"
+      ],
+      "primary_type": "policy",
+      "routing_targets": [
+        "research_news_review",
+        "policy_privacy"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: ai glasses",
+      "disposition": "collected",
+      "site_action": "none_pending_editorial_review",
+      "institution_test": "review durability"
     }
   ]
 }
