@@ -1,74 +1,83 @@
 {
   "schema": 3,
-  "discovered_utc": "2026-12-27T16:31:20.765211+00:00",
+  "discovered_utc": "2026-12-27T20:46:35.494918+00:00",
   "candidate_count": 1,
-  "precision_rejected_count": 205,
+  "precision_rejected_count": 188,
   "relationship_counts": {
     "direct": 0,
-    "enabling": 0,
-    "adjacent": 1,
+    "enabling": 1,
+    "adjacent": 0,
     "speculative": 0,
     "irrelevant": 0
   },
   "type_counts": {
-    "sdk": 1,
-    "community": 1
+    "optics": 1
   },
   "routing_counts": {
-    "adjacent_radar": 1,
-    "community_evidence_review": 1,
-    "development_hacking": 1,
-    "research_news_review": 1
+    "research_news_review": 1,
+    "research_optics": 1
   },
   "publication_policy": "discover broadly, classify, triage, verify, route, then publish; collection never authorizes publication",
   "collector_errors": [
     {
-      "url": "https://brilliant.xyz/blog",
-      "error": "HTTP Error 404: Not Found"
+      "url": "https://news.google.com/rss/search?q=smart%20glasses%20rumor+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "url": "https://us.engoeyewear.com/blogs/news",
-      "error": "<urlopen error timed out>"
+      "url": "https://news.google.com/rss/search?q=wearable%20display%20glasses+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=smart%20glasses%20microdisplay%20projection%20engine%20LCoS+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=VITURE%20glasses+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=RealWear%20glasses+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://brilliant.xyz/blog",
+      "error": "HTTP Error 404: Not Found"
     }
   ],
   "candidates": [
     {
-      "id": "7387dc601f926f16",
-      "title": "2027 Tech Outlook: Project Helix Developer Hardware, NexPhone Targets and AI Security Risks - Windows Forum",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbDJjWFlXSVFlN09JZ1RFSTRnNkFHSEJfRTVMdk93ZTlwWlgwVm9aZ2YzRW9ZTGs3dDY3SGdWTzZfVjk3ZlJkYU5tZUdySk1adVlEQ1U1dWZtbWIyT2txbXRkYURtQjRTR05vdm1WZmxJaXBTMTFUbTQxd1RZVFpieDYzV0N5VFRXRTNmcmZ5UEV3X0RaRUhCd0c3VUpwWldzVEdMdlYwY0phUXc5Q2xxMDNHUlF4Y1l0MURvSmFiVWg1ekVvbkE?oc=5",
-      "source": "Google News: AI wearable camera",
-      "source_lane": "adjacent_hci",
-      "published": "Sun, 27 Dec 2026 13:39:56 GMT",
-      "summary": "2027 Tech Outlook: Project Helix Developer Hardware, NexPhone Targets and AI Security Risks Windows Forum",
-      "materiality_score": 5,
+      "id": "3750122c4ac87dc9",
+      "title": "Scouter's Clip-On Display for Prescription Glasses Reaches CES on a Test Frame - https://vr.org/",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUWV0UmRraTVsa2J5Z0U5bDFvSmpPU1Z5Wk9nM3hjRGRDakZlUGNobzBhcGZTbFZ0ZndVd0tROTVnXzVYU1FFUlMwdEttX1pHOEc5bGo4aW9lUjc3M1RiYkJTeWNjOEFfRk5TdFhCU0pRb1BraFkxXzVUMm1rRnhsUTkzV19yT2d0TWZVVzVvMERUdHhwLUVtU05R?oc=5",
+      "source": "Google News: smart glasses",
+      "source_lane": "core_glasses",
+      "published": "Sun, 27 Dec 2026 18:53:52 GMT",
+      "summary": "Scouter's Clip-On Display for Prescription Glasses Reaches CES on a Test Frame https://vr.org/",
+      "materiality_score": 2,
       "keyword_hits": [
-        "ai",
-        "developer",
-        "security"
+        "display",
+        "prescription"
       ],
       "status": "candidate",
       "evidence_class": "secondary",
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "adjacent",
+      "relationship": "enabling",
       "content_types": [
-        "sdk",
-        "community"
+        "optics"
       ],
-      "primary_type": "sdk",
+      "primary_type": "optics",
       "routing_targets": [
         "research_news_review",
-        "development_hacking",
-        "community_evidence_review",
-        "adjacent_radar"
+        "research_optics"
       ],
-      "triage_priority": "normal",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "triage_priority": "low",
+      "publication_eligible": true,
+      "publication_gate_reason": "enabling technology signals: prescription",
       "disposition": "collected",
       "site_action": "none_pending_editorial_review",
-      "institution_test": "likely durable"
+      "institution_test": "review durability"
     }
   ]
 }
