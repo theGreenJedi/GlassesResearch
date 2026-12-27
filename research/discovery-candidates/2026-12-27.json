@@ -1,36 +1,41 @@
 {
   "schema": 3,
-  "discovered_utc": "2026-12-27T09:18:08.316148+00:00",
-  "candidate_count": 45,
-  "classifier_irrelevant_count": 44,
+  "discovered_utc": "2026-12-27T15:28:28.483661+00:00",
+  "candidate_count": 31,
+  "classifier_irrelevant_count": 13,
   "precision_rejected_count": 0,
   "channel_counts": {
-    "broad_web": 24,
-    "developer": 20,
-    "manufacturer_catalog": 1,
-    "research": 10
+    "adjacent": 18,
+    "broad_web": 9,
+    "developer": 4,
+    "research": 3
   },
   "relationship_counts": {
-    "direct": 1,
-    "enabling": 0,
-    "adjacent": 0,
+    "direct": 0,
+    "enabling": 3,
+    "adjacent": 15,
     "speculative": 0,
-    "irrelevant": 44
+    "irrelevant": 13
   },
   "type_counts": {
-    "model": 3,
-    "video": 1,
-    "news": 10,
-    "tool": 21,
-    "sdk": 21,
-    "policy": 1,
-    "community": 11
+    "review": 1,
+    "video": 2,
+    "news": 20,
+    "research": 5,
+    "tool": 4,
+    "sdk": 4,
+    "optics": 3,
+    "retail": 1,
+    "community": 4
   },
   "routing_counts": {
-    "development_hacking": 1,
-    "model_catalog_review": 1,
-    "reject_noise": 44,
-    "research_news_review": 1
+    "adjacent_radar": 15,
+    "deep_research": 4,
+    "reject_noise": 13,
+    "report_card_evidence": 2,
+    "research_news_review": 18,
+    "research_optics": 3,
+    "retail_rebrand_review": 1
   },
   "policy": {
     "collection": "high recall across ordinary search surfaces",
@@ -44,50 +49,52 @@
   "collector_errors": [],
   "candidates": [
     {
-      "id": "43e9e12fbdbeda27",
-      "title": "Manufacturer catalog lead: Even G2: The everyday display smart glasses.",
-      "url": "https://www.evenrealities.com/products/g2-a",
-      "summary": "Same-domain catalog/developer link discovered from https://www.evenrealities.com/",
-      "discovery_channel": "manufacturer_catalog",
-      "query": "",
-      "source": "https://www.evenrealities.com/",
-      "source_lane": "research_radar",
+      "id": "150cb5a62aa7bc05",
+      "title": "prescription - Deutsch-Übersetzung – Linguee Wörterbuch",
+      "url": "https://www.linguee.de/englisch-deutsch/uebersetzung/prescription.html",
+      "summary": "Viele übersetzte Beispielsätze mit \"prescription\" – Deutsch-Englisch Wörterbuch und Suchmaschine für Millionen von Deutsch-Übersetzungen.",
+      "discovery_channel": "adjacent+research",
+      "query": "prescription smart glasses lens research; prescription lens technology eyewear",
+      "source": "Bing web RSS",
+      "source_lane": "research",
       "materiality_score": 3,
-      "keyword_hits": [],
+      "keyword_hits": [
+        "prescription"
+      ],
       "status": "candidate",
       "disposition": "collected",
       "evidence_class": "secondary",
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "direct",
+      "relationship": "enabling",
       "content_types": [
-        "model",
-        "sdk"
+        "research",
+        "optics"
       ],
-      "primary_type": "model",
+      "primary_type": "research",
       "routing_targets": [
         "research_news_review",
-        "model_catalog_review",
-        "development_hacking"
+        "research_optics",
+        "deep_research"
       ],
       "triage_priority": "normal",
       "publication_eligible": true,
-      "publication_gate_reason": "known smart-glasses source",
+      "publication_gate_reason": "enabling technology signals: prescription",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "8bd736fbd93748e0",
-      "title": "Fans Pick the Best Movies of the Last 25 Years - Rotten Tomatoes",
-      "url": "https://editorial.rottentomatoes.com/guide/rt25-fans-top-movies-of-the-last-25-years/",
-      "summary": "We asked fans to submit their top movies and television series released from the last 25 Years.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
+      "id": "02db23b2728c5547",
+      "title": "prescription - LEO: Übersetzung im Englisch ⇔ Deutsch Wörterbuch",
+      "url": "https://dict.leo.org/englisch-deutsch/prescription",
+      "summary": "Lernen Sie die Übersetzung für 'prescription' in LEOs ­Englisch ⇔ Deutsch­ Wörterbuch. Mit Flexionstabellen der verschiedenen Fälle und Zeiten Aussprache und relevante Diskussionen Kostenloser Vokabeltrainer .",
+      "discovery_channel": "adjacent+research",
+      "query": "prescription smart glasses lens research; prescription lens technology eyewear",
       "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 4,
+      "source_lane": "research",
+      "materiality_score": 3,
       "keyword_hits": [
-        "released"
+        "prescription"
       ],
       "status": "candidate",
       "disposition": "collected",
@@ -95,31 +102,67 @@
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "irrelevant",
+      "relationship": "enabling",
       "content_types": [
-        "model",
-        "tool",
-        "sdk"
+        "research",
+        "optics"
       ],
-      "primary_type": "model",
+      "primary_type": "research",
       "routing_targets": [
-        "reject_noise"
+        "research_news_review",
+        "research_optics",
+        "deep_research"
       ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "enabling technology signals: prescription",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "ad28a2c1000300d5",
-      "title": "20 Movies To Watch If You Loved Inception | Rotten Tomatoes",
-      "url": "https://editorial.rottentomatoes.com/guide/20-movies-to-watch-if-you-loved-inception/",
-      "summary": "20 Movies To Watch If You Loved Inception Ten years ago, Inception, the dream-team movie collaboration between Leonardo DiCaprio and Christopher Nolan, rode into theaters on a wave of hype and secrecy matching the director’s previous game-changer, The Dark Knight.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
+      "id": "81bebc316770c80c",
+      "title": "prescription, n.¹ meanings, etymology and more | Oxford English Dictionary",
+      "url": "https://www.oed.com/dictionary/prescription_n1",
+      "summary": "There are nine meanings listed in OED's entry for the noun prescription, four of which are labelled obsolete. See ‘Meaning & use’ for definitions, usage, and quotation evidence.",
+      "discovery_channel": "adjacent+research",
+      "query": "prescription smart glasses lens research; prescription lens technology eyewear",
       "source": "Bing web RSS",
-      "source_lane": "research_radar",
+      "source_lane": "research",
       "materiality_score": 3,
+      "keyword_hits": [
+        "prescription"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "enabling",
+      "content_types": [
+        "research",
+        "optics"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "research_news_review",
+        "research_optics",
+        "deep_research"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "enabling technology signals: prescription",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f1c583b38fd3530d",
+      "title": "Aphmau Cat Café Surprise Set - amazon.com",
+      "url": "https://www.amazon.com/Aphmau-Cat-Caf%C3%A9-Surprise-Set/dp/B0GLB3LWP5",
+      "summary": "From mega Minecraft YouTuber and female gamer Aphmau comes the official Aphmau Cat Café Surprise Set! Serve coffee and cakes, help your feline patrons tuck themselves away on cozy cushions, and make sure everyone is ready for a cozy afternoon of watching Aphmau's meow-sterful YouTube content!",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -127,31 +170,33 @@
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "irrelevant",
+      "relationship": "adjacent",
       "content_types": [
         "video",
-        "tool",
-        "sdk"
+        "retail"
       ],
       "primary_type": "video",
       "routing_targets": [
-        "reject_noise"
+        "research_news_review",
+        "report_card_evidence",
+        "retail_rebrand_review",
+        "adjacent_radar"
       ],
       "triage_priority": "low",
       "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "a3e2159e1f9fbd94",
-      "title": "88 Best Heist Movies of All Time - Rotten Tomatoes",
-      "url": "https://editorial.rottentomatoes.com/guide/best-heist-movies-of-all-time/",
-      "summary": "We put together a list of the 78 best-reviewed heist movies of all time for you to look over. Just don't get caught!",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
+      "id": "1525fec16a57198a",
+      "title": "Cat Cafe - Minecraft",
+      "url": "https://www.minecraft.net/en-us/marketplace/pdp?id=51cd569c-60a4-4f99-a17e-519bfbc0294a",
+      "summary": "Do you also love cats?! Fulfill your dream and own a Cat Café! Serve customers to buy cats and furnitures to decorate the shop. + 5 custom cats! + Cute furniture + Economy system + By Nitric Concepts",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
       "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -159,278 +204,30 @@
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "irrelevant",
+      "relationship": "adjacent",
       "content_types": [
-        "tool",
-        "sdk"
+        "news"
       ],
-      "primary_type": "tool",
+      "primary_type": "news",
       "routing_targets": [
-        "reject_noise"
+        "research_news_review",
+        "adjacent_radar"
       ],
       "triage_priority": "low",
       "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "1d6714a54b5b3d07",
-      "title": "Boomering Inc. - A Revit Modeler provides its clients with...",
-      "url": "https://www.facebook.com/boomeringinc/posts/a-revit-modeler-provides-its-clients-with-architectural-constructional-and-engin/521112551935638/",
-      "summary": "A Revit Modeler provides its clients with architectural, constructional, and engineering schematics to create a visual scenario. They create dynamic information and sophisticated model designs...",
-      "discovery_channel": "developer+research",
-      "query": "Project Aria developer smart glasses; Project Aria smart glasses research",
+      "id": "0b42f1f150424998",
+      "title": "Cat Cafe Minecraft - Pinterest",
+      "url": "https://www.pinterest.com/ideas/cat-cafe-minecraft/952437651500/",
+      "summary": "Discover Pinterest’s best ideas and inspiration for Cat cafe minecraft. Get inspired and try out new things. 11k people searched this. Last updated 1d. Interior. Tutorial. Build. Ideas. Cherry Blossom. Cute. To Build. Cat Houses In Minecraft. House For Cat Minecraft. Fun Minecraft House Ideas. Minecraft House Cat. Cat Place Minecraft.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
       "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "fd3d05400e2f7f3f",
-      "title": "Boomering Inc. - Accounting & Finance is a part of every...",
-      "url": "https://www.facebook.com/boomeringinc/posts/accounting-finance-is-a-part-of-every-businesses-day-to-day-operations-it-is-a-n/727152752752289/",
-      "summary": "Accounting & Finance is a part of every businesses’ day-to-day operations; it is a necessity. At Boomering, we help you source the most accurate and meticulous accounting staff, ready to aid you in...",
-      "discovery_channel": "developer+research",
-      "query": "Project Aria developer smart glasses; Project Aria smart glasses research",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "beeb90ac959b7bee",
-      "title": "Boomering Inc. - In today's digital landscape, protecting...",
-      "url": "https://www.facebook.com/boomeringinc/posts/in-todays-digital-landscape-protecting-your-business-is-non-negotiable-cyberatta/859354029532160/",
-      "summary": "In today's digital landscape, protecting your business is non-negotiable. Cyberattacks are on the rise, and your defense strategy matters. Here's a simple guide to keep your business fortress...",
-      "discovery_channel": "developer+research",
-      "query": "Project Aria developer smart glasses; Project Aria smart glasses research",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "45803ce09f51cad0",
-      "title": "Boomering Inc. - Save 70% on Operational Costs with... | Facebook",
-      "url": "https://www.facebook.com/boomeringinc/posts/save-70-on-operational-costs-with-outsourcingoverhead-costs-can-be-significantly/507282553318638/",
-      "summary": "Save 70% on Operational Costs with Outsourcing Overhead costs can be significantly high for entrepreneurs. This renders most companies to have a slow start in their growth and limit their use of...",
-      "discovery_channel": "developer+research",
-      "query": "Project Aria developer smart glasses; Project Aria smart glasses research",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "30534e945fa5a9a6",
-      "title": "Boomering Inc. - THE COMPETITIVE EDGE Having an... - Facebook",
-      "url": "https://www.facebook.com/boomeringinc/posts/the-competitive-edgehaving-an-outsourced-staff-can-help-you-achieve-an-edge-amon/517197868993773/",
-      "summary": "THE COMPETITIVE EDGE Having an outsourced staff can help you achieve an edge among your competitors by allowing for more staff flexibility, reducing turnover risks, and diminishing high overhead...",
-      "discovery_channel": "developer+research",
-      "query": "Project Aria developer smart glasses; Project Aria smart glasses research",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "e34a07eb4896f7f3",
-      "title": "Boomering Inc. - The psychology of design is really... | Facebook",
-      "url": "https://www.facebook.com/boomeringinc/posts/the-psychology-of-design-is-really-fascinating-especially-if-you-consider-the-so/450835642296663/",
-      "summary": "The psychology of design is really fascinating. Especially if you consider the social impact of it all. Visit us at: https://boomering.ph/ Call us through these numbers: SYD +61 2 8310 4828 CA +1...",
-      "discovery_channel": "developer+research",
-      "query": "Project Aria developer smart glasses; Project Aria smart glasses research",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "a257d1a93a3f1eaa",
-      "title": "Boomering Inc. - We understand the need for ongoing... - Facebook",
-      "url": "https://www.facebook.com/boomeringinc/posts/we-understand-the-need-for-ongoing-support-for-businesses-of-any-sizeboomering-p/650602553740643/",
-      "summary": "We understand the need for ongoing support for businesses of any size. Boomering provides a unique, tailored approach to offshoring and can help your business achieve more tremendous success. We...",
-      "discovery_channel": "developer+research",
-      "query": "Project Aria developer smart glasses; Project Aria smart glasses research",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "30956e80e9de92fe",
-      "title": "Boomering's New Office Walkthrough - Facebook",
-      "url": "https://www.facebook.com/boomeringinc/videos/boomerings-new-office-walkthrough/2574793755868421/",
-      "summary": "Check out Boomering's new modern and innovative headquarters. Built with a main purpose, this two-story facility ensures our clients get the best...",
-      "discovery_channel": "developer+research",
-      "query": "Project Aria developer smart glasses; Project Aria smart glasses research",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "05705a697b050b2f",
-      "title": "Christopher Nolan Movies, Ranked By Tomatometer - Rotten Tomatoes",
-      "url": "https://editorial.rottentomatoes.com/guide/all-christopher-nolan-movies-ranked-by-tomatometer/",
-      "summary": "Inception and Interstellar certainly fit this mold, while The Dark Knight (and its Rises sequel, to an extent) revolutionized comic book movies and pop culture fandom. And lest we think he forgot his roots, Dunkirk was a worthy movie monument to the WWII military evacuation’s inspirational stature within British society.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -438,30 +235,30 @@
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "irrelevant",
+      "relationship": "adjacent",
       "content_types": [
-        "tool",
-        "sdk"
+        "news"
       ],
-      "primary_type": "tool",
+      "primary_type": "news",
       "routing_targets": [
-        "reject_noise"
+        "research_news_review",
+        "adjacent_radar"
       ],
       "triage_priority": "low",
       "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "b2c8c457f76aff07",
-      "title": "Critics Consensus: Inception Is Certified Fresh - Rotten Tomatoes",
-      "url": "https://editorial.rottentomatoes.com/article/critics-consensus-inception-is-certified-fresh/",
-      "summary": "Inception Christopher Nolan is on a roll. He took the superhero movie to new heights with The Dark Knight, and now he’s back with Inception, which critics are calling an ambitious, dreamy sci-fi heist movie that’s quite a mind bender. Leonardo DiCaprio stars as Cobb, an American expat skilled in stealing ideas from people’s dreams. He’s offered an opportunity to return to the States if ...",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
+      "id": "023521ea0abfd864",
+      "title": "Cat Cafe Minecraft Build - Pinterest",
+      "url": "https://www.pinterest.com/ideas/cat-cafe-minecraft-build/959077735155/",
+      "summary": "Discover Pinterest’s best ideas and inspiration for Cat cafe minecraft build. Get inspired and try out new things. 1k people searched this. Last updated 3mo. Cat Houses In Minecraft. House For Cat Minecraft. Fun Minecraft House Ideas. Minecraft House Cat. Cat Place Minecraft. Cute Minecraft Mine Entrance. Cat Shelter Minecraft.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
       "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -469,61 +266,30 @@
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "irrelevant",
+      "relationship": "adjacent",
       "content_types": [
-        "tool",
-        "sdk"
+        "news"
       ],
-      "primary_type": "tool",
+      "primary_type": "news",
       "routing_targets": [
-        "reject_noise"
+        "research_news_review",
+        "adjacent_radar"
       ],
       "triage_priority": "low",
       "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "af142c0608443fb7",
-      "title": "Greg Smith Chooses Boomering Inc. - Facebook",
-      "url": "https://www.facebook.com/boomeringinc/videos/greg-smith-chooses-boomering-inc/2444934372263005/",
-      "summary": "Greg Smith, the CEO of Send Handwritten, shares how Boomering gave his company the flexibility and structure that can't be found in other outsourcing...",
-      "discovery_channel": "developer+research",
-      "query": "Project Aria developer smart glasses; Project Aria smart glasses research",
+      "id": "579c39a97417f94f",
+      "title": "Cat Cafe Minecraft Map",
+      "url": "https://www.planetminecraft.com/project/cat-cafe-5466904/",
+      "summary": "Get the game! Play with cat while having coffee or Just play with cat. PS. The download map is in a flat world. Please let me know if you have any issue with the map...",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
       "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "a8c480fe5702a212",
-      "title": "Inception | Rotten Tomatoes",
-      "url": "https://www.rottentomatoes.com/m/inception",
-      "summary": "Discover reviews, ratings, and trailers for Inception on Rotten Tomatoes. Stay updated with critic and audience scores today!",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -531,30 +297,30 @@
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "irrelevant",
+      "relationship": "adjacent",
       "content_types": [
-        "tool",
-        "sdk"
+        "news"
       ],
-      "primary_type": "tool",
+      "primary_type": "news",
       "routing_targets": [
-        "reject_noise"
+        "research_news_review",
+        "adjacent_radar"
       ],
       "triage_priority": "low",
       "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "c8dc1b0099cc2be2",
-      "title": "Inception: The Cobol Job - Rotten Tomatoes",
-      "url": "https://www.rottentomatoes.com/m/inception_the_cobol_job",
-      "summary": "Discover reviews, ratings, and trailers for Inception: The Cobol Job on Rotten Tomatoes. Stay updated with critic and audience scores today!",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
+      "id": "cdd1b0a2839a26cf",
+      "title": "Cat Cafe ต (=ω=)ต Kuroneko Minecraft Map",
+      "url": "https://www.planetminecraft.com/project/cat-cafe-kuroneko/",
+      "summary": "There is food and water outside for stray cats. Remember to close the door so the cats don't go outside! Buy some cat food from the vending machine at the entrance. The bathroom is next to the stairs. Order your food here! The black cat is Kuroneko! The cat cafe king. There are some cat plushies too! Cat Jam!",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
       "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -562,30 +328,30 @@
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "irrelevant",
+      "relationship": "adjacent",
       "content_types": [
-        "tool",
-        "sdk"
+        "news"
       ],
-      "primary_type": "tool",
+      "primary_type": "news",
       "routing_targets": [
-        "reject_noise"
+        "research_news_review",
+        "adjacent_radar"
       ],
       "triage_priority": "low",
       "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "1dbebc8b4ad320e4",
-      "title": "Taboo | Rotten Tomatoes",
-      "url": "https://www.rottentomatoes.com/tv/taboo",
-      "summary": "Discover reviews, ratings, and trailers for Taboo on Rotten Tomatoes. Stay updated with critic and audience scores today!",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
+      "id": "1703f5b1240f1035",
+      "title": "Cat – Minecraft Wiki",
+      "url": "https://minecraft.wiki/w/Cat",
+      "summary": "After a cat gives a gift, both the cat and the gift are located in the general area of the bed the player slept on, including on the other side of walls or floors.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
       "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -593,30 +359,30 @@
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "irrelevant",
+      "relationship": "adjacent",
       "content_types": [
-        "tool",
-        "sdk"
+        "news"
       ],
-      "primary_type": "tool",
+      "primary_type": "news",
       "routing_targets": [
-        "reject_noise"
+        "research_news_review",
+        "adjacent_radar"
       ],
       "triage_priority": "low",
       "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "f721be5b7b81fabf",
-      "title": "The Social Network - Rotten Tomatoes",
-      "url": "https://www.rottentomatoes.com/m/the-social-network",
-      "summary": "Discover reviews, ratings, and trailers for The Social Network on Rotten Tomatoes. Stay updated with critic and audience scores today!",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
+      "id": "0e8322cd6a8df747",
+      "title": "Michigan football transfer portal tracker: Who's out, targets of note",
+      "url": "https://www.on3.com/teams/michigan-wolverines/news/michigan-football-transfer-portal-tracker-whos-out-targets-of-note-more/",
+      "summary": "The Michigan Wolverines first transfer portal cycle under head coach Kyle Whittingham is in full effect with live updates here.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
       "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -624,30 +390,30 @@
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "irrelevant",
+      "relationship": "adjacent",
       "content_types": [
-        "tool",
-        "sdk"
+        "news"
       ],
-      "primary_type": "tool",
+      "primary_type": "news",
       "routing_targets": [
-        "reject_noise"
+        "research_news_review",
+        "adjacent_radar"
       ],
       "triage_priority": "low",
       "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "7ec93c891832ad33",
-      "title": "The Spirit of the Beehive - Rotten Tomatoes",
-      "url": "https://www.rottentomatoes.com/m/spirit_of_the_beehive",
-      "summary": "Discover reviews, ratings, and trailers for The Spirit of the Beehive on Rotten Tomatoes. Stay updated with critic and audience scores today!",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
+      "id": "ecf45897a0d80d7c",
+      "title": "Michigan football: Kyle Whittingham press conference after Oregon - On3.com",
+      "url": "https://www.on3.com/teams/michigan-wolverines/news/michigan-wolverines-football-kyle-whittingham-press-conference-after-oregon/",
+      "summary": "EUGENE, Ore. — Michigan Wolverines football head coach Kyle Whittingham held his postgame press conference following a 31-7 loss to Oregon Saturday at Autzen Stadium. Watch video of his presser at the top of the screen.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
       "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -655,63 +421,221 @@
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "irrelevant",
+      "relationship": "adjacent",
       "content_types": [
-        "tool",
-        "sdk"
+        "video",
+        "research"
       ],
-      "primary_type": "tool",
+      "primary_type": "video",
       "routing_targets": [
-        "reject_noise"
+        "research_news_review",
+        "report_card_evidence",
+        "deep_research",
+        "adjacent_radar"
       ],
       "triage_priority": "low",
       "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "96a70a91f6318b06",
-      "title": "Virtual assistants are transforming the game for small and ... - Facebook",
-      "url": "https://www.facebook.com/boomeringinc/videos/virtual-assistants-are-transforming-the-game-for-small-and-medium-sized-business/215237648188388/",
-      "summary": "Virtual assistants are transforming the game for small and medium-sized businesses. #VirtualAssistants #Offshoring #Outsourcing #BPO #boomeringph....",
-      "discovery_channel": "developer+research",
-      "query": "Project Aria developer smart glasses; Project Aria smart glasses research",
+      "id": "5ba93425e6d4fe46",
+      "title": "Minecraft Schematic Cat Cafe by SirSwish123 | abfielder.com",
+      "url": "https://abfielder.com/Products/ProductDetails.php?id=3429",
+      "summary": "Cat Cafe – a schematic for Minecraft created by SirSwish123. Free download on abfielder.com.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
       "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
+      "attribution_required": false,
+      "relationship": "adjacent",
       "content_types": [
-        "tool",
-        "sdk"
+        "news"
       ],
-      "primary_type": "tool",
+      "primary_type": "news",
       "routing_targets": [
-        "reject_noise"
+        "research_news_review",
+        "adjacent_radar"
       ],
       "triage_priority": "low",
       "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "8b851d5a4b54f6c4",
-      "title": "WhatsApp - wa.me",
-      "url": "https://wa.me/?text=Login",
-      "summary": "Hosted by WhatsApp 2026 © WhatsApp LLC Privacy & Terms",
+      "id": "a2a76b549183c071",
+      "title": "Now Hiring: 2,000 Jobs in Longview, WA | Indeed",
+      "url": "https://www.indeed.com/l-Longview,-WA-jobs.html",
+      "summary": "Browse 2,795 jobs in Longview, WA. New jobs posted today. Apply now and find your next opportunity on Indeed.com.",
+      "discovery_channel": "adjacent",
+      "query": "near-eye display optics",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "7ddac2b5a4b8e8f4",
+      "title": "Report Card: Grading Michigan football in a 15-6 loss to MSU",
+      "url": "https://www.on3.com/teams/michigan-wolverines/news/report-card-grading-michigan-football-in-a-15-6-loss-to-msu/",
+      "summary": "Michigan fell to 2-4 in Big Ten play with a loss to a bad Michigan State team, and head coach Kyle Whittingham admitted he couldn’t think of any positives with the offense. The Wolverines struggled behind a leaky line and frosh Tommy Carr, leaving serious questions about the future. We grade the ...",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3deb8a738cf04df2",
+      "title": "Rivals: The Best of Recruiting and High School Sports - On3.com",
+      "url": "https://www.on3.com/rivals/",
+      "summary": "Rivals is the best resource for recruiting and high school sports. Find all of your favorite team's information or browse our advanced player database.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "22899b1ee05d5228",
+      "title": "The Wolverine Football News, Analysis & Insider Reports | On3",
+      "url": "https://www.on3.com/teams/michigan-wolverines/category/football/news/",
+      "summary": "The latest The Wolverine Football news, recruiting updates, roster moves and insider analysis — updated throughout the day on On3.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5530ab7ceea27570",
+      "title": "The Wolverine News, Analysis & Insider Reports | On3",
+      "url": "https://www.on3.com/teams/michigan-wolverines/news/",
+      "summary": "The latest The Wolverine news, recruiting updates, roster moves and insider analysis — updated throughout the day on On3.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "619d657b6b1af554",
+      "title": "grammaticality - Can I say \"Please find my yesterday’s and today’s ...",
+      "url": "https://english.stackexchange.com/questions/4941/can-i-say-please-find-my-yesterday-s-and-today-s-daily-reports-in-the-documents",
+      "summary": "For example, \"my last year's tax refund\". You can use 's in more than one word in the same sentence. For example, \"Here you can review yesterday's, today's and tomorrow's horoscope.\" Having said that, I would reword your sentence to make it sound more natural: Please find my daily reports from yesterday and today in the documents.",
       "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
+      "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 3,
       "keyword_hits": [
-        "privacy"
+        "review"
       ],
       "status": "candidate",
       "disposition": "collected",
@@ -721,9 +645,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "policy"
+        "review"
       ],
-      "primary_type": "policy",
+      "primary_type": "review",
       "routing_targets": [
         "reject_noise"
       ],
@@ -733,205 +657,27 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "0afe061dec5bd668",
-      "title": "/r/WebGames - downloads can heck off - Reddit",
-      "url": "https://www.reddit.com/r/WebGames/",
-      "summary": "A community to find web games with no downloads, signups, or plugins required!",
-      "discovery_channel": "broad_web",
-      "query": "new smart glasses 2026",
+      "id": "5567a15fb4e02b04",
+      "title": "Microsoft Community",
+      "url": "https://www.answers.microsoft.com/ja-jp/windows/forum/all/ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â­ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¤ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â­ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â½ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¼/3367c8df-4165-43b9-8538-de62b75a03d4",
+      "summary": "Microsoft Community",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 2,
+      "materiality_score": 3,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
-      "attribution_required": true,
+      "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
+        "tool",
+        "sdk",
         "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "0d290daad75274c5",
-      "title": "2. Bundesliga | Die offizielle Seite",
-      "url": "https://www.bundesliga.com/de/2bundesliga",
-      "summary": "Die offizielle Seite der Bundesliga. Aktuelle News, Infos und Statistiken zu den Teams der Saison 2026/27 findest du hier.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "ad612ba842175a59",
-      "title": "2. Bundesliga: Der offizielle Transfermarkt",
-      "url": "https://www.bundesliga.com/de/2bundesliga/news/2-bundesliga-offizieller-transfermarkt-alle-wechsel-transfers-ubersicht-11854",
-      "summary": "Der offizielle Wintertransfermarkt der 2. Bundesliga mit allen Wechseln im Überblick.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "cc532b805d64c6c2",
-      "title": "2. Bundesliga: Die neuen Trikots der Saison 2026/27",
-      "url": "https://www.bundesliga.com/de/2bundesliga/news/neue-trikots-saison-2026-27-clubs-heim-auswarts-fanshop-aufsteiger-absteiger-38007",
-      "summary": "In welchen Outfits laufen die Spieler der 2. Bundesliga in der neuen Saison auf? Das sind die neuen Trikots der Clubs!",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "eeb29e2cecd3b132",
-      "title": "Aktuelle Tabelle | 17. Spieltag | Saison 2026/27 - 2. Bundesliga",
-      "url": "https://www.bundesliga.com/de/2bundesliga/tabelle",
-      "summary": "Die aktuelle Tabelle der Bundesliga mit allen Informationen zu Punkten, Toren, Heimbilanz, Auswärtsbilanz, Form",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "1551d409dcfb0a20",
-      "title": "Bundesliga 2 | official website",
-      "url": "https://www.bundesliga.com/en/2bundesliga",
-      "summary": "The official Bundesliga website. The latest news, info and stats for clubs in 2026/27 can be found here",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "6a032eaf96bf94aa",
-      "title": "Bundesliga 2 | Statistics 2026/27 | Players",
-      "url": "https://www.bundesliga.com/en/2bundesliga/stats/players",
-      "summary": "Statistics 2026/27 ASK CAPTAIN - NOW IN THE APP DOWNLOAD NOW",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool"
       ],
       "primary_type": "tool",
       "routing_targets": [
@@ -943,10 +689,136 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "5807e8e4abcc1bc8",
-      "title": "Bundesliga 2 | Table | 2026/27",
-      "url": "https://www.bundesliga.com/en/2bundesliga/table",
-      "summary": "The Bundesliga table with current points, goals, home record, away record, form",
+      "id": "d5b2196619d4b787",
+      "title": "Microsoft Community",
+      "url": "https://www.answers.microsoft.com/ja-jp/msoffice/forum/all/microsofto365ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¹Ãƒâ€¦Ã¢â‚¬Å“ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¼ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â½ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¦ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â /57a94961-3290-421a-8bad-8bce8d925138",
+      "summary": "Microsoft Community",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
+        "community"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "46d3b8d86b0b1d42",
+      "title": "Microsoft Community",
+      "url": "https://www.answers.microsoft.com/ja-jp/windows/forum/all/ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¸ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¹ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Â¹ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Âª/be43deab-9ed0-4c96-81ce-2cfba8a0b34c",
+      "summary": "Microsoft Community",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
+        "community"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "016c421f9243b16c",
+      "title": "Microsoft Community",
+      "url": "https://www.answers.microsoft.com/ja-jp/windows/forum/all/ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â©ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â«ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¼/bbf73e63-9e1d-44a5-8af6-d8989ff3d6be",
+      "summary": "Microsoft Community",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
+        "community"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "60389e9a5bbf8ae3",
+      "title": "\"Nowadays\" vs \"today\" - English Language & Usage Stack Exchange",
+      "url": "https://english.stackexchange.com/questions/46771/nowadays-vs-today",
+      "summary": "Nowadays and today are both perfectly acceptable. You could also say these days, in recent times and at present or presently. If your teacher prefers that you don't use nowadays I would follow her instructions just because there are so many alternatives and she is the one grading your paper.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "research"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "beed7a41c23c343c",
+      "title": "Change from to-day to today - English Language & Usage Stack Exchange",
+      "url": "https://english.stackexchange.com/questions/81155/change-from-to-day-to-today",
+      "summary": "In old books, people often use the spelling \"to-day\" instead of \"today\". When did the change happen? Also, when people wrote \"to-day\", did they feel, when pronouncing the word, that it contained two",
       "discovery_channel": "broad_web",
       "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
@@ -973,10 +845,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "7f0c028a1d11a850",
-      "title": "Bundesliga | 15. Bundesliga Spieltag - alle Bundesliga Spiele heute",
-      "url": "https://www.bundesliga.com/de/bundesliga/spieltag",
-      "summary": "Alle Daten, Anstoßzeiten und Ergebnisse für den 15 . Spieltag der Bundesliga-Saison 2026/27.",
+      "id": "ccb27cdd217594b1",
+      "title": "grammaticality - 'During today' or 'During the day'? - English Language ...",
+      "url": "https://english.stackexchange.com/questions/43772/during-today-or-during-the-day",
+      "summary": "The instructions will be up during today. The instructions will be up during the day. Which one is correct?",
       "discovery_channel": "broad_web",
       "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
@@ -1003,10 +875,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "3317b08ba92e6a2a",
-      "title": "Bundesliga | Die offizielle Seite",
-      "url": "https://www.bundesliga.com/de/bundesliga",
-      "summary": "Die offizielle Seite der Bundesliga. Aktuelle News, Infos und Statistiken zu den Teams der Saison 2026/27 findest du hier.",
+      "id": "e622e452a86ba6b8",
+      "title": "meaning - \"I’ve just arrived\" vs. \"I just arrived\": Are they both ...",
+      "url": "https://english.stackexchange.com/questions/68188/i-ve-just-arrived-vs-i-just-arrived-are-they-both-correct-do-they-mean-th",
+      "summary": "Neither. This is a case (one of many) in which the two forms are equivalent in meaning. This is aided by the fact that in English the two sentences are pronounced identically, since the /vdʒ/ cluster in /ayvdʒəstə'rayvd/ I've just arrived is very difficult to pronounce, and is normally shortened to just /dʒ/, which makes it indistinguishable from I just arrived. Since people hear them ...",
       "discovery_channel": "broad_web",
       "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
@@ -1033,280 +905,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "f3ecc4708b598ca7",
-      "title": "Corporate Climber, new game from AdultSwim. : r/WebGames - Reddit",
-      "url": "https://www.reddit.com/r/WebGames/comments/duqof/corporate_climber_new_game_from_adultswim/",
-      "summary": "31 votes, 25 comments. 121K subscribers in the WebGames community. A community to find web games with no downloads, signups, or plugins required!",
-      "discovery_channel": "broad_web",
-      "query": "new smart glasses 2026",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "7276fcd947d6fc38",
-      "title": "Curl up and Fly - New game by jmtb02 : r/WebGames - Reddit",
-      "url": "https://www.reddit.com/r/WebGames/comments/284wmi/curl_up_and_fly_new_game_by_jmtb02/",
-      "summary": "64 votes, 31 comments. 122K subscribers in the WebGames community. A community to find web games with no downloads, signups, or plugins required!",
-      "discovery_channel": "broad_web",
-      "query": "new smart glasses 2026",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "522edb59e01e8927",
-      "title": "Date Ariane : r/WebGames - Reddit",
-      "url": "https://www.reddit.com/r/WebGames/comments/54lv5l/date_ariane/",
-      "summary": "19 votes, 12 comments. 122K subscribers in the WebGames community. A community to find web games with no downloads, signups, or plugins required!",
-      "discovery_channel": "broad_web",
-      "query": "new smart glasses 2026",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "c4d1495ed76abdd9",
-      "title": "Elementar.io -- new IO game : r/WebGames - Reddit",
-      "url": "https://www.reddit.com/r/WebGames/comments/5t639u/elementario_new_io_game/",
-      "summary": "32 votes, 15 comments. 122K subscribers in the WebGames community. A community to find web games with no downloads, signups, or plugins required!",
-      "discovery_channel": "broad_web",
-      "query": "new smart glasses 2026",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "e2007a327fa5dfe7",
-      "title": "ELEMENTS - A new room escape game from the master of the genre ... - Reddit",
-      "url": "https://www.reddit.com/r/WebGames/comments/36o3hh/elements_a_new_room_escape_game_from_the_master/",
-      "summary": "109 votes, 27 comments. 122K subscribers in the WebGames community. A community to find web games with no downloads, signups, or plugins required!",
-      "discovery_channel": "broad_web",
-      "query": "new smart glasses 2026",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "7d3bc248e3ce2b73",
-      "title": "Grow Park - A new game in the Grow series! : r/WebGames - Reddit",
-      "url": "https://www.reddit.com/r/WebGames/comments/3hprzb/grow_park_a_new_game_in_the_grow_series/",
-      "summary": "302 votes, 41 comments. 122K subscribers in the WebGames community. A community to find web games with no downloads, signups, or plugins required!",
-      "discovery_channel": "broad_web",
-      "query": "new smart glasses 2026",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "8579d6ecdbff7528",
-      "title": "I created a new daily word game, help me improve it! - Reddit",
-      "url": "https://www.reddit.com/r/WebGames/comments/161cgu1/i_created_a_new_daily_word_game_help_me_improve_it/",
-      "summary": "I have spent the past few weeks creating a daily word game that is formatted similarly to Wordle. The game is called Daily Word Ladder. In it, you change a single letter in each word to meet the definition given by the hint as fast as possible. Each day there is a starting word followed by 5 words, and at the end you are given a final score. Please feel free to try the game out and let me know ...",
-      "discovery_channel": "broad_web",
-      "query": "new smart glasses 2026",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "ca52aac39d9799a5",
-      "title": "My DOR: Sign In - Washington",
-      "url": "https://secure.dor.wa.gov/home/Login",
-      "summary": "Need help logging in? We use Secure Access Washington (SAW) to protect your personal information. You can use this username and password to access multiple government services:",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "4d4703d7c4b7b655",
-      "title": "Regarding Danbooru : r/ArtistHate - Reddit",
-      "url": "https://www.reddit.com/r/ArtistHate/comments/1ahycei/regarding_danbooru/",
-      "summary": "Danbooru obviously has a fuck ton of porn, it's partly a porn website. But it's more balanced than most similar sites and there's a bigger interest in non-porn work too.",
-      "discovery_channel": "broad_web",
-      "query": "ThinkAR AiLENS",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "d82191c864a1ad35",
-      "title": "Rekorde und historische Bestmarken im Überblick | 2. Bundesliga",
-      "url": "https://www.bundesliga.com/de/2bundesliga/news/rekorde-tore-aufstieg-abstieg-historie-bestmarken-spieler-5557",
-      "summary": "Bestmarken und Rekorde von Spielern, Trainer und Clubs - diese Fakten muss man zur 2. Bundesliga kennen.",
+      "id": "5415c770864233f5",
+      "title": "meaning - Can \"I'm passing today\" colloquially mean \"I'm going to ...",
+      "url": "https://english.stackexchange.com/questions/484681/can-im-passing-today-colloquially-mean-im-going-to-refrain-from-doing-this",
+      "summary": "Of course, in the broadest sense, people are likely to understand what you mean if you say \"No thanks, I'm passing today\", just like they understand all kinds of grammatically incorrect statements.",
       "discovery_channel": "broad_web",
       "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
@@ -1333,42 +935,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "2556dbc73fd8efa5",
-      "title": "Twenty - a new mobile web game. Hybrid of 2048 and Tetris with ... - Reddit",
-      "url": "https://www.reddit.com/r/WebGames/comments/31annd/twenty_a_new_mobile_web_game_hybrid_of_2048_and/",
-      "summary": "305 votes, 128 comments. 122K subscribers in the WebGames community. A community to find web games with no downloads, signups, or plugins required!",
+      "id": "3f4f38ee69fff90a",
+      "title": "Should 'Today' and 'Tomorrow' be capitalised? [closed]",
+      "url": "https://english.stackexchange.com/questions/10721/should-today-and-tomorrow-be-capitalised",
+      "summary": "I always wonder whether 'today' and 'tomorrow' should be capitalised. Can anybody help me?",
       "discovery_channel": "broad_web",
-      "query": "new smart glasses 2026",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "f9e14ff88531d5bf",
-      "title": "Washington - Corporations and Charities System",
-      "url": "https://ccfs.sos.wa.gov/",
-      "summary": "Business information filed with the Office of the Secretary of State is available for public view using the Corporation Search. Search by a Business Name or a UBI Number: Search historical records at the Digital Archives. View our current list of Commercial Registered Agents here.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
+      "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1381,9 +953,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "model"
+        "news"
       ],
-      "primary_type": "model",
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1393,27 +965,57 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "ca3b48adb7076ba1",
-      "title": "You were taken, and you need to find out where you are - Reddit",
-      "url": "https://www.reddit.com/r/WebGames/comments/18vnim/pursued_you_were_taken_and_you_need_to_find_out/",
-      "summary": "Pursued - You were taken, and you need to find out where you are - A new little Gmap-based game",
+      "id": "3af4e675c7f1ec00",
+      "title": "Why is \"today morning\" wrong but \"tomorrow morning\" right?",
+      "url": "https://english.stackexchange.com/questions/147544/why-is-today-morning-wrong-but-tomorrow-morning-right",
+      "summary": "I think it is a good question. When there is yesterday morning and tomorrow morning, why have an exception for this morning (which means today's morning)? Yes, idiom, but I actually do like idiomatic extensions like these - as long as everybody knows what is meant and no grammar or semantic rules are violated...",
       "discovery_channel": "broad_web",
-      "query": "new smart glasses 2026",
+      "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
-      "attribution_required": true,
+      "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "community"
+        "news"
       ],
-      "primary_type": "community",
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "df4b3e4e154e5198",
+      "title": "‘One less’ or ‘one fewer’? - English Language & Usage Stack ...",
+      "url": "https://english.stackexchange.com/questions/481506/one-less-or-one-fewer",
+      "summary": "I believe we are in the process of losing the word \"fewer\" from the language, if I hear someone say \"there are fewer people here today than yesterday\" I expect the speaker to be over fifty. People under fifty would almost always say \"there are less people here today than yesterday\". It sounds awkward to me but \"fewer\" probably sounds old fashioned to them. Having said that the better form ...",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],

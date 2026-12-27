@@ -1,29 +1,29 @@
 {
   "schema": 3,
-  "discovered_utc": "2026-12-27T11:29:47.073737+00:00",
+  "discovered_utc": "2026-12-27T15:28:01.662011+00:00",
   "candidate_count": 1,
-  "precision_rejected_count": 187,
+  "precision_rejected_count": 198,
   "relationship_counts": {
-    "direct": 1,
+    "direct": 0,
     "enabling": 0,
-    "adjacent": 0,
+    "adjacent": 1,
     "speculative": 0,
     "irrelevant": 0
   },
   "type_counts": {
-    "model": 1,
-    "tool": 1,
-    "sdk": 1,
-    "community": 1
+    "model": 1
   },
   "routing_counts": {
-    "community_evidence_review": 1,
-    "development_hacking": 1,
+    "adjacent_radar": 1,
     "model_catalog_review": 1,
     "research_news_review": 1
   },
   "publication_policy": "discover broadly, classify, triage, verify, route, then publish; collection never authorizes publication",
   "collector_errors": [
+    {
+      "url": "https://news.google.com/rss/search?q=smartglasses+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
     {
       "url": "https://brilliant.xyz/blog",
       "error": "HTTP Error 404: Not Found"
@@ -31,42 +31,36 @@
   ],
   "candidates": [
     {
-      "id": "f1326980df5501cb",
-      "title": "Mentra 3.6.0-dev.2291",
-      "url": "https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2291",
-      "source": "direct-feed",
-      "source_lane": "research_radar",
-      "published": "2026-12-27T10:45:03Z",
-      "summary": "Mentra 3.6.0-dev.2291 — development build. Mentra App downloads Android phone APK — install the Mentra App Android App Bundle (AAB) Install on iPhone / share install link macOS ZIP — registered Apple Silicon Macs Glasses and developer downloads Mentra Live glasses APK (ASG) Glasses OTA manifest Mentra Engine package Mentra Bluetooth SDK for iOS Release manifest and SHA-256 checksums Bluetooth example apps React Native example APK Native Android example APK React Native ElevenLabs audio example APK Native iOS example IPA (unsigned) Source: d97c9fb . Downloads are hosted on Mentra's artifact CDN.",
-      "materiality_score": 6,
+      "id": "1feb01e7a50cd8bc",
+      "title": "DJI Teases Wearable Osmo Camera for January 7 Launch - TechnoSports Media Group",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwSHlfcGV1QVltbkR6dWR0VEVrTzh0Zzc3YjZDUnNIaVp5dURwVm5oaENmNkl5eWhOM1hycFNsOFdUYzRkZVhQSDFCWmxqc1h2emdGdHliREdITWpMVk11N3hVSjA5Mkx3VW4wTENJTlNBYkItY3FaQw?oc=5",
+      "source": "Google News: AI wearable camera",
+      "source_lane": "adjacent_hci",
+      "published": "Sun, 27 Dec 2026 15:00:19 GMT",
+      "summary": "DJI Teases Wearable Osmo Camera for January 7 Launch TechnoSports Media Group",
+      "materiality_score": 5,
       "keyword_hits": [
-        "bluetooth",
-        "developer",
-        "release",
-        "sdk"
+        "camera",
+        "launch"
       ],
       "status": "candidate",
-      "evidence_class": "primary_artifact",
-      "delegated_action": "record_attributed_evidence",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "direct",
+      "attribution_required": false,
+      "relationship": "adjacent",
       "content_types": [
-        "model",
-        "tool",
-        "sdk",
-        "community"
+        "model"
       ],
       "primary_type": "model",
       "routing_targets": [
         "research_news_review",
         "model_catalog_review",
-        "development_hacking",
-        "community_evidence_review"
+        "adjacent_radar"
       ],
-      "triage_priority": "high",
-      "publication_eligible": true,
-      "publication_gate_reason": "known smart-glasses source",
+      "triage_priority": "normal",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
       "disposition": "collected",
       "site_action": "none_pending_editorial_review",
       "institution_test": "likely durable"
