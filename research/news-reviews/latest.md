@@ -1,20 +1,20 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-27T02:22:14.863396+00:00`
+Generated: `2026-12-27T07:25:11.831524+00:00`
 
-- Intake files inspected: **193**
-- Candidates retained in this review window/history: **6615**
+- Intake files inspected: **195**
+- Candidates retained in this review window/history: **6669**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 1473
+- `adjacent_radar`: 1487
 - `catalog_review`: 12
 - `editorial_published`: 3
 - `editorial_watch`: 1
 - `needs_editorial_verification`: 503
-- `rejected_noise`: 4477
-- `source_review`: 66
+- `rejected_noise`: 4514
+- `source_review`: 69
 - `watching`: 80
 
 ## Action queue
@@ -231,6 +231,7 @@ Generated: `2026-12-27T02:22:14.863396+00:00`
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2272](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2272) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2275](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2275) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2289](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2289) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
+| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2290](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2290) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Samsung Electronics to Launch Display-Equipped AI Glasses in October Next Year; Developing Under Codename 'Haean' - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE5UR1RSZ01uR0hua0g3QVc2ZGlaVmlvWlRSMWxva3FiS01xV1lSVnc0ZExrTlBjYzYwLVJIalZsRkxMandlQ3JoTGRiSmFRZmRUWlZnT3VnSERKX0VJSGhUUXVxcWlWY1kxbUFpckNheVRQVERZemc?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Samsung eyes October 2027 launch for Android XR smart glasses with built-in display - varindia](https://news.google.com/rss/articles/CBMiswFBVV95cUxNVVVDMm5pS0dieUtzVi1ZXzhUenpmdkFKX1REWGFPaDQ0VlB5bGVURy1qSzJCbU5FUG1HLUFad2s3YWRRbEhTWW1OQlBPMnNlOG1CaXA2YUFSYmpMRElfYkdmSmE3d1hwVXNldDBOS1VCWENQeklDSHNScHFaY0VUNWpheG9wQ3N3cU1hZlJhMnh2bm10NUhDaUg2a1FHVTB2SXlhUTRzSlphWGJ5cGUwRnQzbw?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Samsung Restricts Its Own AI Glasses at Chip Sites Four Days After Launch - Seoul Economic Daily](https://news.google.com/rss/articles/CBMinwFBVV95cUxNa3pzbUI3Z3d3eklDOFpyUDlWRkU1ZklHVUE0YW5IamFzMmdvLWsxUmxDeDY5ZVFCd2hlZ1NyRFRBTU5nMjF1c1ZkWnJqdXdwSWN4cG5faHl4dk91dDcwR1Z2REh1R2xVTVFIbWhiWDFFNHZyaUZtVmVDTHpKS2pKS2tYb0c1eGJDeE5nVUFGY0NsMDU2VEVoZDVVbFcyMGs?oc=5) | reachable (200) | research_news_review, model_catalog_review |
@@ -270,7 +271,6 @@ Generated: `2026-12-27T02:22:14.863396+00:00`
 | high | needs_editorial_verification | direct | [Meta Smart Glasses Netherlands Ban Over Recording Risks - freeyork](https://news.google.com/rss/articles/CBMibkFVX3lxTFBXY0VMTkFSbGNoQlFybC00TkFPSUxqM3p4Sl9VMEx1LWgxZnBaRS1XOFRVWHRIRUNiN2t1VTFSejNfbEpqWnpuRGpUS0V0eTkwblJGdVUwOUg5UnV3NWUxTU5rT3FxZURyNHhQRVJ3?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Meta’s €259 ( ₹25,768) smart glasses banned in the Netherlands: Why has a court called them a privacy risk? - Livemint](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbVBWdWZKQ1ZEamJ4VklHNlk4Qm13cGpYb1NtTXkzdGRac2RZRnF1ejlVaXEtLWxScnQ1al9TMTRMNGJfTktKRkJKN0ZDRDhxR3RBWTdEbFEtT0VMMDE2TDBDX1dCbHdISWNUcXA1eUhKRm84LTNSZFJkaUlZWVpnd3g0WExRb2VPR2VWUHQ5aUs4ekVfbGdFbEZPdGVBaFJTeUY5UTVUVXh4UjFLZ2d6Z05LYzYxVklsT3BQWnVMMkFUdnNKUlBHYzZkblZZNjV2THI1a0VJblZsVTlpMzdxNWZyc25UUC1vbl9j0gHwAUFVX3lxTE9TcWEzRHJ1bDkwY1c3RWdmVmtlZ0ViZ0F3YnlSU251dzA2OTdlTGsxVGdvelRXV2JVUjNYREFuTFRoOEx6SUhSSWMtQjRORGduUU1JN2hUNzdZRVk0SjJkcXZfS2JWZUZSRm1iUEtWcE5Od1ZNWUdhMjNMY3g0SGVMNmNDdzZna1FUQlBHTTBzcXNVSUd0clRlOEhHcFlsU2NBbkwwZkNYZ3pmY1JxMTNSZjFZVnJXbTRrR0taVXV6RHBrVVFaQVdjd2FuRXlFV2YxVXlTenV6bXJEWHphczQxdnRsY3FOdXFsd0tzSUEzYQ?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [No more filming on the sly? Netherlands bans Meta smart glasses sales in global first over privacy fears - IndulgExpress](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOREJUOHVkaDZwZ0hXRWpCNXVVbTlIMEJpbWQtc0FYSTNvVWpQQ2VsVmJKZDVFRl9yTkhMY0Z5ejM1R1VuMkRkVGhvOEdfUXJ5MDExM2d4ZDFXd1V6Qi0zaWREbDVrTWhKdFBVdDFDSk9mNm1senVCYWFiT3BrZXBZTG1FYVZZeEQzc0NnYU9TZVRuNW4xS2hJUGtLWnY3TndGcllsYXg1ejNEOFVGQ3l4MUptX2pTWkYxVzBBRTlsT0g5c2RGQUVZU0tidlNhTGRPV0d1UkFGVkZhNWN3bXJoODFlUlFuSGxM0gH2AUFVX3lxTE1RcVBVZ1JIZGg0aUh6M2Y0TEVZWjFQRndSUXZHMGFaQVVJeFpfT2Jkb3o1eGs4U3ZRM1RlWjJjU3hCR0RRdTJSNm9NMjdxSjQwdEJ6SjhqdWI1YkNxbmo5Z29JSkxaRll6MmtyZF85UVpnOERUV0s1VC1fZUxEcG40UmFiOEVjQVo2TUVMZHRkT29ZUEllMTRKM254YkJveW1DbUR3T0VGZzUzaC1BRXFYdmNSYnVXR3NXbExkdUprRG96VVNoeVdaQjg0Wnl5QkJDSGI4d0ZfUHZBNnhaTUd3N1JmMTQ4dEJtLWVjVTl0cnRiT2RfQQ?oc=5) | reachable (200) | research_news_review, policy_privacy |
-| high | needs_editorial_verification | direct | [Notebookcheck 1d ago Netherlands bans sales of Ray-Ban Meta glasses: What it means Coverage Meta](https://www.notebookcheck.net/Netherlands-bans-sales-of-Ray-Ban-Meta-glasses-What-it-means.1488339.0.html) | reachable (200) | research_news_review, policy_privacy |
 
 ## Meaning of states
 
