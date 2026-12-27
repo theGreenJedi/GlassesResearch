@@ -1,21 +1,28 @@
 {
   "schema": 3,
-  "discovered_utc": "2026-12-27T02:20:58.567345+00:00",
-  "candidate_count": 1,
-  "precision_rejected_count": 197,
+  "discovered_utc": "2026-12-27T07:24:03.393421+00:00",
+  "candidate_count": 2,
+  "precision_rejected_count": 190,
   "relationship_counts": {
-    "direct": 0,
+    "direct": 2,
     "enabling": 0,
-    "adjacent": 1,
+    "adjacent": 0,
     "speculative": 0,
     "irrelevant": 0
   },
   "type_counts": {
-    "news": 1
+    "model": 1,
+    "tool": 1,
+    "sdk": 1,
+    "policy": 1,
+    "community": 1
   },
   "routing_counts": {
-    "adjacent_radar": 1,
-    "research_news_review": 1
+    "community_evidence_review": 1,
+    "development_hacking": 1,
+    "model_catalog_review": 1,
+    "policy_privacy": 1,
+    "research_news_review": 2
   },
   "publication_policy": "discover broadly, classify, triage, verify, route, then publish; collection never authorizes publication",
   "collector_errors": [
@@ -26,35 +33,76 @@
   ],
   "candidates": [
     {
-      "id": "ed26fbae0e5b966e",
-      "title": "Brain Computer Interface (BCI) Technology Is Rapidly Advancing - Yahoo Tech",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWEVtdGpDSU8wNVZXM2EtR0xBQlo1b2Y2QjkwSkFPODBtYmV0UUFXNWdYamFPbWRHb3J6NEt6V1hxVU1EcGpMYUwtNTFkcF9sdlE1R3BIVkF4VW9GUnpEVU1DcnZWdm40dU9PTVJZbzBNdWRHclFXMy1DVmN1OVp6RHEtUWFrekFUVmgxTUxZa1R6TEFkREJGaXdR?oc=5",
-      "source": "Google News: brain computer interface wearable",
-      "source_lane": "adjacent_hci",
-      "published": "Sat, 26 Dec 2026 22:30:37 GMT",
-      "summary": "Brain Computer Interface (BCI) Technology Is Rapidly Advancing Yahoo Tech",
-      "materiality_score": 3,
+      "id": "f301e1ac31a85ca0",
+      "title": "Mentra 3.6.0-dev.2290",
+      "url": "https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2290",
+      "source": "direct-feed",
+      "source_lane": "research_radar",
+      "published": "2026-12-27T04:03:47Z",
+      "summary": "Mentra 3.6.0-dev.2290 — development build. Mentra App downloads Android phone APK — install the Mentra App Android App Bundle (AAB) Install on iPhone / share install link macOS ZIP — registered Apple Silicon Macs Glasses and developer downloads Mentra Live glasses APK (ASG) Glasses OTA manifest Mentra Engine package Mentra Bluetooth SDK for iOS Release manifest and SHA-256 checksums Bluetooth example apps React Native example APK Native Android example APK React Native ElevenLabs audio example APK Native iOS example IPA (unsigned) Source: cf7ad38 . Downloads are hosted on Mentra's artifact CDN.",
+      "materiality_score": 6,
       "keyword_hits": [
-        "bci",
-        "brain computer"
+        "bluetooth",
+        "developer",
+        "release",
+        "sdk"
+      ],
+      "status": "candidate",
+      "evidence_class": "primary_artifact",
+      "delegated_action": "record_attributed_evidence",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "direct",
+      "content_types": [
+        "model",
+        "tool",
+        "sdk",
+        "community"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review",
+        "development_hacking",
+        "community_evidence_review"
+      ],
+      "triage_priority": "high",
+      "publication_eligible": true,
+      "publication_gate_reason": "known smart-glasses source",
+      "disposition": "collected",
+      "site_action": "none_pending_editorial_review",
+      "institution_test": "likely durable"
+    },
+    {
+      "id": "cad701e0aef86e4e",
+      "title": "Meta’s Ray-Ban AI Glasses Face Dutch Sales Ban Over Privacy Concerns - Wake Up Singapore",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41Vmc4cWhqcThaYjR0SGdjTzgwTmtGZXpLN2ZGZ0h0VnRUa1pYV1piM3M1eEJaNEExWng3NkM2bTZNaFVQQjdXeUppNldaQm8?oc=5",
+      "source": "Google News: wearable display glasses",
+      "source_lane": "core_glasses",
+      "published": "Sun, 27 Dec 2026 06:30:34 GMT",
+      "summary": "Meta’s Ray-Ban AI Glasses Face Dutch Sales Ban Over Privacy Concerns Wake Up Singapore",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "ai",
+        "privacy"
       ],
       "status": "candidate",
       "evidence_class": "secondary",
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "adjacent",
+      "relationship": "direct",
       "content_types": [
-        "news"
+        "policy"
       ],
-      "primary_type": "news",
+      "primary_type": "policy",
       "routing_targets": [
         "research_news_review",
-        "adjacent_radar"
+        "policy_privacy"
       ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: ai glasses",
       "disposition": "collected",
       "site_action": "none_pending_editorial_review",
       "institution_test": "review durability"
