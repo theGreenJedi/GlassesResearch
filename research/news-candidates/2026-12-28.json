@@ -1,0 +1,119 @@
+{
+  "schema": 3,
+  "discovered_utc": "2026-12-28T00:49:25.562492+00:00",
+  "candidate_count": 2,
+  "precision_rejected_count": 201,
+  "relationship_counts": {
+    "direct": 1,
+    "enabling": 0,
+    "adjacent": 0,
+    "speculative": 1,
+    "irrelevant": 0
+  },
+  "type_counts": {
+    "model": 1,
+    "tool": 1,
+    "sdk": 1,
+    "community": 1,
+    "rumor": 1
+  },
+  "routing_counts": {
+    "community_evidence_review": 1,
+    "development_hacking": 1,
+    "model_catalog_review": 1,
+    "research_news_review": 2,
+    "watching": 1
+  },
+  "publication_policy": "discover broadly, classify, triage, verify, route, then publish; collection never authorizes publication",
+  "collector_errors": [
+    {
+      "url": "https://news.google.com/rss/search?q=ActiveLook%20smart%20glasses+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=Xiaodu%20AI%20Glasses%20Pro+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://brilliant.xyz/blog",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "03ccffca6cf1d106",
+      "title": "Mentra 3.6.0-dev.2292",
+      "url": "https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2292",
+      "source": "direct-feed",
+      "source_lane": "research_radar",
+      "published": "2026-12-27T22:34:15Z",
+      "summary": "Mentra 3.6.0-dev.2292 — development build. Mentra App downloads Android phone APK — install the Mentra App Android App Bundle (AAB) Install on iPhone / share install link macOS ZIP — registered Apple Silicon Macs Glasses and developer downloads Mentra Live glasses APK (ASG) Glasses OTA manifest Mentra Engine package Mentra Bluetooth SDK for iOS Release manifest and SHA-256 checksums Bluetooth example apps React Native example APK Native Android example APK React Native ElevenLabs audio example APK Native iOS example IPA (unsigned) Source: d303b42 . Downloads are hosted on Mentra's artifact CDN.",
+      "materiality_score": 6,
+      "keyword_hits": [
+        "bluetooth",
+        "developer",
+        "release",
+        "sdk"
+      ],
+      "status": "candidate",
+      "evidence_class": "primary_artifact",
+      "delegated_action": "record_attributed_evidence",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "direct",
+      "content_types": [
+        "model",
+        "tool",
+        "sdk",
+        "community"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review",
+        "development_hacking",
+        "community_evidence_review"
+      ],
+      "triage_priority": "high",
+      "publication_eligible": true,
+      "publication_gate_reason": "known smart-glasses source",
+      "disposition": "collected",
+      "site_action": "none_pending_editorial_review",
+      "institution_test": "likely durable"
+    },
+    {
+      "id": "2e209a84be52c921",
+      "title": "Snapdragon 7 Gen 6 Leak Points to the Same CPU Cores as 7 Gen 4, With a 3GHz Peak - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZEZRd3NWSl9iekdKaXJ6UHktcS1mVFhRYmZoY3ZjSktmSlZYWjVUc2pmLXVDYXlaOU5sSkNsUmUzZ29uTXNsRFJ5Qk5WdHlKSG15dzdIS3J1M3hzeWh1RFRkWUVoS25BaVlpbTlxQnpNc0hBejQ4Z2V5U2pVNVZJZkw0RkNWTGd5dXduRFQ3WDJuYjJXX2ZjZk1temhQdlFZaml4UUpGTnlfbmpTM3FEUll5OExvc0tCZ0RCelRyYThSc0E?oc=5",
+      "source": "Google News: smart glasses rumor",
+      "source_lane": "core_glasses",
+      "published": "Sat, 26 Dec 2026 17:16:34 GMT",
+      "summary": "Snapdragon 7 Gen 6 Leak Points to the Same CPU Cores as 7 Gen 4, With a 3GHz Peak NewsBreak: Local News & Alerts",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "leak",
+        "snapdragon"
+      ],
+      "status": "candidate",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "speculative",
+      "content_types": [
+        "rumor"
+      ],
+      "primary_type": "rumor",
+      "routing_targets": [
+        "research_news_review",
+        "watching"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "future/rumor signals: leak",
+      "disposition": "collected",
+      "site_action": "none_pending_editorial_review",
+      "institution_test": "review durability"
+    }
+  ]
+}
