@@ -1,21 +1,26 @@
 {
   "schema": 3,
-  "discovered_utc": "2026-12-29T17:36:06.384562+00:00",
-  "candidate_count": 1,
-  "precision_rejected_count": 240,
+  "discovered_utc": "2026-12-29T20:52:21.249933+00:00",
+  "candidate_count": 4,
+  "precision_rejected_count": 244,
   "relationship_counts": {
-    "direct": 0,
+    "direct": 2,
     "enabling": 0,
-    "adjacent": 1,
+    "adjacent": 2,
     "speculative": 0,
     "irrelevant": 0
   },
   "type_counts": {
-    "news": 1
+    "model": 1,
+    "review": 2,
+    "optics": 1
   },
   "routing_counts": {
-    "adjacent_radar": 1,
-    "research_news_review": 1
+    "adjacent_radar": 2,
+    "model_catalog_review": 1,
+    "report_card_evidence": 2,
+    "research_news_review": 4,
+    "research_optics": 1
   },
   "publication_policy": "discover broadly, classify, triage, verify, route, then publish; collection never authorizes publication",
   "collector_errors": [
@@ -26,17 +31,84 @@
   ],
   "candidates": [
     {
-      "id": "45fc51d2da574090",
-      "title": "DJI makes Osmo Nano camera easier to manage with new update - DroneDJ",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lQXpPRDJqUHR1TUh5d0w0a0UxZXlwdTJwdWh6STIyOFF3YWxCSi1IaVYzQTEyeUtFMV9XYUJLVWtuT2NMTmZQLTZmamtBUEZYUFpNZU55V2VkSnRjTW9tQUo1ZUVhYTYweTBFbFp3?oc=5",
-      "source": "Google News: AI wearable camera",
-      "source_lane": "adjacent_hci",
-      "published": "Tue, 29 Dec 2026 13:46:00 GMT",
-      "summary": "DJI makes Osmo Nano camera easier to manage with new update DroneDJ",
+      "id": "2a790eef3bbe60a8",
+      "title": "Urgent recall issued for Meta smart glasses - Herald Sun",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNOFZnVjdqZUNIWEsxaUs4Z3p3OFcwNmtaZU0tQlRmOWJfV1dYQTh2QzJiNUFHdklGZ1pNbkR0N1B2UnFacFpwZ2k0SXVCM1lOZTROLXVTNnA0MUc4RWpwWE4wcmtQZGZBU0ZYM25sOUNWSy1JR1NxY2RfYldWNC1LSnBrMGdTdGVDR2lqbmpJcEZqLXNyYVc3TzE5Ym1HN0JiclhObWNYanFqRlFMbDU4MnZCM1ZhOG5ZV0J4VVc5VHJtWFlDZDJ4Z19HQjZmWnRRR2swQ3U0ZDRCVVRvTzdadngtSjdjUzZfZmN6QnI1ZzhTaUlycUlIOTBoV3BNd3BXc3cwZnlfMFY3bjNvdUV0Qjl2RlRFVnc?oc=5",
+      "source": "Google News: smart glasses",
+      "source_lane": "core_glasses",
+      "published": "Tue, 29 Dec 2026 20:49:38 GMT",
+      "summary": "Urgent recall issued for Meta smart glasses Herald Sun",
+      "materiality_score": 4,
+      "keyword_hits": [
+        "recall"
+      ],
+      "status": "candidate",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review"
+      ],
+      "triage_priority": "high",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: smart glasses",
+      "disposition": "collected",
+      "site_action": "none_pending_editorial_review",
+      "institution_test": "likely durable"
+    },
+    {
+      "id": "755a828cc7b36d33",
+      "title": "Samsung Display's First AR Glasses Partner Doesn't Use a Waveguide - https://vr.org/",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObEE2ZEFIRmV2M0k5dTJOcUU2YnFZVkI1OFI2WjZRd2Nub0lUeDRzTXVrZzRESlN0QWJ5RTRBNXV5QjdzQjZxQjFVemlYZjU2LTVIMGF0eFcxR21sOXRUSzRCWDJjckl6RGd0X01kY0QxNEVuYzdQR3VtVTRHTGFMblpaaw?oc=5",
+      "source": "Google News: smart glasses",
+      "source_lane": "core_glasses",
+      "published": "Tue, 29 Dec 2026 18:08:17 GMT",
+      "summary": "Samsung Display's First AR Glasses Partner Doesn't Use a Waveguide https://vr.org/",
       "materiality_score": 2,
       "keyword_hits": [
-        "camera",
-        "update"
+        "display",
+        "waveguide"
+      ],
+      "status": "candidate",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "optics"
+      ],
+      "primary_type": "optics",
+      "routing_targets": [
+        "research_news_review",
+        "research_optics"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: ar glasses",
+      "disposition": "collected",
+      "site_action": "none_pending_editorial_review",
+      "institution_test": "likely durable"
+    },
+    {
+      "id": "a63b487cc6b1a5ff",
+      "title": "Review Finds Spiking EMG Decoders Feasible, but Dense Models Score Higher - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTjFqR3RnelN2RVg0Rlc4UFFYOWdxNjVvMW8wam1TVVJrSUxScGdEV2l3VEpyYzlNWkRTdEIwRGkzbVB1M0VDVWZ5QlpKTkY4R3QzemxXUldoejVUVENzSElrNWhwbGRrd2lDZTN6Z2lnb1Q2SFJCcnFKUnJNWUl2aGtnaTJUcFE0YUV3eW1jYVFtdFZ3OUJQM3U3YnlhUQ?oc=5",
+      "source": "Google News: neural interface wearable",
+      "source_lane": "adjacent_hci",
+      "published": "Tue, 29 Dec 2026 18:12:10 GMT",
+      "summary": "Review Finds Spiking EMG Decoders Feasible, but Dense Models Score Higher Bioengineer.org",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "emg",
+        "review"
       ],
       "status": "candidate",
       "evidence_class": "secondary",
@@ -45,11 +117,47 @@
       "attribution_required": false,
       "relationship": "adjacent",
       "content_types": [
-        "news"
+        "review"
       ],
-      "primary_type": "news",
+      "primary_type": "review",
       "routing_targets": [
         "research_news_review",
+        "report_card_evidence",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "disposition": "collected",
+      "site_action": "none_pending_editorial_review",
+      "institution_test": "likely durable"
+    },
+    {
+      "id": "75559b12f70133f0",
+      "title": "AI Neurorehabilitation Review Calls for Clinical-Engineering Collaboration - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSU85d0ZZNHhNYlNFaktGSnlVeE5laHNMOVpyZ05sZzN6cm5wTVo0V2hSZzhSdzdmdlFRY0VHMHVESDJzb2Vnd3VuT0hLOUotVWtNWVh1UEhUQWJtSkNUTjFDRWZVSzB5ZGZ6WEw1UG51bzA0VWRqVVR4bXBfdzFnQVJzbmpVMzlORDJ5RWRuT0MxYklwWTdLdDNkU0JJMlFv?oc=5",
+      "source": "Google News: wearable human computer interface",
+      "source_lane": "adjacent_hci",
+      "published": "Tue, 29 Dec 2026 19:44:03 GMT",
+      "summary": "AI Neurorehabilitation Review Calls for Clinical-Engineering Collaboration Bioengineer.org",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "ai",
+        "review"
+      ],
+      "status": "candidate",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "review"
+      ],
+      "primary_type": "review",
+      "routing_targets": [
+        "research_news_review",
+        "report_card_evidence",
         "adjacent_radar"
       ],
       "triage_priority": "low",
