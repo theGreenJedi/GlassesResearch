@@ -1,14 +1,14 @@
 # GlassesResearch Analytics — Latest
 
-Generated automatically: **2026-12-28T15:38:03+00:00**
+Generated automatically: **2026-12-29T14:35:10+00:00**
 
 > **Interpretation rule:** Google Search Console measures search discovery; Cloudflare Web Analytics/RUM measures browser-side page loads; Cloudflare HTTP edge traffic is infrastructure traffic and must not be treated as a count of human readers.
 
 ## Executive summary
 
-- **Google, latest final 7 days (2026-12-20 → 2026-12-26):** 43 impressions, 0 clicks, 0.00% CTR, average position 10.4.
-- **7-day change:** impressions +48.3%; clicks -100.0%.
-- **Rolling 28 days:** 216 impressions, 1 clicks, 0.46% CTR, average position 53.8.
+- **Google, latest final 7 days (2026-12-21 → 2026-12-27):** 35 impressions, 0 clicks, 0.00% CTR, average position 11.9.
+- **7-day change:** impressions +25.0%; clicks -100.0%.
+- **Rolling 28 days:** 212 impressions, 1 clicks, 0.47% CTR, average position 53.9.
 
 ## Practical Answers — search discovery
 
@@ -34,7 +34,7 @@ _No rows yet._
 |---|---:|---:|---:|---:|
 | https://glassesresearch.org/ | 0 | 2 | 0.00% | 6.5 |
 | https://glassesresearch.org/docs/ABOUT/ | 0 | 1 | 0.00% | 2.0 |
-| https://glassesresearch.org/docs/COMPARISON_ENGINE/ | 0 | 4 | 0.00% | 4.5 |
+| https://glassesresearch.org/docs/COMPARISON_ENGINE/ | 0 | 1 | 0.00% | 6.0 |
 | https://glassesresearch.org/docs/EVENTS/ | 0 | 1 | 0.00% | 8.0 |
 | https://glassesresearch.org/docs/FEEDS/ | 0 | 1 | 0.00% | 3.0 |
 | https://glassesresearch.org/docs/OPEN_RESEARCH/ | 0 | 1 | 0.00% | 6.0 |
@@ -45,8 +45,8 @@ _No rows yet._
 
 ## Cloudflare Web Analytics — browser traffic
 
-- Rolling 24h: **22 browser pageviews**, **14 RUM visits**.
-- Rolling 7d: **154 browser pageviews**, **124 RUM visits**.
+- Rolling 24h: **15 browser pageviews**, **10 RUM visits**.
+- Rolling 7d: **137 browser pageviews**, **115 RUM visits**.
 - Browser-side RUM is the preferred Cloudflare signal for readership; it is still not a unique-person count.
 
 ### Paths readers are finding — rolling 7 days
@@ -56,7 +56,7 @@ _No rows yet._
 | Practical Answers | 2 |
 | Buying and use-case guides | 0 |
 | Model research | 6 |
-| Find & Compare | 3 |
+| Find & Compare | 2 |
 | Follow verified work | 0 |
 
 These are minimum counts from RUM's returned popular paths, **not a session funnel** or proof a reader moved between pages. Cloudflare Web Analytics does not provide custom journey events; do not invent conversion rates.
@@ -66,44 +66,45 @@ These are minimum counts from RUM's returned popular paths, **not a session funn
 | Path | Pageviews | RUM visits |
 |---|---:|---:|
 | / | 4 | 4 |
-| /models/W610/resources/RESEARCH_PORTAL/ | 2 | 1 |
-| /guides/open-source-smart-glasses/ | 1 | 1 |
-| /docs/faq/01-basics/ | 1 | 1 |
-| /models/W610/ | 1 | 1 |
-| /docs/news/RELEASE_TRACKER/ | 1 | 1 |
-| /models/W610/resources/official/ | 1 | 0 |
-| /guides/smart-glasses-for-developers/ | 1 | 1 |
+| /research/investigations/MYVU_XGA010C_TECHNICAL_NETWORK_2026-09-14/ | 1 | 1 |
+| /guides/offline-smart-glasses/ | 1 | 1 |
+| /models/CATALOG/ | 1 | 1 |
+| /docs/EVENTS/ | 1 | 0 |
+| /models/catalog/gls-0074/ | 1 | 0 |
+| /models/catalog/gls-0047/ | 1 | 0 |
 | /docs/SDK_API_MATRIX/ | 1 | 1 |
-| /models/W610/resources/manufacturing/ | 1 | 0 |
+| /docs/faq/04-battery/ | 1 | 1 |
+| /resources/COMMUNITY_AND_DEVELOPMENT/ | 1 | 0 |
 
 ### Top referrers — rolling 24h
 
 | Referrer | Pageviews | RUM visits |
 |---|---:|---:|
-| (direct / none) | 13 | 13 |
-| glassesresearch.org | 8 | 0 |
-| www.perplexity.ai | 1 | 1 |
+| (direct / none) | 8 | 8 |
+| glassesresearch.org | 5 | 0 |
+| bing.com | 1 | 1 |
+| cn.bing.com | 1 | 1 |
 
 ## Cloudflare edge traffic
 
-- Rolling 24h: **13,295 requests**, **3,258 HTTP visits**, **215.5 MB** served.
-- Rolling 7d: **96,329 requests**, **24,189 HTTP visits**, **1528.2 MB** served.
+- Rolling 24h: **15,380 requests**, **2,775 HTTP visits**, **252.9 MB** served.
+- Rolling 7d: **93,288 requests**, **23,536 HTTP visits**, **1275.0 MB** served.
 - These figures can contain bots, scanners, crawlers and owner/development traffic; do **not** equate them with unique human readers.
 
 ### Top countries by request count — rolling 24h
 
 | Country | Requests | HTTP visits |
 |---|---:|---:|
-| US | 6,960 | 2,053 |
-| NL | 1,395 | 55 |
-| SG | 1,259 | 815 |
-| DE | 536 | 41 |
-| MX | 469 | 12 |
-| GB | 437 | 22 |
-| IT | 370 | 15 |
-| CN | 281 | 12 |
-| KR | 248 | 6 |
-| CH | 235 | 3 |
+| US | 11,510 | 2,221 |
+| GB | 524 | 19 |
+| MX | 432 | 13 |
+| IL | 273 | 3 |
+| SG | 263 | 38 |
+| KR | 245 | 4 |
+| NL | 245 | 10 |
+| BR | 211 | 129 |
+| EC | 206 | 5 |
+| CN | 181 | 15 |
 
 ## What to watch
 
