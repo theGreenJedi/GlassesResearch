@@ -1,21 +1,21 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-29T02:09:04.597157+00:00`
+Generated: `2026-12-29T03:48:24.098007+00:00`
 
-- Intake files inspected: **206**
-- Candidates retained in this review window/history: **6849**
+- Intake files inspected: **208**
+- Candidates retained in this review window/history: **6907**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 1527
+- `adjacent_radar`: 1532
 - `catalog_review`: 14
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 463
-- `rejected_noise`: 4710
+- `needs_editorial_verification`: 460
+- `rejected_noise`: 4763
 - `source_monitor`: 1
-- `source_review`: 62
+- `source_review`: 65
 - `watching`: 68
 
 ## Action queue
@@ -23,7 +23,6 @@ Generated: `2026-12-29T02:09:04.597157+00:00`
 | Priority | State | Relationship | Candidate | Source check | Routes |
 |---|---|---|---|---|---|
 | high | needs_editorial_verification | direct | [CyanBridge v2.7.0](https://github.com/FerSaiyan/Alternative-HeyCyan-App-and-SDK/releases/tag/v2.7.0) | reachable (200) | research_news_review, report_card_evidence, development_hacking |
-| high | needs_editorial_verification | direct | [Android XR “XREAL AURA” December 2026 Update Released - jetstream.blog](https://news.google.com/rss/articles/CBMiakFVX3lxTE13U2NGQVFtTTJvQVVzTG03YkdkRF9JMmdGdlU5X1RyVW0yZTFqWkRGakY0ZFc3dHVmYWczRjRVWFlHb1NKREw4OW00SXVHVDM5WFQ0NDFrRnVvOV84OGtISG94VGFrNEJxSFE?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Apple's Upcoming Smart Glasses Face a Growing Privacy Backlash Before They Even Launch - Gadget Review](https://news.google.com/rss/articles/CBMitAFBVV95cUxOVWpva05lV2hJQzE2MjZsRFJSS19sRFRyY2cxZ0RLTXdnT0prdTNEUEhfSm4wMUNiMFVMOWFpLTZiODhZbGl1V2hnR0R3OGsxUlNhcklpWnREZWM2NTBtOXlpUjJTTU41SktCR2xkRDRjb2FxUG9WNzR3MmFFTHc2OFZWZHY1WHZXdFVFakJQdHgzWGtPUmlvUEJFeUNuMGg0STcwaWgxUnNJNlpwU2RKc1Q4OFA?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence, policy_privacy |
 | high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1995](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1995) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1969](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1969) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
@@ -218,6 +217,7 @@ Generated: `2026-12-29T02:09:04.597157+00:00`
 | high | needs_editorial_verification | direct | [Apple’s Upcoming Smart Glasses Face a Growing Privacy Backlash Before They Even Launch - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNLXJjVlc4b0wyZHFmZ3dwVGtqTjdRS2x2dk44eGJEaG1sZGJDazB1WjRpVnZCUERtclloZDJpaWwtZy1yTWtSTDBUcVUxek9zODBxNGV0OUZUd1ZfWjBaempKRmdUbXh6RXZpQ2tScXpseHV1WUlmLWp4bTB1dTR1ekdCZS1ySUs5ZkJjd2lIU29EMkNMQWtQY0JGUVJBcVE5cUhzbHBRTUZNWWE5QVBvcl9sOS0zV0VmeFZ3clk0VnI2YnpSUkc3TGFHbnFhamJJLU5lbW9CMkFWM3NUMDEzLUhDUEE?oc=5) | reachable (200) | research_news_review, model_catalog_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Apple’s Upcoming Smart Glasses Face a Growing Privacy Backlash Before They Even Launch - Yahoo](https://news.google.com/rss/articles/CBMilAFBVV95cUxQbm03d2tEMDZaaXY1MjlxMEpXS2tWaGpjQm1zY0VaUWNSSGhDZ2NFYXJxRlVHblFpeV95TDktaXFRMUQ1cEZwblZZMkpkYms4TWdqNUgwUDhEYjFfOFc3cnNCLWlkbVVHWVRqaHkzY054WDNWLWxBMTQ5cVpFaWJmbnR3Q1JHblQ4dUtiSFdHeGFJVS1z?oc=5) | reachable (200) | research_news_review, model_catalog_review, policy_privacy |
 | high | needs_editorial_verification | direct | [First update — Xreal Aura's first patch solves early issues post-launch - Yahoo Tech](https://news.google.com/rss/articles/CBMiigFBVV95cUxOTWtTX3M0dFhGZ2JPYndGNFJfNlo4X3RKejFxUDBZQlRaaVhXOG9tRjkyM0VGMmI4aktkcWdaZ05WWGl5NUM0N2ZISGpZNXhRVFFkY09xam0xQTZqWWo1dDI0UjJ1M0h4ZjRSMDVPdHNNQVFPcXpKcWhwa0twYTlaYmYzMTJHRjlkWnc?oc=5) | reachable (200) | research_news_review, model_catalog_review |
+| high | needs_editorial_verification | direct | [Meta Muse AI Glasses Launch Beta with Personalized Voice Tasks - The Cryptonomist](https://news.google.com/rss/articles/CBMia0FVX3lxTE1Ua25HUXVob2VuODdDUmdIbUl4dGtTTnFzS3Q4bVh6RlhrZ2VVODRLSmh0X2RGSkJ5N0tZeDdqdDZidTlCbDgydldJbnppcE9OaEhBaXhPejI4N01KY2t5M0Jhd002WUNPSnJR?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Samsung Intelligent Eyewear Gets Its Second Software Update, Two Weeks After Launch - Talk Android](https://news.google.com/rss/articles/CBMijwFBVV95cUxPWUxtWTNmWVZxN3g4elpXS1Z2cmNPMkppUWpiMWxYY3JfRlFveGRuMFB3NDdRWmtkb0ktQ1FiTE0tTmxITFlWMzJDdVdXVW82bHBiYkFhOVJvSE9YR2dFYTRGZmJFQ1Y4WHR1d01IeFV6Vmx3WGlxRjV5SDQ2a19kMENQUUpudzRXTVo5TkVsOA?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Samsung Is Working on Smart Glasses With a Display, Set to Launch in 2027 - Mezha](https://news.google.com/rss/articles/CBMijAFBVV95cUxOT3I3TjVRLXFyVW1rVDJPNk1JclM1VzFpTHZ0Qy1sNFJQOFc4bnFKZ1R0NTlMYmRCTU9kR0RTZUFwYk1NRllwUWd5U2ZSei1maEVWVk93YWRPTnQyY2ctZ182TGtldEVrRGg2OHUzMVhWMmdJeTBnTkNuUGZZLTJSUVVfWEhHUV93bThtddIBkgFBVV95cUxOLWd0dFJYR1FOY3A2dmNsT1hDdVhpX3F4T2o5U08xcW1nVzIyVk4tXzYtbXozc043ZTI0RzNBZm5SVFpabFR4VHEyZnMta09UQ2N2RmRQUm1nM2dNZGNodTJvd1kwSThWX2ZwQkc1R00wYlgxUjFOOFlHd3dSR091Vkl6SkxsbkZrVmxvMjA3d2I4dw?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [AI Glasses and Smart Glasses: Ray-Ban, Oakley \| Meta Store](https://www.meta.com/ai-glasses/) | reachable (200) | research_news_review, policy_privacy |
@@ -271,7 +271,7 @@ Generated: `2026-12-29T02:09:04.597157+00:00`
 | normal | needs_editorial_verification | direct | [AIグラス、購入者の65.6％が「度付き」を選択 普通のメガネとして使う時代に？ - ASCII.jp](https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6TEtwUGI5ZURVc1ZoVC1LSGM2elZxN1hyWGxnYkpIRHNnaGEtM3ZQMDdkOFMxQzl4eTRpUnhpRWVPS3dzS1h6T2tRY0xxSkdmUThWVURnZkZkQzk3WGZIZQ?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [AI眼镜“讲”宋词、数字人献声，杭州这场宋词文化盛宴开逛了 - 搜狐网](https://news.google.com/rss/articles/CBMijAFBVV95cUxOMy1td2FyblpMZmU1dWlHb3NpY09xZnZGX2dVcWh0NXMtZTlBNGFlSGQ0X0RlNXhjYW1BTy1wT1piMk51SUpJZEJMc09JWHBYaG5DcEl0MG1mVHVKSlpmbExJeGxNS3ozaWNid2FHaFN3bUhHVng3QkF0dkk0ZWlaNXdLekNWX3Vsd1cwbA?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Amazon is putting AI smart glasses on delivery drivers—and customers can’t opt out yet - Yahoo Tech](https://news.google.com/rss/articles/CBMikgFBVV95cUxQM3JJbms3RnVOU2tMZUt4QnpYZ3QwTDU2WTdJbWRPMEQtQlpPTmlkYU5ENHdpWWJ0eWJlQk5JY0pwQUpWSTRlTm9DUzdDbThkOGNPdXpMWEh0UFpxVXU1MUJZblgzZndmQUV6NkV4c1hCNG9iMnUyYkxpMXJSWkpNRXJJdlRkclhGb3FIY2FzTjdKdw?oc=5) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Amazon.com: Ai Glasses](https://www.amazon.com/ai-glasses/s?k=ai+glasses) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Amid privacy concerns, Meta is launching camera-less smart glasses, featuring 6 microphones to talk with AI - TechPana](https://news.google.com/rss/articles/CBMikwFBVV95cUxPa3R2ZUNBdjZDRTlwT2ZmbldGUkxQOHVVOVVndWw0YjFmbUlFcThFRTRQLUg1VGJxeThncGlnR0FraGI5NE0xWm1rOFhPQ1VUT1A0VU1Fcy1YQXJMbWVwQXl6RElpSFU1amRFcm5fMW9xdEZsSVdDOV9GcDd2MGlxLW8wd3BwN2Rrcm8wVnluX3JOQTA?oc=5) | reachable (200) | research_news_review, policy_privacy |
 
 ## Meaning of states
 
