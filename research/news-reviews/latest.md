@@ -1,19 +1,19 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-29T17:37:16.141037+00:00`
+Generated: `2026-12-29T20:53:42.490590+00:00`
 
-- Intake files inspected: **210**
-- Candidates retained in this review window/history: **7025**
+- Intake files inspected: **212**
+- Candidates retained in this review window/history: **7053**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 1577
-- `catalog_review`: 21
+- `adjacent_radar`: 1581
+- `catalog_review`: 22
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 470
-- `rejected_noise`: 4818
+- `needs_editorial_verification`: 472
+- `rejected_noise`: 4839
 - `source_monitor`: 1
 - `source_review`: 63
 - `watching`: 71
@@ -238,6 +238,7 @@ Generated: `2026-12-29T17:37:16.141037+00:00`
 | high | needs_editorial_verification | direct | [Spanish data protection watchdog admits it cannot ban sale of AI smart glasses with cameras - todoalicante.es](https://news.google.com/rss/articles/CBMilgFBVV95cUxNckxFZnVoaVZsZHlkdVR4Q2ZFbVhlbEYtRHBQbHRaVmZGMUlrMWRudDhmSGhEWFZmSmZQLXRmakxOU2lCUVBNZHFBbU9WTXR2Nm5LdXhsTHNWMGl4MFZDMHdESHpwVEZNRjZ2Y3czRDFEc0NtTlN6R3FELWp5T3FBRk43bUpfa0xCQnNCS1FhZmg0Mmt1RmfSAZsBQVVfeXFMTnlYaFhpdWwzTk1HN3ZaNkZxWkVOLS1Gc1g0QzlVY2kwR3ZYQ05TcjI2MlJTRDAzY001TkhXeDNfdThTalZud3NIVHM3Smp5MkxsbVJDcEdaMTNzajFCbF9LZkFwYlhsUmV5N0p6T0Y2dU5rdkwyOWQwRndjaG9vSTZyNXFJaVdNMFZxdVBJYjdlTTZFdDBjN3gtdE0?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [The Ghost Howls 1d ago The XR Week Peek (2026.12.28): Pico is launching the Space Pro at CES, Meta glasses have been banned, and more! Cover](https://skarredghost.com/2026/12/28/pico-space-pro-ces-meta/) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [The Netherlands Bans AI Glasses: Complete Breakdown of the Controversial Decision, Reasons & Impacts - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1EUk9BdnRWVG82MU16TDRqN2dxRVE5X0FFT09uaV95bWFvVlNJbGcyWFpiN0ZtWGxrdmtjdkhsdDJha1lVa3VYVUZNUlBpZEJES3pJ?oc=5) | reachable (200) | research_news_review, policy_privacy |
+| high | needs_editorial_verification | direct | [Urgent recall issued for Meta smart glasses - Herald Sun](https://news.google.com/rss/articles/CBMilwJBVV95cUxNOFZnVjdqZUNIWEsxaUs4Z3p3OFcwNmtaZU0tQlRmOWJfV1dYQTh2QzJiNUFHdklGZ1pNbkR0N1B2UnFacFpwZ2k0SXVCM1lOZTROLXVTNnA0MUc4RWpwWE4wcmtQZGZBU0ZYM25sOUNWSy1JR1NxY2RfYldWNC1LSnBrMGdTdGVDR2lqbmpJcEZqLXNyYVc3TzE5Ym1HN0JiclhObWNYanFqRlFMbDU4MnZCM1ZhOG5ZV0J4VVc5VHJtWFlDZDJ4Z19HQjZmWnRRR2swQ3U0ZDRCVVRvTzdadngtSjdjUzZfZmN6QnI1ZzhTaUlycUlIOTBoV3BNd3BXc3cwZnlfMFY3bjNvdUV0Qjl2RlRFVnc?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Urgent recall issued for Meta smart glasses - News24](https://news.google.com/rss/articles/CBMigwJBVV95cUxNMVR5NGtjOTJRT29RdURKcklHeEVzUVdqTzY5SVlNSEN2ak5GY0JhZkd4ckdNa0lVVWtaUk8wdzVOT0RZd0lVMWJmSEFFZEdqOUF0WEE3c1QxWW5YUUgxbE0zNHd6RVdKRi1TUVNvM3FlSkZpeE96YWdsbkR3c245c0h6VzJLSldxdWdBTjhEZnh6cVUxWXFQdnFrUVd3MUQzQ2M0SkRzeVFkLVVfQlh2Wk5NRU53VkZXajJiYm1SWnBNWlRhTHNDWWN3ejNUNGdhV3RKUWlIaVFpWEN5R3ZlOVV4bVFmWXZ1MHljdWdpMWltcUpKNEJpbDhtcVdTZEl3S1NR0gGIAkFVX3lxTE4wWjl2c2otemJYX0M3bFNaTGgtajNGU2I0S0ZtWDFUMTNyUEF6Qzh3ZVJ2bGdSczk0UVAxbnUxeW1OZlEwY2FZRFI5UnVNN3UzWm9XaVlKVmh5dG1uU2JYRENMZmxCNF9UcmFxY0kxLV9Ya3lDSVY0QnpPQnloTlBhdlp6dzZXekNoaW9EWmRyVU9RSGNFRGRWT2MybmUzS1UxQlVVYlNaRnFBZnFJMnBUcnAzWG02MHlnYUpaeFBnZFBLVWNfT05Ya0xRYXFVSlcxMVhoQmxfOU9Ua2treDFjbW9WWWV1Q3hBQmg0eVBaWVM1bXgwZFQ1QVgxa25Ea2JkNFdCOTJHTg?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Urgent recall issued for Meta smart glasses - The Australian](https://news.google.com/rss/articles/CBMilgJBVV95cUxQSU5VbWRFa2xEMVVZU2lhajNrZzZTUGJxVTJUbWd2VHVCZklpMm1sQ3E1TmtlOEtzb2dLeVhuazVjYkFFcFFXdnpGdHNEbVhwTEUwRVBLR1E2X0k5M3RhcDBqeDAtMTdLVjNGVHZ5aVZOaG9KMWo2cGJNUVc5c2pRR0pqSEM1Y3pxbkY0QXRrZTlkaU5JRFVBLXFwV0h6NDNrYUh4QTNPQUdnRDZuR1IycVI2Q0F2Q0t2QmlqQlB2czBKdEk3dVFQRkNkU0YzVno0dmJ0QmxzWkFyd0dYV1hrZy1Gc3NBSXNfNjRUUW1NX3RTa1JZS0tEdXZTbE5mOXJ3YkRKWkZkaGl0T2JwMUlEZWM3blRHdw?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Urgent recall issued for Meta smart glasses - The Weekly Times](https://news.google.com/rss/articles/CBMingJBVV95cUxOeUh0SkFHNWplNFFoaFZBOTVJd1JPemFDRDVBWW1vdUtOWGl0X00yZUVPTFpmVzlrU25QNEtMVEkzQzdlZnJxT3lPeFhSV19jTzBRdWxnaEdsSnQ4LVJrVDRGdWdzblppNElaWS02Y3l1V3ltYVdLRzNGUXJLUDZTOXZpVVE5UldQZGtOSFdBclBBUzRfRGtQNHVyOGR3NUhHS0JTZlpvd3hfZnVzc211al9OYVVlcDE5TndmNl9WNk10eFNOS2RNeHVRODNCd04yQnR1d3Q1NENBemRPUW92REhpNmV2OGhJT3htUnV0blh4T29xTDdXTzJTS016MTNrcHYxVFpsOWxXVTFEVXV1VUhWeE5Kams2QmVzbFNn?oc=5) | reachable (200) | research_news_review |
@@ -271,7 +272,6 @@ Generated: `2026-12-29T17:37:16.141037+00:00`
 | normal | needs_editorial_verification | direct | [CNPD ALERTA PARA RISCOS DE PRIVACIDADE NOS ÓCULOS INTELIGENTES DA META - JORNAL ONLINE \| PORTUGAL](https://news.google.com/rss/articles/CBMimwFBVV95cUxQN2R2UEFWUG9ENHhKRXBMc2xmdW9qaW5Cd2EzVnVDc3pWVEZreF81c2JmeU9rM0I3aC1wS29MamhfNVlNRGhVdWZDWHQtOTRvQngwcDBLZG5GRjRGa1dvdjR4aENubWZOeW94czZ3bHEyVzN2TW9qSk1SN250U0Jaa2JnWjB5S1pyRTA3XzRDd1pqbVNTSTFFYXZlUQ?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Como os óculos inteligentes podem mudar a experiência dos turistas - Exame](https://news.google.com/rss/articles/CBMilwFBVV95cUxPV2lDbXFIYnpTT1BkSW8yVFJBb09CdDF4RWd3VXUxa01YS3lRSUpTNF9RQkpWcXBqZmJCTGJmNUJOVWVKNWZMcW9EQUw4d2MyTl9fWHJMU1RiNTZ1eEJaZ1VkV3dBUkx5QTlQSWw3WDNtQlNqQVZpVWRibGFrbXB4bFpVX2owNWJjVk55VlNfUXZaUW5jTGZB?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [DEXTUNE on X: "OpenSource-Ai-Glasses AI glasses you can customize at ...](https://x.com/dextune/status/2124503174795198740) | reachable (200) | research_news_review, report_card_evidence, development_hacking |
-| normal | needs_editorial_verification | direct | [Digital Trends 14d ago UK town adopts strict rules for harassment filming with smart glasses. I hope the world takes a note.](https://www.digitaltrends.com/wearables/town-in-uk-has-first-of-its-kind-rule-against-smart-glasses-and-world-needs-to-follow/) | reachable (200) | research_news_review |
 
 ## Meaning of states
 
