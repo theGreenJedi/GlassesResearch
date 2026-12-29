@@ -1,17 +1,17 @@
 # Question Discovery — Latest
 
-Generated: **2026-12-28T20:51:29+00:00**
+Generated: **2026-12-29T18:05:30+00:00**
 
 - Published evidence-backed answers: **234** (minimum **1000**, no ceiling)
 - Remaining to minimum: **766**
-- Canonical registry size: **428** (not the published count)
-- Unanswered research candidates: **132**
-- Observations this run: **34**
-- New distinct questions: **0**
+- Canonical registry size: **430** (not the published count)
+- Unanswered research candidates: **134**
+- Observations this run: **42**
+- New distinct questions: **2**
 
 ## Source health
 
-- github_issues: ok — 14 observations
+- github_issues: ok — 22 observations
 - stackexchange: ok — 20 observations
 - reddit_rss: unavailable — all Reddit RSS feeds failed: https://www.reddit.com/r/smartglasses/new/.rss?limit=100: 404 Client Error: Not Found for url: https://www.reddit.com/r/smartglasses/new/.rss?limit=100
 - google_search_console: ok — 0 observations
@@ -19,7 +19,8 @@ Generated: **2026-12-28T20:51:29+00:00**
 
 ## New questions
 
-_No new materially distinct questions in this run._
+- **Q-000429** — Does it work with the phone locked?
+- **Q-000430** — On an iPhone, do the bots still work with the phone locked, or does Hi Rokid have to be on screen?
 
 ## Research queue (first 20)
 
