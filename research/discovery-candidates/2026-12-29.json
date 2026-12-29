@@ -1,40 +1,43 @@
 {
   "schema": 3,
-  "discovered_utc": "2026-12-29T20:52:46.103486+00:00",
-  "candidate_count": 24,
-  "classifier_irrelevant_count": 21,
+  "discovered_utc": "2026-12-29T22:53:49.685265+00:00",
+  "candidate_count": 76,
+  "classifier_irrelevant_count": 36,
   "precision_rejected_count": 0,
   "channel_counts": {
-    "adjacent": 2,
-    "broad_web": 12,
-    "developer": 9,
-    "manufacturer_catalog": 1
+    "adjacent": 40,
+    "broad_web": 32,
+    "developer": 4,
+    "retail": 1
   },
   "relationship_counts": {
-    "direct": 1,
+    "direct": 0,
     "enabling": 0,
-    "adjacent": 2,
+    "adjacent": 40,
     "speculative": 0,
-    "irrelevant": 21
+    "irrelevant": 36
   },
   "type_counts": {
-    "model": 1,
+    "model": 7,
     "review": 1,
-    "news": 7,
-    "tool": 9,
-    "sdk": 10,
-    "policy": 3,
-    "retail": 1,
-    "community": 3
+    "video": 2,
+    "news": 47,
+    "tool": 8,
+    "sdk": 8,
+    "policy": 6,
+    "retail": 5,
+    "community": 2
   },
   "routing_counts": {
-    "adjacent_radar": 2,
-    "development_hacking": 1,
-    "model_catalog_review": 1,
-    "reject_noise": 21,
-    "report_card_evidence": 1,
-    "research_news_review": 3,
-    "retail_rebrand_review": 1
+    "adjacent_radar": 40,
+    "community_evidence_review": 2,
+    "development_hacking": 5,
+    "model_catalog_review": 3,
+    "policy_privacy": 6,
+    "reject_noise": 36,
+    "report_card_evidence": 2,
+    "research_news_review": 40,
+    "retail_rebrand_review": 5
   },
   "policy": {
     "collection": "high recall across ordinary search surfaces",
@@ -48,45 +51,81 @@
   "collector_errors": [],
   "candidates": [
     {
-      "id": "6c0eb087c62d560a",
-      "title": "Manufacturer catalog lead: Vuzix M400™",
-      "url": "https://www.vuzix.com/products/vuzix-m400-smart-glasses",
-      "summary": "Same-domain catalog/developer link discovered from https://www.vuzix.com/pages/smart-glasses",
-      "discovery_channel": "manufacturer_catalog",
-      "query": "",
-      "source": "https://www.vuzix.com/pages/smart-glasses",
-      "source_lane": "research_radar",
+      "id": "d4f4788706be19fb",
+      "title": "EY - US | Shape the future with confidence",
+      "url": "https://www.ey.com/en_us",
+      "summary": "Ernst & Young LLP (EY US) today announced the launch of EY Assurance Forward Deployed Engineers (FDEs) within its Assurance practice, a new specialized role that combines assurance fundamentals with advanced AI and engineering skills.",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
       "materiality_score": 3,
-      "keyword_hits": [],
+      "keyword_hits": [
+        "announced",
+        "launch"
+      ],
       "status": "candidate",
       "disposition": "collected",
       "evidence_class": "secondary",
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "direct",
+      "relationship": "adjacent",
       "content_types": [
-        "model",
-        "sdk"
+        "model"
       ],
       "primary_type": "model",
       "routing_targets": [
         "research_news_review",
         "model_catalog_review",
-        "development_hacking"
+        "adjacent_radar"
       ],
-      "triage_priority": "normal",
-      "publication_eligible": true,
-      "publication_gate_reason": "known smart-glasses source",
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "3357c8c5dbaac1f0",
-      "title": "Harlingen TX Real Estate & Homes For Sale - Zillow",
-      "url": "https://www.zillow.com/harlingen-tx/",
-      "summary": "Zillow has 776 homes for sale in Harlingen TX. View listing photos, review sales history, and use our detailed real estate filters to find the perfect place.",
+      "id": "84a1b874cb475076",
+      "title": "Creating an API key - Ollama",
+      "url": "https://docs.ollama.com/cloud/api",
+      "summary": "A local Ollama installation is not required. If you have Ollama installed, you can sign in and use a cloud model through your local server without creating or sending an API key.",
       "discovery_channel": "adjacent",
-      "query": "near-eye display optics",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "api"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "sdk"
+      ],
+      "primary_type": "sdk",
+      "routing_targets": [
+        "research_news_review",
+        "development_hacking",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "31768c6fcaec1aa1",
+      "title": "Huntington Beach CA Single Family Homes For Sale - Zillow",
+      "url": "https://www.zillow.com/huntington-beach-ca/houses/",
+      "summary": "144 single family homes for sale in Huntington Beach CA. View pictures of homes, review sales history, and use our detailed filters to find the perfect place.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 2,
@@ -117,10 +156,278 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "43998ce870309bc5",
-      "title": "Cities Nearby Harlingen, Texas, United States",
-      "url": "https://www.thecitiesnow.com/united_states/texas/harlingen",
-      "summary": "Find five hundred cities near Harlingen, Texas, United States from closest to farthest by distance. Distances from Harlingen to nearby cities are shown in miles, kilometers (km) and nautical miles (nm).",
+      "id": "ade47875465ee34e",
+      "title": "Introduction - Ollama",
+      "url": "https://docs.ollama.com/api/introduction",
+      "summary": "With Ollama installed, sign in with ollama signin or in the Ollama app. Send requests to your local API using a :cloud model available to your account, such as gemma4:cloud.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "api"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "model",
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review",
+        "development_hacking",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ba3aa48aadb5846b",
+      "title": "Ollama - Download - Softpedia",
+      "url": "https://www.softpedia.com/get/Artificial-Intelligence-Generative-AI/Ollama.shtml",
+      "summary": "Ollama’s framework streamlines creating and running LLMs locally. The Ollama API can be used to integrate AI capabilities in your projects, while its library of ready-made models can be used...",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "api"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "research_news_review",
+        "development_hacking",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ebce08fa2d9b0af4",
+      "title": "Ollama - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ollama",
+      "summary": "Ollama includes tools for downloading, running, importing, and managing large language models. Users can run models from the command line, interact with them through a local HTTP API, or use client libraries for programming languages such as Python and JavaScript.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "api"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "sdk"
+      ],
+      "primary_type": "sdk",
+      "routing_targets": [
+        "research_news_review",
+        "development_hacking",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "402d5a5381bc03f5",
+      "title": "Sign in to your account",
+      "url": "https://prime.ey.com/",
+      "summary": "Can’t access your account? Terms of use Privacy & cookies ...",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "privacy"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "policy"
+      ],
+      "primary_type": "policy",
+      "routing_targets": [
+        "research_news_review",
+        "policy_privacy",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f592f8cc1fcf2158",
+      "title": "Sign in to your account - intranet.ey.com",
+      "url": "https://intranet.ey.com/intranet-home",
+      "summary": "Can’t access your account? Terms of use Privacy & cookies ...",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "privacy"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "policy"
+      ],
+      "primary_type": "policy",
+      "routing_targets": [
+        "research_news_review",
+        "policy_privacy",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "cd5da716fc14ce6c",
+      "title": "addaprinter.ey.net",
+      "url": "https://addaprinter.ey.net/",
+      "summary": "We would like to show you a description here but the site won’t allow us.",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "47bc45d53dfa8014",
+      "title": "Alerus Financial, N.A. - occ.treas.gov",
+      "url": "https://www.occ.treas.gov/static/cra/craeval/aug10/13790.pdf",
+      "summary": "Alerus Financial, NA’s performance under the Lending Test in both the state of North Dakota and the state of Minnesota is adequate. Geographic distribution is adequate in North Dakota and excellent in Minnesota.",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4061f179340df060",
+      "title": "Choose live encoder settings, bitrates, and resolutions",
+      "url": "https://support.google.com/youtube/answer/2853702?hl=en",
+      "summary": "Make sure you choose a quality that will result in a reliable stream based on your internet connection. We recommend running a speed test to test your upload bitrate. If you're streaming in the Live Control Room, you only have to specify your resolution, frame rate, and bitrate in your encoder.",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "video"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "research_news_review",
+        "report_card_evidence",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b01ee6dd2d717502",
+      "title": "Cities Near Me - Arkansas City, Kansas | Travelmath",
+      "url": "https://www.travelmath.com/cities-near/Arkansas+City,+KS",
+      "summary": "Find the top 15 cities, towns, and suburbs near Arkansas City, KS, like Winfield and Ponca City, and explore the surrounding area for a day trip.",
       "discovery_channel": "adjacent",
       "query": "near-eye display optics",
       "source": "Bing web RSS",
@@ -148,10 +455,924 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "6c8b3ef6322b3770",
-      "title": "Contact customer service – ButcherBox Help Center",
-      "url": "https://support.butcherbox.com/hc/en-us/articles/360010189174-Contact-customer-service",
-      "summary": "If you can’t find the answer to your question within our Help Center or FAQs, a customer support specialist is standing by to help Monday - Sunday from 8:00 AM - 11:00 PM EST. We've found the most effective way to communicate is via email. This channel is great for sharing photos, linking to content, and more! You can reach a dedicated member support specialist by writing to support ...",
+      "id": "bd0ff02e8bdd2e7f",
+      "title": "Cities Nearby Arkansas City, Kansas, United States",
+      "url": "https://www.thecitiesnow.com/united_states/kansas/arkansas_city",
+      "summary": "Find five hundred cities near Arkansas City, Kansas, United States from closest to farthest by distance. Distances from Arkansas City to nearby cities are shown in miles, kilometers (km) and nautical miles (nm).",
+      "discovery_channel": "adjacent",
+      "query": "near-eye display optics",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c812e811a009d3c0",
+      "title": "Cloud - Ollama",
+      "url": "https://docs.ollama.com/cloud",
+      "summary": "Run larger models in Ollama’s cloud without requiring a powerful GPU. Inference runs on Ollama’s cloud service. System One is also available in the cloud for classification, yes/no questions, and scoring. Supported capabilities vary by model. Cloud models currently do not support structured outputs.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e31ca300c9063211",
+      "title": "Corporate Decision 2009-05",
+      "url": "https://www.occ.treas.gov/topics/charters-and-licensing/interpretations-and-decisions/2009/cd09-05.pdf",
+      "summary": "Corporate Decision #2009-05 June 2009 May 11, 2009 Randy L. Newman Chief Executive Officer Alerus Financial, N.A 401 Demers Avenue Grand Forks, ND 58201 Re: Purchase and Assumption whereby Alerus Financial, N.A will purchase the assets and assume the liabilities of one branch of Meridian Bank, N.A. CAIS Control #: 09-CE-02-005",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f11e4ed9e189a5dd",
+      "title": "Download Ollama on Windows",
+      "url": "https://ollama.com/download/windows",
+      "summary": "Cloud models run on Ollama's servers, so they are fast on any computer and need no download. In the CLI, a cloud model name ends in :cloud, for example gemma4:cloud.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "fca59b0e9c740f8f",
+      "title": "Ernst & Young - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ernst_%26_Young",
+      "summary": "Ernst & Young Global Limited operates as a network of member firms structured as separate legal entities. As of 2026, it employs approximately 406,000 people across more than 700 offices in over 150 countries and territories.",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "policy"
+      ],
+      "primary_type": "policy",
+      "routing_targets": [
+        "research_news_review",
+        "policy_privacy",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "853cf0e5f28747f0",
+      "title": "EY login – My EY",
+      "url": "https://login.ey.com/myey/home",
+      "summary": "You are currently restricted from accessing My EY. Please reach out to My EY Support for more details.",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e98b3afd481b37b9",
+      "title": "EY Print Portal",
+      "url": "https://ey-print.times.digital/login",
+      "summary": "Times Printers Private Limited.",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a5aa1277391c6a11",
+      "title": "EY Print Portal",
+      "url": "https://ey-print.times.digital/password/reset",
+      "summary": "Sign In?",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e79af249edee8c94",
+      "title": "EY United States - Office location and contact information | EY - US",
+      "url": "https://www.ey.com/en_us/locations/united-states",
+      "summary": "Direct : +1 330 255 5800.",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "523392b5c670467b",
+      "title": "Floor Plan Lending, Comptroller's Handbook - OCC.gov",
+      "url": "https://www.occ.treas.gov/publications-and-resources/publications/comptrollers-handbook/files/floor-plan-lending/pub-ch-floor-plan.pdf",
+      "summary": "The booklet is one of several specialized lending booklets that complement and augment information contained in the “Loan Portfolio Management,” “Large Bank Supervision,” “Community Bank Supervision,” and “Federal Branches and Agencies Supervision” booklets of the Comptroller’s Handbook. The booklet addresses the risks inherent in floor plan lending and discusses prudent risk ...",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "research_news_review",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4bffb25729f96294",
+      "title": "Google speed test no longer works.....",
+      "url": "https://support.google.com/chrome/thread/22834239/google-speed-test-no-longer-works?hl=en",
+      "summary": "I have a chrome book and to figure out internet speed, I go to google, search for speed test, and click \"run speed test\".",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c54c2b569fd1a4b6",
+      "title": "Gramm–Leach–Bliley Act (GLBA), Regulation R, and Retail Nondeposit ...",
+      "url": "https://www.occ.treas.gov/topics/supervision-and-examination/capital-markets/asset-management/glba-reg-r-retail-nondeposit-investment-sales/index-glbra-reg-r-and-rndips.html",
+      "summary": "The Gramm-Leach-Bliley Act sets forth certain exceptions for banks from the broker-dealer registration requirements of the Securities and Exchange Act of 1934. The final rules, known as Regulation R, implement certain provisions of the GLBA. Retail Nondeposit Investment Sales involve the sale to retail customers of mutual funds, annuities, and other nondeposit investments.",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "policy",
+        "retail"
+      ],
+      "primary_type": "policy",
+      "routing_targets": [
+        "research_news_review",
+        "policy_privacy",
+        "retail_rebrand_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "bb1e45a2a612ad2c",
+      "title": "Guaranteeing Fair Banking for All Americans",
+      "url": "https://www.occ.treas.gov/news-issuances/news-releases/2026/nr-occ-2026-90a.pdf",
+      "summary": "Decisions regarding access to financial services should reflect a bank's assessment of a customer or prospective customer, after applying measurable, impartial, risk-based standards that the institution adopts in advance. In contrast with these principles of fair access, the OCC found that broad reputation risk policies-which lacked clear standards and objective, risk-based criteria ...",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "06e4d8e64eb92f99",
+      "title": "Huntington Beach, CA homes for sale & real estate - realtor.com",
+      "url": "https://www.realtor.com/realestateandhomes-search/Huntington-Beach_CA",
+      "summary": "Realtor.com® has 455 homes for sale in Huntington Beach, CA. The median listing price is $1,299,000. Browse the latest listings and find your dream home today.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "research_news_review",
+        "retail_rebrand_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8bd0fe5ab6be6945",
+      "title": "Huntington Beach, CA single family homes for sale - realtor.com",
+      "url": "https://www.realtor.com/realestateandhomes-search/Huntington-Beach_CA/type-single-family-home",
+      "summary": "Browse 194 single family homes for sale in Huntington Beach, CA. View photos, listing details, and find your dream home.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "research_news_review",
+        "retail_rebrand_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "071008e00ef2351b",
+      "title": "Manage Chrome updates (Windows) - Google Help",
+      "url": "https://support.google.com/chrome/a/answer/6350036?hl=en",
+      "summary": "As a Microsoft Windows administrator, you can use Google Update to manage how your users' Chrome browser and Chrome apps are updated. You can manage Google Update settings using the Group Policy Management Editor. You can see the values of Google Update policies set for a computer in the Chrome policy list at chrome://policy. Note: Only domain-joined or MDM-managed computers honor policies set ...",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "policy"
+      ],
+      "primary_type": "policy",
+      "routing_targets": [
+        "research_news_review",
+        "policy_privacy",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "65c13d10b7a20a44",
+      "title": "My EY Admin",
+      "url": "https://register.ey.com/",
+      "summary": "My EY Admin provides secure access to EY's services and resources for authorized users.",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "48177f731141a031",
+      "title": "New Huntington Beach, CA Real Estate Listings ... - Redfin",
+      "url": "https://www.redfin.com/city/9164/CA/Huntington-Beach/new-listings",
+      "summary": "Find New Listings for sale in Huntington Beach, CA. Tour New Listings & make offers with the help of local Redfin real estate agents.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "research_news_review",
+        "retail_rebrand_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3ab35ad63df5ba65",
+      "title": "O LARGE BANK - OCC.gov",
+      "url": "https://www.occ.treas.gov/static/cra/craeval/Jan10/1741.pdf",
+      "summary": "NOTE: This document is an evaluation of this institution's record of meeting the credit needs of its entire community, including low- and moderate-income neighborhoods, consistent with safe and sound operation of the institution. This evaluation is not, and should not be construed as, an assessment of the financial condition of this institution. The rating assigned to this institution does not ...",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "research_news_review",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "cc9662d42593f54d",
+      "title": "Office of the Comptroller of the Currency (OCC)",
+      "url": "https://www.occ.treas.gov/topics/charters-and-licensing/financial-institution-lists/national-by-name.xlsx",
+      "summary": "The First National Bank of Trinity Trinity Extraco Banks, National Association Alerus Financial, National Association Grand Forks The First National Bank of Dennison Dennison",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "7a36591b306accb7",
+      "title": "Ollama",
+      "url": "https://ollama.com/models",
+      "summary": "Designed for greater capability, faster inference, higher throughput, and scaling to larger models. Z.ai's flagship model and the most capable open-weights model for coding, with major gains on long-horizon agentic tasks.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "015eca962ec59444",
+      "title": "Ollama Download - TechSpot",
+      "url": "https://www.techspot.com/downloads/7772-ollama.html",
+      "summary": "Ollama makes it easy to run today's most popular open AI models locally. Ollama is an open-source platform for running large language models (LLMs) locally on macOS, Linux, and Windows.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "tool"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "research_news_review",
+        "development_hacking",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a1835c5238860497",
+      "title": "Ollama · Ready for work",
+      "url": "https://ollama.com/",
+      "summary": "Get started with Ollama. The most private and reliable way to build with open models. Run locally or in the cloud on macOS, Windows, and Linux.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "2c33f16c5b3da17c",
+      "title": "Questions and Answers Regarding Joint Interagency Statement of Policy ...",
+      "url": "https://www.occ.treas.gov/topics/consumers-and-communities/consumer-protection/truth-in-lending/tila-joint-interagency-statement-q-and-a.pdf",
+      "summary": "Questions and Answers Regarding Joint Interagency Statement of Policy for Administrative Enforcement of the Truth in Lending Act- Reimbursement Issued by the FFIEC on July 11, 1980, and Revised July 1998",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "policy"
+      ],
+      "primary_type": "policy",
+      "routing_targets": [
+        "research_news_review",
+        "policy_privacy",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4bf84f7c56f630d3",
+      "title": "Regulatory Bulletin RB 32 -24 - OCC.gov",
+      "url": "https://www.occ.treas.gov/static/ots/bulletins/regulatory-bulletin/ots-rb-32-24.pdf",
+      "summary": "Regulatory Bulletin RB 32-24 Handbook: Thrift Activities Subject: QTL; Earnings This rescission does not change the applicability of the conveyed document. To determine the applicability of the conveyed document, refer to the original issuer of the document. Sections: 270, 410, 440",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "36cdfa9428c94331",
+      "title": "Troubleshoot Nest camera and doorbell setup messages",
+      "url": "https://support.google.com/googlehome/answer/9240048?hl=en",
+      "summary": "If other devices can’t connect to the internet, you’ll need to contact your internet service provider to restore service. If your internet connection is slow, you may not have enough bandwidth to complete setup. Run an internet speed test and make sure your connection isn’t experiencing unexpected bandwidth issues. Unplug your modem and ...",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f92faf3809e61062",
+      "title": "Truth in Lending Act Interagency Examination Procedures",
+      "url": "https://www.occ.treas.gov/publications-and-resources/publications/comptrollers-handbook/files/truth-in-lending-act/pub-ch-tila.pdf",
+      "summary": "SUBPART B – OPEN-END CREDIT Time of Disclosures (Periodic Statements) – 12 CFR 1026.5(b)",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "04a2985ee11feb62",
+      "title": "web - Ollama",
+      "url": "https://ollama.com/web",
+      "summary": "Get up and running with large language models.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "20776336a018d038",
+      "title": "Download Firebase config file or object",
+      "url": "https://support.google.com/firebase/answer/7015592?hl=en",
+      "summary": "Click google-services.json. Move your config file into the module (app-level) directory of your app. Make sure that you only have this most recent downloaded config file in your app. Note that you can also obtain your Android app's config file via REST API (projects.androidApps.getConfig). Get config object for your web app",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 4,
+      "keyword_hits": [
+        "api"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "80de078070c0d1ee",
+      "title": "Add a SHA fingerprint - Firebase Help",
+      "url": "https://support.google.com/firebase/answer/9137403?hl=en",
+      "summary": "Follow these steps if you didn't initially provide a SHA certificate fingerprint for your Firebase Android app or if you need to add an additional one. Make sure that you have the SHA fi",
       "discovery_channel": "developer",
       "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
@@ -179,10 +1400,42 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "62706f1cb32c5aed",
-      "title": "Guide to ButcherBox Turkey - The Cut by ButcherBox",
-      "url": "https://blog.butcherbox.com/guides/guide-to-butcherbox-turkey/",
-      "summary": "Ready for a stress-free Thanksgiving dinner? Learn how to thaw, prep, cook, and carve your turkey with ButcherBox's guide.",
+      "id": "481b3970a0e0d624",
+      "title": "Registering Android package names - Play Console Help",
+      "url": "https://support.google.com/googleplay/android-developer/answer/16761053?hl=en-EN",
+      "summary": "Upload: Return to Play Console, select Upload, locate your signed release APK, and upload it. Android will check the signature and register your ownership. Step 4: Tracking your package name registration Android will formally attempt to register your package name, linking it to your verified Play developer identity. You will receive an email notification upon successful completion. You can ...",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model",
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1102e4719e89e299",
+      "title": "Use Play App Signing - Play Console Help",
+      "url": "https://support.google.com/googleplay/android-developer/answer/9842756?hl=en",
+      "summary": "Why use Play App Signing? Beyond safeguarding your keys against permanent loss or compromise, enrolling in Play App Signing unlocks enhancements for your Android App Bundles (.aab). By letting Google sign the optimized distribution APKs generated from your app bundles, you gain access to valuable services like automatic protection and automatic strings translation using Gemini models. Games ...",
       "discovery_channel": "developer",
       "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
@@ -210,227 +1463,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "07365f6ad1919566",
-      "title": "Login - ButcherBox",
-      "url": "https://www.butcherbox.com/tools/recurring/login",
-      "summary": "Butcher Box Homepage",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "9314b408b129da44",
-      "title": "NOW YOU CAN TRY BUTCHERBOX WITHOUT THE COMMITMENT",
-      "url": "https://grassfed.butcherbox.com/beef-chicken-box/",
-      "summary": "Have you always wanted to try Butcher Box? But without the commitment of a subscription? Now you can! Try a variety of delicious meals with our Beef & Chicken Box.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "5600f029d9f14d64",
-      "title": "Premium Steak Tips Archives - The Cut - Just Cook",
-      "url": "https://blog.butcherbox.com/guides/beef/premium-steak-tips/",
-      "summary": "How to cook steak tips in the oven, on the grill, indoors or straight from frozen. Six guides and recipe roundups from ButcherBox.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "315b6dffc6cfc071",
-      "title": "The Market by ButcherBox",
-      "url": "https://shop.butcherbox.com/market",
-      "summary": "Say hello to your one-stop-shop for high-quality meat at a great value. Get the protein you want, when you want it, without a subscription.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "3cb3ae18072992a8",
-      "title": "The Market By Butcherbox | Shop All",
-      "url": "https://shop.butcherbox.com/market/shop-all",
-      "summary": "Shop from our extensive collection of high-quality meats and seafood",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "8b900cf8f5fa2c80",
-      "title": "Track order status - ButcherBox",
-      "url": "https://track.butcherbox.com/",
-      "summary": "Track delivery status of your packages.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "c053437122221dea",
-      "title": "Will my order arrive frozen? – ButcherBox Help Center",
-      "url": "https://support.butcherbox.com/hc/en-us/articles/360009652153-Will-my-order-arrive-frozen",
-      "summary": "Our meat is frozen for freshness, safely packaged, and delivered to your door in an eco-friendly, insulated box. Our boxes are specifically designed to keep your meat within the optimal temperature...",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "cddafc8a8041c4a5",
-      "title": "cramps | HysterSisters",
-      "url": "https://www.hystersisters.com/vb2/showthread.php?t=471085",
-      "summary": "HysterSisters.com is a massive online community with over 475,000 members and over 5 million posts. Our community is filled with women who have been through the Hysterectomy experience providing both advice and support from our active members and moderators.",
+      "id": "d0296cd5fbcb92da",
+      "title": "Admin - DaySmart Recreation",
+      "url": "https://apps.daysmartrecreation.com/dash/admin/",
+      "summary": "Let's verify your identity. We will send a code to the destination you select below. Request CodeStart Over. Enter the code that was sent. Add a mobile phone. VerifyStart Over. © 2026 All rights reserved.",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
@@ -445,9 +1481,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "community"
+        "news"
       ],
-      "primary_type": "community",
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
@@ -457,10 +1493,160 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "b6deaf1115b85d9a",
-      "title": "HysterSisters Hysterectomy",
-      "url": "https://www.hystersisters.com/",
-      "summary": "HysterSisters Hysterectomy",
+      "id": "22c0fc79dd5d8fd6",
+      "title": "Arike - Single by Kunmie | Spotify",
+      "url": "https://open.spotify.com/album/2auZixvw1TIVsHDvIyhJjw",
+      "summary": "Listen to Arike on Spotify · Single · Kunmie · 2025 · 1 songs",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "15da58c121a67c4c",
+      "title": "Arike - song and lyrics by Kunmie | Spotify",
+      "url": "https://open.spotify.com/track/1y9DKiy8X0zejal5Avpleb",
+      "summary": "Listen to Arike on Spotify. Song · Kunmie · 2025.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "2c7277634cea7818",
+      "title": "Arike by Kunmie & Mabel: Listen on Audiomack",
+      "url": "https://audiomack.com/kunmiee/song/arike-rmx",
+      "summary": "Arike song from Kunmie. Release Date: July 17, 2025.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "be66dc3b83f57e16",
+      "title": "Arike by Kunmie ⚜ Download or listen online — mdundo.com",
+      "url": "https://mdundo.com/song/4078063",
+      "summary": "Download or listen ♫ Arike by Kunmie ♫ online from Mdundo.com Stream and download high quality mp3 and listen to popular playlists.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "2c6bcd822d25a476",
+      "title": "Arike by Kunmie: Listen on Audiomack",
+      "url": "https://audiomack.com/kunmiee/song/arike",
+      "summary": "Arike song from Kunmie. Release Date: February 15, 2025.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c603450563b7e10b",
+      "title": "Business Management Software for Your Industry | DaySmart",
+      "url": "https://www.daysmart.com/",
+      "summary": "Run and grow your business with DaySmart's industry-specific management software for salons, spas, vets, pet care, fitness and more. Book, manage, and scale.",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
@@ -487,10 +1673,310 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "78bc3460681aeb9f",
-      "title": "M & M Micro Systems Inc.",
-      "url": "https://tnbcsd.bedfordcountytn.gov/isoms/#!/m/civil",
-      "summary": "M & M Micro Systems Inc. Loading...",
+      "id": "794d9aeedc799f30",
+      "title": "CVS Near Me | Los Angeles, CA | CVS Pharmacy Locations",
+      "url": "https://www.cvs.com/store-locator/cvs-pharmacy-locations/California/Los-Angeles",
+      "summary": "Find a CVS Pharmacy location near you in Los Angeles, CA. Look up store hours, driving directions, services, amenities, and more for pharmacies in Los Angeles, CA",
+      "discovery_channel": "broad_web",
+      "query": "smartglasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "92277fe8aadff01b",
+      "title": "DaySmart Software - Online Account Management",
+      "url": "https://account.daysmart.com/",
+      "summary": "Forget your password? By verifying ownership of LiveAccess Software, you can set up an online user account to manage your business's LiveAccess Software billing and features online. If you've already done this, simply sign in with your existing account to get started.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "881958386cb55319",
+      "title": "DaySmart Vet | Cloud-Based Veterinary Practice Management Software",
+      "url": "https://www.daysmart.com/vet/",
+      "summary": "Cloud-based veterinary software gives your veterinary clinic secure, easy access to schedules, medical records, invoice information, and patient data from anywhere.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "fa686f78c0302a5a",
+      "title": "Download Kunmie-Arike-(JustNaija.com) by Mazi imo | Listen MP3 & WAV ...",
+      "url": "https://audio.com/mazi-imo/audio/kunmie-arike-justnaijacom",
+      "summary": "Download and stream Kunmie-Arike- (JustNaija.com) by Mazi imo for free on audio.com. High-quality audio available for both streaming and download. Listen now.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1b762202dc14ca5a",
+      "title": "DOWNLOAD SONG: Kunmie - Arike (Mp3 & Lyrics) | CeeNaija",
+      "url": "https://www.ceenaija.com/kunmie-arike/",
+      "summary": "Get the MP3 audio, download, stream, and share this amazing song with your friends and family. When you share it, you’re spreading the goodness and joy of the song.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3ee71409c19002f2",
+      "title": "Information For PBMs, Health Plans & Employers | CVS Pharmacy",
+      "url": "https://business.cvs.com/",
+      "summary": "Explore why CVS is the leading pharmacy provider for pharmacy benefit managers, health plans, and employers.",
+      "discovery_channel": "broad_web",
+      "query": "smartglasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5911a2059de471c7",
+      "title": "Kunmie - Arike - Single",
+      "url": "https://cidar.lnk.to/kunmie-arike",
+      "summary": "Listen to Arike - Single by Kunmie.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "193598d714517cb3",
+      "title": "Kunmie - SOLACE (Official Video) - YouTube",
+      "url": "https://www.youtube.com/watch?v=KDKJyGs9LDs",
+      "summary": "See what others said about this video while it was live.",
+      "discovery_channel": "broad_web+retail",
+      "query": "ThinkAR AiLENS; titanium AI glasses ChatGPT site:walmart.com",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "66326e27af312625",
+      "title": "Kunmie_-_Arike by 471 ⚜ Download or listen online — mdundo.com",
+      "url": "https://mdundo.com/song/5770465",
+      "summary": "Download or listen ♫ Kunmie_-_Arike by 471 ♫ online from Mdundo.com Stream and download high quality mp3 and listen to popular playlists.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "efa3f5cff9d1a517",
+      "title": "Leading Health Solutions Company | CVS Health",
+      "url": "https://www.cvshealth.com/",
+      "summary": "America's leading health solutions company, CVS Health® provides advanced health care from pharmacy services and health plans to health and wellness.",
+      "discovery_channel": "broad_web",
+      "query": "smartglasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e2a7ee393401e19a",
+      "title": "Leo Daily Horoscope - Today - Dec 28, 2026, Monday | AstroTwins",
+      "url": "https://astrostyle.com/horoscopes/daily/leo/",
+      "summary": "Take one for the team, Leo. With the Virgo moon in a supportive trine to the Sun in your service sector, you may need to make a small sacrifice in the name of the greater good.",
       "discovery_channel": "broad_web",
       "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
@@ -517,10 +2003,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "592b098a456230f8",
-      "title": "Welcome to Bedford County",
-      "url": "https://www.bedfordcountytn.gov/",
-      "summary": "Welcome to Bedford County Other sites of interest City of Shelbyville Town of Bell Buckle Town of Wartrace Bedford County Schools Shelbyville-Bedford Partnership Shelbyville-Bedford County Chamber of Commerce UT/TSU Extension",
+      "id": "5741b88f12d6c3ec",
+      "title": "Leo Daily Horoscope for December 27, 2026 - Astrology.com",
+      "url": "https://www.astrology.com/horoscope/daily/leo.html",
+      "summary": "Read today's Leo Horoscope on Astrology.com. Learn about the challenges & trials that will arise in the life of the ambitious, regal lion of the zodiac.",
       "discovery_channel": "broad_web",
       "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
@@ -547,100 +2033,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "760b42104f83a8f4",
-      "title": "Welcome to Bedford County",
-      "url": "https://www.bedfordcountytn.gov/courts/chancery_court/resources/parenting__divorce.php",
-      "summary": "Welcome to Bedford County Home Courts Chancery Court Resources Parenting/ Divorce Parenting/ Divorce",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "policy"
-      ],
-      "primary_type": "policy",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "1ae47d7de5acd8a7",
-      "title": "Welcome to Bedford County",
-      "url": "https://www.bedfordcountytn.gov/departments/veterans_services.php",
-      "summary": "The Bedford County Veterans Service Office is dedicated to providing veterans with the highest quality of service and support. It is our goal to provide the veterans in our community with claims assistance and advocacy as they navigate the complex systems of the Veterans Benefits Administration.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "8e584669d03793f4",
-      "title": "Welcome to Bedford County",
-      "url": "https://www.bedfordcountytn.gov/departments/planning___zoning/index.php",
-      "summary": "Welcome to Bedford County Overview The Planning Department is dedicated to promoting and advancing quality growth and responsible development throughout unincorporated areas of Bedford County. The department strives to provide sound and professional land use guidance as well as quality customer service as it interacts with policy makers, various boards and commissions, the development ...",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "policy"
-      ],
-      "primary_type": "policy",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "9dc87ec0ae62e8ca",
-      "title": "Welcome to Bedford County",
-      "url": "https://www.bedfordcountytn.gov/departments/building_codes___permits/index.php",
-      "summary": "Safety of the public as occupants of buildings within the unincorporated areas of Bedford County, Tennessee. “Better neighborhoods” through the administration and enforcement of Bedford County’s Zoning Code, to ensure orderly development of buildings and property. Economic development, through timely permit and inspection processes.",
+      "id": "db80fbd3c441f3b6",
+      "title": "Leo Daily Horoscope Today: December 28, 2026 - ELLE",
+      "url": "https://www.elle.com/horoscopes/daily/a101/leo-daily-horoscope/",
+      "summary": "Read your daily Leo horoscope (July 23 - August 22) forecasted by the Astro Twins. Find out what your Leo horoscope today says on love, money, health, work, and relationships based on the...",
       "discovery_channel": "broad_web",
       "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
@@ -667,10 +2063,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "36db68ff2860b7fc",
-      "title": "Welcome to Bedford County",
-      "url": "https://www.bedfordcountytn.gov/departments/planning___zoning/planning_commission_meetings.php",
-      "summary": "Bedford County Regional Planning Commission meets at 7:00 PM in suite 200 of the historic Bedford County Courthouse (2nd Floor) on the 4th Tuesday of each month (having a business agenda). Meetings may be postponed or cancelled due to severe weather, lack of quorum, or lack of official business. Special-Called meetings may also be held upon a majority vote of the members or upon request by the ...",
+      "id": "d4bab85a47501b5e",
+      "title": "Leo Daily Horoscope | Cafe Astrology .com",
+      "url": "https://cafeastrology.com/leodailyhoroscope.html",
+      "summary": "Today's Moon puts you in good shape for sniffing out overlooked assets, attending to financial affairs and valuables, and discovering ways to boost your comfort, dear Leo. Aim to tap into your enthusiasm for making yourself more secure and comfortable.",
       "discovery_channel": "broad_web",
       "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
@@ -697,10 +2093,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "b95affa5a1a58e2c",
-      "title": "Welcome to Bedford County",
-      "url": "https://www.bedfordcountytn.gov/community/solid_waste.php",
-      "summary": "Mark Clanton, Solid Waste director Diane Forbes, Solid Waste coordinator 931-684-4651 Bedford County is a member of the Interlocal Solid Waste Authority. Household waste can be brought to eight recycling and convenience centers, located throughout the county. The El Bethel, Tollgate and Unionville centers are open six days a week. The centers serve all Bedford County residents but by state law ...",
+      "id": "4bf305762ccfa767",
+      "title": "Leo Horoscope Today: Free Daily Horoscope | New York Post",
+      "url": "https://nypost.com/horoscopes/leo/",
+      "summary": "Looking for the most helpful guidance on love and life? Don't miss today’s free daily Leo horoscope by Sally Brompton of the New York Post.",
       "discovery_channel": "broad_web",
       "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
@@ -715,9 +2111,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "community"
+        "news"
       ],
-      "primary_type": "community",
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
@@ -727,10 +2123,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "ba6f11367a7832de",
-      "title": "Welcome to Bedford County",
-      "url": "https://www.bedfordcountytn.gov/courts/juvenile_court/index.php",
-      "summary": "Bedford County Juvenile Court has jurisdiction over all matters regarding children less than eighteen years of age including matters of delinquency, truancy, unruly behavior, child support and dependency/neglect.",
+      "id": "0aae66ada832e83e",
+      "title": "Leo Horoscopes: Daily, Weekly, Monthly Forecasts | HuffPost",
+      "url": "https://www.huffpost.com/horoscopes/leo",
+      "summary": "Get your free daily horoscope. Discover what's in store for your astrology sign for the day, your week in romance and more.",
       "discovery_channel": "broad_web",
       "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
@@ -745,9 +2141,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "policy"
+        "news"
       ],
-      "primary_type": "policy",
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
@@ -757,10 +2153,250 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "ac2cab0e9c055340",
-      "title": "Welcome to Bedford County",
-      "url": "https://www.bedfordcountytn.gov/government/county_clerk/marriage_licenses.php",
-      "summary": "Welcome to Bedford County Marriage Licenses Fees: $107.50 (Regular fee) $45.00 (Discounted fee with 4 hours pre-marital counseling, notorized form required) For pre-marital discount, applicants must provide the Certification of Completetion for Pre-marital Preparation Course. Requirements: Eighteen years of age or older Both parties must be present Driver's license or state photo ID Social ...",
+      "id": "a410eeef7eb66db4",
+      "title": "Leo: Get Your Real-Time Daily Horoscope for Today",
+      "url": "https://www.horoscope.net/daily-horoscope/leo",
+      "summary": "Discover today's Leo horoscope, crafted by our expert astrologer using NASA data. Get accurate, daily predictions specifically for Leo.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "328429e83ef92133",
+      "title": "Login - Dash",
+      "url": "https://apps.daysmartrecreation.com/dash/x/psa/login",
+      "summary": "Forgot your password? New user? Looking for a different organization?",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5d8d8e0331d861fc",
+      "title": "Online Account Management",
+      "url": "https://account.daysmartsalon.com/Session/Login",
+      "summary": "All of your services, employees, and specials are synced automatically with your website so you won't need to re-enter any information. Your appointment availablility is updated throughout the day making your website effortless to maintain.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "28621b2566d2b084",
+      "title": "Online Account Management",
+      "url": "https://account.cloud.daysmartsalon.com/",
+      "summary": "Are you a remote access user? Login. By verifying ownership of DaySmart Salon, you can set up an online user account to manage your business's DaySmart Salon billing and features online. If you've already done this, simply sign in with your existing account to get started.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ece466c8c328c0c2",
+      "title": "PetCare by DaySmart Vet",
+      "url": "https://petcare.vettersoftware.com/login",
+      "summary": "PetCare by DaySmart Vet is an easy-to-use pet portal that allows you to stay connected with your veterinary team and manage your pet's wellness directly from the palm of your hand.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "641141e8f14bad45",
+      "title": "Specialty Pharmacy, Medication & Support – CVS Specialty",
+      "url": "https://www.cvsspecialty.com/",
+      "summary": "Get started with CVS Specialty® Discover all the ways we support your health Say hello to a different kind of specialty pharmacy that does more than simply provide your medication. We surround you with easy-to-use services to help you manage your health, plus a highly trained CareTeam to offer guidance and answer questions.",
+      "discovery_channel": "broad_web",
+      "query": "smartglasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "79eee95d8d93e7af",
+      "title": "Veterinary Hospital Software - DaySmart Vet",
+      "url": "https://www.daysmart.com/vet/veterinary-hospital-software/",
+      "summary": "DaySmart Vet is a comprehensive solution designed to expedite veterinary hospital operations by combining appointment scheduling, client contact, and medical record management into a single platform.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ce1976f554eefa03",
+      "title": "vettersoftware.com",
+      "url": "https://vettersoftware.com/web/",
+      "summary": "We would like to show you a description here but the site won’t allow us.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c315a2a5dfb00bc0",
+      "title": "Your Leo Horoscope - Horoscope by Michele Knight-Waite",
+      "url": "https://horoscope.co.uk/leo/",
+      "summary": "Leo, you divine creature. Astrologically, everything is here, there, and everywhere this week. As the Sun enters Capricorn, you hit that time of year where you want to tweak your habits, purify yourself for the coming year, and look at daily routines, physical well-being, and nutrition.",
       "discovery_channel": "broad_web",
       "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",

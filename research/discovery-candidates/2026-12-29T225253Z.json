@@ -1,0 +1,790 @@
+{
+  "schema": 3,
+  "discovered_utc": "2026-12-29T20:52:46.103486+00:00",
+  "candidate_count": 24,
+  "classifier_irrelevant_count": 21,
+  "precision_rejected_count": 0,
+  "channel_counts": {
+    "adjacent": 2,
+    "broad_web": 12,
+    "developer": 9,
+    "manufacturer_catalog": 1
+  },
+  "relationship_counts": {
+    "direct": 1,
+    "enabling": 0,
+    "adjacent": 2,
+    "speculative": 0,
+    "irrelevant": 21
+  },
+  "type_counts": {
+    "model": 1,
+    "review": 1,
+    "news": 7,
+    "tool": 9,
+    "sdk": 10,
+    "policy": 3,
+    "retail": 1,
+    "community": 3
+  },
+  "routing_counts": {
+    "adjacent_radar": 2,
+    "development_hacking": 1,
+    "model_catalog_review": 1,
+    "reject_noise": 21,
+    "report_card_evidence": 1,
+    "research_news_review": 3,
+    "retail_rebrand_review": 1
+  },
+  "policy": {
+    "collection": "high recall across ordinary search surfaces",
+    "classification": "relationship + content type + routing target before review",
+    "publication": "editorial verification required",
+    "retail": "lead only; resolve manufacturer/OEM/rebrand before canonical identity",
+    "research": "source lead; classify question answered before promotion",
+    "community": "attributed experience lead; never canonical specification evidence by itself",
+    "watch_pages": "once a high-value source is discovered, retain it as a durable watch while measuring broad-query recall separately"
+  },
+  "collector_errors": [],
+  "candidates": [
+    {
+      "id": "6c0eb087c62d560a",
+      "title": "Manufacturer catalog lead: Vuzix M400™",
+      "url": "https://www.vuzix.com/products/vuzix-m400-smart-glasses",
+      "summary": "Same-domain catalog/developer link discovered from https://www.vuzix.com/pages/smart-glasses",
+      "discovery_channel": "manufacturer_catalog",
+      "query": "",
+      "source": "https://www.vuzix.com/pages/smart-glasses",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "model",
+        "sdk"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review",
+        "development_hacking"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "known smart-glasses source",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3357c8c5dbaac1f0",
+      "title": "Harlingen TX Real Estate & Homes For Sale - Zillow",
+      "url": "https://www.zillow.com/harlingen-tx/",
+      "summary": "Zillow has 776 homes for sale in Harlingen TX. View listing photos, review sales history, and use our detailed real estate filters to find the perfect place.",
+      "discovery_channel": "adjacent",
+      "query": "near-eye display optics",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "review"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "review",
+        "retail"
+      ],
+      "primary_type": "review",
+      "routing_targets": [
+        "research_news_review",
+        "report_card_evidence",
+        "retail_rebrand_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "43998ce870309bc5",
+      "title": "Cities Nearby Harlingen, Texas, United States",
+      "url": "https://www.thecitiesnow.com/united_states/texas/harlingen",
+      "summary": "Find five hundred cities near Harlingen, Texas, United States from closest to farthest by distance. Distances from Harlingen to nearby cities are shown in miles, kilometers (km) and nautical miles (nm).",
+      "discovery_channel": "adjacent",
+      "query": "near-eye display optics",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6c8b3ef6322b3770",
+      "title": "Contact customer service – ButcherBox Help Center",
+      "url": "https://support.butcherbox.com/hc/en-us/articles/360010189174-Contact-customer-service",
+      "summary": "If you can’t find the answer to your question within our Help Center or FAQs, a customer support specialist is standing by to help Monday - Sunday from 8:00 AM - 11:00 PM EST. We've found the most effective way to communicate is via email. This channel is great for sharing photos, linking to content, and more! You can reach a dedicated member support specialist by writing to support ...",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "62706f1cb32c5aed",
+      "title": "Guide to ButcherBox Turkey - The Cut by ButcherBox",
+      "url": "https://blog.butcherbox.com/guides/guide-to-butcherbox-turkey/",
+      "summary": "Ready for a stress-free Thanksgiving dinner? Learn how to thaw, prep, cook, and carve your turkey with ButcherBox's guide.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "07365f6ad1919566",
+      "title": "Login - ButcherBox",
+      "url": "https://www.butcherbox.com/tools/recurring/login",
+      "summary": "Butcher Box Homepage",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "9314b408b129da44",
+      "title": "NOW YOU CAN TRY BUTCHERBOX WITHOUT THE COMMITMENT",
+      "url": "https://grassfed.butcherbox.com/beef-chicken-box/",
+      "summary": "Have you always wanted to try Butcher Box? But without the commitment of a subscription? Now you can! Try a variety of delicious meals with our Beef & Chicken Box.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5600f029d9f14d64",
+      "title": "Premium Steak Tips Archives - The Cut - Just Cook",
+      "url": "https://blog.butcherbox.com/guides/beef/premium-steak-tips/",
+      "summary": "How to cook steak tips in the oven, on the grill, indoors or straight from frozen. Six guides and recipe roundups from ButcherBox.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "315b6dffc6cfc071",
+      "title": "The Market by ButcherBox",
+      "url": "https://shop.butcherbox.com/market",
+      "summary": "Say hello to your one-stop-shop for high-quality meat at a great value. Get the protein you want, when you want it, without a subscription.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3cb3ae18072992a8",
+      "title": "The Market By Butcherbox | Shop All",
+      "url": "https://shop.butcherbox.com/market/shop-all",
+      "summary": "Shop from our extensive collection of high-quality meats and seafood",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8b900cf8f5fa2c80",
+      "title": "Track order status - ButcherBox",
+      "url": "https://track.butcherbox.com/",
+      "summary": "Track delivery status of your packages.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c053437122221dea",
+      "title": "Will my order arrive frozen? – ButcherBox Help Center",
+      "url": "https://support.butcherbox.com/hc/en-us/articles/360009652153-Will-my-order-arrive-frozen",
+      "summary": "Our meat is frozen for freshness, safely packaged, and delivered to your door in an eco-friendly, insulated box. Our boxes are specifically designed to keep your meat within the optimal temperature...",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "cddafc8a8041c4a5",
+      "title": "cramps | HysterSisters",
+      "url": "https://www.hystersisters.com/vb2/showthread.php?t=471085",
+      "summary": "HysterSisters.com is a massive online community with over 475,000 members and over 5 million posts. Our community is filled with women who have been through the Hysterectomy experience providing both advice and support from our active members and moderators.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b6deaf1115b85d9a",
+      "title": "HysterSisters Hysterectomy",
+      "url": "https://www.hystersisters.com/",
+      "summary": "HysterSisters Hysterectomy",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "78bc3460681aeb9f",
+      "title": "M & M Micro Systems Inc.",
+      "url": "https://tnbcsd.bedfordcountytn.gov/isoms/#!/m/civil",
+      "summary": "M & M Micro Systems Inc. Loading...",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "592b098a456230f8",
+      "title": "Welcome to Bedford County",
+      "url": "https://www.bedfordcountytn.gov/",
+      "summary": "Welcome to Bedford County Other sites of interest City of Shelbyville Town of Bell Buckle Town of Wartrace Bedford County Schools Shelbyville-Bedford Partnership Shelbyville-Bedford County Chamber of Commerce UT/TSU Extension",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "760b42104f83a8f4",
+      "title": "Welcome to Bedford County",
+      "url": "https://www.bedfordcountytn.gov/courts/chancery_court/resources/parenting__divorce.php",
+      "summary": "Welcome to Bedford County Home Courts Chancery Court Resources Parenting/ Divorce Parenting/ Divorce",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "policy"
+      ],
+      "primary_type": "policy",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1ae47d7de5acd8a7",
+      "title": "Welcome to Bedford County",
+      "url": "https://www.bedfordcountytn.gov/departments/veterans_services.php",
+      "summary": "The Bedford County Veterans Service Office is dedicated to providing veterans with the highest quality of service and support. It is our goal to provide the veterans in our community with claims assistance and advocacy as they navigate the complex systems of the Veterans Benefits Administration.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8e584669d03793f4",
+      "title": "Welcome to Bedford County",
+      "url": "https://www.bedfordcountytn.gov/departments/planning___zoning/index.php",
+      "summary": "Welcome to Bedford County Overview The Planning Department is dedicated to promoting and advancing quality growth and responsible development throughout unincorporated areas of Bedford County. The department strives to provide sound and professional land use guidance as well as quality customer service as it interacts with policy makers, various boards and commissions, the development ...",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "policy"
+      ],
+      "primary_type": "policy",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "9dc87ec0ae62e8ca",
+      "title": "Welcome to Bedford County",
+      "url": "https://www.bedfordcountytn.gov/departments/building_codes___permits/index.php",
+      "summary": "Safety of the public as occupants of buildings within the unincorporated areas of Bedford County, Tennessee. “Better neighborhoods” through the administration and enforcement of Bedford County’s Zoning Code, to ensure orderly development of buildings and property. Economic development, through timely permit and inspection processes.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "36db68ff2860b7fc",
+      "title": "Welcome to Bedford County",
+      "url": "https://www.bedfordcountytn.gov/departments/planning___zoning/planning_commission_meetings.php",
+      "summary": "Bedford County Regional Planning Commission meets at 7:00 PM in suite 200 of the historic Bedford County Courthouse (2nd Floor) on the 4th Tuesday of each month (having a business agenda). Meetings may be postponed or cancelled due to severe weather, lack of quorum, or lack of official business. Special-Called meetings may also be held upon a majority vote of the members or upon request by the ...",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b95affa5a1a58e2c",
+      "title": "Welcome to Bedford County",
+      "url": "https://www.bedfordcountytn.gov/community/solid_waste.php",
+      "summary": "Mark Clanton, Solid Waste director Diane Forbes, Solid Waste coordinator 931-684-4651 Bedford County is a member of the Interlocal Solid Waste Authority. Household waste can be brought to eight recycling and convenience centers, located throughout the county. The El Bethel, Tollgate and Unionville centers are open six days a week. The centers serve all Bedford County residents but by state law ...",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ba6f11367a7832de",
+      "title": "Welcome to Bedford County",
+      "url": "https://www.bedfordcountytn.gov/courts/juvenile_court/index.php",
+      "summary": "Bedford County Juvenile Court has jurisdiction over all matters regarding children less than eighteen years of age including matters of delinquency, truancy, unruly behavior, child support and dependency/neglect.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "policy"
+      ],
+      "primary_type": "policy",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ac2cab0e9c055340",
+      "title": "Welcome to Bedford County",
+      "url": "https://www.bedfordcountytn.gov/government/county_clerk/marriage_licenses.php",
+      "summary": "Welcome to Bedford County Marriage Licenses Fees: $107.50 (Regular fee) $45.00 (Discounted fee with 4 hours pre-marital counseling, notorized form required) For pre-marital discount, applicants must provide the Certification of Completetion for Pre-marital Preparation Course. Requirements: Eighteen years of age or older Both parties must be present Driver's license or state photo ID Social ...",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    }
+  ]
+}
