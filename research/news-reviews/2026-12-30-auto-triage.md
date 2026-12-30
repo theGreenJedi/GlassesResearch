@@ -1,6 +1,6 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-30T11:10:28.263775+00:00`
+Generated: `2026-12-30T11:22:20.233504+00:00`
 
 - Intake files inspected: **215**
 - Candidates retained in this review window/history: **7219**
@@ -12,10 +12,10 @@ Generated: `2026-12-30T11:10:28.263775+00:00`
 - `catalog_review`: 20
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 456
+- `needs_editorial_verification`: 463
 - `rejected_noise`: 4950
 - `source_monitor`: 1
-- `source_review`: 68
+- `source_review`: 61
 - `watching`: 71
 
 ## Action queue
@@ -247,6 +247,11 @@ Generated: `2026-12-30T11:10:28.263775+00:00`
 | normal | needs_editorial_verification | direct | [AI glasses with prescription lenses](https://www.meta.com/ai-glasses/prescription-lenses/) | reachable (200) | research_news_review, research_optics |
 | normal | needs_editorial_verification | direct | [AI Glasses: innovative eyewear with built-in features - Vision Express](https://www.visionexpress.com/ai-glasses) | reachable (200) | research_news_review, research_optics, policy_privacy |
 | normal | needs_editorial_verification | direct | [AI 안경부터 100만원 캐시백 쿠폰까지…센트비, 새해 해외송금 프로모션 진행 - 뉴스탭](https://news.google.com/rss/articles/CBMibEFVX3lxTFA1RkU2NUEyejlwRkRLRzNQd3JHOXVnYlVReDRSRXVYQlpMeXRDckR1OUNaR2YxZzFpWGw5Wm84d3B0bHdUU05hOUNsWVhHQzlmMHFTSHBUMHZlY2p6Y3k2UHBGMmpQVU5OMFpaYw?oc=5) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Amazon.com: Ar Glasses](https://www.amazon.com/ar-glasses/s?k=ar+glasses) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Amazon.com: Augmented Reality Glasses](https://www.amazon.com/augmented-reality-glasses/s?k=augmented+reality+glasses) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Amazon.com: Smart Glass](https://www.amazon.com/smart-glass/s?k=smart+glass) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Amazon.com: Smart Glasses](https://www.amazon.com/Smart-Glasses/s?k=Smart+Glasses) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Amazon.com: Smart Glasses Prescription Ready](https://www.amazon.com/smart-glasses-prescription-ready/s?k=smart+glasses+prescription+ready) | reachable (200) | research_news_review, research_optics, retail_rebrand_review |
 | normal | needs_editorial_verification | direct | [Amid privacy concerns, Meta is launching camera-less smart glasses, featuring 6 microphones to talk with AI - TechPana](https://news.google.com/rss/articles/CBMikwFBVV95cUxPa3R2ZUNBdjZDRTlwT2ZmbldGUkxQOHVVOVVndWw0YjFmbUlFcThFRTRQLUg1VGJxeThncGlnR0FraGI5NE0xWm1rOFhPQ1VUT1A0VU1Fcy1YQXJMbWVwQXl6RElpSFU1amRFcm5fMW9xdEZsSVdDOV9GcDd2MGlxLW8wd3BwN2Rrcm8wVnluX3JOQTA?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | normal | needs_editorial_verification | direct | [Apple glasses just tipped for 2027 launch — here's everything we know](https://www.tomsguide.com/computing/smart-glasses/apple-smart-glasses-just-tipped-for-2027-launch-and-theres-6-other-head-mounted-wearable-devices-on-the-way) | reachable (200) | research_news_review, model_catalog_review |
 | normal | needs_editorial_verification | direct | [Apple Smart Glasses Could Challenge Meta Without a Display](https://www.geeky-gadgets.com/apple-smart-glasses-rumors-3/) | reachable (200) | research_news_review, policy_privacy |
@@ -267,11 +272,6 @@ Generated: `2026-12-30T11:10:28.263775+00:00`
 | normal | needs_editorial_verification | direct | [Digital Trends 26d ago No More Smart Glasses in Parliament: Westminster cracks Down on Covert Filming](https://www.digitaltrends.com/uk/no-more-smart-glasses-in-parliament-westminster-cracks-down-on-covert-filming/) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Digital Trends 4d ago Amazon is putting AI smart glasses on delivery drivers—and customers can’t opt out yet Coverage Amazon](https://www.digitaltrends.com/computing/amazon-smart-glasses-for-delivery-agents-are-here/) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Digital Trends Nov 24, 2026 AR glasses are bulky and an eyesore. New material could slim them dramatically and save you from looking dorky](https://www.digitaltrends.com/cool-tech/new-material-could-make-ar-glasses-thinner/) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Engadget 3d ago Which smart glasses have the best battery life? Coverage Industry](https://www.engadget.com/2352069/smart-glasses-with-best-battery-life/) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | enabling | [Eyeglass prescription - Wikipedia](https://en.m.wikipedia.org/wiki/Eyeglass_prescription) | reachable (200) | research_news_review, research_optics, deep_research |
-| normal | needs_editorial_verification | direct | [Gafas de realidad aumentada: Samsung Display y Everysight desarrollan nuevas pantallas - HiTech.Expert](https://news.google.com/rss/articles/CBMidkFVX3lxTE00Q1gyVDgyOWdycWtwcnE3RFA3OHN0TVh5M3R4cDV0ZDdocHJDX0Y0UE0yTDJqRzRVNllpQXZOcTA3ZWdwZjEzWG1rZFJtd2xpZXo4QWRLWTM3R1hpYUItMndzLUppbmJfMkxOLU5iSmRZYm5JVkE?oc=5) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Google's New Smart Glasses: Cute, Creepy, or Both? - Yahoo Tech](https://news.google.com/rss/articles/CBMihAFBVV95cUxNQzZRSlExcHNMSE5wdGdtOGF2YlotY2g2aDk0UllITmZZeEU0T1lfdkZLMzhseVZLQjk4azNQWHFtMndxR0hDYmlwN1JiZ1FLdWRROU00eUVtcW02S3RKbjBIYXNnckF1WEVhSkdSTEk2TF94dHBMZ0F6Y013VzRDRnJNcVU?oc=5) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Govt asked IIIT Kota to develop AI smart glasses for the blind. It delivered Telegram bot instead - ThePrint](https://news.google.com/rss/articles/CBMiygFBVV95cUxNZkxCRjdBZ0t5eS1fSUdTU0pSV2hqRzFCaUotdDdUSmpEVTVVREswRUtxS0VZTGpqalFzOW9VQ1EzcmVhMXZYWkQ5dzdvV0EtWWJsdXFOWDEwMFBsdUwwMXE4MnI3RmtteW1HdEFkdXYwbVpGeU9FeEtXZm1tS3F6OUY3RDRZaVJuRzYyallSUm9vb0FXT0VKbTIyTnF0ZUhKd0xNbm9kREpWLUx5dW5rWUtIVHdzaVFxbFZTN3FDRnVld0h1NzE3QW530gHPAUFVX3lxTFBYYXE2bHUtOGRkTERnVUx3cmdkNnNVcklvQ0h6WkxFWlVWY2NkMzdnNmhYTkJtUnJoeUh5bjR1VWduU0swV0NlSllDdFMyQjBoelo2c2lRWGZablZfWVZtTklMQ1pmajdSdGNzdHNmbWRXTlBMcUJoejAyUDBUVjdhMHZfQ3RzNXA5UWJvVWl1YXBmMjVOLWNiXzlyc2FsQzZZYUxhem1MYnFBYVZhYnNXSDQ1Y0lxOXdRYjRDaXdjVmM0OEkzbDNxMW1mZGd1aw?oc=5) | reachable (200) | research_news_review |
 
 ## Meaning of states
 
