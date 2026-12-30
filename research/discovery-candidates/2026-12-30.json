@@ -1,42 +1,47 @@
 {
   "schema": 3,
-  "discovered_utc": "2026-12-30T09:32:12.008841+00:00",
-  "candidate_count": 19,
-  "classifier_irrelevant_count": 15,
+  "discovered_utc": "2026-12-30T11:09:34.391874+00:00",
+  "candidate_count": 103,
+  "classifier_irrelevant_count": 50,
   "precision_rejected_count": 0,
   "channel_counts": {
-    "adjacent": 3,
-    "broad_web": 15,
-    "developer": 1,
-    "retail": 1
+    "adjacent": 53,
+    "broad_web": 33,
+    "developer": 20,
+    "research": 3
   },
   "relationship_counts": {
     "direct": 1,
-    "enabling": 0,
-    "adjacent": 3,
+    "enabling": 2,
+    "adjacent": 50,
     "speculative": 0,
-    "irrelevant": 15
+    "irrelevant": 50
   },
   "type_counts": {
-    "review": 1,
+    "model": 11,
+    "review": 5,
     "video": 2,
-    "news": 10,
-    "tool": 2,
-    "sdk": 1,
-    "optics": 1,
-    "policy": 2,
-    "retail": 1,
-    "community": 3
+    "news": 53,
+    "research": 2,
+    "tool": 27,
+    "sdk": 20,
+    "optics": 2,
+    "policy": 8,
+    "retail": 9,
+    "community": 2
   },
   "routing_counts": {
-    "adjacent_radar": 3,
-    "community_evidence_review": 1,
+    "adjacent_radar": 50,
+    "community_evidence_review": 2,
+    "deep_research": 1,
+    "development_hacking": 2,
+    "model_catalog_review": 8,
     "policy_privacy": 1,
-    "reject_noise": 15,
+    "reject_noise": 50,
     "report_card_evidence": 1,
-    "research_news_review": 4,
-    "research_optics": 1,
-    "retail_rebrand_review": 1
+    "research_news_review": 53,
+    "research_optics": 2,
+    "retail_rebrand_review": 4
   },
   "policy": {
     "collection": "high recall across ordinary search surfaces",
@@ -50,18 +55,84 @@
   "collector_errors": [],
   "candidates": [
     {
-      "id": "a491a3e06c85d943",
-      "title": "VIVE Eagle - New AI Glasses with Translation, Bluetooth, Music | VIVE ...",
-      "url": "https://www.vive.com/us/product/vive-eagle/overview/",
-      "summary": "VIVE Eagle stands apart from other AI smart glasses by combining flexible AI services, privacy-focused design, seamless smartphone integration, premium ZEISS optics, and productivity features in a lightweight everyday wearable.",
-      "discovery_channel": "broad_web+retail",
-      "query": "AI glasses; AI glasses site:targetoptical.com; AI glasses site:visionexpress.com",
+      "id": "f6763b1084e92edd",
+      "title": "Prescription drugs in Canada",
+      "url": "https://www.canada.ca/en/health-canada/services/health-care-system/prescription-drugs.html",
+      "summary": "Prescription drugs are medications prescribed to a patient by a health professional to help manage health conditions. Prescription drugs are an important part of our health care system.",
+      "discovery_channel": "adjacent+broad_web+research",
+      "query": "prescription smart glasses; prescription smart glasses lens research; prescription lens technology eyewear",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 3,
       "keyword_hits": [
-        "privacy"
+        "prescription"
       ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "enabling",
+      "content_types": [
+        "optics"
+      ],
+      "primary_type": "optics",
+      "routing_targets": [
+        "research_news_review",
+        "research_optics"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "enabling technology signals: prescription",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3a13a03fb90a94e9",
+      "title": "Prescription Drugs | Rexall",
+      "url": "https://www.rexall.ca/articles/drugs",
+      "summary": "Browse Prescription Drugs in the Rexall health library.",
+      "discovery_channel": "adjacent+broad_web+research",
+      "query": "prescription smart glasses; prescription smart glasses lens research; prescription lens technology eyewear",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "prescription"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "enabling",
+      "content_types": [
+        "tool",
+        "optics"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "research_news_review",
+        "development_hacking",
+        "research_optics"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "enabling technology signals: prescription",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5f6a5b068c1ae418",
+      "title": "xreal - xreal | Walmart Canada",
+      "url": "https://www.walmart.ca/en/c/brand/xreal",
+      "summary": "Dabur Real Aampanna Fruit Juice Drink . Comes with a unique balance of sweet, sour, and savory flavors. Ocean Spray Diet Cran Lemonade 1.89L, 10 Calories per Serving. Real Fruit Juice with Crisp Taste of Cranberries and Delicious Taste of Lemonade. Recyclable.",
+      "discovery_channel": "broad_web",
+      "query": "XREAL xbx a01+; XREAL AURA",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
       "evidence_class": "secondary",
@@ -70,32 +141,30 @@
       "attribution_required": false,
       "relationship": "direct",
       "content_types": [
-        "optics",
-        "policy"
+        "retail"
       ],
-      "primary_type": "optics",
+      "primary_type": "retail",
       "routing_targets": [
         "research_news_review",
-        "research_optics",
-        "policy_privacy"
+        "retail_rebrand_review"
       ],
       "triage_priority": "normal",
       "publication_eligible": true,
-      "publication_gate_reason": "explicit smart-glasses/eyewear signals: ai glasses, smart glasses",
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: xreal",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "f2603d2942827f9f",
-      "title": "Saint Cloud FL Real Estate & Homes For Sale - Zillow",
-      "url": "https://www.zillow.com/saint-cloud-fl/",
-      "summary": "Zillow has 1915 homes for sale in Saint Cloud FL. View listing photos, review sales history, and use our detailed real estate filters to find the perfect place.",
+      "id": "341b29f5332c01bc",
+      "title": "Adam Grogan death cause: What happened to Maple Leaf Foods President ...",
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/adam-grogan-death-cause-what-happened-to-maple-leaf-foods-president-and-coo/articleshow/137145227.cms",
+      "summary": "Maple Leaf Foods has announced the death of its president and chief operating officer, Adam Grogan. The company has not shared his age, cause of death, or exact date. Grogan spent more than 25 years with the company, serving in several senior leadership roles. CEO Curtis Frank will take on his responsibilities temporarily, partnering with leaders to ensure continuity. He oversaw Prepared Foods ...",
       "discovery_channel": "adjacent",
-      "query": "near-eye display optics",
+      "query": "wearable eye tracking",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 2,
       "keyword_hits": [
-        "review"
+        "announced"
       ],
       "status": "candidate",
       "disposition": "collected",
@@ -105,13 +174,145 @@
       "attribution_required": false,
       "relationship": "adjacent",
       "content_types": [
-        "review",
-        "retail"
+        "model"
       ],
-      "primary_type": "review",
+      "primary_type": "model",
       "routing_targets": [
         "research_news_review",
-        "report_card_evidence",
+        "model_catalog_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "9765d64b95adb079",
+      "title": "Corals’ Indispensable Bacterial Buddies - Woods Hole Oceanographic ...",
+      "url": "https://www.whoi.edu/oceanus/feature/corals-indispensable-bacterial-buddies/",
+      "summary": "A close-up view of an Acropora coral reveals small individual coral polyps (the small button-like dots), but a microscope is required to study the corals' microbial partners. Scientists think that the purple tips of this coral protect the polyps from the high light levels they receive in shallow reef waters. (Luis Lamar, Advanced Imaging and Visualization Laboratory, Woods Hole Oceanographic ...",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "study"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "research"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "research_news_review",
+        "deep_research",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "da4b5861e1e82ee2",
+      "title": "Maple Leaf Foods announces sudden passing of president and COO Adam Grogan",
+      "url": "https://www.grocerybusiness.ca/maple-leaf-foods-announces-sudden-passing-of-president-and-coo-adam-grogan/",
+      "summary": "Maple Leaf Foods has announced the sudden and unexpected passing of Adam Grogan, president and COO of Maple Leaf Foods. Recognized as an exceptional and respected leader, he worked at Maple Leaf Foods for more than 25-years and played an instrumental role in shaping Maple Leaf Foods into the company ...",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "announced"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "7308469751f2bf28",
+      "title": "Maple Leaf Foods president Adam Grogan dies unexpectedly",
+      "url": "https://torontosun.com/business/maple-leaf-foods-president-adam-grogan-dies-unexpectedly/",
+      "summary": "Maple Leaf Foods president Adam Grogan has died unexpectedly, the company announced. Grogan spent his entire food industry career at Maple Leaf, and was appointed the president and chief operating ...",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "announced"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f20263d2eff5d02f",
+      "title": "1,767 London Real Estate MLS® Listings & Houses for Sale | REALTOR.ca",
+      "url": "https://www.realtor.ca/on/london/real-estate",
+      "summary": "Find 1,767 houses for sale in London, ON. Visit REALTOR.ca to see all the London, ON real estate listings on the MLS® Systems today! Prices starting at $1 💰.",
+      "discovery_channel": "adjacent",
+      "query": "near-eye display optics",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "research_news_review",
         "retail_rebrand_review",
         "adjacent_radar"
       ],
@@ -121,12 +322,44 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "cbf320685ccbbe9f",
-      "title": "Now Hiring: 30,000 Jobs in Saint Cloud, FL | Indeed",
-      "url": "https://www.indeed.com/l-Saint-Cloud,-FL-jobs.html",
-      "summary": "Browse 30,014 jobs in Saint Cloud, FL. New jobs posted today. Apply now and find your next opportunity on Indeed.com.",
+      "id": "a1aacedf28bcbfee",
+      "title": "4 Potential Solutions for Corals in Crisis - Woods Hole Oceanographic ...",
+      "url": "https://www.whoi.edu/oceanus/feature/4-potential-solutions-for-corals-in-crisis/",
+      "summary": "Coral probiotics Just like humans host beneficial bacteria that help us absorb nutrients and fight pathogens, microbes help corals metabolize, build immunity, and withstand spikes in water temperature. This “microbiome”–or community of microbes–is unique to each reef, says microbial ecologist Amy Apprill, and corals tend to thrive in areas where the most beneficial microbes are found ...",
       "discovery_channel": "adjacent",
-      "query": "near-eye display optics",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "research_news_review",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "718a8cd3c88217f2",
+      "title": "7 essential reef species - Woods Hole Oceanographic Institution",
+      "url": "https://www.whoi.edu/reefs/7-essential-reef-species/",
+      "summary": "Healthy coral reefs are magnets for marine life, rivaling only rainforests for the world’s most biodiverse ecosystems. Here's a sampling of reef animals.",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -152,22 +385,366 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "a8f45a94872408c7",
-      "title": "What is the longest Wikipedia Article? : r/wikipedia - Reddit",
-      "url": "https://www.reddit.com/r/wikipedia/comments/16m1pff/what_is_the_longest_wikipedia_article/",
-      "summary": "The longest Wikipedia article is List of Glagolitic manuscripts, which is 1,325,631 bytes long. The average length of a Wikipedia article is about 658 words. The English Wikipedia has 6,714,921 articles, which contain over 4.3 billion words. Wikipedia is edited over 2 times every second, 547 new articles are added each day. en.m.wikipedia.org Open Share Add a Comment Sort by: Best Open comment ...",
+      "id": "c14105a416c7d18f",
+      "title": "Adam Grogan - President and COO (MFI:TSX) Executive Leader ... - LinkedIn",
+      "url": "https://ca.linkedin.com/in/adamgrogan",
+      "summary": "We are the largest protein company in Canada and one of the largest in North America. With over 12,000 proud employees, I oversee the Commercial (Retail and Foodservice Sales, Marketing, R&D and...",
       "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
+      "query": "wearable eye tracking",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
-      "attribution_required": true,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "research_news_review",
+        "retail_rebrand_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "2977e65a160dc90e",
+      "title": "Adam Grogan, Leadership Team | Maple Leaf Foods",
+      "url": "https://www.mapleleaffoods.com/about/leadership-team/adam-grogan/",
+      "summary": "Adam Grogan is President and Chief Operating Officer of Maple Leaf Foods. In this role, Adam has overall responsibility for leading Maple Leaf’s commercial activities in Prepared Foods, including prepared meats, poultry and plant protein businesses, as well as the supply chain network across Canada and the United States.",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "419b518b67b8288a",
+      "title": "Adam Grogan, Maple Leaf Foods president and chief operating officer, dies",
+      "url": "https://www.thestar.com/business/adam-grogan-maple-leaf-foods-president-and-chief-operating-officer-dies/article_dbfe0c68-9cd0-579d-b556-727a8f975ded.html",
+      "summary": "Adam Grogan, Maple Leafs Food Chief Operating Officer, stands with Yves veggie cuisine packaging at the company’s Mississauga Offices, as they revive the meat alternative brand, on Wednesday ...",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4375d6447ab1e79e",
+      "title": "Adam Grogan, Maple Leaf Foods president and chief operating officer, dies",
+      "url": "https://www.thespec.com/business/adam-grogan-maple-leaf-foods-president-and-chief-operating-officer-dies/article_0043b2dc-dc0e-51ce-a3f3-a04e03d7d081.html",
+      "summary": "MISSISSAUGA - Adam Grogan, who served as Maple Leaf Foods Inc.'s president and chief operating officer, has died.",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "fa24ba489a01de73",
+      "title": "Adam Grogan: Maple Leaf Foods president, COO dies suddenly",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/29/adam-grogan-maple-leaf-foods-president-and-chief-operating-officer-dies/",
+      "summary": "Adam Grogan, who served as Maple Leaf Foods Inc.’s president and chief operating officer, has died.",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "41ba8ace00841411",
+      "title": "Autonomous underwater robot discovers hidden coral reef “hotspots”",
+      "url": "https://www.whoi.edu/press-room/news-release/curee-hotspots/",
+      "summary": "Key Takeaways Researchers created an autonomous robot, CUREE, to accurately map biodiversity hotspots on coral reefs, potentially revolutionizing conservation efforts. CUREE combines audio and visual data to identify areas of high biological activity, providing deeper insights into reef ecosystems and species' behavior. The robot operates autonomously for extended periods, allowing it to cover ...",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1f853b47db741200",
+      "title": "Available jobs near London (ON) - Search - Job Bank",
+      "url": "https://www.on.jobbank.gc.ca/jobsearch/jobsearch?mid=39077",
+      "summary": "View 604 job postings near various occupations on Job Bank, Canada’s one-stop job board.",
+      "discovery_channel": "adjacent",
+      "query": "near-eye display optics",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "04aba4bd2af5658d",
+      "title": "Bagages autorisés : poids, taille, nombre de bagages... | Air France ...",
+      "url": "https://wwws.airfrance.ca/information/bagages/bagage-cabine-soute",
+      "summary": "Air France vous indique les objets que vous pouvez transporter en cabine, en fonction de votre destination et du type de votre cabine. Combien de bagages pouvez-vous transporter en soute ? Quels sont le poids et les dimensions autorisés par bagage ? Voici l'essentiel pour préparer vos bagages en soute.",
+      "discovery_channel": "adjacent",
+      "query": "wearable gesture control interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "64ca84bf551a5c09",
+      "title": "Baggage information | Air France, Canada",
+      "url": "https://wwws.airfrance.ca/en/information/bagages",
+      "summary": "Everything you need to know about baggage: authorized weight, dimensions, restrictions, and additional options. Plan your trip with peace of mind!",
+      "discovery_channel": "adjacent",
+      "query": "wearable gesture control interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "007d3d79689e6681",
+      "title": "Billet d'avion Air France Canada - Réservation vols en ligne | Air ...",
+      "url": "https://wwws.airfrance.ca/",
+      "summary": "Retrouvez les tarifs de billets d'avion au meilleur prix et horaires des vols de la compagnie Air France. Achetez vos billets d'avion pour plus de 500 destinations dans le monde entier!",
+      "discovery_channel": "adjacent",
+      "query": "wearable gesture control interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "7aaa34438454567c",
+      "title": "Biology - Woods Hole Oceanographic Institution",
+      "url": "https://www.whoi.edu/what-we-do/understand/departments-centers-labs/bio/",
+      "summary": "Coral reef ecosystems in the Phoenix Islands Protected Area (PIPA) like this one are an iconic sight, but corals also exist in places and forms less idyllic. Some thrive in deep water far from the reach of sunlight, while others dwell in the murky waters near the mouths of rivers. (Photo by Larry Madin, Woods Hole Oceanographic Institution)",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "12c656e1bfb3a32a",
+      "title": "Can Sound Help Save Coral Reefs? - Woods Hole Oceanographic Institution",
+      "url": "https://www.whoi.edu/oceanus/feature/can-sound-help-save-coral-reefs/",
+      "summary": "Coral reefs are more than just a feast for the eyes, they are also awash in a stunning array of sounds. The chirps, grunts, and snaps of fish, shrimp, and other reef inhabitants are hallmarks of a healthy coral community rich in animals moving, feeding, calling out to potential mates, and fending ...",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
       "relationship": "adjacent",
       "content_types": [
         "community"
@@ -184,10 +761,1242 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "eedf9d3c325ce067",
-      "title": "Opposite of Hate: 31 Antonyms for Hate (with Examples) | WordSibling",
-      "url": "https://wordsibling.com/opposite-of-hate",
-      "summary": "A synonym has the same meaning as hate (for example detest, loathe, despise, and abhor), while an antonym has the opposite meaning (for example love, like, and baby).",
+      "id": "0d87b088cd27798d",
+      "title": "Category:Coldplay members - Wikipedia",
+      "url": "https://en.m.wikipedia.org/wiki/Category:Coldplay_members",
+      "summary": "Members of the band Coldplay. The following 5 pages are in this category, out of 5 total. This list may not reflect recent changes.",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1a907721831b5b41",
+      "title": "Check-in - Air France Canada",
+      "url": "https://wwws.airfrance.ca/en/information/aeroport/enregistrement",
+      "summary": "It is necessary for boarding the aircraft. * You can check in 24 hours before your flight's departure for all Delta Air Lines flights departing from the United States. The same applies for Air France flights departing from Atlanta and Detroit.",
+      "discovery_channel": "adjacent",
+      "query": "wearable gesture control interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "2867eb16ff1a5470",
+      "title": "Choisir son siège | Air France, Canada",
+      "url": "https://wwws.airfrance.ca/information/aeroport/options/choix-siege-standard",
+      "summary": "Vous êtes plutôt couloir ou plutôt hublot ? Vous voyagez en famille ? Vous désirez connaître dès la réservation l'emplacement de vos sièges ?",
+      "discovery_channel": "adjacent",
+      "query": "wearable gesture control interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a550f45680481a90",
+      "title": "Choosing your seat | Air France, Canada",
+      "url": "https://wwws.airfrance.ca/en/information/aeroport/options/choix-siege-standard",
+      "summary": "At an Air France ticket office or a travel agency By phone with our agents After you purchase your ticket and up to 30 hours before departure In the My Bookings section At an Air France ticket office or a travel agency By phone with our agents From the beginning to the end of check-in for Light fare tickets in the Economy cabin During online ...",
+      "discovery_channel": "adjacent",
+      "query": "wearable gesture control interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "bd3699638d4395d3",
+      "title": "Coastal restoration & blue carbon - Woods Hole Oceanographic Institution",
+      "url": "https://www.whoi.edu/ocean-learning-hub/ocean-topics/climate-weather/ocean-based-climate-solutions/blue-carbon/",
+      "summary": "Coastal ecosystems such as seagrass beds, mangroves, and salt marshes store an immense amount of blue carbon. Because many of these coastal habitats are in global decline, protecting and restoring them lets the ocean capture and store more atmospheric carbon.",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "da4ffcdfa99690a3",
+      "title": "Coldplay - Members, Ages, Trivia | Famous Birthdays",
+      "url": "https://www.famousbirthdays.com/bands/coldplay.html",
+      "summary": "Band that found acclaim with the 2000 release of their album Parachutes and single \"Yellow.\" They were voted 4th best artist of the 2000s by readers of Rolling Stone magazine. They were formerly known as Pectoralz from 1996 to 1997 and Starfish from 1997 to 1998. They were featured on The Chainsmokers ' 2017 track \"Something Just Like This.\"",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "d1c10ea31740feb0",
+      "title": "Coldplay - Wikipedia",
+      "url": "https://en.m.wikipedia.org/wiki/Coldplay",
+      "summary": "They consist of vocalist and pianist Chris Martin, lead guitarist Jonny Buckland, bassist Guy Berryman and drummer Will Champion; manager Phil Harvey is also credited as a full member. The group are known for their live performances and have had a significant impact on popular culture.",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "16d97bea6ea6aa2a",
+      "title": "Coldplay Members Profile (2026) - idolinsights.com",
+      "url": "https://idolinsights.com/coldplay-members/",
+      "summary": "Coldplay is a 5-member pop boy group. The group consists of Chris Martin, Jonny Buckland, Guy Berryman, Will Champion, and Phil Harvey. Get to know the members of Coldplay, the iconic POP boy band group, through their names, ages, birthdays, and heights!",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f793aeaa16618588",
+      "title": "Coldplay | Members, Songs, Albums, Yellow, & Facts | Britannica",
+      "url": "https://www.britannica.com/topic/Coldplay",
+      "summary": "Coldplay, British rock group whose melodic piano -driven anthems lifted the band to the top of the pop music world in the early 21st century. Coldplay was formed in 1998 at University College, London, with the pairing of pianist-vocalist Chris Martin and guitarist Jonny Buckland.",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "0125d792c397e4a6",
+      "title": "Complete List Of Coldplay Band Members - Classic Rock History",
+      "url": "https://www.classicrockhistory.com/complete-list-of-coldplay-band-members/",
+      "summary": "The band’s core performing lineup consists of lead vocalist and pianist Chris Martin, guitarist Jonny Buckland, bassist Guy Berryman, and drummer Will Champion, while longtime creative director and former manager Phil Harvey is officially recognized by Coldplay as the band’s fifth member.",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "cff76e7488aeabdd",
+      "title": "Coral stressors - Woods Hole Oceanographic Institution",
+      "url": "https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-life/coral/coral-stressors/",
+      "summary": "Corals make up the backbone of these reef ecosystems. Tiny animals called polyps secrete a calcium carbonate skeleton they use for support and protection. This rock-like skeletal structure is what we often think of as coral, but the coral in a reef is alive and growing, adding new layers to the skeleton over time.",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a333561595af491b",
+      "title": "Gmail: Private & Secure Email for Personal or Business | Google Workspace",
+      "url": "https://workspace.google.com/intl/en_ca/products/gmail/",
+      "summary": "Access your inbox anytime, anywhere Gmail is available on your computer, phone, watch or tablet, so you can stay connected when it matters most. Count on Google’s secure, resilient global...",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "model",
+        "video"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review",
+        "report_card_evidence",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "2549a7083100bdf4",
+      "title": "Gmail: Secure, AI-Powered Email for Everyone | Google Workspace",
+      "url": "https://workspace.google.com/intl/en_ca/gmail/",
+      "summary": "Gmail, now powered by Gemini AI. Unlock new ways to write, reply, and organize your emails. Experience a more intelligent and secure inbox.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1289cf2746889a44",
+      "title": "Google Account",
+      "url": "https://www.google.com/intl/en-GB/account/about/",
+      "summary": "When you’re signed in, all of the Google services you use work together seamlessly to offer help with everyday tasks like syncing your Gmail with your Google Calendar and Google Maps to make ...",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ea839d45a32d2393",
+      "title": "International flights leaving from Toronto - Air France flights from ...",
+      "url": "https://wwws.airfrance.ca/en-ca/flights-from-toronto",
+      "summary": "Find your international cheap flight from Toronto with Air France from CAD 773. Discover our selection of return flights at the best price leaving from Toronto.",
+      "discovery_channel": "adjacent",
+      "query": "wearable gesture control interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "research_news_review",
+        "retail_rebrand_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "825a510384b87aa0",
+      "title": "Maple Leaf Foods Announces the Sudden Passing of President and Chief ...",
+      "url": "https://www.newswire.ca/news-releases/maple-leaf-foods-announces-the-sudden-passing-of-president-and-chief-operating-officer-adam-grogan-803175519.html",
+      "summary": "MISSISSAUGA, ON, Dec. 29, 2026 /CNW/ -- It is with profound sadness that Maple Leaf Foods Inc. (TSX: MFI) (\"Maple Leaf Foods\" or the \"Company\") announces the sudden and unexpected passing of Adam ...",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f6e396d0f4c26fb4",
+      "title": "Maple Leaf Foods president Adam Grogan dies - The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-maple-leaf-foods-president-adam-grogan-dies/",
+      "summary": "Adam Grogan, who served as Maple Leaf Foods Inc.’s president and chief operating officer, has died. The company says Grogan died suddenly and unexpectedly. Grogan, who spent his entire food ...",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "236cf217ac1ea448",
+      "title": "Meet the Members of Coldplay: The Band Behind the Music",
+      "url": "https://musicandgigs.com/features/meet-the-members-of-coldplay-the-band-behind-the-music/",
+      "summary": "From the charismatic frontman Chris Martin to the talented musicians behind the scenes, let’s take a closer look at the band members who make Coldplay the global sensation it is today.",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "2fa41e92a4a58406",
+      "title": "Microsoft Outlook: AI Email & Free Calendar App",
+      "url": "https://www.microsoft.com/en-ca/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook",
+      "summary": "Access personal, work, or school emails in the Outlook app on desktop and mobile, including Outlook.com, Gmail, Yahoo!, iCloud, and other mail services. Quickly send, edit, or read a document on the go. Use Word, Excel, or PowerPoint from your inbox, and securely link to your OneDrive files.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "tool"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "research_news_review",
+        "development_hacking",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b9b575ec67eec308",
+      "title": "MSN | Actualités personnalisées, Gros titres, Mises à jour en direct etc",
+      "url": "https://www.msn.com/fr-fr",
+      "summary": "Accédez à l'actualité, sport, météo, infos people et vidéos tout en restant connecté à Hotmail, Outlook et Skype sur MSN France.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "d3081ed55d52c5df",
+      "title": "MSN | Personalized News, Top Headlines, Live Updates and more",
+      "url": "https://www.msn.com/en-us/news/",
+      "summary": "Stay updated with the latest news, entertainment, sports, and more on MSN.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e2bf95e20e9b4313",
+      "title": "Outlook",
+      "url": "https://outlook.office.com/mail/logon.aspx",
+      "summary": "Outlook ... Outlook",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b54f1d435e17247d",
+      "title": "Outlook Log In | Microsoft 365",
+      "url": "https://www.microsoft.com/en-ca/microsoft-365/outlook/log-in",
+      "summary": "Be at your most productive and stay connected with Outlook. Send, receive, and manage your email, and use the built-in calendar to keep track of appointments and events. What happened to Hotmail? We’ve redesigned and relaunched Hotmail as Outlook. We’re still committed to building the best free email and calendar.",
+      "discovery_channel": "adjacent",
+      "query": "hearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ede182e9fbae1318",
+      "title": "Reef ecosystems - Woods Hole Oceanographic Institution",
+      "url": "https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-life/coral/reef-ecosystems/",
+      "summary": "Coral reefs deliver outsized ecosystem services: their structure forms a natural breakwater that shields coasts from storms and erosion, while reef fisheries feed millions and supply materials used in pharmaceuticals. Reefs are economic engines — reef-linked fisheries are a multi-billion-dollar industry, and tourism draws crowds like the 26 million-plus annual visitors to Australia’s Great ...",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a59d632844c3714c",
+      "title": "Reef fish - Woods Hole Oceanographic Institution",
+      "url": "https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-life/coral/reef-fish/",
+      "summary": "Fish that inhabit a coral reef play essential roles in the reef ecosystem, and reefs without fish struggle to recover from bleaching or other events that damage the coral.",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "63b5eb0e62ec6e24",
+      "title": "Refunds, vouchers, and compensation | Air France, Canada",
+      "url": "https://wwws.airfrance.ca/en/information/legal/remboursement",
+      "summary": "Did you run into unexpected trouble during your trip? Would you like to cancel your booking? You may be eligible for compensation.",
+      "discovery_channel": "adjacent",
+      "query": "wearable gesture control interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "policy"
+      ],
+      "primary_type": "policy",
+      "routing_targets": [
+        "research_news_review",
+        "policy_privacy",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "465856894a0439ff",
+      "title": "The La Première experience | Air France, Canada",
+      "url": "https://wwws.airfrance.ca/en/information/cabines/la-premiere/experience-la-premiere",
+      "summary": "La Première, the highest expression of travel On the ground and in the air, every detail is carefully crafted to offer you truly unforgettable moments. Enjoy exclusive, fully personalized services designed to enhance your journey. A one-of-a-kind experience available on flights between Paris-CDG and major destinations worldwide, including the United States (Atlanta, Boston, Houston, Los ...",
+      "discovery_channel": "adjacent",
+      "query": "wearable gesture control interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "37c30ebe8edde7ed",
+      "title": "The Richest Members of Coldplay, Ranked by Net Worth",
+      "url": "https://www.justjared.com/2025/08/05/the-richest-members-of-coldplay-ranked-by-net-worth/",
+      "summary": "We’ve ranked each band member, and their longtime manager, from highest to lowest. Click through to see which Coldplay member is the richest in 2025…",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6d6d86fe3135733f",
+      "title": "Travel in the Business cabin | Air France, Canada",
+      "url": "https://wwws.airfrance.ca/en/information/cabines/business/long-courrier",
+      "summary": "The Air France Business experience Throughout your journey, enjoy the unique experience of the Business cabin, where every step has been designed with your comfort in mind. As soon as you arrive at the airport, take advantage of priority access with SkyPriority, relax in our exclusive lounges, and, once on board, discover the comfort of an adjustable seat featuring a refined design.",
+      "discovery_channel": "adjacent",
+      "query": "wearable gesture control interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1ac96999b7968c84",
+      "title": "Who Are In Coldplay And Is The Band Still Together?",
+      "url": "https://firstcuriosity.com/music/who-is-coldplay-are-they-still-together/",
+      "summary": "Coldplay’s current band members are Will Champion on bass guitar, Guy Berryman on percussion and backing vocals, Will Champion on drums, Gwyneth Paltrow as lead vocalist on one of their songs; Chris Martin’s wife and Chad Taylor as the group’s lead guitarist.",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "37a0232acb299236",
+      "title": "Who are the members of Coldplay | AskedRight",
+      "url": "https://askedright.com/answers/who-are-the-members-of-coldplay-1mx9naa",
+      "summary": "Coldplay band members names include Chris Martin (lead vocals, piano), Jonny Buckland (lead guitar), Guy Berryman (bass guitar) and Will Champion (drums and backing vocals) as documented by Britannica.",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "166c8ff312352e9d",
+      "title": "2022 Nissan Rogue Sport Review, Pricing, and Specs - Car and Driver",
+      "url": "https://www.caranddriver.com/nissan/rogue-sport",
+      "summary": "Read our 2022 Nissan Rogue Sport review for information on ratings, pricing, specs, and features, and see how this SUV performed in our testing.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 4,
+      "keyword_hits": [
+        "review"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "review",
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "review",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "097f683df395ecd3",
+      "title": "2027 Lexus RX Hybrid Review, Pricing, and Specs - Car and Driver",
+      "url": "https://www.caranddriver.com/lexus/rx-hybrid",
+      "summary": "Read our 2027 Lexus RX Hybrid review for information on ratings, pricing, specs, and features, and see how this SUV performed in our testing.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 4,
+      "keyword_hits": [
+        "review"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "review",
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "review",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5ddc918266efbe9a",
+      "title": "2027 Nissan Murano Review, Pricing, and Specs",
+      "url": "https://www.caranddriver.com/nissan/murano",
+      "summary": "Read our 2027 Nissan Murano review for information on ratings, pricing, specs, and features, and see how this SUV performed in our testing.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 4,
+      "keyword_hits": [
+        "review"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "review",
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "review",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3581d9759256bf3d",
+      "title": "2027 Nissan Rogue Hybrid Review, Pricing, and Specs",
+      "url": "https://www.caranddriver.com/nissan/rogue-hybrid",
+      "summary": "Read our 2027 Nissan Rogue Hybrid review for information on ratings, pricing, specs, and features, and see how this SUV performed in our testing.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 4,
+      "keyword_hits": [
+        "review"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "review",
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "review",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "2d407ba17a1c0c6d",
+      "title": "2027 Nissan Rogue Review, Pricing, and Specs - Car and Driver",
+      "url": "https://www.caranddriver.com/nissan/rogue",
+      "summary": "Read our 2027 Nissan Rogue review for information on ratings, pricing, specs, and features, and see how this SUV performed in our testing.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 4,
+      "keyword_hits": [
+        "review"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "review",
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "review",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5e4355f63f57113a",
+      "title": "2026 Nissan Rogue Plug-In Hybrid Is Clearly a Stopgap Rebadge",
+      "url": "https://www.caranddriver.com/reviews/a69636056/2026-nissan-rogue-hybrid-drive/",
+      "summary": "Though it's a temporary measure until a new Rogue arrives with Nissan's own hybrid system, this Mitsubishi twin at least gives Nissan dealers a hybrid to sell.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "0a95b01576f39fbb",
+      "title": "2027 Nissan Rogue Hybrid Is a New Kind of SUV That Starts Around $37K",
+      "url": "https://www.caranddriver.com/news/a73810883/2027-nissan-rogue-hybrid-specs-pricing/",
+      "summary": "The 2027 Nissan Rogue Hybrid is ready to introduce the brand’s e-Power series-hybrid powertrain to audiences in the United States. Earlier this year, Nissan gave us our first look at the new ...",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "7c3cd8f65866b42b",
+      "title": "2027 Nissan Rogue Revealed with New Design and E-Power Hybrid",
+      "url": "https://www.caranddriver.com/news/a71007353/2027-nissan-rogue-hybrid-revealed/",
+      "summary": "Nissan has revealed the first images of the new 2027 Rogue Hybrid. The new Rogue will use Nissan's e-Power series-hybrid powertrain, marking the brand's first application of this technology in the ...",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3f86d22ad6b91795",
+      "title": "beat cop第17天给的线索是什么意思？特伦斯到底在哪间房？需要破解这个数学题，在线等大佬回答？ - 知乎",
+      "url": "https://www.zhihu.com/question/353771962",
+      "summary": "beat cop第17天给的线索是什么意思？特伦斯到底在哪间房？需要破解这个数学题，在线等大佬回答？",
       "discovery_channel": "developer",
       "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
@@ -215,12 +2024,459 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "e091a0cb628c35aa",
-      "title": "300 checkmate puzzles!! (puzzles 1 - 19) - Chess Forums",
-      "url": "https://www.chess.com/forum/view/more-puzzles/300-checkmate-puzzles-puzzles-1---50",
-      "summary": "Hey, there are \"300\" checkmate puzzles for you to solve. These puzzles are quite easy and will get harder for some in the future puzzles (i.e. 101 - 300 are more tougher then the puzzles 1 - 100). The puzzles on this page are all checkmate in 2 moves. i will make a new page with puzzles 20 - 38 tommorow...",
+      "id": "ad6da0636afb8bf3",
+      "title": "Bell email",
+      "url": "https://webmail.bell.net/bell/footer/footer.html",
+      "summary": "Privacy | Legal & Regulatory | Feedback © Bell Canada, 2026. All rights reserved.",
       "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "privacy"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "policy"
+      ],
+      "primary_type": "policy",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c52cfa845c8919d4",
+      "title": "cop在管道上是中心高还是底标高 - 百度知道",
+      "url": "https://zhidao.baidu.com/question/497584200152479644.html",
+      "summary": "cop在管道上是中心高还是底标高BOP=BOTTOM OF PIPE 管底 ;COP= Center of pipe 管中心; TOP = Top of pipe 管顶",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "bd22027405f0d85c",
+      "title": "Court of Protection: sale of jointly owned property (COP GN2)",
+      "url": "https://www.gov.uk/government/publications/court-of-protection-sale-of-jointly-owned-property-cop-gn2",
+      "summary": "Rules and procedure for the sale of jointly owned property when one or more of the trustees lacks mental capacity.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "regulatory",
+      "delegated_action": "record_attributed_evidence",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
+        "policy",
+        "retail"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4f072772b02623ba",
+      "title": "Driven: 2027 Nissan Rogue Hybrid Is the Best Nissan on Sale Today",
+      "url": "https://www.caranddriver.com/reviews/a74276638/2027-nissan-rogue-hybrid-drive/",
+      "summary": "Nissan’s e-Power hybrid powertrain transforms the Rogue into a legitimate contender for the segment’s throne.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
+        "retail"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "99b863f5dd3b2afa",
+      "title": "Form COP1D: Apply to make decisions on someone's behalf (appoint or ...",
+      "url": "https://www.gov.uk/government/publications/apply-to-make-decisions-on-someones-behalf-appoint-or-discharge-a-trustee-form-cop1d",
+      "summary": "Use Form COP1D to give supporting information for your application to appoint or discharge a trustee as part of a Court of Protection order.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "regulatory",
+      "delegated_action": "record_attributed_evidence",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
+        "policy"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "7369b3ff1ed8ad85",
+      "title": "Form COP1E: Apply to make decisions on someone's behalf (supporting ...",
+      "url": "https://www.gov.uk/government/publications/apply-to-make-decisions-on-someones-behalf-supporting-information-form-cop1e",
+      "summary": "Use Form COP1E to give supporting information as an existing deputy or attorney as part of a Court of Protection order.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "regulatory",
+      "delegated_action": "record_attributed_evidence",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
+        "policy"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "501cfc4654d34a4d",
+      "title": "Form COP24: Give a witness statement about a person who lacks capacity",
+      "url": "https://www.gov.uk/government/publications/give-a-witness-statement-about-a-person-who-lacks-capacity-form-cop24",
+      "summary": "Use this witness statement to give evidence to the Court of Protection about a person who lacks, or may lack, capacity to safeguard themselves.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "regulatory",
+      "delegated_action": "record_attributed_evidence",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
+        "policy"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "50a08794a70be63d",
+      "title": "Form COP5: Apply to be part of Court of Protection proceedings ...",
+      "url": "https://www.gov.uk/government/publications/apply-to-be-part-of-court-of-protection-proceedings-form-cop5",
+      "summary": "Confirm that you want to be part of a claim or hearing so you can give your views or evidence.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "regulatory",
+      "delegated_action": "record_attributed_evidence",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
+        "policy"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ffcec49331ac7dd5",
+      "title": "Form COP9: Apply to make decisions on someone's behalf ('application ...",
+      "url": "https://www.gov.uk/government/publications/apply-to-make-decisions-on-someones-behalf-notification-form-cop9",
+      "summary": "Use this 'application notice' to tell court that you're going to apply for a Court of Protection order.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "regulatory",
+      "delegated_action": "record_attributed_evidence",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk",
+        "policy"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f2a82d9c651f40f7",
+      "title": "Nissan's New Hybrid System Is Coming to the U.S. and We Tried It",
+      "url": "https://www.caranddriver.com/news/a69635288/2027-nissan-rogue-e-power-hybrid-preview/",
+      "summary": "We Tried Nissan's Hybrid System That's Finally Coming to the U.S. The e-Power series-hybrid setup will debut on the redesigned 2027 Rogue compact SUV and its forthcoming Infiniti counterpart.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "d7b90f937170f9df",
+      "title": "Set your homepage and start-up page - Google Help",
+      "url": "https://support.google.com/chrome/answer/95314?hl=en-GB&co=GENIE.Platform%3DDesktop",
+      "summary": "Set your homepage and start-up page You can customise Google Chrome to open any page for the homepage or start-up page. These two pages aren’t the same unless you set them to be. Your startup page is the one that is displayed when you first launch Chrome on your device. Your homepage is the one that you go to when you select Home .",
+      "discovery_channel": "broad_web",
+      "query": "smartglasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "launch"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model",
+        "tool"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "63ca9c193fd2053d",
+      "title": "Set your homepage and startup page - Google Help",
+      "url": "https://support.google.com/chromebook/answer/95314?hl=en&co=GENIE.Platform%3DAndroid",
+      "summary": "Set your homepage and startup page You can customize Google Chrome to open any page for the homepage or startup page. These two pages aren’t the same unless you set them to be. Your startup page is the one that shows when you first launch Chrome on your device. Your homepage is the one you go to when you select Home .",
+      "discovery_channel": "broad_web",
+      "query": "smartglasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "launch"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model",
+        "tool"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "94be3fbed76cde4e",
+      "title": "空调COP你知道多少？ - 知乎",
+      "url": "https://www.zhihu.com/question/1949027063471272496",
+      "summary": "空调COP（Coefficient of Performance，性能系数）是衡量空调能效的核心指标，表示单位功耗下制冷或制热量的输出效率‌。其计算公式为： ‌ 制冷COP ‌ = 制冷量 / 制冷消耗功率 ‌ 制热COP ‌ = 制热量 / 制热消耗功率 ‌ 能效意义 ‌ COP值越高，能源利用率越高。例如COP=4表示每消耗1度电可产生4单位冷 ...",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3d059e1610faa8c7",
+      "title": "霜雪千年的歌词 - 百度知道",
+      "url": "https://zhidao.baidu.com/question/1240831070852638779.html",
+      "summary": "霜雪千年的歌词霜雪千年谱曲：COP 编曲：COP演唱：洛天依、乐正绫梨花香缠着衣角掠过熙攘复悄入红帘深帐听枝头黄鹂逗趣儿细风绕指淌坐船舫兰桨拨开雾霭迷茫不觉已一日过半过眼的葱郁风光悉数泛了黄褪尽温度的风无言",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "91dc6a3388721635",
+      "title": "Bell email",
+      "url": "https://webmail.bell.net/loginr/owlogin.jsp%3Flang%3Den",
+      "summary": "As an enhanced security measure, starting in January 2027, Multi-Factor Authentication (MFA) will be required to log into your Bell email account. Enable MFA today to better protect your account and ensure uninterrupted access to your email.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -233,9 +2489,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "community"
+        "news"
       ],
-      "primary_type": "community",
+      "primary_type": "news",
       "routing_targets": [
         "reject_noise"
       ],
@@ -245,12 +2501,72 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "8ff6b8f003629fe5",
-      "title": "AI Translator - AI Translation Tool",
-      "url": "https://www.aitranslator.com/",
-      "summary": "Use our free AI translator for accurate results in 330+ languages. Compare AI translations from multiple AI sources. Free, fast and simple.",
+      "id": "9cd3d3a1e0e7ac0e",
+      "title": "Bell email",
+      "url": "https://webmail.bell.net/bell/resources/locale/en_US.json?v=3.1.3.28.1-8",
+      "summary": "Continue?\", \"FORMAT_CHANGE_WARNING\": \"If you switch format, all formatting will be lost.\", \"EMAIL_SUBJECT_EMPTY_WARNING\": \"Do you want to send this email without a subject?\", \"PLAIN_TEXT_FORMAT_CHANGE_WARNING\": \"Do you want switch to plain format since the signature is plain text?\", \"RICH_TEXT_FORMAT_CHANGE_WARNING\": \"Do you want switch to rich ...",
       "discovery_channel": "broad_web",
-      "query": "translation smart glasses",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "496a27ebed1992da",
+      "title": "Bell email",
+      "url": "https://webmail.bell.net/bell/ux/font/fontello.woff?v=3.1.3.48.0-4",
+      "summary": "wOFF ×$ n GSUB X;T ‹%zOS/2 ”D`=ÍT[cmap Ø VÀ R¼cvt ø fpgm í b.ùzgasp ô glyf ü¹ 2 •ÂÙ¥headÊ 363 PthheaÊ8 $ Õ 6hmtxÊX ðÛ ÿtlocaËp ú úÌ:„ maxpÍl € ùnameÍŒ u ÍÍ postÏ ¡ p ô´QprepÖ¨zœ~¶;¶xœc`d``àb0`°c`rqó aàËI,Éc b`a€ 2›1'3=‘ Æ Ê±€i fƒˆ &; Hxœc`a~Í8 • ©Ši C „f|À`ÈÈ e`efÀ Ò\\S Ÿù‰•9è C ó †å@aF EL²¾ ¯xœÍ ...",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "24ac9bcfc51b31e5",
+      "title": "Can't find Google smart speaker or display in the Google Home app",
+      "url": "https://support.google.com/googlehome/answer/7212008?hl=en&co=GENIE.Platform%3DAndroid",
+      "summary": "You can tell that the Google Nest Audio, Google Nest Mini (2nd gen), Google Home Max, Google Home Mini (1st gen), or Google Home is powered on and in setup mode when the white LED lights are blinking. The light ring at the bottom of the Google Home Speaker (2026) slowly pulses white when the speaker is in setup mode.",
+      "discovery_channel": "broad_web",
+      "query": "smartglasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -275,12 +2591,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "9fcc68149376da48",
-      "title": "Daily Chess Puzzles - Your Daily Chess Challenge - Chess.com",
-      "url": "https://www.chess.com/daily",
-      "summary": "Improve your chess skills with daily puzzles which get more difficult throughout the week. Sharpen your skills with puzzles made to improve pattern recognition.",
+      "id": "fcd895f14571766c",
+      "title": "Device can't connect to my Nest Wifi or Google Wifi network",
+      "url": "https://support.google.com/googlehome/answer/6281123?hl=en",
+      "summary": "Your Google Home Activity may contain Wi-Fi network insights. These insights can include issues that are in this article. If your Nest Wifi or Google Wifi finds a problem, it shows a card in your Google Home Activity . It explains the problem and how to fix it. If you received a related network insight, check below for more details:",
       "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
+      "query": "smartglasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -305,12 +2621,42 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "9da2e1c9920b1476",
-      "title": "Download Opera | Download the Opera browser for computer, phone and ...",
-      "url": "https://www.opera.com/download",
-      "summary": "Download Opera One for desktop and mobile, or choose a browser made for gaming, focus, data-saving, or agentic AI. Explore Opera GX, Air, Mini, Neon and more.",
+      "id": "b9b5cae8d2ed870f",
+      "title": "ENGO Blister Prevention Patches, Rectangle Patches (2 Pack)",
+      "url": "https://www.amazon.ca/ENGO-Blister-Prevention-Patches-Rectangle/dp/B008QLQJ64",
+      "summary": "The ENGO Rectangle Patch is our largest patch and is perfect for trimming to fit over a larger area -- for example on sports equipment, in hockey or figure skates, and in hiking boots. ENGO Blister Patches stick to your shoe (not your skin) and protect your skin from harmful, blister-causing friction. You'll notice the difference immediately.",
       "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
+      "query": "ENGO smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "869912d437219fc2",
+      "title": "Home - Society of Translators and Interpreters of British Columbia (STIBC)",
+      "url": "https://stibc.org/",
+      "summary": "For us, languages are no obstacle. Our members provide high-quality professional services in translation and interpretation in 45 languages.",
+      "discovery_channel": "broad_web",
+      "query": "translation smart glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -335,12 +2681,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "e6f8ecc390e9297b",
-      "title": "Download Windows 11 - microsoft.com",
-      "url": "https://www.microsoft.com/en-us/software-download/windows11",
-      "summary": "Windows 11 Installation Assistant This is the best option for installing Windows 11 on the device you’re currently using. Click Download Now to get started. Note: Windows 11 Installation Assistant doesn’t run on Arm-based PCs; it only works for x64 processors.",
+      "id": "98a6c92d32dd0a07",
+      "title": "How to use Google Home for web & the Nest web app",
+      "url": "https://support.google.com/googlehome/answer/9241220?hl=en",
+      "summary": "Google Home for web Use a web browser to check Nest cameras and doorbells that you have in the mobile Home app. You can open Google Home for web on a computer or mobile device. To use Google Home for web with devices originally set up with the Nest app, migrate your Nest account to a Google Account.",
       "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
+      "query": "smartglasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -353,9 +2699,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "news"
+        "tool"
       ],
-      "primary_type": "news",
+      "primary_type": "tool",
       "routing_targets": [
         "reject_noise"
       ],
@@ -365,12 +2711,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "3e4ce8492cb4ceb3",
-      "title": "Hardest Checkmate in 1 - Chess Forums - Chess.com",
-      "url": "https://www.chess.com/forum/view/more-puzzles/hardest-checkmate-in-1-35085532",
-      "summary": "The solution is dxe6# (en passant). This puzzle is more of a trick since faridmusayev didn't mention if en passant is legal in this position...",
+      "id": "b7dbde2733fb1287",
+      "title": "HUAWEI Canada Official Reseller Store - Best Buy Canada",
+      "url": "https://www.bestbuy.ca/en-ca/seller/989505",
+      "summary": "Huawei is a global leader in the all-scenario A.I.-enabled life. Covering smartphones, PC/ tablets, monitors, wearables, audio and beyond, you can find our products and services in more than 170 countries and used by a third of the world's population. Locally, we have operated for over a decade in Canada and are passionately dedicated to delivering the latest consumer technologies to Canadians ...",
       "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
+      "query": "Huawei AI Glasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -383,10 +2729,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "policy",
-        "community"
+        "retail"
       ],
-      "primary_type": "policy",
+      "primary_type": "retail",
       "routing_targets": [
         "reject_noise"
       ],
@@ -396,12 +2741,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "a833722a7abc8381",
-      "title": "Login - Chess.com",
-      "url": "https://www.chess.com/login",
-      "summary": "Login to your Chess.com account. Forgot your password? We can help recover your account so you can continue enjoying chess games, puzzles, and more.",
+      "id": "21b6b052c7cebe8b",
+      "title": "Latest Ontario 49 winning numbers from Lotto Lore",
+      "url": "http://www.lottolore.com/ontar49.html",
+      "summary": "Ontario 49 Prize Payouts ... Sat, December 12, 2026 - Ontario 49 ... Ontario 49 Prize Payouts ... *Lottery numbers are unofficial, check with lottery retailer for official numbers*",
       "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
+      "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -414,9 +2759,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "news"
+        "retail"
       ],
-      "primary_type": "news",
+      "primary_type": "retail",
       "routing_targets": [
         "reject_noise"
       ],
@@ -426,130 +2771,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "bded29a37536918a",
-      "title": "News",
-      "url": "https://www.kttc.com/news/",
-      "summary": "The coming of a new year is a time to celebrate with a bang. Ahead of midnight gatherings, the Rochester Fire Department is sharing firework safety reminders.",
-      "discovery_channel": "broad_web",
-      "query": "new smart glasses 2026",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "f94ca872c08c8a7d",
-      "title": "Online Camera Studio - Webcam Photos, Video & Filters | Browser Camera",
-      "url": "https://browser.camera/studio",
-      "summary": "A complete camera studio in your browser: choose any webcam, adjust resolution and exposure, shoot photos, record video with audio and apply live filters.",
-      "discovery_channel": "broad_web",
-      "query": "camera smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "video"
-      ],
-      "primary_type": "video",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "5da95d5fcc03a952",
-      "title": "Play Chess Online for Free with Friends & Family - Chess.com",
-      "url": "https://www.chess.com/play",
-      "summary": "Challenge a friend to a game of online chess. Search by email or username and choose from a variety of game formats. Play for free with no download required.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "3e092a7c65d6ff13",
-      "title": "Puzzle Leaderboard - Chess Rankings - Chess.com",
-      "url": "https://www.chess.com/leaderboard/tactics",
-      "summary": "Explore the Puzzle Leaderboard on Chess.com to see rankings and performance of players solving chess puzzles.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "6510bd02e4ff3a57",
-      "title": "RedTube - Free Hardcore Porn Videos - All Sex Movie Categories",
-      "url": "https://www.redtube.com/categories",
-      "summary": "RedTube has free hardcore porn videos with young big tits teens having anal sex, giving their first blowjob in public, the biggest cumshots, group sex and wildest crazy fetish dreams. RedTube.com has Asians, Blondes, Japanese, Ebony, Gay Porn, Hentai and Lesbians too.",
+      "id": "d5512a9cf19c0f1f",
+      "title": "Lotto Max Winning Numbers | Latest Results",
+      "url": "https://ca.lottonumbers.com/lotto-max/numbers",
+      "summary": "On this page you can check out the Lotto Max winning numbers from the past 10 draws, including the results of MAXPLUS. Each draw will include all the details you need such as the Lotto Max numbers, the number of winners, as well as the total prizes won.",
       "discovery_channel": "broad_web",
       "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
@@ -576,12 +2801,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "cf029abf0021c062",
-      "title": "These Puzzles Will Make You Rage: The 10 Hardest Puzzles On Chess.com",
-      "url": "https://www.chess.com/article/view/the-hardest-puzzles-on-chess-com",
-      "summary": "We asked our data team to find us the top 10 puzzles with the lowest pass rate with a puzzle rating over 3,000 on Chess.com. See if you can solve them!",
+      "id": "8740ef857d79afe1",
+      "title": "Make Google your homepage - Google Account Help",
+      "url": "https://support.google.com/accounts/answer/463?hl=en",
+      "summary": "In the upper right corner of your browser, select More Settings. Click on Start, home, and new tab page. Under the \"On startup\", select Open custom sites Add site.",
       "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
+      "query": "smartglasses",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -606,10 +2831,430 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "3745d63b248448c4",
-      "title": "Unusual Chess Puzzles For Creative People",
-      "url": "https://www.chess.com/article/view/unusual-chess-puzzles-for-creative-people",
-      "summary": "These days chess fans around the world are blessed with an abundance of chess events. Some of them can really improve your chess but are not much fun to watch. Think of a Berlin endgame flawlessly played by two super grandmasters. On the other side of the spectrum are really entertaining games that can...",
+      "id": "35271512861c6eeb",
+      "title": "New Brunswick - CBC News",
+      "url": "https://www.cbc.ca/news/canada/new-brunswick",
+      "summary": "Stay on top of New Brunswick with the latest in news, weather, events and interviews.",
+      "discovery_channel": "broad_web",
+      "query": "new smart glasses 2026",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4231aa5abb803509",
+      "title": "New Brunswick News, Headlines And Stories | Telegraph-Journal",
+      "url": "https://tj.news/",
+      "summary": "Read the latest New Brunswick news. The Telegraph-Journal has you covered with all the latest breaking news, stories and updates affecting New Brunswick today.",
+      "discovery_channel": "broad_web",
+      "query": "new smart glasses 2026",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "research"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "78c95642a4790bdf",
+      "title": "Numéros gagnants - OLG",
+      "url": "https://www.olg.ca/fr/loteries/numeros-gagnants-resultats.html",
+      "summary": "OLG se réserve le droit, à tout moment et de temps à autre, de modifier, en totalité ou en partie, la présente Convention de la manière qu’elle juge, à sa seule discrétion, appropriée.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "34785adda944ee0c",
+      "title": "OLG Gold Ball | LOTTO 649 Jackpots & Prizes | OLG.ca",
+      "url": "https://www.olg.ca/en/lottery/play-lotto-649-encore/goldball.html",
+      "summary": "Learn the rules of Gold Ball for LOTTO 649 & play for a chance to win two jackpots & other prizes. Learn about winning ticket numbers, draw rules & more.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4ce0721fc008b0ed",
+      "title": "Ontario (ON) Lottery Results and Winning Numbers",
+      "url": "https://lotteryguru.com/ontario-lottery-results",
+      "summary": "Players pick three numbers from 0 to 9 and, because they are chosen independently from each other, can be selected multiple times. The jackpot is won by matching all three digits in the order drawn, with secondary prizes also available.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8ef3f6e551b55295",
+      "title": "Ontario (ON) Lottery Results | Lottery Post",
+      "url": "https://www.lotterypost.com/results/on",
+      "summary": "Ontario (ON) Lottery Results - Latest Winning Numbers Quick and accurate Ontario lottery results, including Lotto Max, Lotto 6/49, and OLG provincial games.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b05530a1d6f7c277",
+      "title": "Ontario ~ OLG ~ Winning Numbers & Lottery Results",
+      "url": "https://lotterycoast.com/lottery-results/ontario/",
+      "summary": "On this page, you’ll find the freshest winning numbers, prize breakdowns, and draw schedules for all Ontario Lottery games. Whether you’re checking yesterday’s numbers or planning for the next draw, everything you need is just a scroll away.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "79f3d70589cda26f",
+      "title": "Rexall Pharmacy | Prescriptions, Health & Wellness",
+      "url": "https://www.rexall.ca/",
+      "summary": "Refill prescriptions, find a Rexall pharmacy, and explore trusted health services, wellness information, and everyday essentials.",
+      "discovery_channel": "adjacent+broad_web+research",
+      "query": "prescription smart glasses; prescription smart glasses lens research; prescription lens technology eyewear",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "05e6b96fe91e854c",
+      "title": "Upcoming Canadian Weekly Flyers Online: Plan Your Shopping!",
+      "url": "https://www.flyers-on-line.com/upcoming-weekly-flyers",
+      "summary": "Browse upcoming weekly flyers to find the best sales on all your favourites. Stay informed and maximize your savings every week!",
+      "discovery_channel": "broad_web",
+      "query": "upcoming smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "551a8e2f7a6d17a6",
+      "title": "Usar o Google como página inicial - Ajuda da Pesquisa do Google",
+      "url": "https://support.google.com/websearch/answer/463?hl=pt-PT",
+      "summary": "O Google não sai da minha página inicial Nunca mudamos suas configurações de página inicial sem a sua permissão. Redefina sua página inicial: escolha um navegador acima e siga as etapas para substituir o Google pelo site que você quer usar como sua página inicial.",
+      "discovery_channel": "broad_web",
+      "query": "smartglasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e0e260953c7cc1a6",
+      "title": "Windows Display Settings: Brightness, Color, Scaling, - Dell",
+      "url": "https://www.dell.com/support/contents/en-ca/article/product-support/self-support-knowledgebase/operating-systems/windows-operating-systems/change-windows-display-settings",
+      "summary": "Customizing your display settings in Windows can significantly enhance your computing experience. Whether you're adjusting brightness, changing resolution, or setting up multiple monitors, understanding these options allows you to tailor your desktop environment to your needs.",
+      "discovery_channel": "broad_web",
+      "query": "display smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1b4b6a1d88fda70e",
+      "title": "Winning Numbers & Payouts - Lotto Max",
+      "url": "https://www.lottomaxnumbers.com/numbers",
+      "summary": "View the latest Lotto Max numbers, updated every Tuesday and Friday evening. Includes the winning numbers, prize breakdown, MaxPlus draws and any Max Millions results.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6adcbb167b56ab8c",
+      "title": "Winning Numbers - OLG",
+      "url": "https://www.olg.ca/en/lottery/winning-numbers-results.html",
+      "summary": "OLG will require the Player to submit documentation (by electronic upload via OLG.ca or as OLG may otherwise instruct) that, in OLG's determination at its sole discretion, evidences the Player's authority over the deposit account that is to be registered.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "64b6378ea3841e94",
+      "title": "winning numbers | About OLG",
+      "url": "https://about.olg.ca/?s=winning+numbers",
+      "summary": "Featuring winning numbers, upcoming jackpots, game demos, winners and beneficiaries. Site Web officiel des joueurs de la Société des loteries et des jeux de l'Ontario, âgés de 18 ans ou plus.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e5526263b71930b6",
+      "title": "YouTube Music",
+      "url": "https://music.youtube.com/ca",
+      "summary": "With the YouTube Music app, enjoy over 100 million songs at your fingertips, plus albums, playlists, remixes, music videos, live performances, covers, and hard-to-find music you can’t get...",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
@@ -624,7 +3269,8 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "video"
+        "video",
+        "tool"
       ],
       "primary_type": "video",
       "routing_targets": [
