@@ -1,19 +1,19 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-30T03:20:22.228790+00:00`
+Generated: `2026-12-30T09:33:11.435489+00:00`
 
 - Intake files inspected: **214**
-- Candidates retained in this review window/history: **7151**
+- Candidates retained in this review window/history: **7116**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 1615
-- `catalog_review`: 22
+- `adjacent_radar`: 1599
+- `catalog_review`: 20
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 461
-- `rejected_noise`: 4915
+- `needs_editorial_verification`: 460
+- `rejected_noise`: 4899
 - `source_monitor`: 1
 - `source_review`: 62
 - `watching`: 71
@@ -25,9 +25,6 @@ Generated: `2026-12-30T03:20:22.228790+00:00`
 | high | needs_editorial_verification | direct | [CyanBridge v2.7.0](https://github.com/FerSaiyan/Alternative-HeyCyan-App-and-SDK/releases/tag/v2.7.0) | reachable (200) | research_news_review, report_card_evidence, development_hacking |
 | high | needs_editorial_verification | direct | [Android XR “XREAL AURA” December 2026 Update Released - jetstream.blog](https://news.google.com/rss/articles/CBMiakFVX3lxTE13U2NGQVFtTTJvQVVzTG03YkdkRF9JMmdGdlU5X1RyVW0yZTFqWkRGakY0ZFc3dHVmYWczRjRVWFlHb1NKREw4OW00SXVHVDM5WFQ0NDFrRnVvOV84OGtISG94VGFrNEJxSFE?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Apple's Upcoming Smart Glasses Face a Growing Privacy Backlash Before They Even Launch - Gadget Review](https://news.google.com/rss/articles/CBMitAFBVV95cUxOVWpva05lV2hJQzE2MjZsRFJSS19sRFRyY2cxZ0RLTXdnT0prdTNEUEhfSm4wMUNiMFVMOWFpLTZiODhZbGl1V2hnR0R3OGsxUlNhcklpWnREZWM2NTBtOXlpUjJTTU41SktCR2xkRDRjb2FxUG9WNzR3MmFFTHc2OFZWZHY1WHZXdFVFakJQdHgzWGtPUmlvUEJFeUNuMGg0STcwaWgxUnNJNlpwU2RKc1Q4OFA?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence, policy_privacy |
-| high | needs_editorial_verification | direct | [Mentra 3.5.0-beta.1995](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.5.0-beta.1995) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1993](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1993) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1994](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1994) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1997](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1997) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1998](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1998) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.1999](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.1999) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
@@ -272,6 +269,9 @@ Generated: `2026-12-30T03:20:22.228790+00:00`
 | normal | needs_editorial_verification | direct | [DEXTUNE on X: "OpenSource-Ai-Glasses AI glasses you can customize at ...](https://x.com/dextune/status/2124503174795198740) | reachable (200) | research_news_review, report_card_evidence, development_hacking |
 | normal | needs_editorial_verification | direct | [Digital Trends 14d ago UK town adopts strict rules for harassment filming with smart glasses. I hope the world takes a note.](https://www.digitaltrends.com/wearables/town-in-uk-has-first-of-its-kind-rule-against-smart-glasses-and-world-needs-to-follow/) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Digital Trends 26d ago No More Smart Glasses in Parliament: Westminster cracks Down on Covert Filming](https://www.digitaltrends.com/uk/no-more-smart-glasses-in-parliament-westminster-cracks-down-on-covert-filming/) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Digital Trends 4d ago Amazon is putting AI smart glasses on delivery drivers—and customers can’t opt out yet Coverage Amazon](https://www.digitaltrends.com/computing/amazon-smart-glasses-for-delivery-agents-are-here/) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Digital Trends Nov 24, 2026 AR glasses are bulky and an eyesore. New material could slim them dramatically and save you from looking dorky](https://www.digitaltrends.com/cool-tech/new-material-could-make-ar-glasses-thinner/) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Engadget 3d ago Which smart glasses have the best battery life? Coverage Industry](https://www.engadget.com/2352069/smart-glasses-with-best-battery-life/) | reachable (200) | research_news_review |
 
 ## Meaning of states
 
