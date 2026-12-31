@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "GRDE-1EA22892B2E0F625",
+  "claim": "Challenge solutions · OWASP/IoTGoat Wiki · GitHub",
+  "summary": "Use binwalk to extract IoTGoat's filesystem. Once extracted, a new directory with an underscore (__IoTGoat-raspberry-pi2.img.extracted) and firmware name will be created. Notice the root and iotgoat user contain logins to an ash shell. Next, search /etc/shadow files for passwords and note the users along with the hashing algorithm used.",
+  "source": {
+    "reference": "https://github.com/OWASP/IoTGoat/wiki/Challenge-solutions",
+    "publisher": "Bing web RSS",
+    "observed_at": "2026-12-31T15:28:12.450946+00:00"
+  },
+  "evidence": {
+    "class": "primary_artifact",
+    "lane": "developer",
+    "attribution_required": true
+  },
+  "relationship": "irrelevant",
+  "content_types": [
+    "tool",
+    "sdk",
+    "hack"
+  ],
+  "routing_targets": [
+    "reject_noise"
+  ],
+  "automation": {
+    "action": "record_attributed_evidence",
+    "gr_conclusion_authorized": false,
+    "canonical_mutation_authorized": false
+  }
+}

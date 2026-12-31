@@ -1,21 +1,21 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-31T13:38:18.325665+00:00`
+Generated: `2026-12-31T15:29:08.496329+00:00`
 
-- Intake files inspected: **213**
-- Candidates retained in this review window/history: **7052**
+- Intake files inspected: **214**
+- Candidates retained in this review window/history: **7141**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 1616
+- `adjacent_radar`: 1636
 - `catalog_review`: 19
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 365
-- `rejected_noise`: 4924
+- `needs_editorial_verification`: 361
+- `rejected_noise`: 4992
 - `source_monitor`: 1
-- `source_review`: 61
+- `source_review`: 66
 - `watching`: 62
 
 ## Action queue
@@ -182,7 +182,6 @@ Generated: `2026-12-31T13:38:18.325665+00:00`
 | high | needs_editorial_verification | direct | [Facebook to launch smart glasses in collaboration with Ray-Ban - TechPana](https://news.google.com/rss/articles/CBMiyAJBVV95cUxPRnUyRXFUbnBkSjVOWnJnek9qeWJUanpjV1Z1S0hRMlpkYllLZ2JIYjRIb2JwTFRqdUtDSWlTd1NONVhfdFg5bWZrMTBEblBXOVRDSTk3dWdsMHlfQ2F6X2VMV1l6M3NERm1lNnpvUGZGOHl5UDR0blppVDVrNmN6RzZkU3VhMzBncFMzSElGUkFRNG5tUEJaVG5SNHFhd1h2cG1WNUFYaEhmazAwNHNteUpUaVlJV2d6OVVhbVJGaWZtRm9Oel9EaWV2VkxRZl85Wm1zRHNWUFJSdDFEV2V0Qllkb3dNd0UyOFpyRXc5dFBhTmhSZzI5VkNVVTk1V2JEZ0w0VDFGM2EyeVZ6UjJNVlhrMWF0eElJejVmTUVhbzN6RjZTQ3oyVkdTRE1ZTXlKeVJaZGRyazA1RlQ0dDNqT2syMFBGMjBo?oc=5) | reachable (200) | research_news_review, model_catalog_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Immersive Wire 7d ago How to track privacy in smart glasses](https://www.immersivewire.com/p/how-to-track-smart-glasses-privacy) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Immersive Wire Nov 23, 2026 Dutch regulator advises against buying AI smart glasses](https://www.immersivewire.com/p/dutch-regulator-advises-against-buying-ai-smart-glasses) | reachable (200) | research_news_review, policy_privacy |
-| high | needs_editorial_verification | direct | [iPhone Duo To Ray-Ban Meta: 5 Key Tech Trends Of 2026 — And What’s Next](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3659a021ef4f5fbe82d5cd6a779c0f&url=https%3a%2f%2fwww.forbes.com%2fsites%2fdavidphelan%2f2026%2f12%2f31%2fiphone-duo-to-ray-ban-meta-5-key-tech-trends-of-2026---and-whats-next%2f&c=8162228598721195586&mkt=en-us) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Meta Glasses: Researcher criticizes Dutch sales ban](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3659a06c8e4c2aae67989425a98398&url=https%3a%2f%2fwww.heise.de%2fen%2fnews%2fMeta-Glasses-Researcher-criticizes-Dutch-sales-ban-11572996.html&c=14808313038030119317&mkt=en-us) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Notebookcheck 6d ago Netherlands bans sales of Ray-Ban Meta glasses: What it means Coverage Meta](https://www.notebookcheck.net/Netherlands-bans-sales-of-Ray-Ban-Meta-glasses-What-it-means.1488339.0.html) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Ray-Ban Meta Audio Glasses Review: Smart Features Impress, but Does the Sound Measure Up?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3659a021ef4f5fbe82d5cd6a779c0f&url=https%3a%2f%2fwww.ecoustics.com%2freviews%2fray-ban-meta-audio-burbank-glasses%2f&c=3718216395778595853&mkt=en-us) | reachable (200) | research_news_review, policy_privacy |
@@ -203,6 +202,7 @@ Generated: `2026-12-31T13:38:18.325665+00:00`
 | high | needs_editorial_verification | direct | [Urgent recall issued for Meta smart glasses - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMihwFBVV95cUxOaEFyRTc5WGQ5bS0waU4yZWRGMGVUdFpfLThmOUJqUGM2WDU1MWNnNjJ5VWZHY1ozOXhYSDM3dFh2N04tVlV5N2k4b3dWOUlDUGJ0WFZLd2M2VHBFRUJ2MVFwSHlETU9XUkIwOWhkOV9xNTRRN3pOMWd1U3FteUhiX25hNnI1cWM?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [What are AR glasses and how do they work? \| Meta Store](https://www.meta.com/ai-glasses/learn/what-are-ar-glasses/) | reachable (200) | research_news_review |
 | high | needs_editorial_verification | direct | [Will Meta glasses be banned in the UK?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3659a06c8e4c2aae67989425a98398&url=https%3a%2f%2fwww.msn.com%2fen-gb%2fnews%2fother%2fwill-meta-glasses-be-banned-in-the-uk%2far-AA2kCdUF&c=14005167012196141876&mkt=en-us) | reachable (200) | research_news_review, policy_privacy |
+| high | needs_editorial_verification | direct | [Xreal Aura Review: A real mixed bag](https://www.tomsguide.com/computing/smart-glasses/i-tested-the-xreal-aura-glasses-for-2-weeks-amazing-displays-and-immersive-spatial-computing-let-down-by-a-lack-of-apps) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence |
 | high | needs_editorial_verification | direct | [XREAL Cancels Japan Launch of AR Glasses Accessory "Neo," Switch 2 Compatibility Also Scrapped - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1SMllBaE90SXdUYnB2UGdvU21uOTVwY0lyVU5WTHRyUDZ4Qkg0eWVLY1NsWkdLWXJjd1pLeXU0Z19STnpSOEFxclRGQWZ3YlVhYWJOYXBNeDkzM3BsSHd5ZG1iRGwwMjctWmV6aDR0ZEI0ZGxrN1E?oc=5) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [XREAL \| Building Augmented Reality for Everyone](https://www.xreal.com/) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Smart Glasses for Field Technicians \| Mentra Live](https://mentraglass.com/) | reachable (200) | research_news_review, development_hacking |
@@ -210,7 +210,6 @@ Generated: `2026-12-31T13:38:18.325665+00:00`
 | normal | needs_editorial_verification | direct | [AI Glasses - Target](https://www.target.com/c/ai-glasses-smart-wearable-technology-electronics-tech/-/N-9bg22) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [AI glasses with prescription lenses](https://www.meta.com/ai-glasses/prescription-lenses/) | reachable (200) | research_news_review, research_optics |
 | normal | needs_editorial_verification | direct | [AI Glasses: innovative eyewear with built-in features - Vision Express](https://www.visionexpress.com/ai-glasses) | reachable (200) | research_news_review, research_optics, policy_privacy |
-| normal | needs_editorial_verification | direct | [Amazon.com: Ar Glasses](https://www.amazon.com/ar-glasses/s?k=ar+glasses) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Amid privacy concerns, Meta is launching camera-less smart glasses, featuring 6 microphones to talk with AI - TechPana](https://news.google.com/rss/articles/CBMikwFBVV95cUxPa3R2ZUNBdjZDRTlwT2ZmbldGUkxQOHVVOVVndWw0YjFmbUlFcThFRTRQLUg1VGJxeThncGlnR0FraGI5NE0xWm1rOFhPQ1VUT1A0VU1Fcy1YQXJMbWVwQXl6RElpSFU1amRFcm5fMW9xdEZsSVdDOV9GcDd2MGlxLW8wd3BwN2Rrcm8wVnluX3JOQTA?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | normal | needs_editorial_verification | direct | [Apple glasses just tipped for 2027 launch — here's everything we know](https://www.tomsguide.com/computing/smart-glasses/apple-smart-glasses-just-tipped-for-2027-launch-and-theres-6-other-head-mounted-wearable-devices-on-the-way) | reachable (200) | research_news_review, model_catalog_review |
 | normal | needs_editorial_verification | direct | [Apple Smart Glasses Could Challenge Meta Without a Display](https://www.geeky-gadgets.com/apple-smart-glasses-rumors-3/) | reachable (200) | research_news_review, policy_privacy |
@@ -257,7 +256,6 @@ Generated: `2026-12-31T13:38:18.325665+00:00`
 | normal | needs_editorial_verification | direct | [Ray-Ban Meta smart glasses: a turning point \| The Verge](https://www.theverge.com/23922425/ray-ban-meta-smart-glasses-review) | reachable (200) | research_news_review, report_card_evidence, policy_privacy |
 | normal | needs_editorial_verification | direct | [Rokid Glasses 2 at CES 2027: Dual-Chip Design, Micro-LED Display, Camera Specs and What Is Confirmed - stupidDOPE](https://news.google.com/rss/articles/CBMickFVX3lxTFAwMDB1ZFFFbU1uZlVuMTFrMnZVM3U1Z3J5RmlQMkl4OU1pb29XSzBGdUEtRjBJLUlMbk5LS09jdmN3enpFeDRNUllRcl9pRTh5R3JSUVhfTUZCb2NLWExOcFktQzIyNWd4UFE1QVJmWTRmZw?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Samsung and Everysight partner to bring 40,000-nit displays to AR glasses](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3659a06be54175a78b8a771976261b&url=https%3a%2f%2fwww.msn.com%2fen-us%2ftechnology%2fconsumer-electronics%2fsamsung-and-everysight-partner-to-bring-40-000-nit-displays-to-ar-glasses%2far-AA2ky30a&c=14795903073403227356&mkt=en-us) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Samsung Display and Everysight team up for brighter, cheaper AR glasses](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3659a06be54175a78b8a771976261b&url=https%3a%2f%2fwww.neowin.net%2fnews%2fsamsung-display-and-everysight-team-up-for-brighter-cheaper-ar-glasses%2f&c=10887124174520908511&mkt=en-us) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Samsung’s New Display Tech Could Make AR Glasses Easier to See Outdoors](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3659a06be54175a78b8a771976261b&url=https%3a%2f%2ftbreak.com%2fsamsung-display-everysight-ar-glasses-oledos%2f&c=9030195617637882202&mkt=en-us) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Smart glasses controversy: Harrogate councillor’s fears over impact on disabled people](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3659a43cc14559a81f0310ada394d3&url=https%3a%2f%2fwww.msn.com%2fen-gb%2fnews%2fother%2fsmart-glasses-controversy-harrogate-councillor-s-fears-over-impact-on-disabled-people%2far-AA2kBW7i&c=905021995470901339&mkt=en-us) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Smart Glasses: What They Are, How They Work & What's Next](https://www.allaboutvision.com/eyewear/specialty/smart-glasses/) | reachable (200) | research_news_review |
@@ -272,6 +270,8 @@ Generated: `2026-12-31T13:38:18.325665+00:00`
 | normal | needs_editorial_verification | direct | [Vuzix on X: "Full-color AI glasses that look like the frames you ...](https://x.com/Vuzix/status/2127494814169993239) | reachable (200) | research_news_review, development_hacking |
 | normal | needs_editorial_verification | enabling | [What Does a -1.75 Eye Prescription Mean? \| Northwest Eye](https://nweyeclinic.com/is-a-1-75-eye-prescription-bad-understanding-its-impact-and-care/) | reachable (200) | research_news_review, research_optics |
 | normal | needs_editorial_verification | enabling | [What is ActiveLook®, the embedded technology in our EVAD-1 ...](https://www.julbo.com/en_gb/faq/evad-1-connected-glasses/what-is-activelook-the-embedded-technology-in-our-evad-1-connected-glasses) | reachable (200) | research_news_review, development_hacking, research_optics |
+| normal | needs_editorial_verification | direct | [X by XReal a01+ Review: The New Entry-Level Champion Among AR ... - PCMag](https://www.pcmag.com/reviews/x-by-xreal-a01-plus) | reachable (200) | research_news_review, report_card_evidence, retail_rebrand_review |
+| normal | needs_editorial_verification | direct | [XREAL One Pro \| Wear Every World](https://www.xreal.com/one-pro) | reachable (200) | research_news_review, report_card_evidence, research_optics |
 
 ## Meaning of states
 
