@@ -1,14 +1,14 @@
 # GlassesResearch Analytics — Latest
 
-Generated automatically: **2026-12-30T13:41:46+00:00**
+Generated automatically: **2026-12-31T13:55:19+00:00**
 
 > **Interpretation rule:** Google Search Console measures search discovery; Cloudflare Web Analytics/RUM measures browser-side page loads; Cloudflare HTTP edge traffic is infrastructure traffic and must not be treated as a count of human readers.
 
 ## Executive summary
 
-- **Google, latest final 7 days (2026-12-22 → 2026-12-28):** 26 impressions, 0 clicks, 0.00% CTR, average position 14.6.
-- **7-day change:** impressions -16.1%; clicks -100.0%.
-- **Rolling 28 days:** 198 impressions, 1 clicks, 0.51% CTR, average position 52.8.
+- **Google, latest final 7 days (2026-12-23 → 2026-12-29):** 22 impressions, 0 clicks, 0.00% CTR, average position 16.6.
+- **7-day change:** impressions -33.3%; clicks -100.0%.
+- **Rolling 28 days:** 190 impressions, 1 clicks, 0.53% CTR, average position 52.2.
 
 ## Practical Answers — search discovery
 
@@ -35,7 +35,7 @@ _No rows yet._
 | https://glassesresearch.org/ | 0 | 1 | 0.00% | 9.0 |
 | https://glassesresearch.org/docs/COMPARISON_ENGINE/ | 0 | 1 | 0.00% | 6.0 |
 | https://glassesresearch.org/docs/RESEARCH_NEWS/ | 0 | 2 | 0.00% | 5.0 |
-| https://glassesresearch.org/docs/community-research/cyanbridge/ | 0 | 3 | 0.00% | 7.3 |
+| https://glassesresearch.org/docs/community-research/cyanbridge/ | 0 | 2 | 0.00% | 9.0 |
 | https://glassesresearch.org/docs/faq/ASK_YOUR_OWN_QUESTION/ | 0 | 1 | 0.00% | 1.0 |
 | https://glassesresearch.org/docs/news/ARCHIVE/ | 0 | 1 | 0.00% | 2.0 |
 | https://glassesresearch.org/docs/report-cards/LINEAGE_LENOVO_THINKREALITY_A6/ | 0 | 2 | 0.00% | 5.5 |
@@ -45,8 +45,8 @@ _No rows yet._
 
 ## Cloudflare Web Analytics — browser traffic
 
-- Rolling 24h: **14 browser pageviews**, **11 RUM visits**.
-- Rolling 7d: **131 browser pageviews**, **113 RUM visits**.
+- Rolling 24h: **17 browser pageviews**, **17 RUM visits**.
+- Rolling 7d: **136 browser pageviews**, **119 RUM visits**.
 - Browser-side RUM is the preferred Cloudflare signal for readership; it is still not a unique-person count.
 
 ### Paths readers are finding — rolling 7 days
@@ -55,7 +55,7 @@ _No rows yet._
 |---|---:|
 | Practical Answers | 5 |
 | Buying and use-case guides | 0 |
-| Model research | 3 |
+| Model research | 1 |
 | Find & Compare | 0 |
 | Follow verified work | 0 |
 
@@ -65,44 +65,44 @@ These are minimum counts from RUM's returned popular paths, **not a session funn
 
 | Path | Pageviews | RUM visits |
 |---|---:|---:|
-| / | 3 | 3 |
-| /docs/faq/06-ai-cameras-audio/ | 2 | 2 |
-| /hacking/ | 2 | 2 |
-| /models/W610/resources/RESEARCH_PORTAL/ | 2 | 0 |
-| /models/catalog/gls-0247/ | 1 | 1 |
-| /docs/RESEARCH_NEWS/ | 1 | 0 |
-| /docs/faq/09-development-openness/ | 1 | 1 |
-| /models/PROFILES_2026_09_03_MYVU_STARV/ | 1 | 1 |
-| /docs/MUSEUM/ | 1 | 1 |
+| / | 4 | 4 |
+| /lineages/XREAL/ | 2 | 2 |
+| /evidence/EV-0066-HoloLens-service-survival/ | 2 | 2 |
+| /docs/ABOUT/ | 1 | 1 |
+| /evidence/EV-0042-HTC-VIVE-Eagle-optical-serviceability/ | 1 | 1 |
+| /docs/INDUSTRY_TIMELINE/ | 1 | 1 |
+| /docs/news/articles/2026-09-13-london-underground-smart-glasses-backlash/ | 1 | 1 |
+| /docs/SDK_API_MATRIX/ | 1 | 1 |
+| /hacking/OPEN_HACKING_RESOURCE_LEDGER/ | 1 | 1 |
+| /models/BrilliantFrame/ | 1 | 1 |
 
 ### Top referrers — rolling 24h
 
 | Referrer | Pageviews | RUM visits |
 |---|---:|---:|
-| (direct / none) | 10 | 10 |
-| glassesresearch.org | 3 | 0 |
-| chatgpt.com | 1 | 1 |
+| (direct / none) | 16 | 16 |
+| www.bing.com | 1 | 1 |
 
 ## Cloudflare edge traffic
 
-- Rolling 24h: **9,123 requests**, **2,852 HTTP visits**, **131.5 MB** served.
-- Rolling 7d: **89,685 requests**, **23,503 HTTP visits**, **1409.1 MB** served.
+- Rolling 24h: **13,892 requests**, **4,374 HTTP visits**, **180.0 MB** served.
+- Rolling 7d: **92,765 requests**, **23,329 HTTP visits**, **1383.0 MB** served.
 - These figures can contain bots, scanners, crawlers and owner/development traffic; do **not** equate them with unique human readers.
 
 ### Top countries by request count — rolling 24h
 
 | Country | Requests | HTTP visits |
 |---|---:|---:|
-| US | 6,002 | 2,120 |
-| NL | 642 | 471 |
-| BE | 587 | 1 |
-| CN | 390 | 14 |
-| ID | 251 | 7 |
-| MX | 225 | 4 |
-| BR | 135 | 51 |
-| SG | 116 | 10 |
-| MD | 101 | 2 |
-| MA | 92 | 3 |
+| US | 7,474 | 2,141 |
+| FR | 1,562 | 862 |
+| RU | 1,113 | 1,068 |
+| MX | 741 | 11 |
+| CN | 718 | 29 |
+| GB | 307 | 9 |
+| IT | 284 | 7 |
+| CL | 276 | 3 |
+| BR | 221 | 29 |
+| SG | 178 | 15 |
 
 ## What to watch
 
