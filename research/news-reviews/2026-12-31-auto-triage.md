@@ -1,21 +1,21 @@
 # Automated editorial triage — latest
 
-Generated: `2026-12-31T05:38:17.636231+00:00`
+Generated: `2026-12-31T06:49:29.478645+00:00`
 
-- Intake files inspected: **214**
-- Candidates retained in this review window/history: **7074**
+- Intake files inspected: **215**
+- Candidates retained in this review window/history: **7186**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 1622
+- `adjacent_radar`: 1633
 - `catalog_review`: 20
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 421
-- `rejected_noise`: 4877
+- `needs_editorial_verification`: 430
+- `rejected_noise`: 4977
 - `source_monitor`: 1
-- `source_review`: 67
+- `source_review`: 59
 - `watching`: 62
 
 ## Action queue
@@ -201,6 +201,7 @@ Generated: `2026-12-31T05:38:17.636231+00:00`
 | high | needs_editorial_verification | direct | [Samsung Display and Everysight: Brighter Color AR Glasses in 2027 \| VR.org](https://vr.org/articles/samsung-display-everysight-rgb-oledos-beam-ar-glasses) | reachable (200) | research_news_review, development_hacking, research_optics, deep_research |
 | high | needs_editorial_verification | direct | [Shop New Meta Glasses: Prices Starting at $249 \| Meta Store](https://www.meta.com/ai-glasses/meta-glasses/) | reachable (200) | research_news_review |
 | high | needs_editorial_verification | direct | [Smart glasses backlash continues, with ban ahead of Apple Glasses launch - 9to5Mac](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVEh3Mjl1eTB0SzZhV2w2MjdmcTYySDJUYnh6NHlmZ0JUTVNYYnBEeDF5YzlYMkl6UjZJNGlGSWJKU280M05hcHY2RWxrZ3NYbXYtN1BxRlp4cjMtVEh4NmVjWFJqZnFMWmhmaW9rY0k4VVVXUkVyV1h3U01OUHdGOE5IU0N5VTFqbzE1Wk5zeWozYVJmSVJTMVFuWUtnMFB2UnZ3R2V3?oc=5) | reachable (200) | research_news_review, model_catalog_review, policy_privacy |
+| high | needs_editorial_verification | direct | [Smart glasses face growing global privacy pushback - Awani International](https://news.google.com/rss/articles/CBMipgFBVV95cUxNcHBIQkx6eFlqWUQ1NC0xcS1kanpCQ3k1dzdQTFVCeFdLcEdIRHU0NlZPR3AwUmpTTWNfX2dqUEVzMVc2ZU04TjRDMm02X0JLbWRoNXZfRlVSaUlfc1R6VXhtazFEUzc0b1VBVU12Q1FKWk1rTHBDU3RLLUFOZjJ5Yjd1RHRJei1mMFRJN1VCX293cVhLUmpTb044NEk4RFJMT2JrWFBn?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Smart glasses raise workplace privacy risks: WSJ - MS NOW](https://news.google.com/rss/articles/CBMinwFBVV95cUxOUkJyUnc3NU5GcmJVcHhxS2NZMTRmMjRibUNpcGZyMG1udjlPUl9FazQwRkFPOFpLazAyRER5MmNTR1M0eWV3ZGNZOGJ1SVUxbHphTkdadTc5aE5Gdm92QnpFWGdDRGkzN0JVdi15WHFVcmFHQ09VRWN0dzM3TVZhRjd2amRKLVMwWkJHejVta3M0Sy1qOF9fdElPaEJYYXM?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Smart Glasses Release Timeline 2026 to 2027 - visiblecompute.com](https://www.visiblecompute.com/blog/smart-glasses-release-timeline-2026-2027/) | reachable (200) | research_news_review, model_catalog_review |
 | high | needs_editorial_verification | direct | [Smart Glasses with Display & Ambient AI Prompts \| Even G2](https://www.evenrealities.com/smart-glasses) | reachable (200) | research_news_review |
@@ -269,9 +270,8 @@ Generated: `2026-12-31T05:38:17.636231+00:00`
 | normal | needs_editorial_verification | direct | [La Marina de EE. UU. equipa 75 buques con gafas de realidad aumentada para reparaciones - Foro3D](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMERBMER0X05mZk1mVjZiYnFPVXRadDdDeWwxZUJBUlhmU1M2NHYyNkVLWEEwSkgzTXNqVFY1RW1sMFgyQnhOMjY4dkl2VmxnS3ZNb2tWSTQzZnNoZm94S19nOTBsWVZkUzVLaXVVZHpKcGtzaU9vWFZhRktpR0QyUE03Q2VHRzBuZ3JKNXRSdHZURENlQ0xZRUtMSmd6SE5CSElMdXdMOXdzTlNCeW1pUE45Z0VCQUxZd0tFME9UYVF4Zw?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Las gafas inteligentes, bajo la lupa de Protección de Datos: la AEPD delimita las responsabilidades de la industria - Modaengafas.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUGV4YmFxV0dkWHN6dm1McHdZblc2X2JRNUJSU1o0eDFPV09JU1VNT2xzcnVQclZnejhMSUxDdGRERVM3b1pCMXBwLVRDUGw2a2t1RjFVWDQ0REhURlE0SHpKd0gyWXNnVzNSem1CblNLdHk3Qlk2ZnpfMy1yZzROR2Y4MU9GTlU4bnRwSDgtWjF1THNXYVBVbWo0bXdIU1Z0dmRQWmlIejhXOFZ5elRVSFJQX0t3QkYtdm9scFczSHZjb3RsZlhyNXhaT1pHU3NaRlJR?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [MacRumors 7h ago Everything Apple is Releasing in 2027: AI Glasses, iPhone 20, Robot HomeView and More Coverage Apple](https://www.macrumors.com/guide/what-to-expect-from-apple-2027/) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Meta glasses row: Harrogate councillor’s fears over impact on disabled - Harrogate Advertiser](https://news.google.com/rss/articles/CBMiugFBVV95cUxPaktOSkxma0lISjdYNFptSFIwX09xZlhpdVZsLVRLeUNmRHota0x4OXFWcmtsUjI0VlZaY0YtTkFTMm9BOXRoTVMzUHg1Q0VGQ1NiOU5vRl9pMFlOb0wweEJoSTFTUG5GNk9XYWRDOEVTclMzRDZjOEg4ZHMtVFhtNXUtY3FuRW9JYnJramktREhXU0JBOFd0ZG1lazF4bUk4T2NiNndCb2JsRDMtTndsdk9NeTFXd2JaaHc?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Mióptico entra en el negocio de las gafas inteligentes con el lanzamiento de eKonnect en España - Modaengafas.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakhpNElOMlNjNmpCYU82WDRaRTRCY0hXOXRTNGFsQkpoTmFMWDdKMC1xWnZSVUdaMzFxd2FxbGVnVF8tYjlUTTRXZkZBdlU3TmlzbExacnJ1VkFSY1JGRzJYQ0JYckpQZ3lIaldtSE5yTnlfRkdHYk1VSkVOdkY0cTJVR0Jta2VLMXlPYWlQOU1SOG4xdjMzT2RUM0RsOTl3aUdYVDNCMkN3NGhJLVJjUlR2aG91ZzI5R2xN?oc=5) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [No Garmin smart glasses yet, but the evidence is building - the5krunner](https://news.google.com/rss/articles/CBMickFVX3lxTFBEcjJnb3R6LVA3QWFMMUJjRFJJel9lb1dnblJaZEpSR3dEX2Z1N1IxbEgxMGJ6a0tsN1Zxa0p6ckR1aTU0dUNZSnJxNVlzaXpINnVGVE11R1JTN0loeTBFeGlOaExRVEtVVHlkU3ZsT0MyQQ?oc=5) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [omiGlass - Omi Developers](https://docs.omi.me/doc/hardware/omiGlass) | reachable (200) | research_news_review, development_hacking |
 
 ## Meaning of states
 
