@@ -1,19 +1,19 @@
 # Automated editorial triage — latest
 
-Generated: `2027-01-01T01:44:22.856335+00:00`
+Generated: `2027-01-01T02:53:29.566819+00:00`
 
-- Intake files inspected: **208**
-- Candidates retained in this review window/history: **6916**
+- Intake files inspected: **209**
+- Candidates retained in this review window/history: **6949**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 1586
+- `adjacent_radar`: 1592
 - `catalog_review`: 19
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 408
-- `rejected_noise`: 4784
+- `needs_editorial_verification`: 410
+- `rejected_noise`: 4809
 - `source_monitor`: 1
 - `source_review`: 53
 - `watching`: 61
@@ -200,8 +200,9 @@ Generated: `2027-01-01T01:44:22.856335+00:00`
 | normal | needs_editorial_verification | direct | [A Golden Retriever Wearing Meta Glasses Revealed How Dogs Really Experience the Pet Store - Yahoo](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd3JRSlRlMFMtNVk1bE5GMVNOWU13RU50OS0wUHBjRW5lNjZHMTVhRXRFblJoeWlkSUh3NTZuYi0xZ2pOTGVDMlptSTd0ZW9KNThzT0o3dW1xX1NmQXFCT1pWUFk5SW8yYno3ekpBU28xcFVmR1FhdzVMbGpWekFCajBsUGpQS2VlWTI4ZnE1MFBEUTBDdUtFVzdUR3ItQW92WkduVERIREFNZw?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [AI glasses with prescription lenses](https://www.meta.com/ai-glasses/prescription-lenses/) | reachable (200) | research_news_review, research_optics |
 | normal | needs_editorial_verification | direct | [AI Glasses: innovative eyewear with built-in features - Vision Express](https://www.visionexpress.com/ai-glasses) | reachable (200) | research_news_review, research_optics, policy_privacy |
+| normal | needs_editorial_verification | direct | [AI Translation Glasses: Smarter Talk Across Languages](https://www.rayneo.com/collections/ai-translation-glasses) | reachable (200) | research_news_review, research_optics |
 | normal | needs_editorial_verification | direct | [AI眼镜路线生变：当巨头加码拍摄与显示，新玩家为何押注“无屏无摄+个人记忆”？ - 新浪财经](https://news.google.com/rss/articles/CBMif0FVX3lxTE12dWVDZFVTdGhoRW5RMkhDeVBuTVE2U3JqT0JfeENveExsdXQ4eURpR09waHFDUDRic1pwZ2pXNU8tRjU2dnpxSGhPUWxLVW1fQTVRT3pNVjJDb3FGWHI2MzhMZlA5azFDMlZZSGcxX0hpTFdPLTk3UFIxZUtoWWs?oc=5) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [Amazon.com: Ai Smart Glasses](https://www.amazon.com/ai-smart-glasses/s?k=ai+smart+glasses) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Amazon.com: Smart Glasses](https://www.amazon.com/Smart-Glasses/s?k=Smart+Glasses) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Amid privacy concerns, Meta is launching camera-less smart glasses, featuring 6 microphones to talk with AI - TechPana](https://news.google.com/rss/articles/CBMikwFBVV95cUxPa3R2ZUNBdjZDRTlwT2ZmbldGUkxQOHVVOVVndWw0YjFmbUlFcThFRTRQLUg1VGJxeThncGlnR0FraGI5NE0xWm1rOFhPQ1VUT1A0VU1Fcy1YQXJMbWVwQXl6RElpSFU1amRFcm5fMW9xdEZsSVdDOV9GcDd2MGlxLW8wd3BwN2Rrcm8wVnluX3JOQTA?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | normal | needs_editorial_verification | direct | [Apple and OpenAI line up AI gadgets for 2027, from smart glasses to a screenless speaker - Arageek](https://news.google.com/rss/articles/CBMitAFBVV95cUxQNFpXZkVtYkpYUEU4cWFWUGxhYXVzSnBMRlpZSWU4bVplNEJ3anJKQnVuRmpabUhtdi1EUFRhMUdzNUJ2LVF2bWpWUVhNS3dUQW04RnNRSTdsV20zSzIzSHMxQ1lLVUswRXZseldEOHZjZlRQREpmVUVXeU1OcThJenNQb0ttOF92aV9TWHlkamY4eU40NnpyR3BBOVltU3d5MW1jd2RvLXJCa3VEdXk0TGdmNUw?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Apple glasses just tipped for 2027 launch — here's everything we know](https://www.tomsguide.com/computing/smart-glasses/apple-smart-glasses-just-tipped-for-2027-launch-and-theres-6-other-head-mounted-wearable-devices-on-the-way) | reachable (200) | research_news_review, model_catalog_review |
@@ -271,7 +272,6 @@ Generated: `2027-01-01T01:44:22.856335+00:00`
 | normal | needs_editorial_verification | direct | [Smart Glasses Use Sound Waves to Assess Facial Paralysis - Gadget Review](https://news.google.com/rss/articles/CBMijgFBVV95cUxPMnA5ZTFoazF1S1loSkJRNnU0WE92NFNPd0RocUtTalBnSXV5WEd0QmNjYXJRc1RUa2ltbkRTMWFSV3BITDF5ODRqdjJtaExtRHU3OTlSZzYxQ1pwMlpQOTZqeFBGUTBsYS1UdTFuaGFjemdaTmk4MTV6bHpDWnlzakZWRGRYWXVxelJ3eE1R?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Smart Glasses: What They Are, How They Work & What's Next](https://www.allaboutvision.com/eyewear/specialty/smart-glasses/) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Snap Specs review: Nobody needs these AR glasses \| The Verge](https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses) | reachable (200) | research_news_review, report_card_evidence |
-| normal | needs_editorial_verification | direct | [TechFirst Leaders、Android XR対応スマートグラス「XREAL AURA」向けARアクションゲーム『Spatial Slash!』をGoogle Playで無料配信開始 - 朝日新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nYVg4WXVVc2xpUzFZcnF3cEpsWkFBYkk3NnkyMjM4dWtuYkZuUFlDVVd3SVg1ZkF5TWJYZ1VmUnRkWW5CZzBmcUNCMjdZTnhxdm51azJBMlhGNUk?oc=5) | reachable (200) | research_news_review |
 
 ## Meaning of states
 
