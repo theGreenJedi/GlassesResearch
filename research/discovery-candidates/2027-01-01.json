@@ -1,39 +1,43 @@
 {
   "schema": 3,
-  "discovered_utc": "2027-01-01T11:25:49.060298+00:00",
+  "discovered_utc": "2027-01-01T17:13:32.283619+00:00",
   "candidate_count": 81,
-  "classifier_irrelevant_count": 50,
+  "classifier_irrelevant_count": 46,
   "precision_rejected_count": 0,
   "channel_counts": {
-    "adjacent": 31,
-    "broad_web": 30,
-    "developer": 20
+    "adjacent": 33,
+    "broad_web": 36,
+    "developer": 12,
+    "retail": 1
   },
   "relationship_counts": {
-    "direct": 0,
+    "direct": 2,
     "enabling": 0,
-    "adjacent": 31,
+    "adjacent": 33,
     "speculative": 0,
-    "irrelevant": 50
+    "irrelevant": 46
   },
   "type_counts": {
-    "model": 3,
-    "video": 1,
-    "news": 35,
-    "research": 11,
-    "tool": 29,
-    "sdk": 21,
-    "retail": 6,
+    "model": 5,
+    "review": 3,
+    "video": 8,
+    "news": 42,
+    "research": 2,
+    "tool": 25,
+    "sdk": 12,
+    "retail": 1,
     "teardown": 1,
-    "community": 4
+    "community": 10
   },
   "routing_counts": {
-    "adjacent_radar": 31,
+    "adjacent_radar": 33,
+    "community_evidence_review": 4,
     "deep_research": 1,
-    "model_catalog_review": 1,
-    "reject_noise": 50,
-    "research_news_review": 31,
-    "retail_rebrand_review": 6
+    "development_hacking": 3,
+    "model_catalog_review": 2,
+    "reject_noise": 46,
+    "report_card_evidence": 4,
+    "research_news_review": 35
   },
   "policy": {
     "collection": "high recall across ordinary search surfaces",
@@ -47,17 +51,153 @@
   "collector_errors": [],
   "candidates": [
     {
-      "id": "a78977be4013b9bb",
-      "title": "Escape from Tarkov: How to Unlock End of the Line Map",
-      "url": "https://www.playerauctions.com/escape-from-tarkov-guide/tips-tricks/how-to-unlock-end-of-the-line-map/",
-      "summary": "This unlocks End of the Line in the location-selection screen, allowing you to launch directly into the bunker without using the Woods transit. The Tunnel map is an optional objective during Invitation, but it's important if you want to enter the location directly.",
+      "id": "c407a60a4368db5d",
+      "title": "2027 AI glasses buyer's guide: research-based comparison",
+      "url": "https://cybernews.com/vr-ar/best-ai-glasses/",
+      "summary": "Choose the best AI glasses for your needs. We compare them by features, visual quality, AI integration, smart benefits, comfort, and pricing.",
+      "discovery_channel": "broad_web+retail",
+      "query": "AI glasses; best smart glasses; AI glasses site:targetoptical.com; AI glasses site:visionexpress.com",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [
+        "research"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "research"
+      ],
+      "primary_type": "research",
+      "routing_targets": [
+        "research_news_review",
+        "deep_research"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: ai glasses",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f5d59fdb588409c5",
+      "title": "I found the best smart glasses of the year (after testing dozens)",
+      "url": "https://mashable.com/tech/best-smart-glasses",
+      "summary": "I've tested the best smart glasses from Meta, Xreal, Viture, Even Realities, and more brands. These are the ones I'd actually buy.",
+      "discovery_channel": "broad_web",
+      "query": "best smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "direct",
+      "content_types": [
+        "review"
+      ],
+      "primary_type": "review",
+      "routing_targets": [
+        "research_news_review",
+        "report_card_evidence"
+      ],
+      "triage_priority": "normal",
+      "publication_eligible": true,
+      "publication_gate_reason": "explicit smart-glasses/eyewear signals: even realities, smart glasses, viture, xreal",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f0439b97214fc310",
+      "title": "E*TRADE Review 2026: A Beginner-Friendly Broker That ... - NerdWallet",
+      "url": "https://www.nerdwallet.com/investing/reviews/etrade",
+      "summary": "NerdWallet's brokerage experts review E*TRADE, an online broker popular for its easy-to-navigate website and robust trading platforms and mobile app.",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "review"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "review",
+        "tool"
+      ],
+      "primary_type": "review",
+      "routing_targets": [
+        "research_news_review",
+        "report_card_evidence",
+        "development_hacking",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3c293c600b6c1384",
+      "title": "Soo Locks - All You SHOULD Know Before Going (2026 Reviews)",
+      "url": "https://www.tripadvisor.com/Attraction_Review-g42684-d483530-Reviews-Soo_Locks-Sault_Ste_Marie_Upper_Peninsula_Michigan.html",
+      "summary": "Soo Locks, a set of commercial shipping locks in Sault Ste. Marie, Michigan, sits on the St. Marys River and connects Lake Superior with the lower Great Lakes. Operated by the U.S. Army Corps of Engineers as part of the St. Marys Falls Canal, the locks date to 1855 and were designated a National Historic Landmark in 1966. Two main U.S. chambers, the Poe Lock rebuilt to 1,200 feet and the ...",
       "discovery_channel": "adjacent",
       "query": "electrochromic eyeglass lenses",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 2,
       "keyword_hits": [
-        "launch"
+        "shipping"
+      ],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "model",
+        "review"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review",
+        "report_card_evidence",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "af7b9e37070babc6",
+      "title": "The Soo Locks in WWII - Michigan Technological University",
+      "url": "https://ss.sites.mtu.edu/mhugl/2016/10/16/3629/",
+      "summary": "The Soo Locks are a major shipping channel located in Sault Sainte Marie, Michigan; connecting Lake Superior to Lake Huron through the St. Marys River. They were constructed as a way to deal with the roughly 21ft drop between the two bodies of water.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 2,
+      "keyword_hits": [
+        "shipping"
       ],
       "status": "candidate",
       "disposition": "collected",
@@ -81,18 +221,16 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "a14278397ced12db",
-      "title": "NRP | Nasdaq Dorsey Wright",
-      "url": "https://dorseywright.nasdaq.com/chart/performance/symbol/NRP",
-      "summary": "Nasdaq Dorsey Wright is a registered investment advisory firm with more than 30 years of expertise is technical analysis, specifically focusing on the steadfast relationship between supply and demand in the markets. Our research and tools help our clients see through the day-to-day clutter of market movements while providing a clear understanding of where market strength lies at all times ...",
+      "id": "d6e213e368c2dc51",
+      "title": "14 Things You Didn't Know About the Soo Locks - Travel Mi",
+      "url": "https://www.travel-mi.com/Soo-Locks.html",
+      "summary": "Thanks to the innovative Soo Locks in Sault Ste Marie Michigan, freighters over 1,000 feet in length can traverse freely along the St. Marys River all the way from Duluth, Minnesota outward into the Atlantic Ocean and beyond!",
       "discovery_channel": "adjacent",
-      "query": "wearable AI interface",
+      "query": "electrochromic eyeglass lenses",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
-      "materiality_score": 2,
-      "keyword_hits": [
-        "research"
-      ],
+      "materiality_score": 1,
+      "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
       "evidence_class": "secondary",
@@ -101,12 +239,11 @@
       "attribution_required": false,
       "relationship": "adjacent",
       "content_types": [
-        "research"
+        "news"
       ],
-      "primary_type": "research",
+      "primary_type": "news",
       "routing_targets": [
         "research_news_review",
-        "deep_research",
         "adjacent_radar"
       ],
       "triage_priority": "low",
@@ -115,12 +252,170 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "8ac2530ef4611360",
-      "title": "Buy and Sell in Adrian, Michigan | Facebook Marketplace",
-      "url": "https://www.facebook.com/marketplace/109650172386256/",
-      "summary": "Shop electronics, cars, furniture, clothing, and more for sale in Adrian on Facebook Marketplace. Find great deals from local sellers or list your items...",
+      "id": "2e9053d56acf71f3",
+      "title": "AdSense for YouTube - YouTube Help - Google Help",
+      "url": "https://support.google.com/youtube/answer/11602441?hl=en",
+      "summary": "Get started with AdSense for YouTube Remember, you get paid your YouTube earnings through your AdSense for YouTube account. Follow the steps below to get started with AdSense for YouTube. Set up an account First, set up an AdSense for YouTube account in YouTube Studio if you don’t already have one. We’ve created a detailed set of instructions and also address some common issues with ...",
       "discovery_channel": "adjacent",
-      "query": "near-eye display optics",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "video"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "research_news_review",
+        "report_card_evidence",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5a455888ed2f0776",
+      "title": "American Family Insurance - Brad Tagliapietra in Fond Du Lac , WI",
+      "url": "https://www.yellowpages.com/Fond-Du-Lac-WI/mip/American-Family-Insurance-Brad-Tagliapietra-512425835",
+      "summary": "As your local American Family Insurance agent, I'm dedicated to helping you protect your dreams. My team and I are residents of your community, so we understand the importance of building strong partnerships with our friends and neighbors.",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "research_news_review",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "7886a738322fd7d1",
+      "title": "Brad Tagliapietra - -- | LinkedIn",
+      "url": "https://www.linkedin.com/in/brad-tagliapietra-ba505923",
+      "summary": "As the owner of The Brad Tagliapietra Agency, I have built my insurance agency on high standards so that we’re there when you need us, and we earn your business for life. Want to walk through...",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "cd301989f7c86e98",
+      "title": "Brad Tagliapietra - American Family Insurance",
+      "url": "https://www.amfam.com/agents/wisconsin/fond-du-lac/brad-tagliapietra",
+      "summary": "Brad Tagliapietra is the local American Family Insurance agent in FOND DU LAC. Reach out to Brad Tagliapietra to see how we can help you with life, home, car insurance and more today.",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ba84a9796212d088",
+      "title": "Brad Tagliapietra - American Family Insurance",
+      "url": "https://www.yelp.com/biz/brad-tagliapietra-american-family-insurance-fond-du-lac",
+      "summary": "I'm dedicated to helping you protect your dreams. My team and I are residents of your community, so we understand the importance of building strong partnerships with our friends and neighbors.…… Yelp users haven’t asked any questions yet about Brad Tagliapietra - American Family Insurance.",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "research_news_review",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "176623cb1ad7019f",
+      "title": "Brad Tagliapietra - American Family Insurance Agent - Fond Du Lac, WI",
+      "url": "https://www.facebook.com/BradTagliapietraAgency/",
+      "summary": "Here at the Brad Tagliapietra Agency, this day hits close to home. We're so incredibly grateful for all Veterans, especially the heroes within our own families and our amazing neighbors here in Fond du Lac and Ripon.",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -133,38 +428,6 @@
       "attribution_required": true,
       "relationship": "adjacent",
       "content_types": [
-        "retail"
-      ],
-      "primary_type": "retail",
-      "routing_targets": [
-        "research_news_review",
-        "retail_rebrand_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "e1fa53d2ba128aee",
-      "title": "Cities Near Me - Adrian, Michigan | Travelmath",
-      "url": "https://www.travelmath.com/cities-near/Adrian,+MI",
-      "summary": "Find the top 15 cities, towns, and suburbs near Adrian, MI, like Sylvania and Maumee, and explore the surrounding area for a day trip.",
-      "discovery_channel": "adjacent",
-      "query": "near-eye display optics",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
         "news"
       ],
       "primary_type": "news",
@@ -178,260 +441,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "2d1639e4f5bdf221",
-      "title": "Cities Nearby Adrian, Michigan, United States",
-      "url": "https://www.thecitiesnow.com/united_states/michigan/adrian",
-      "summary": "Find five hundred cities near Adrian, Michigan, United States from closest to farthest by distance. Distances from Adrian to nearby cities are shown in miles, kilometers (km) and nautical miles (nm).",
-      "discovery_channel": "adjacent",
-      "query": "near-eye display optics",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "45235b2116e06010",
-      "title": "End of the Line - The Official Escape from Tarkov Wiki",
-      "url": "https://escapefromtarkov.fandom.com/wiki/End_of_the_Line",
-      "summary": "To supply the bunker with power, an experimental nuclear reactor was built back in Soviet times. Access to it is currently sealed. This location can initially only be entered through transiting from Woods after unlocking it in the quest The Guiding Hand - In Beast's Skin.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "3f99d6ae9ec3b3ae",
-      "title": "End of the Line map: extracts, keys and bosses · TarkovWiki",
-      "url": "https://tarkovwiki.com/maps/end-of-the-line",
-      "summary": "End of the Line map for Escape from Tarkov: 2 extracts, 1 key and its door, player spawns, quest spots and where Povodyr spawns. 45 minute raids, 4-8 players.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "3abbaac47c0663b3",
-      "title": "End of the Line map: how to get in, boss and keys | Norvinsk",
-      "url": "https://norvinsk.net/maps/end-of-the-line/",
-      "summary": "End of the Line, the bunker map added with Tarkov's Season 2: how to unlock it, raid length, the boss Povodyr and his Followers, and the keys known so far.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "27b13d1f7a71d4c2",
-      "title": "Escape from Tarkov The Guiding Hand: Full Questline Guide",
-      "url": "https://tposegaming.com/tarkov-the-guiding-hand-guide/",
-      "summary": "The Guiding Hand is a questline from Jaeger in Escape from Tarkov that unlocks access to End of the Line, the underground bunker introduced in patch 1.4.0.0 on December 26. It starts with the disappearance of a group of men and then you have trials from Povodyr, Tarkov’s new Cultist boss. You’ll need to clear a few tasks before you can reach his bunker, though not all of them lock you into ...",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "2895815ec2008a4a",
-      "title": "How to Get to End of the Line in Tarkov: All 7 Quests",
-      "url": "https://cixgaming.com/articles/tarkov-end-of-the-line-unlock/",
-      "summary": "Tarkov’s new bunker map opens only after a line of quests from Jaeger. This guide shows every spot on the way, how to get the three knives, where the bunker door is and how to leave alive.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "f3229c05a936c3ff",
-      "title": "Natural Resource (NRP) Stock Price - CoinGlass",
-      "url": "https://www.coinglass.com/stocks/NRP",
-      "summary": "Natural Resource (NRP) stock price today: $135.70, up 7.32% as of Dec 31, 2026. Live chart, pre-market and after-hours quotes, short interest and money flow.",
-      "discovery_channel": "adjacent",
-      "query": "wearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "retail"
-      ],
-      "primary_type": "retail",
-      "routing_targets": [
-        "research_news_review",
-        "retail_rebrand_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "517baae1f7221482",
-      "title": "Natural Resource Partners (NRP) Stock Price, Chart & News",
-      "url": "https://stockanalysis.com/stocks/nrp/",
-      "summary": "A detailed overview of Natural Resource Partners L.P. (NRP) stock, including real-time price, chart, key statistics, news, and more.",
-      "discovery_channel": "adjacent",
-      "query": "wearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "retail"
-      ],
-      "primary_type": "retail",
-      "routing_targets": [
-        "research_news_review",
-        "retail_rebrand_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "1346ff8656b08294",
-      "title": "Natural Resource Partners L.P. (NRP) - Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/NRP/",
-      "summary": "Find the latest Natural Resource Partners L.P. (NRP) stock quote, history, news and other vital information to help you with your stock trading and investing.",
+      "id": "9482378255a7680d",
+      "title": "Brad Tagliapietra American Family Insurance",
+      "url": "https://brad-tagliapietra-american-family-insurance.wheree.com/",
+      "summary": "Brad Tagliapietra American Family Insurance offers a range of insurance services, including auto, home, renters, and business insurance. They focus on providing personalized coverage options to meet client needs.",
       "discovery_channel": "adjacent",
       "query": "wearable AI interface",
       "source": "Bing web RSS",
@@ -459,10 +472,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "fa4682ccbac38e47",
-      "title": "Natural Resource Partners L.P. (NRP) - Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/NRP/key-statistics/",
-      "summary": "Find out all the key statistics for Natural Resource Partners L.P. (NRP), including valuation measures, fiscal year financial statistics, trading record, share statistics and more.",
+      "id": "d3024f1911951c18",
+      "title": "Brad Tagliapietra American Family Insurance - Chamber of Commerce",
+      "url": "https://www.chamberofcommerce.com/business-directory/wisconsin/fond-du-lac/insurance-agency/2004205962-brad-tagliapietra-american-family-insurance",
+      "summary": "Brad Tagliapietra American Family Insurance located at 518 W Scott St, Fond Du Lac, WI 54937 - reviews, ratings, hours, phone number, directions, and more.",
       "discovery_channel": "adjacent",
       "query": "wearable AI interface",
       "source": "Bing web RSS",
@@ -490,10 +503,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "e9ed039159cf5d1e",
-      "title": "Natural Resource Partners LP Limited Partnership (NRP ... - Nasdaq",
-      "url": "https://www.nasdaq.com/market-activity/stocks/nrp/advanced-charting",
-      "summary": "Natural Resource Partners LP Limited Partnership (NRP) interactive stock charts, quotes, and comparrisons for US and global markets. No one knows the market like Nasdaq.",
+      "id": "a3ace6c695696dc4",
+      "title": "Brad Tagliapietra American Family Insurance - Chamber of Commerce",
+      "url": "https://www.chamberofcommerce.com/business-directory/wisconsin/ripon/insurance-agency/9814809-brad-tagliapietra-american-family-insurance",
+      "summary": "Brad Tagliapietra American Family Insurance located at 120 Watson St, Ripon, WI 54971 - reviews, ratings, hours, phone number, directions, and more.",
       "discovery_channel": "adjacent",
       "query": "wearable AI interface",
       "source": "Bing web RSS",
@@ -521,12 +534,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "3542d6e1d12f0440",
-      "title": "Natural Resource Partners LP Limited Partnership (NRP) - Nasdaq",
-      "url": "https://www.nasdaq.com/market-activity/stocks/nrp",
-      "summary": "Discover real-time Natural Resource Partners LP Limited Partnership (NRP) stock prices, quotes, historical data, news, and Insights for informed trading and investment decisions. Stay ahead with ...",
+      "id": "7c4c89ab8254b5ee",
+      "title": "E*TRADE",
+      "url": "https://patrd.etrade.com/etx/trdclt",
+      "summary": "Access your E*TRADE account to manage investments, trade stocks, and explore financial resources securely.",
       "discovery_channel": "adjacent",
-      "query": "wearable AI interface",
+      "query": "wearable eye tracking",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -552,108 +565,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "c9007146524210ec",
-      "title": "Natural Resource Partners | NRP - Stock Price | Live Quote | Historical ...",
-      "url": "https://tradingeconomics.com/nrp:us",
-      "summary": "Natural Resource Partners stock price, live market quote, shares value, historical data, intraday chart, earnings per share and news.",
+      "id": "383ecb71cf743120",
+      "title": "E*TRADE",
+      "url": "https://express.etrade.com/etx/rtao/ma/account-category",
+      "summary": "Open a new investing, retirement, or bank account with E*TRADE.",
       "discovery_channel": "adjacent",
-      "query": "wearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "retail"
-      ],
-      "primary_type": "retail",
-      "routing_targets": [
-        "research_news_review",
-        "retail_rebrand_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "55311872ee9f7d43",
-      "title": "NRP - | Stock Price & Latest News | Reuters",
-      "url": "https://www.reuters.com/markets/companies/NRP/all-listings/",
-      "summary": "Delayed quote as of Dec 29, 2026 2:29 PM UTC",
-      "discovery_channel": "adjacent",
-      "query": "wearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "retail"
-      ],
-      "primary_type": "retail",
-      "routing_targets": [
-        "research_news_review",
-        "retail_rebrand_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "062e47caa94adbc5",
-      "title": "NRP Stock Price | Natural Resource Partners L.P. Stock Quote (U.S ...",
-      "url": "https://www.marketwatch.com/investing/stock/nrp",
-      "summary": "NRP | Complete Natural Resource Partners L.P. stock news by MarketWatch. View real-time stock prices and stock quotes for a full financial overview.",
-      "discovery_channel": "adjacent",
-      "query": "wearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "retail"
-      ],
-      "primary_type": "retail",
-      "routing_targets": [
-        "research_news_review",
-        "retail_rebrand_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "f27c8796a95a2417",
-      "title": "Tarkov End of the Line Guide: Extracts, Povodyr & Loot",
-      "url": "https://tposegaming.com/tarkov-end-of-the-line/",
-      "summary": "End of the Line is Tarkov’s NODE-3 bunker, added in Season 2: UNTAR Control, unlocked at the end of the Guiding Hand questline. Your first trip starts on Woods during Invitation. Once End of the Line is unlocked on your location screen, a Tunnel map lets you enter directly.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
+      "query": "wearable eye tracking",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -679,12 +596,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "22f25ccf58a1bbd2",
-      "title": "Tarkov End of the Line: How to Unlock the Map - leprestore.com",
-      "url": "https://leprestore.com/guides/eft/tarkov-end-of-the-line/",
-      "summary": "You cannot pick End of the Line from the map screen at the start. The wiki says it can only be entered after you unlock it through the questline that begins with The Guiding Hand – Failed Retreat.",
+      "id": "5fd5adfcf5a17576",
+      "title": "E*Trade - Sitelet",
+      "url": "https://corpserviceshome.etrade.com/etx/sitelet/olen/OLENEsppLogin",
+      "summary": "Log on to your E*TRADE Securities and E*TRADE Bank accounts and manage your online trading and online banking. Find out more about online stock trading, buying, and selling, as well as high-yield online banking.",
       "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
+      "query": "wearable eye tracking",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -710,12 +627,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "882fc32b0b2250cc",
-      "title": "Tarkov End of the Line: Unlock & Extracts | iBoost",
-      "url": "https://iboostgaming.com/content-hub/escape-from-tarkov/tarkov-end-of-the-line-guide/",
-      "summary": "How to unlock End of the Line in Escape from Tarkov: all The Guiding Hand tasks, the entrance on Woods, the Tunnel map and every extract in the bunker.",
+      "id": "f2524957e973d8b5",
+      "title": "E*Trade Financial Secure MFT System - Login",
+      "url": "https://mft1.etrade.com/webclient/Login.xhtml",
+      "summary": "Securely log in to E*Trade Financial's secure MFT system for managing your financial accounts and transactions.",
       "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
+      "query": "wearable eye tracking",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -741,12 +658,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "a8c073bf58028421",
-      "title": "Tarkov End of the Line: Unlock the Map, Tasks, Boss",
-      "url": "https://outputlag.com/guides/tarkov-end-of-the-line/",
-      "summary": "You unlock End of the Line through The Guiding Hand, a Jaeger task line. It starts once you have Jaeger at Loyalty Level 2 and have used the port intercom on Shoreline in the Tour chapter.",
+      "id": "987580967f80ceac",
+      "title": "E*TRADE | Investing, Trading & Retirement",
+      "url": "http://etrade.com/",
+      "summary": "E*TRADE reserves the right to change the offer terms or terminate the offer at any time without notice. Diversification does not ensure profit or protect against loss in declining markets. Offer valid for E*TRADE clients opening one new eligible brokerage (non-retirement) account and funded within 60 days of account opening with $1,000 or more.",
       "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
+      "query": "wearable eye tracking",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -772,12 +689,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "22a7a38398a6b3e8",
-      "title": "Virgo Career Horoscope - Astrology Answers",
-      "url": "https://www.astrologyanswers.com/horoscopes/virgo-career-horoscope/",
-      "summary": "Read your free online Virgo career horoscope for today to improve your work life, financial situation, and career path using astrology.",
+      "id": "3c49ad68aebb54d7",
+      "title": "E-TRADE - Stock, Options, and Futures Trades",
+      "url": "https://www.etrade.com/global.html",
+      "summary": "Enter your user ID and password to sign in.",
       "discovery_channel": "adjacent",
-      "query": "wearable gesture control interface",
+      "query": "wearable eye tracking",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -803,12 +720,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "01b61dda89120b1d",
-      "title": "Virgo Daily Horoscope - Astrology Answers",
-      "url": "https://www.astrologyanswers.com/horoscopes/virgo-daily-horoscope/",
-      "summary": "Read your free online Virgo daily horoscope for today! Use these expert astrology predictions and discover what your daily horoscope has in store.",
+      "id": "29b3561eb3221784",
+      "title": "Forgot Password - Google Account Recovery",
+      "url": "https://support.google.com/accounts/community-guide/381262272/forgot-password-google-account-recovery?hl=en",
+      "summary": "You will first need to prove that you own the account. In most cases, Google will send verification codes to both your registered recovery phone and your registered recovery email, so you need a recovery phone number and a separate, different recovery email already registered in your account and kept up to date, and you need access to both.",
       "discovery_channel": "adjacent",
-      "query": "wearable gesture control interface",
+      "query": "wearable haptics interface",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -821,435 +738,430 @@
       "attribution_required": false,
       "relationship": "adjacent",
       "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "f1c823db4d62e21d",
-      "title": "Virgo Daily Horoscope: Tomorrow - Astrology Answers",
-      "url": "https://www.astrologyanswers.com/horoscopes/virgo-daily-horoscope/tomorrow/",
-      "summary": "Read your free online Virgo daily horoscope for tomorrow! Use these expert astrology predictions and discover what your daily horoscope has in store.",
-      "discovery_channel": "adjacent",
-      "query": "wearable gesture control interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "df08e3afc4770c66",
-      "title": "Virgo Love Horoscope: Tomorrow - Astrology Answers",
-      "url": "https://www.astrologyanswers.com/horoscopes/virgo-love-horoscope/tomorrow/",
-      "summary": "Read your free online Virgo love horoscope for tomorrow! Use these expert astrology predictions to improve relationships and your love life.",
-      "discovery_channel": "adjacent",
-      "query": "wearable gesture control interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "721df1c54eadc3df",
-      "title": "Virgo Money Horoscope - Astrology Answers",
-      "url": "https://www.astrologyanswers.com/horoscopes/virgo-money-horoscope/",
-      "summary": "Read your free online Virgo money horoscope for today to improve your financial situation and attract abundance using astrology's predictions.",
-      "discovery_channel": "adjacent",
-      "query": "wearable gesture control interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "b419a04093be0511",
-      "title": "Virgo Money Horoscope: Tomorrow - Astrology Answers",
-      "url": "https://www.astrologyanswers.com/horoscopes/virgo-money-horoscope/tomorrow/",
-      "summary": "Read your free online Virgo money horoscope for tomorrow to improve your financial situation and attract abundance using astrology's predictions.",
-      "discovery_channel": "adjacent",
-      "query": "wearable gesture control interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "e103476bddfa62f2",
-      "title": "Virgo Sex Horoscope - Astrology Answers",
-      "url": "https://www.astrologyanswers.com/horoscopes/virgo-sex-horoscope/",
-      "summary": "Read your free online Virgo sex horoscope to improve your sex life today! Find out what astrology can predict for your sex life and romantic life now.",
-      "discovery_channel": "adjacent",
-      "query": "wearable gesture control interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "a649d8c52aa294b4",
-      "title": "Virgo Weekly Horoscope - Astrology Answers",
-      "url": "https://www.astrologyanswers.com/horoscopes/virgo-weekly-horoscope/",
-      "summary": "Read your free online Virgo weekly horoscope for the best astrology insights from our expert astrologers! What will this week bring for you, Virgo?",
-      "discovery_channel": "adjacent",
-      "query": "wearable gesture control interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "bcc5f17b290e1d02",
-      "title": "Explosion at Russian nuclear arms research center kills 5 | AP News",
-      "url": "https://apnews.com/article/russia-nuclear-deaths-d0cea32447d316c4ee474f552e3dbb7b",
-      "summary": "MOSCOW (AP) — An explosion and fire killed five people at Russia’s main nuclear weapons research center in the secretive city of Sarov, authorities said Friday, adding that the accident occurred at a shop making conventional weapons and released no radiation.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 4,
-      "keyword_hits": [
-        "released",
-        "research"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "model",
-        "research"
-      ],
-      "primary_type": "model",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "225fc403359cc193",
-      "title": "JSON in SQL Server: OPENJSON, FOR JSON, and JSON Type",
-      "url": "https://sqldba.blog/json-in-sql-server-openjson-for-json-and-the-native-json-type/",
-      "summary": "A genuinely variable, sparse, or externally-defined schema (a third-party API payload you store as-received, an audit/event log where the shape varies by event type) is the legitimate case for JSON.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 4,
-      "keyword_hits": [
-        "api"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "6d86c8bdcc0cdcd4",
-      "title": "5 Killed In Incident At Russia's Nuclear Research Center In Sarov",
-      "url": "https://www.rferl.org/a/deadly-incident-nuclear-research-center-sarov-russia/33913260.html",
-      "summary": "At least five people have been killed in an incident at one of the production facilities of Russia's nuclear research center in Sarov, according to Russian authorities.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "research"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "research"
-      ],
-      "primary_type": "research",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "b80f91b2afdadcd8",
-      "title": "5 workers killed in fire at Russian nuclear weapons research center",
-      "url": "https://abcnews.com/International/5-workers-killed-fire-russian-nuclear-weapons-research/story?id=138658368",
-      "summary": "LONDON -- Russian authorities say five workers were killed in a fire during a \"serious\" incident at the country's key nuclear weapons research center, but have said it poses no risk to the public.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "research"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "research"
-      ],
-      "primary_type": "research",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "51d2008314d3988b",
-      "title": "Calendar of Events - Ottawa County Fair",
-      "url": "https://www.ottawacountyfair.org/calendar",
-      "summary": "Check out the fairgrounds calendar of events! Call us to book your event or party as we have rental facilities available!",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "model",
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "model",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "a5f38de4005720c7",
-      "title": "Calendar | Ottawa County, OH",
-      "url": "https://www.co.ottawa.oh.us/371/Calendar",
-      "summary": "Access calendars to view upcoming events.",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "4ca55137a04da9cb",
-      "title": "Community Event Calendar | Ottawa County, MI",
-      "url": "https://www.miottawa.org/event-calendar/",
-      "summary": "Licensed massage therapist Lilly Lathers visits Ottawa County Veterans Services each week to offer free massages to local veterans. Call 616-393-8387 to schedule your appointment. Join fellow writers for guided journaling and creative expression.",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk",
         "community"
       ],
-      "primary_type": "tool",
+      "primary_type": "community",
       "routing_targets": [
-        "reject_noise"
+        "research_news_review",
+        "community_evidence_review",
+        "adjacent_radar"
       ],
       "triage_priority": "low",
       "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "4d4978425ae20904",
-      "title": "Convert a String to JSON with SQL Server Queries",
-      "url": "https://www.mssqltips.com/sqlservertip/8043/convert-a-string-to-json-with-sql-server-queries/",
-      "summary": "In this article, we look at various ways to generate JSON formatted data for SQL Server queries using FOR JSON option.",
+      "id": "6e309a858e6cca29",
+      "title": "Insurance Agents in Fond Du Lac, Wisconsin - American Family Insurance",
+      "url": "https://www.amfam.com/agents/wisconsin/fond-du-lac",
+      "summary": "Get a quote, earn discounts and more. Defend your home and belongings with homeowners insurance. Safeguard what matters most, including what you take on the go. Wisconsin requires drivers to have liability insurance. Protect your vehicles, passengers, and other drivers.",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "13edb946c01eddca",
+      "title": "Log on to E*TRADE",
+      "url": "https://us.etrade.com/e/t/user/login",
+      "summary": "Use security code info_outline Go To:",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "935273641b087e87",
+      "title": "Log On to E*TRADE | E*TRADE FINANCIAL",
+      "url": "https://corpserviceshome.etrade.com/e/t/cspuser/login_csp?vanity=csc",
+      "summary": "Log on to your E*TRADE Securities and E*TRADE Bank accounts and manage your online trading and online banking. Find out more about online stock trading, buying, and selling, as well as high-yield online banking.",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "87658809f97f57d7",
+      "title": "Manage your addresses in your Google Account",
+      "url": "https://support.google.com/accounts/answer/13380972?hl=en&co=GENIE.Platform%3DDesktop",
+      "summary": "Learn more about the different types of addresses in your Google Account and how to manage them. Home & work addresses To personalize your experience across Google products, set a home and work",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "tool"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "research_news_review",
+        "development_hacking",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "619453da215ff854",
+      "title": "Sault Ste Marie Michigan Visitors Bureau, UP Michigan Lodging, Hotels ...",
+      "url": "https://saultstemarie.com/",
+      "summary": "It is a diverse waterfront community with a wealth of things to see and do, including year-round recreational activities, historical sites, the world-famous Soo Locks, Tahquamenon Falls, spectacular lighthouses, and pristine natural environments.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "research_news_review",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "095cdb1db0a1d29d",
+      "title": "Sault Ste. Marie, Michigan - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sault_Ste._Marie,_Michigan",
+      "summary": "The locks share a name (usually shortened and anglicized as Soo) with the two cities named Sault Ste. Marie, in Ontario and in Michigan, on either side of the St. Marys River.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "bc5d1e6417f2383a",
+      "title": "Set up Google Pay for Business",
+      "url": "https://support.google.com/pay/business/answer/7530745?hl=en",
+      "summary": "To accept payments through Google Pay, provide information about your business and integrate your technical platform. Use this implementation guide to set up Google Pay:",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "tool"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "research_news_review",
+        "development_hacking",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b407a17021d998d1",
+      "title": "Soo Locks - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Soo_Locks",
+      "summary": "The locks share a name (usually shortened and anglicized as Soo) with the two cities named Sault Ste. Marie, in Ontario and in Michigan, located on either side of the St. Marys River.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "0697d11437090d34",
+      "title": "Soo Locks > Great Lakes and Ohio River Division > Projects",
+      "url": "https://www.lrd.usace.army.mil/Missions/Projects/Article/3641904/soo-locks/",
+      "summary": "The Soo Locks at Sault Ste. Marie, Michigan are among the busiest lock systems in the world. Operated and maintained by U. S. Army Corps of Engineers, Detroit District.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3d934c972696b8b5",
+      "title": "Soo Locks: Discover Hidden Marvels | Michigan",
+      "url": "https://www.michigan.org/article/trip-idea/things-you-may-not-know-about-soo-locks",
+      "summary": "Unlock the secrets of Soo Locks. Explore hidden marvels and fascinating facts about this engineering wonder in Sault Ste. Marie, Michigan.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "39daf5c21a692b4d",
+      "title": "Tagliapietra Brad in Fond Du Lac, WI - The Real Yellow Pages",
+      "url": "https://www.yellowpages.com/fond-du-lac-wi/tagliapietra-brad",
+      "summary": "Find 71 listings related to Tagliapietra Brad in Fond Du Lac on YP.com. See reviews, photos, directions, phone numbers and more for Tagliapietra Brad locations in Fond Du Lac, WI.",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "86e5f5539aad29b2",
+      "title": "The Soo Locks, Sault Ste Marie",
+      "url": "https://saultstemarie.com/attractions/soo-locks/",
+      "summary": "The Soo Locks, located on the St. Marys River, allow freighters to navigate between Lake Superior and the lower Great Lakes, the St. Lawrence Seaway, and international markets.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f07c3cb46dbcf0b0",
+      "title": "Visit — Soo Locks Visitors Center Association",
+      "url": "https://www.soolocks.org/visit",
+      "summary": "Round out your visit to the locks by experiencing all of what Sault Ste. Marie has to offer! With many options for attractions, shopping, and dining, you’re sure to find something to enjoy.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "01e1609d140098a2",
+      "title": "'free porn movies' Search - XNXX.COM",
+      "url": "https://www.xnxx.com/search/free%20porn%20movies",
+      "summary": "Similar searches chunky amateur amateur bbw lingerie porn movies huge tit hardcore free porn movies with theams sex movies porn free movies free sex movies free lesbian porn movies curvy big tits homemade free black porn movies chubby big tits homemade free porno movie curvy saggy tits free porn mature free adult porn movies amateurbig tits ...",
       "discovery_channel": "developer",
       "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
@@ -1277,12 +1189,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "20991b3f06e2df74",
-      "title": "Event Calendar - Ottawa County Parks Homepage",
-      "url": "https://miottawacountyweb.myvscloud.com/webtrac/web/search.html?module=Event",
-      "summary": "Event Calendar Search Results Previous Year Previous Month Today Next Month Next Year",
+      "id": "ef5d8ba63e6eddf4",
+      "title": "'free porno' Search - XNXX.COM",
+      "url": "https://www.xnxx.com/search/free%20porno",
+      "summary": "Language Content Straight Watch Long Porn Videos for FREE Search Best Of Hits Tags Pictures Live Cams Sex Stories Forum Pornstars Dating AI Girlfriend Games Upload",
       "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
+      "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 3,
@@ -1295,73 +1207,12 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "36a93a7ec9629380",
-      "title": "Events - Ottawa County",
-      "url": "https://www.canr.msu.edu/ottawa/events",
-      "summary": "December 14, 2026 – December 13, 2027 Zoom. Are you ready to leave for college or be out on your own? Join us monthly on zoom to learn real life skills to help you successfully transition to living independently. January 4, 2027 9:00AM – 10:30AM Zoom.",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "bb265bfac0875f03",
-      "title": "Events - Ottawa County",
-      "url": "https://www.chooseottawacounty.com/calendar/",
-      "summary": "You’ll never be without something fun to do in Ottawa County. Our events are a great way to get involved in the community, meet new people, and experience all that our county has to offer.",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
+        "video",
         "tool",
         "sdk",
         "community"
       ],
-      "primary_type": "tool",
+      "primary_type": "video",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1371,12 +1222,45 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "50d0c9a03e4b0f7c",
-      "title": "Events - Ottawa County Board of Developmental Disabilities",
-      "url": "https://ocbdd.org/calendar/",
-      "summary": "HOME Basketball vs. Lucas County Lightening at the Red Horse Gymnasium in Camp Perry ...",
+      "id": "b9e68be9d17cfc1f",
+      "title": "'free sex' Search - XNXX.COM",
+      "url": "https://www.xnxx.com/search/free%20sex",
+      "summary": "Language Content Straight Watch Long Porn Videos for FREE Search Best Of Hits Tags Pictures Live Cams Sex Stories Forum Pornstars Dating AI Girlfriend Games Upload",
       "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
+      "query": "ActiveLook API BLE",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video",
+        "tool",
+        "sdk",
+        "community"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f04c0861a034b5f8",
+      "title": "'free' Search - XNXX.COM",
+      "url": "https://www.xnxx.com/search/free",
+      "summary": "XNXX.COM 'free' Search, free sex videos Three big cocks to please Lea Magic beautiful girl with big natural tits. 31.8k 87% 1min 29sec - 1080p",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 3,
@@ -1402,12 +1286,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "0057ca4abaa94583",
-      "title": "Events | Ottawa County, MI",
-      "url": "https://www.miottawa.org/events/",
-      "summary": "Ottawa County offices, courthouses, park nature education center, environmental sustainability centers, and other public facilities will be closed on December 24 and 25, and January 1. Find services online.",
+      "id": "08a872cf1820b4c9",
+      "title": "'free-porn' Search - XNXX.COM",
+      "url": "https://www.xnxx.com/search/free-porn",
+      "summary": "Similar searches free porn cum free porn movies stepmother creampie shared wives black porn stepdaughter homemade ebony big dick free hot milf porn stormy daniels free porn virgin hardcore doggystyle free porno free black porn stepmom tiny asians black chubby mature sucking freeporn free porn free free porn mature threesome lesbian lovemaking ...",
       "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
+      "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 3,
@@ -1433,18 +1317,16 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "3692b26dd02f2954",
-      "title": "Explosion Kills 5 at Top Nuclear Research Facility in Nizhny Novgorod",
-      "url": "https://www.themoscowtimes.com/2026/12/04/explosion-kills-5-at-top-nuclear-research-facility-in-nizhny-novgorod-a812449",
-      "summary": "At least five workers were killed in an ammunition explosion and fire at a major nuclear research center in Russia’s Nizhny Novgorod region on Friday, officials said, though no threat to...",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
+      "id": "c672c78daaab380a",
+      "title": "'freeporn' Search - XNXX.COM",
+      "url": "https://www.xnxx.com/search/freeporn",
+      "summary": "XNXX.COM 'freeporn' Search, free sex videos Similar searches free porn video free porno gorgeous babe office black porn xxxvideo porn lesbian having sex with a stepmother and scissoring each other like crazy full movie sexvideos pussy undefined dirty talk during sex sagy tits free video hardcore big black cock big pussy black cock lift up skirt and fuck free porn big dick black threesome ...",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 3,
-      "keyword_hits": [
-        "research"
-      ],
+      "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
       "evidence_class": "secondary",
@@ -1453,9 +1335,11 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "research"
+        "video",
+        "tool",
+        "sdk"
       ],
-      "primary_type": "research",
+      "primary_type": "video",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1465,74 +1349,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "8d0ee090b18298dc",
-      "title": "Five dead at Russian nuclear arms research facility after ammunition ...",
-      "url": "https://www.reuters.com/world/russian-nuclear-research-centre-reports-serious-incident-says-there-is-no-risk-2026-12-04/",
-      "summary": "Five staff at a Russian nuclear-weapons research centre were killed after a powder charge at a manufacturing facility for conventional ammunition spontaneously detonated and started a fire,...",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "research"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "research"
-      ],
-      "primary_type": "research",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "e2eb5a0c27373512",
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "url": "https://www.bbc.com/news/articles/c8zx9325q13eo",
-      "summary": "Five people have been killed in an explosion at a nuclear research centre in the central Russian town of Sarov, local officials have said. They insisted there was no cause for concern after the...",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "research"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "research"
-      ],
-      "primary_type": "research",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "220d5800e144b509",
-      "title": "Five killed in fire at Russian nuclear research centre",
-      "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
-      "summary": "In the summer of 2019, five scientists from the Sarov centre were killed in what Rosatom said was an accident during a rocket test on a sea platform off northern Russia. The ⁠rocket blew up...",
+      "id": "abf84cd861fd6a27",
+      "title": "Area Museums, Parks, and Historic Sites - Bradford Public Library",
+      "url": "https://bradfordvtlibrary.org/area-museums/",
+      "summary": "Learn about Vermont’s exciting past in our museum, heritage exhibits, and library! Or make new discoveries for your research project, family or community history with our programs, educational offerings, and books.",
       "discovery_channel": "broad_web",
       "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
@@ -1550,7 +1370,8 @@
       "relationship": "irrelevant",
       "content_types": [
         "research",
-        "tool"
+        "tool",
+        "community"
       ],
       "primary_type": "research",
       "routing_targets": [
@@ -1562,18 +1383,48 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "58054200d27205c2",
-      "title": "Five killed in incident at secretive Russian nuclear facility",
-      "url": "https://www.cnn.com/2026/12/04/world/video/russian-nuclear-facility-killed-dead",
-      "summary": "Five people have been killed after a fire broke out at a key Russian nuclear research facility, local officials reported Friday.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
+      "id": "aff4127ac6f9b073",
+      "title": "Free Shemale Porn, Sex, Tube Videos, XXX Pics - XNXX.COM",
+      "url": "https://www.xnxx.com/trans",
+      "summary": "XNXX delivers free Shemale sex movies and fast free porn videos (tube porn). Now 10 million+ sex vids available for free! Featuring hot, sexy trannies in xxx rated porn clips.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 3,
-      "keyword_hits": [
-        "research"
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model",
+        "tool",
+        "sdk"
       ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b2898f1f7d1f6e30",
+      "title": "Memphis Grizzlies Scores, Stats and Highlights - ESPN",
+      "url": "https://www.espn.com/nba/team/_/name/mem/memphis-grizzlies",
+      "summary": "Visit ESPN for Memphis Grizzlies live scores, video highlights, and latest news. Find standings and the full 2026-27 season schedule.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
       "evidence_class": "secondary",
@@ -1583,7 +1434,8 @@
       "relationship": "irrelevant",
       "content_types": [
         "video",
-        "research"
+        "tool",
+        "sdk"
       ],
       "primary_type": "video",
       "routing_targets": [
@@ -1595,12 +1447,44 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "9bbf97859f035995",
-      "title": "How do I keep FOR JSON PATH from escaping query results?",
-      "url": "https://stackoverflow.com/questions/45927168/how-do-i-keep-for-json-path-from-escaping-query-results",
-      "summary": "The StuffArray object is exactly what I want all of my objects to look like - pure JSON without anything escaped. However, when I begin to put my SELECT syntax inside of my CASE statements, my results begin to be quoted, as shown by the QuotedStuffArray object.",
+      "id": "35f73a244dd1090a",
+      "title": "NBA on ESPN - Scores, Stats and Highlights",
+      "url": "https://africa.espn.com/nba/",
+      "summary": "Visit ESPN for NBA live scores, video highlights and latest news. Stream games on ESPN and play Fantasy Basketball.",
       "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video",
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5664959bee9f6cb1",
+      "title": "NBA Player Stat Leaders, 2026-27 Regular Season - ESPN",
+      "url": "https://africa.espn.com/nba/stats",
+      "summary": "The 2026-27 NBA Regular Season Player stat leaders on ESPN. Includes stat leaders in every category from points and assists to rebounds and blocks.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 3,
@@ -1614,956 +1498,1065 @@
       "relationship": "irrelevant",
       "content_types": [
         "tool",
-        "sdk",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f64f853e34b1fd12",
+      "title": "Pacers 138-110 Heat (Dec 7, 2026) Box Score - ESPN",
+      "url": "https://www.espn.com/nba/boxscore/_/gameId/401937103",
+      "summary": "Box score for the Indiana Pacers vs. Miami Heat NBA game from December 7, 2026 on ESPN. Includes all points, rebounds and steals stats.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "0d0ed2ad5f55c830",
+      "title": "Portland Trail Blazers Scores, Stats and Highlights - ESPN",
+      "url": "https://www.espn.com/nba/team/_/name/por/portland-trail-blazers",
+      "summary": "Visit ESPN for Portland Trail Blazers live scores, video highlights, and latest news. Find standings and the full 2026-27 season schedule.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video",
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "07debd0a862c8281",
+      "title": "1 Jan Minutes - Bradford Public Library",
+      "url": "https://bradfordvtlibrary.org/wp-content/uploads/2023/09/1-Jan-Minutes-1.pdf",
+      "summary": "Bradford Public Library Bradford, VT 05033 DRAFT Board of Trustees Monthly Meeting Minutes DATE: January 12, 2023",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "32fb2b5f67809aea",
+      "title": "10,000+ Free Geometric Mandala & Mandala Images - Pixabay",
+      "url": "https://pixabay.com/images/search/geometric%20mandala/",
+      "summary": "18,385 Free images of Geometric Mandala Geometric mandala images for free download. Browse or use the filters to find your next picture for your project.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1ce5567018df377d",
+      "title": "100,000+ Free Nature Mandala & Nature Images - Pixabay",
+      "url": "https://pixabay.com/images/search/nature%20mandala/",
+      "summary": "105,938 Free images of Nature Mandala Browse nature mandala images and find your perfect picture. Free HD download.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f46e23f796d0ade5",
+      "title": "20,572+ Free Mandala Background 4K & HD Stock Videos",
+      "url": "https://pixabay.com/videos/search/mandala%20background/",
+      "summary": "20,572+ Free Mandala Background 4K & HD Stock Videos Mandala background and mandala HD videos. Find the perfect clip for your project.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "867f40feaa7959e5",
+      "title": "40,000+ Free Colorful Mandalas & Mandala Images - Pixabay",
+      "url": "https://pixabay.com/images/search/colorful%20mandalas/",
+      "summary": "40,244 Free images of Colorful Mandalas Find your perfect colorful mandalas image. Free pictures to download and use in your next project.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "df9878834b0c1e7b",
+      "title": "40,000+ Free Mandala Art & Mandala Images - Pixabay",
+      "url": "https://pixabay.com/images/search/mandala%20art/",
+      "summary": "44,193 Free images of Mandala Art Find an image of mandala art to use in your next project. Free mandala art photos for download.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "dc379b4dedc2720d",
+      "title": "50,000+ Free Mandala Pattern & Mandala Images - Pixabay",
+      "url": "https://pixabay.com/images/search/mandala%20pattern/",
+      "summary": "51,160 Free images of Mandala Pattern Find your perfect mandala pattern image. Free pictures to download and use in your next project.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c3a3f13da3ff0131",
+      "title": "70,000+ Free Mandala Background & Mandala Images - Pixabay",
+      "url": "https://pixabay.com/images/search/mandala%20background/",
+      "summary": "73,952 Free images of Mandala Background Mandala background and mandala high resolution images. Find your perfect picture for your project.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "52e86f1ddd251c79",
+      "title": "[SOLVED] - ntoskrnl.exe High Disk Usage | Tom's Hardware Forum",
+      "url": "https://forums.tomshardware.com/threads/ntoskrnl-exe-high-disk-usage.3524772/",
+      "summary": "My laptop runs for a short while (~30 minutes) after booting without much of a problem, but shortly after begins running hard and its fan goes into overdrive when I'm watching a video, I open a file (anything), etc. When I check task manager, the \"disk\" usage is always at least above 95%. After...",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video",
+        "community"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "3fc99002a29d4dba",
+      "title": "About Us - Bradford Public Library",
+      "url": "https://bradfordvtlibrary.org/about-us/",
+      "summary": "History of the Bradford Public Library Bradford had its first known settlers in 1765 and was widely known as the home of the Morgan Horse and the Bradford Strawberry, and was often hailed as “Bradford, the Beautiful”. In 1796 Bradford gained the honor and distinction of being the first town in Vermont in which a library was chartered. In 1895 John L. Woods willed a sum of $15,000.00 to the ...",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "67cdfedea046e289",
+      "title": "Adult Programs - Bradford Public Library",
+      "url": "https://bradfordvtlibrary.org/adult-programs/",
+      "summary": "Activities for Adults and Families at Bradford Public Library Spanish Conversation Every Tuesday at 12:30pmAll levels of learners welcome! Poetry Circle meets the 1st Weds of each month at 3:30pm MahjongThursdays at 2pmLearn to play this exciting game of skill, strategy, & luck! BPL CREATE’SAdult crafting 1st Thursday of each month 6pm",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "d62b09b8d5b57a5b",
+      "title": "Board of Trustees - Bradford Public Library",
+      "url": "https://bradfordvtlibrary.org/board-of-trustees/",
+      "summary": "Library Board of Trustees Angela Conrad-Schlager (Board Chair)Laura Lornitzo (Treasurer)Elaina Vitale (Secretary)Jill BaronSean FlemingWill GiblinArvid JohnsonBrad JohnstonJohn MarshallDavid SammataroDenise ShannonDorothy UnklesTony Brainerd (trustee Emeritus)Larry Coffin (trustee Emeritus)Bud Haas (trustee Emeritus)",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5a6521312c61213b",
+      "title": "Bradford Public Library Programs",
+      "url": "https://bradfordvtlibrary.org/bradford-public-library-programs/",
+      "summary": "Hours: Tues: 9am-2pm, Wed: 12-5pm, Thurs: 12-8pm, Fri: 10am-5pm, Sat: 9am-12pm",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "38860afd744302dd",
+      "title": "BSOD's because of ntoskrnl.exe : r/techsupport - Reddit",
+      "url": "https://www.reddit.com/r/techsupport/comments/19935ri/bsods_because_of_ntoskrnlexe/",
+      "summary": "To me it just looks like RAM from the dump files. Because you have already replaced the RAM, the next suspect is the CPU. The memory controller is in the CPU and when this fails it just looks like RAM. Zen 2 CPUs (The architecture of your CPU) also has a quirk where a faulty CPU will almost always look like RAM. If anything is overclocked or undervolted, remove it. Check the BIOS' overclocking ...",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b8cc4bcbedecec48",
+      "title": "Calendar - Bradford Public Library",
+      "url": "https://bradfordvtlibrary.org/calendar/",
+      "summary": "Calendar of Events",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5bbd3d299acf942c",
+      "title": "Colorful Mandala Designs: Free Stock Photos & Art Images",
+      "url": "https://pixabay.com/images/search/mandala/",
+      "summary": "Discover stunning and colorful mandala designs and art images for your creative projects. Browse our stock photos and find your perfect mandala design.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "903e04e1701b3a5c",
+      "title": "Contact Bradford Public Library - Bradford Public Library",
+      "url": "https://bradfordvtlibrary.org/contact-bradford-public-library/",
+      "summary": "Contact Us Bradford Public Library21 S Main StBradford, VT 05033802.222.4536Email Us Librarian@bradfordvtlibrary.org Interlibrary Loan: Email BPLILL4536@gmail.com",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "eb34313bc82f5e02",
+      "title": "Fox Valley Volkswagen of Crystal Lake | New & Used VW Dealership ...",
+      "url": "https://www.vwofcrystallake.com/",
+      "summary": "When you choose to shop at Fox Valley Volkswagen Crystal Lake, you can expect to find a diverse array of models, ranging from sturdy Volkswagen SUVs to sleek sedans and more, making it easy to find what you need in this legendary inventory.",
+      "discovery_channel": "broad_web",
+      "query": "Volkswagen Smart Glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "c4e9d1e61d600084",
+      "title": "Free Mandala Patterns Vector Art - Download 10,259+ Mandala ... - Pixabay",
+      "url": "https://pixabay.com/vectors/search/mandala%20patterns/",
+      "summary": "10,259+ Free Mandala Patterns Vector Images Find your perfect mandala patterns vector stock image. Free vector art to download and use in your next project.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b3bbef0e998db4b4",
+      "title": "Free Mandala Vector Art - Download 2,042+ Mandala Icons ... - Pixabay",
+      "url": "https://pixabay.com/vectors/search/mandala/",
+      "summary": "2,042+ Free Mandala Vector Images Mandala and decorative vector images. Find the perfect vector art for your project.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "65dbe29eb7efd266",
+      "title": "Home - Bradford Public Library",
+      "url": "https://bradfordvtlibrary.org/",
+      "summary": "Welcome to Bradford Public Library Library MissionThe Bradford Public Library is committed to supporting and enhancing learning, creativity,and opportunities for personal growth and community connections with reliable information andresources, and the support necessary to navigate those resources in a safe and welcoming environment. News from BPL: Forest site Register your puzzle team: FULL ...",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "community"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "26d5587af4827c0b",
+      "title": "How do i fix this ntoskrnl.exe error - Microsoft Q&A",
+      "url": "https://learn.microsoft.com/en-us/answers/questions/5903061/how-do-i-fix-this-ntoskrnl-exe-error",
+      "summary": "ntoskrnl.exe is the Windows kernel. When it appears in a blue screen (BSOD) message, it usually means a driver, hardware, or system file problem is causing Windows to crash, not that ntoskrnl.exe itself is bad.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "da93b1f9b023e4fb",
+      "title": "How to Fix ntoskrnl.exe High CPU Usage or BSOD in Windows 11/10",
+      "url": "https://helpdeskgeek.com/why-ntoskrnl-exe-causes-high-cpu-and-how-to-fix-it/",
+      "summary": "Fix ntoskrnl.exe high CPU usage or BSOD errors in Windows 11 and 10. Check drivers, memory, system files, malware, and startup apps to find the real cause.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5290e91486f483c5",
+      "title": "Movie Release Calendar 2027: Upcoming Movies by Date | Moviefone",
+      "url": "https://www.moviefone.com/movies/upcoming-movie-releases/",
+      "summary": "Every upcoming movie release over the next 12 months, by date: coming to theaters, coming to streaming, and what's next.",
+      "discovery_channel": "broad_web",
+      "query": "upcoming smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "2924d85b60cda920",
+      "title": "New Lenox, IL | Official Website",
+      "url": "https://www.newlenox.net/",
+      "summary": "Village of New Lenox Launches Teen Advisory Board Teens ages 16–18 are invited to help shape future events, activities, and programs in New Lenox! Read on...",
+      "discovery_channel": "broad_web",
+      "query": "new smart glasses 2026",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5402aeea9c7c7db2",
+      "title": "ntoskrnl.exe - Microsoft Q&A",
+      "url": "https://learn.microsoft.com/en-us/answers/questions/6100352/ntoskrnl-exe",
+      "summary": "ntoskrnl.exe is a legitimate, essential Windows kernel component—not a new application—and it should not be stopped, renamed, or deleted. Microsoft documents that Windows executive components responsible for memory, process, thread, input/output, and configuration management are contained in Ntoskrnl.exe. 1",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a3a36c75d2db47a7",
+      "title": "ntoskrnl.exe - Wikipedia",
+      "url": "https://en.m.wikipedia.org/wiki/Ntoskrnl",
+      "summary": "ntoskrnl.exe (short for \" Windows NT operating system kernel executable \"), also known as the kernel image, is an executable file that contains the kernel and executive layers of the Microsoft Windows NT kernel, and is responsible for hardware abstraction, process handling, and memory management. In addition to the kernel and executive layers, it contains the cache manager, security reference ...",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "a5fd4bb41534a481",
+      "title": "ntoskrnl.exe BSoD Error on Windows [Fast Fix] - MSPoweruser",
+      "url": "https://mspoweruser.com/ntoskrnl-exe/",
+      "summary": "ntoskrnl.exe is the filename for the Windows NT operating system kernel. This is associated with the system RAM and is responsible for the abstraction of hardware, process, and memory management.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ae685f75611a0433",
+      "title": "ntoskrnl.exe High CPU or Disk Usage on Windows 10/11 [Solved]",
+      "url": "https://www.drivereasy.com/knowledge/system-ntoskrnl-exe-high-memory-or-cpu-usage-in-windows-10/",
+      "summary": "Solved system ntoskrnl.exe high CPU and Memory usage sometimes could be over 50% in task manager in four easy and effecitve ways on Windows 10.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "deafac399da09962",
+      "title": "NTOSKRNL.exe high CPU, Memory & Disk in Windows 11",
+      "url": "https://www.thewindowsclub.com/ntoskrnl-exe-high-cpu-disksage",
+      "summary": "The NTOSKRNL.exe file is a kernel image responsible for various system-based processes, including hardware virtualization, Process Management, and Memory Management. Among these, it is also ...",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4608ee366b1756f9",
+      "title": "Services - Bradford Public Library",
+      "url": "https://bradfordvtlibrary.org/services/",
+      "summary": "Vermont Parks / Museum Passes – Free and reduced admission to many Vermont attractions are available at the library. Check out the following passes as you would any book or other library item.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model",
+        "tool"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "d6c5092058ac456a",
+      "title": "Used Vehicles For Sale | Fox Valley Volkswagen of St. Charles",
+      "url": "https://www.foxvalleyvw.com/used-vehicles/",
+      "summary": "Browse our inventory of quality pre-owned vehicles for sale at Fox Valley Volkswagen of St. Charles. Learn more about the benefits of buying a used vehicle.",
+      "discovery_channel": "broad_web",
+      "query": "Volkswagen Smart Glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e38be3670f096dce",
+      "title": "What Is Ntoskrnl.exe? Why \"System\" Eats CPU and Gets Blamed for Crashes ...",
+      "url": "https://www.neatnettricks.com/ntoskrnl-exe/",
+      "summary": "Ntoskrnl.exe is the Windows kernel, shown as System in Task Manager. It is a genuine Microsoft file and you can’t remove it. Start with a Restart (not Shut down). If System stays high on CPU, find out which driver is busy inside it. If you had a crash, note the stop code and what changed on the PC just before it.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
         "teardown"
       ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "5e87a6a4d2885e65",
-      "title": "JSON Data Extract from SQL Server 2025",
-      "url": "https://www.mssqltips.com/sqlservertip/11536/json-data-extraction-from-sql-server/",
-      "summary": "The goal of this document is to provide an overview of working with JSON in SQL Server 2025 using T-SQL. We will go over the following scenarios: get any dataset as JSON, query native JSON, and finally convert JSON to XML.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "e50cd8805f36b7c8",
-      "title": "JSON Path Expressions - SQL Server | Microsoft Learn",
-      "url": "https://learn.microsoft.com/en-us/sql/relational-databases/json/json-path-expressions-sql-server?view=sql-server-ver17",
-      "summary": "Learn how to use JSON Path expressions to reference the properties of JSON objects.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "5d183bac8ba90b8e",
-      "title": "JSON_QUERY (Transact-SQL) - SQL Server | Microsoft Learn",
-      "url": "https://learn.microsoft.com/en-us/sql/t-sql/functions/json-query-transact-sql?view=sql-server-ver17",
-      "summary": "If you're returning results with FOR JSON, and you're including data that's already in JSON format (in a column or as the result of an expression), wrap the JSON data with JSON_QUERY without the path parameter.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "52dcd9e70719f825",
-      "title": "Ottawa County Events This Week — Updated Daily | BaseLocal",
-      "url": "https://baselocal.com/mi/ottawa-county/events/",
-      "summary": "64 things happening in Ottawa County, MI this week — concerts, markets, festivals, and free events, checked every morning by our local editors.",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "516693adb597a06b",
-      "title": "Russian officials say fire at nuclear research facility kills 5, media ...",
-      "url": "https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/",
-      "summary": "Five people were killed in an incident at a secretive Russian nuclear research facility east of Moscow, emergency services said Friday.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "research"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "research"
-      ],
-      "primary_type": "research",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "87dea40ee150fe57",
-      "title": "Sarov: five killed in incident at Russian nuclear research facility ...",
-      "url": "https://www.cnn.com/2026/12/04/europe/fatalities-research-institute-russian-nuclear-center-intl",
-      "summary": "Five people have been killed after a fire broke out at a key Russian nuclear research facility, local officials reported Friday.",
-      "discovery_channel": "broad_web",
-      "query": "Everysight Maverick AI Kickstarter",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [
-        "research"
-      ],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "research"
-      ],
-      "primary_type": "research",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "1f0b644826507ca7",
-      "title": "Shaping Query Results as JSON With FOR JSON PATH - SQL Authority with ...",
-      "url": "https://blog.sqlauthority.com/2020/06/13/shaping-query-results-as-json-with-for-json-path/",
-      "summary": "Use FOR JSON PATH to express the contract clearly and return a complete scalar document when that suits the client. Preserve the distinction between a valid JSON string, the correct document shape, and a successful client read.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "710a9c52de28efb7",
-      "title": "sql server - FOR JSON PATH in CASE statement - Stack Overflow",
-      "url": "https://stackoverflow.com/questions/72407983/for-json-path-in-case-statement",
-      "summary": "When I use a variable (or a field from a table) in a case statement with \"FOR JSON PATH\", the JSON provided is not well formed. Ex: But if I put this, it's works: Any idea on the reason for this behavior? How can I fix this in the first scenario? The JSON is escaped.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "4819bae036fcde9b",
-      "title": "sql server - Why does JSON_QUERY within CASE statement fail to remove ...",
-      "url": "https://dba.stackexchange.com/questions/238186/why-does-json-query-within-case-statement-fail-to-remove-escape-characters",
-      "summary": "It would seem that json_query fails to remove escape characters for the double quote character (\") if the function is being applied within a case statement. Example code below.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "6cee069cbcbb8f24",
-      "title": "SQL Server JSON_QUERY(): Extract JSON Objects and Arrays",
-      "url": "https://www.sqliz.com/sqlserver-ref/json-query/",
-      "summary": "SQL Server treats ordinary text as a string when producing FOR JSON output. Wrap text that already contains a JSON object or array with JSON_QUERY () so that FOR JSON includes it as a JSON fragment instead of escaping it as a quoted string:",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "5364dab015be5d60",
-      "title": "Upcoming Events - Go Ottawa",
-      "url": "https://www.go-ottawa.com/upcoming-events",
-      "summary": "Go Ottawa sees downtown Ottawa as a thriving hub of activity that connects to the Blanchard River and provides residents and visitors with entertainment and recreation opportunities. See what upcoming events are happening in Ottawa!",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "9b8365e5e0c0b0cb",
-      "title": "2026 Football Schedule - Duke University",
-      "url": "https://goduke.com/sports/football/schedule",
-      "summary": "Football vs #14 Arizona Story Boxscore Football at #8 Wake Forest Winston-Salem, N.C. Story Boxscore",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "e01fa7bd7dc03393",
-      "title": "Download LinkedIn (free) for Android, APK, iOS and Web App | Gizmodo",
-      "url": "https://gizmodo.com/download/linkedin",
-      "summary": "Build a profile with your experience, skills, and education, and download the free app on Android and iOS.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "c776070fa4624d5d",
-      "title": "Download the LinkedIn app",
-      "url": "https://members.linkedin.com/en-gb/download-the-linkedin-app",
-      "summary": "No matter what ‘on the go’ means for you, with the LinkedIn app, opportunity is never out of reach. You can search and apply for jobs, catch up on the latest news or keep in touch with friends...",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "b5f35f66a5a7fcb6",
-      "title": "Download the LinkedIn mobile app",
-      "url": "https://www.linkedin.com/help/linkedin/answer/a9320057",
-      "summary": "Open the App Store on your iOS device. Type LinkedIn in the search bar and tap Search. Tap the Get next to the LinkedIn mobile app and follow the on-screen instructions to install the app.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "c816d4c00166cdfb",
-      "title": "Download the LinkedIn mobile app | Learning Help",
-      "url": "https://www.linkedin.com/help/learning/answer/a515748/downloading-the-linkedin-mobile-app?lang=en-US",
-      "summary": "Open the App Store on your iOS device. Type LinkedIn in the search bar and tap Search. Tap the Get next to the LinkedIn mobile app and follow the on-screen instructions to install the app.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "7613b82d650d5c86",
-      "title": "Duke Blue Devils 2026 Football Schedule",
-      "url": "https://footballschedule.info/college-football/duke-blue-devils/2026-schedule/",
-      "summary": "1 game is on ABC, CBS, FOX or NBC and 0 are streaming-first (ESPN+, Peacock and similar). 2 of the 12 games with a set kickoff start at 7 PM ET or later. The regular season ends at Wake Forest on Saturday, November 28. Duke football quick answers When does Duke play next? Duke has no more regular-season games on the 2026 schedule.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "f24910316c0fe56c",
-      "title": "Duke Blue Devils 2026 Regular Season NCAAF Schedule - ESPN",
-      "url": "https://www.espn.com/college-football/team/schedule/_/id/150/duke-blue-devils",
-      "summary": "ESPN has the full 2026 Duke Blue Devils Regular Season NCAAF schedule. Includes game times, TV listings and ticket information for all Blue Devils games.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "3126f8a9653514a3",
-      "title": "Duke Blue Devils 2026 Schedule | Dates, TV & Scores | CFB HQ",
-      "url": "https://www.profootballnetwork.com/cfb-hq/teams/duke-blue-devils/schedule",
-      "summary": "Duke Blue Devils full schedule with game results, scores, and upcoming matchups for the ACC.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "c41a4f36a1cfcaf6",
-      "title": "Duke Blue Devils Schedule 2026-27 - CBS Sports",
-      "url": "https://www.cbssports.com/college-football/teams/duke/duke-blue-devils/schedule/",
-      "summary": "View the Duke Blue Devils schedule for the 2026 College Football season. Find game opponents, dates and times, results and more.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "9a063900289154bf",
-      "title": "Duke Blue Devils Schedule | NCAA Football | theScore",
-      "url": "https://www.thescore.com/ncaaf/teams/202-duke-blue-devils/schedule",
-      "summary": "Full season schedule for the Duke Blue Devils NCAA Football team on theScore.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "995e1506f3ff4c33",
-      "title": "Duke Football Schedule 2026: Games, Dates & Results",
-      "url": "https://cfbvibes.com/teams/duke/schedule/2026/",
-      "summary": "2026 Duke Blue Devils Football Schedule Complete Duke football schedule: all 13 games with opponents, dates, kickoff times, TV, scores and results.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "51e0717d03ce747d",
-      "title": "Duke Football Schedule 2026: Scores, TV and Results",
-      "url": "https://collegefootballcharts.com/teams/duke/schedule",
-      "summary": "Duke's 2026 football schedule: every game with date, kickoff time, TV and the result. Duke's 2026 regular season is over.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "0adfa6703ce42b78",
-      "title": "Duke Football Schedules & Future Opponents | FBSchedules",
-      "url": "https://fbschedules.com/ncaa/duke/",
-      "summary": "Note: Future schedules and opponents are tentative and subject to change.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "2cacf1f0a9c38205",
-      "title": "Duke Schedule 2026: Next Game, TV and Calendar",
-      "url": "https://www.sportscal.io/team/football/duke",
-      "summary": "The next NCAA Football schedule hasn't dropped in our data yet. Subscribe to Duke now and every game appears on your calendar automatically the moment the official schedule goes live — no re-downloading, no manual imports.",
-      "discovery_channel": "broad_web",
-      "query": "Xiaodu AI glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "8b0dec619f0a65ba",
-      "title": "Get the LinkedIn app",
-      "url": "https://members.linkedin.com/apps",
-      "summary": "Make the most of LinkedIn with our suite of mobile apps. We'll help you search for jobs, get your daily professional news, build your skills and much more.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "9dd00495ce82026b",
-      "title": "LinkedIn for iPad for iOS - Free download and software reviews - CNET ...",
-      "url": "https://download.cnet.com/linkedin-for-ipad/3000-12941_4-75708469.html",
-      "summary": "LinkedIn for iPad doesn't have all the features you'd find on the business-oriented networking Web site, but a nice layout and new integration with your calendar make it a worthy download.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "170b9d401ab16ad4",
-      "title": "LinkedIn for iPhone - Download - Softonic",
-      "url": "https://linkedin.en.softonic.com/iphone",
-      "summary": "LinkedIn for iPhone, free and safe download. LinkedIn latest version: Grow your career with this application. LinkedIn is a freemium social and commun.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "0ec259b0a98c9a27",
-      "title": "LinkedIn Learning - App Store",
-      "url": "https://apps.apple.com/us/app/linkedin-learning/id1084807225",
-      "summary": "Download LinkedIn Learning by LinkedIn Corporation on the App Store. See screenshots, ratings and reviews, user tips, and more apps like LinkedIn Learning.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "09d3033cbc2e9391",
-      "title": "LinkedIn: Community & Network - App Store",
-      "url": "https://apps.apple.com/us/app/linkedin-community-network/id288429040",
-      "summary": "Download LinkedIn: Community & Network by LinkedIn Corporation on the App Store. See screenshots, ratings and reviews, user tips, and more apps like LinkedIn:…",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "community"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "86b7b068f3f277c7",
-      "title": "‎LinkedIn Corporation - App Store",
-      "url": "https://apps.apple.com/us/developer/linkedin-corporation/id288429043",
-      "summary": "Download apps by LinkedIn Corporation, including LinkedIn: Community & Network, LinkedIn Learning, LinkedIn Sales Navigator, and many more.",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk",
-        "community"
-      ],
-      "primary_type": "tool",
+      "primary_type": "teardown",
       "routing_targets": [
         "reject_noise"
       ],
