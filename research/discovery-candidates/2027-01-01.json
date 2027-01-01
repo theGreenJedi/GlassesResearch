@@ -1,38 +1,42 @@
 {
   "schema": 3,
-  "discovered_utc": "2027-01-01T20:02:17.021287+00:00",
-  "candidate_count": 57,
-  "classifier_irrelevant_count": 33,
+  "discovered_utc": "2027-01-01T22:48:10.230471+00:00",
+  "candidate_count": 82,
+  "classifier_irrelevant_count": 45,
   "precision_rejected_count": 0,
   "channel_counts": {
-    "adjacent": 21,
-    "broad_web": 25,
-    "developer": 11
+    "adjacent": 37,
+    "broad_web": 32,
+    "developer": 13
   },
   "relationship_counts": {
-    "direct": 3,
+    "direct": 0,
     "enabling": 0,
-    "adjacent": 21,
+    "adjacent": 37,
     "speculative": 0,
-    "irrelevant": 33
+    "irrelevant": 45
   },
   "type_counts": {
-    "model": 1,
-    "review": 1,
-    "news": 38,
-    "tool": 12,
-    "sdk": 11,
-    "optics": 1,
-    "retail": 2,
-    "community": 9
+    "model": 8,
+    "review": 2,
+    "video": 6,
+    "news": 46,
+    "tool": 13,
+    "sdk": 15,
+    "policy": 1,
+    "retail": 4,
+    "teardown": 1,
+    "community": 3
   },
   "routing_counts": {
-    "adjacent_radar": 21,
-    "development_hacking": 1,
-    "reject_noise": 33,
-    "research_news_review": 24,
-    "research_optics": 1,
-    "retail_rebrand_review": 2
+    "adjacent_radar": 37,
+    "community_evidence_review": 2,
+    "development_hacking": 2,
+    "model_catalog_review": 4,
+    "reject_noise": 45,
+    "report_card_evidence": 7,
+    "research_news_review": 37,
+    "retail_rebrand_review": 1
   },
   "policy": {
     "collection": "high recall across ordinary search surfaces",
@@ -46,17 +50,17 @@
   "collector_errors": [],
   "candidates": [
     {
-      "id": "538169341a67e0fd",
-      "title": "Best prescription smart glasses in 2027 - Cybernews",
-      "url": "https://cybernews.com/vr-ar/best-prescription-smart-glasses/",
-      "summary": "Learn all about the top-rated models of prescription smart glasses in 2027. Get expert tips and buying advice to shop with confidence.",
-      "discovery_channel": "broad_web",
-      "query": "prescription smart glasses",
+      "id": "79cb726751917077",
+      "title": "Aftermarket Car Parts | Wheels, Tires, Suspension | Fitment Industries",
+      "url": "https://www.fitmentindustries.com/store/",
+      "summary": "Shop the largest collection of aftermarket car parts at Fitment Industries. Get free mounting, balancing, and shipping on all wheel and tire packages with financing available.",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
       "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
+      "source_lane": "adjacent_hci",
+      "materiality_score": 2,
       "keyword_hits": [
-        "prescription"
+        "shipping"
       ],
       "status": "candidate",
       "disposition": "collected",
@@ -64,85 +68,94 @@
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "direct",
+      "relationship": "adjacent",
       "content_types": [
-        "optics"
+        "model"
       ],
-      "primary_type": "optics",
+      "primary_type": "model",
       "routing_targets": [
         "research_news_review",
-        "research_optics"
+        "model_catalog_review",
+        "adjacent_radar"
       ],
-      "triage_priority": "normal",
-      "publication_eligible": true,
-      "publication_gate_reason": "explicit smart-glasses/eyewear signals: smart glasses",
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "b16f799373972c83",
-      "title": "Best AR Glasses 2027: Display Glasses Ranked and Priced | VR.org",
-      "url": "https://vr.org/ar-glasses",
-      "summary": "AR glasses overlay digital content on top of what you actually see, so you remain aware of your physical surroundings. AR glasses are usually lighter, often lack controllers, and prioritize all-day wearability over immersion.",
-      "discovery_channel": "broad_web",
-      "query": "AR glasses",
+      "id": "deb007edc719d096",
+      "title": "Executive Directors jobs in Wisconsin | December 2026 | The Chronicle ...",
+      "url": "https://jobs.chronicle.com/jobs/executive-directors/wisconsin/",
+      "summary": "Review & Apply for the latest Executive Directors jobs in Wisconsin. With New Jobs Added Daily, Your Job Search Is Incomplete Without The Chronicle of Higher Education Jobs so Apply Today!",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
       "source": "Bing web RSS",
-      "source_lane": "research_radar",
+      "source_lane": "adjacent_hci",
       "materiality_score": 2,
-      "keyword_hits": [],
+      "keyword_hits": [
+        "review"
+      ],
       "status": "candidate",
       "disposition": "collected",
       "evidence_class": "secondary",
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "direct",
+      "relationship": "adjacent",
       "content_types": [
-        "news"
+        "review"
       ],
-      "primary_type": "news",
+      "primary_type": "review",
       "routing_targets": [
-        "research_news_review"
+        "research_news_review",
+        "report_card_evidence",
+        "adjacent_radar"
       ],
-      "triage_priority": "normal",
-      "publication_eligible": true,
-      "publication_gate_reason": "explicit smart-glasses/eyewear signals: ar glasses, display glasses",
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "7390ea7d1cd75ecf",
-      "title": "Best Smart Glasses: Wait for Google - CNET",
-      "url": "https://www.cnet.com/tech/computing/best-smart-glasses/",
-      "summary": "Meta has a ton of smart glasses, and tethered display glasses from Viture and Xreal are impressive, too. Here’s a quick guide to help you sort through the options, but Google's on deck soon too.",
-      "discovery_channel": "broad_web",
-      "query": "best smart glasses",
+      "id": "5cb930bd6aafaa81",
+      "title": "Fitment Industries - Car Wheels, Tires, Suspension & More",
+      "url": "https://www.fitmentindustries.com/",
+      "summary": "Build your car at Fitment Industries! We offer an industry-best selection of car wheels, tires, accessories, and much more in stock now. Find what fits with financing and free shipping!",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
       "source": "Bing web RSS",
-      "source_lane": "research_radar",
+      "source_lane": "adjacent_hci",
       "materiality_score": 2,
-      "keyword_hits": [],
+      "keyword_hits": [
+        "shipping"
+      ],
       "status": "candidate",
       "disposition": "collected",
       "evidence_class": "secondary",
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "direct",
+      "relationship": "adjacent",
       "content_types": [
-        "news"
+        "model"
       ],
-      "primary_type": "news",
+      "primary_type": "model",
       "routing_targets": [
-        "research_news_review"
+        "research_news_review",
+        "model_catalog_review",
+        "adjacent_radar"
       ],
-      "triage_priority": "normal",
-      "publication_eligible": true,
-      "publication_gate_reason": "explicit smart-glasses/eyewear signals: display glasses, smart glasses, viture, xreal",
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "109ba4bf8d6f65f7",
-      "title": "AgDirect Equipment Loan Interest Rates",
-      "url": "https://www.agdirect.com/rates",
-      "summary": "See current interest rates for ag equipment from AgDirect, a leader in financing for new and used farm equipment. Enjoy attractive rates, flexible terms and more.",
+      "id": "4a440f45d2d72860",
+      "title": "17 Nonprofit executive director jobs in Wisconsin - Glassdoor",
+      "url": "https://www.glassdoor.com/Job/nonprofit-executive-director-jobs-SRCH_IS481_KO0,28.htm",
+      "summary": "Search Nonprofit executive director jobs in Wisconsin with company ratings & salaries. 17 open jobs for Nonprofit executive director in Wisconsin.",
       "discovery_channel": "adjacent",
       "query": "electrochromic eyeglass lenses",
       "source": "Bing web RSS",
@@ -170,12 +183,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "e3ded6569a0ed7ee",
-      "title": "AgDirect: Farm Equipment Financing",
-      "url": "https://www.agdirect.com/",
-      "summary": "AgDirect® is powered by Farm Credit – committed to serving agriculture and built from the ground up to finance ag equipment.",
+      "id": "4ec5a52bd4827da7",
+      "title": "About Us - KPBS Public Media",
+      "url": "https://www.kpbs.org/about-us/",
+      "summary": "The KPBS Mission KPBS is your NPR and PBS station. For over 60 years we have been right here in San Diego providing locally and nationally-produced news, entertainment, educational, and lifestyle ...",
       "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
+      "query": "wearable eye tracking",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -201,12 +214,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "78b98ca5b6c7bd86",
-      "title": "Apply - AgDirect",
-      "url": "https://www.agdirect.com/apply",
-      "summary": "Apply 24/7 and get competitive rates and ag-friendly terms for new and used equipment purchased from dealers, at auctions, online, and from private parties.",
+      "id": "33b7944313c51a57",
+      "title": "All Sections | KPBS Public Media",
+      "url": "https://www.kpbs.org/all-sections",
+      "summary": "KPBS Sitemap by alphabetical order. KPBS is a leading source in San Diego for trustworthy, in-depth information on breaking, local, and national news.",
       "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
+      "query": "wearable eye tracking",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -232,12 +245,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "564e3b6558d3496a",
-      "title": "Best Fine Dining Restaurants in Seattle, WA - Tripadvisor",
-      "url": "https://www.tripadvisor.com/Restaurants-g60878-zfp10954-Seattle_Washington.html",
-      "summary": "Best Fine Dining Restaurants in Seattle, Washington: Find Tripadvisor traveler reviews of THE BEST Seattle Fine Dining Restaurants and search by price, location, and more.",
+      "id": "28cc8f1b4aa4eae6",
+      "title": "Car Rental with Great Rates & Service | Enterprise Rent-A-Car",
+      "url": "https://www.enterprise.com/en/home.html",
+      "summary": "Enjoy easy booking with thousands of airport and city locations near you. Lock in great rates when you book a rental car with Enterprise.",
       "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
+      "query": "wearable gesture control interface",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -250,11 +263,137 @@
       "attribution_required": false,
       "relationship": "adjacent",
       "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4c72ef8e3aecd4d0",
+      "title": "Car Rental | Compact Cars, Family Car and More - Enterprise",
+      "url": "https://enterprise.mx/en",
+      "summary": "Rent a car in Mexico and anywhere in the world. Enjoy affordable rates with no gimmicks or fine print when you book your vehicle. Book here.",
+      "discovery_channel": "adjacent",
+      "query": "wearable gesture control interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "aecd2a23e894232f",
+      "title": "Car Wheels, Tires, Suspension Kits - Fitment Industries",
+      "url": "https://www.fitmentindustries.com/vehicles",
+      "summary": "Ready to start your dream car or SUV build? Start here and find your make - from there we'll help you find the best parts & accessories for it at Fitment Industries.",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "cb1a2699b9fafb09",
+      "title": "Contact Us | Enterprise Rent-A-Car",
+      "url": "https://www.enterprise.ca/en/help/contact.html",
+      "summary": "Enterprise Rent-A-Car US and worldwide customer service information. Get help with car rental reservations, buying a used car and more.",
+      "discovery_channel": "adjacent",
+      "query": "wearable gesture control interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "382e8df9dfd1e037",
+      "title": "Delivery Tracker | Amazon Pay",
+      "url": "https://developer.amazon.com/docs/amazon-pay-api-v2/delivery-tracker.html",
+      "summary": "Amazon Pay uses the Delivery Tracker object to inform the buyer on Alexa when shipments are out for delivery and when they are delivered. Note: If your publicKeyId does not have an environment prefix (does not begin with 'SANDBOX' or 'LIVE') follow these instructions instead. Supported operations:",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "sdk",
         "retail"
       ],
-      "primary_type": "retail",
+      "primary_type": "sdk",
       "routing_targets": [
         "research_news_review",
+        "development_hacking",
         "retail_rebrand_review",
         "adjacent_radar"
       ],
@@ -264,10 +403,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "9fcc668f109f0046",
-      "title": "Calculators - AgDirect",
-      "url": "https://www.agdirect.com/calculators",
-      "summary": "Check rates, quote payments and compare options with the equipment payment calculator.",
+      "id": "82a15ba742eb390b",
+      "title": "Executive Director Jobs in Wisconsin (3,000+ Open Roles) | LinkedIn",
+      "url": "https://www.linkedin.com/jobs/executive-director-jobs-wisconsin",
+      "summary": "Today’s top 3,000+ Executive Director jobs in Wisconsin. Leverage your professional network, and get hired. New Executive Director jobs added daily.",
       "discovery_channel": "adjacent",
       "query": "electrochromic eyeglass lenses",
       "source": "Bing web RSS",
@@ -295,72 +434,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "b4ebca677bfc7862",
-      "title": "Cities Near Me - Rancho Cucamonga, California | Travelmath",
-      "url": "https://www.travelmath.com/cities-near/Rancho+Cucamonga,+CA",
-      "summary": "Find the top 15 cities, towns, and suburbs near Rancho Cucamonga, CA, like Upland and Ontario, and explore the surrounding area for a day trip.",
-      "discovery_channel": "adjacent",
-      "query": "near-eye display optics",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "578c26491cd5fd90",
-      "title": "Cities Nearby Rancho Cucamonga, California, United States",
-      "url": "https://www.thecitiesnow.com/united_states/california/rancho_cucamonga",
-      "summary": "Find five hundred cities near Rancho Cucamonga, California, United States from closest to farthest by distance. Distances from Rancho Cucamonga to nearby cities are shown in miles, kilometers (km) and nautical miles (nm).",
-      "discovery_channel": "adjacent",
-      "query": "near-eye display optics",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "f19c3d397835f1a4",
-      "title": "Contact - AgDirect",
-      "url": "https://www.agdirect.com/contact",
-      "summary": "Our knowledge and dedication to serving agriculture gives AgDirect an edge in equipment financing.",
+      "id": "ab25b2d9dabbe1ef",
+      "title": "Executive Director Jobs in Wisconsin (New & Hiring Now)",
+      "url": "https://www.monster.com/jobs/q-executive-director-jobs-l-wisconsin",
+      "summary": "Browse 75+ Executive Director jobs in Wisconsin. Upload your resume, get matched to nearby job openings and apply in minutes with Monster.",
       "discovery_channel": "adjacent",
       "query": "electrochromic eyeglass lenses",
       "source": "Bing web RSS",
@@ -388,10 +465,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "dd27f422c6bb2465",
-      "title": "Farm Equipment Leasing - AgDirect",
-      "url": "https://www.agdirect.com/financing/leasing",
-      "summary": "AgDirect offers flexible farm equipment lease structures, providing options that can help manage your cash flow, support operation growth, and maximize tax advantages.",
+      "id": "3fef85ee761d5fff",
+      "title": "Executive Director Jobs in Wisconsin (NOW HIRING)",
+      "url": "https://www.ziprecruiter.com/Jobs/Executive-Director/--in-Wisconsin",
+      "summary": "Browse 135 EXECUTIVE DIRECTOR jobs ($50k-$400k) hiring now in WISCONSIN. New openings posted daily. Apply early, get seen first & 1-click apply!",
       "discovery_channel": "adjacent",
       "query": "electrochromic eyeglass lenses",
       "source": "Bing web RSS",
@@ -419,12 +496,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "cdfea4e757b0580c",
-      "title": "Most accurate wearable brands for 2027 across 12 tests",
-      "url": "https://gadgetsandwearables.com/2026/12/30/most-accurate-wearable-brands-2027/",
-      "summary": "See which wearable brands lead for steps, sleep, heart rate and GPS going into 2027, and what five studies added in December mean for the rankings.",
+      "id": "44962667e6de198a",
+      "title": "Fitment Industries - LinkedIn",
+      "url": "https://www.linkedin.com/company/fitment-industries",
+      "summary": "Fitment Industries | 1,155 followers on LinkedIn. Our Mission: Our Team will live and breathe custom vehicles and wheel fitment, by being passionate leaders in the custom car and truck culture.",
       "discovery_channel": "adjacent",
-      "query": "wearable AI interface; wearable gesture control interface; wearable eye tracking; wearable haptics interface",
+      "query": "wearable haptics interface",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -450,12 +527,44 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "60570151aaeb1589",
-      "title": "Movie Showtimes and Theaters near Rancho Cucamonga, CA",
-      "url": "https://www.fandango.com/rancho-cucamonga_ca_movietimes",
-      "summary": "Discover showtimes and movie theaters near you with Fandango! Find showtimes, tickets, and more for your favorite cinema experience in Rancho Cucamonga, CA.",
+      "id": "5af0485fe8878f94",
+      "title": "Fitment Industries - Overview, News & Similar companies - ZoomInfo",
+      "url": "https://www.zoominfo.com/c/fitment-industries/449047102",
+      "summary": "Fitment Industries operates a robust content and marketing operation that includes cinematic video production, viral social media campaigns, and comprehensive automotive education resources that drive brand awareness and customer engagement across digital platforms.",
       "discovery_channel": "adjacent",
-      "query": "near-eye display optics",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "video"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "research_news_review",
+        "report_card_evidence",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "168cb2796c393fae",
+      "title": "FITMENT INDUSTRIES - Updated December 2026 - 153 Reviews - Yelp",
+      "url": "https://www.yelp.com/biz/fitment-industries-appleton?start=20",
+      "summary": "Fitment Industries 1.9 (153 reviews) Claimed Tires, Auto Parts & Supplies, Auto Customization",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -481,10 +590,325 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "1584e63302e0a305",
-      "title": "My Account - AgDirect",
-      "url": "https://myaccount.agdirect.com/Authentication",
-      "summary": "Forgot username? Forgot password? Log in with your mobile phone. Scan to download the AgDirect My Account app.",
+      "id": "080cf9e4634c99ae",
+      "title": "Fitment Industries - YouTube",
+      "url": "https://www.youtube.com/c/FitmentIndustries",
+      "summary": "Want to custom build your car but don't know where to start? We've got ya! Use our all-new FITMENT GUIDES to find your new favorite setup and turn heads with...",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "video"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "research_news_review",
+        "report_card_evidence",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "dc33357856bb9171",
+      "title": "Fitment Industries Reviews | Read Customer Service Reviews of ...",
+      "url": "https://www.trustpilot.com/review/fitmentindustries.com",
+      "summary": "Considering 128 reviews, reviewers overwhelmingly had a great experience with this company. Customers frequently praise the exceptionally fast delivery and secure packaging, noting that products arrive safely, in pristine condition, and often ahead of schedule.",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "review"
+      ],
+      "primary_type": "review",
+      "routing_targets": [
+        "research_news_review",
+        "report_card_evidence",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "68af39e5fc61c88e",
+      "title": "Fitment Industries | BBB Business Profile",
+      "url": "https://www.bbb.org/us/wi/wrightstown/profile/wheels/fitment-industries-0694-1000066568",
+      "summary": "Fitment Industries, located in Wrightstown, WI, sells aftermarket automobile accessories such as wheels and tires.",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "0e0b92787a8ea247",
+      "title": "Fitment Industries | Wrightstown WI - Facebook",
+      "url": "https://www.facebook.com/FitmentIndustries/",
+      "summary": "The three Sis in this video only scratch the surface of what's in the Fitment Gallery. 😎 Pick your year, make, and model, and you can scroll through a lot more 10th gen Civic Si builds, from daily drivers with a mild drop to full show cars, until you find the look you want.",
+      "discovery_channel": "adjacent",
+      "query": "wearable haptics interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "community",
+      "delegated_action": "record_community_signal",
+      "gr_conclusion_authorized": false,
+      "attribution_required": true,
+      "relationship": "adjacent",
+      "content_types": [
+        "video"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "research_news_review",
+        "report_card_evidence",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "fc1e60876a1e98c4",
+      "title": "KPBS Help & Support Center – Your Guide to Programs, Services, and More ...",
+      "url": "https://www.kpbs.org/help-support",
+      "summary": "Welcome to the KPBS Help & Support Center. Here, you'll find comprehensive guides, FAQs, and resources to answer all your queries about our programs, services, and more. Whether you're a first ...",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "d42fbfdf45584c96",
+      "title": "KPBS Home | KPBS Public Media",
+      "url": "https://www.kpbs.org/kpbs-home",
+      "summary": "Available On Air Stations On Air Now Playing KPBS Radio Full Schedule On Air Now Playing Classical San Diego",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "2e73c829a84c179d",
+      "title": "KPBS Homepage | KPBS Public Media",
+      "url": "https://www.kpbs.org/",
+      "summary": "Show your support for KPBS and public media with a KPBS Stainless Insulated Mug. Give $10 monthly as a sustaining member today!",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "bb9997e1a3768b55",
+      "title": "KPBS Radio | KPBS Public Media",
+      "url": "https://www.kpbs.org/radio/livestream/",
+      "summary": "Looking to play our KPBS News or Classical San Diego Livestream? Our Livestream player now lives on every page of our website!",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1ee8b4eb3d58ed61",
+      "title": "KPBS Value | KPBS Public Media",
+      "url": "https://www.kpbs.org/essential",
+      "summary": "KPBS is an essential public service accountable to you. For 65 years, we have been at the heart of our community, delivering trusted journalism, inspiring storytelling, impactful programming and ...",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "research_news_review",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "43137950fe0efec0",
+      "title": "KPBS | KPBS Public Media",
+      "url": "https://www.kpbs.org/news/kpbs",
+      "summary": "Several cities in San Diego have passed ordinances aimed at improving safety for e-bikers, but many lack the level of bike infrastructure that would do more to protect riders.",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6186ccbe845015ea",
+      "title": "Non Profit Executive Director Jobs in Wisconsin (500 Open Roles ...",
+      "url": "https://www.linkedin.com/jobs/non-profit-executive-director-jobs-wisconsin",
+      "summary": "Today’s top 500 Non Profit Executive Director jobs in Wisconsin. Leverage your professional network, and get hired. New Non Profit Executive Director jobs added daily.",
       "discovery_channel": "adjacent",
       "query": "electrochromic eyeglass lenses",
       "source": "Bing web RSS",
@@ -499,9 +923,71 @@
       "attribution_required": false,
       "relationship": "adjacent",
       "content_types": [
-        "tool"
+        "news"
       ],
-      "primary_type": "tool",
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1d08ba80537e9c8f",
+      "title": "Now Hiring: 500 Executive Director Jobs in Wisconsin | Indeed",
+      "url": "https://www.indeed.com/q-Executive-Director-l-Wisconsin-jobs.html",
+      "summary": "Browse 534 Executive Director jobs in Wisconsin. New jobs posted today. Apply now and find your next opportunity on Indeed.com.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "research_news_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "7d52137a7a0e4490",
+      "title": "Order Tracking - Zinc Docs",
+      "url": "https://www.zinc.com/docs/v2/api-reference/orders/tracking",
+      "summary": "Public tracking page for the Zinc tracking number. Authoritative carrier-derived shipment state (see Tracking Status). Always present.",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "sdk"
+      ],
+      "primary_type": "sdk",
       "routing_targets": [
         "research_news_review",
         "development_hacking",
@@ -513,12 +999,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "4742cd42ae4d2af5",
-      "title": "My Account - AgDirect",
-      "url": "https://www.agdirect.com/my-account",
-      "summary": "My Account is built to make managing your AgDirect financing easier than ever. With secure tools and flexible features, you’re in control—on desktop or mobile.",
+      "id": "e299eb3ca5f6d548",
+      "title": "Rental Cars at Low, Affordable Rates | Enterprise Rent-A-Car",
+      "url": "https://www.enterprise.co.za/",
+      "summary": "Monthly car rentals with Enterprise give you access to a wide range of vehicles at discounted rates. Explore our current deals and promotions or start a reservation to find the right vehicle at everyday low rates. Don't miss an excuse to hit the road: our latest offers delivered to your inbox.",
       "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
+      "query": "wearable gesture control interface",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -544,72 +1030,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "4b9b5a20ef526b9b",
-      "title": "My Account - AgDirect",
-      "url": "https://myaccount.agdirect.com/Authentication/enroll-customer",
-      "summary": "Enroll in an online account to easily and securely manage your AgDirect new and used equipment or refinanced loans. Enrollment is quick, easy, and gives you access to online statements, online payments, and more.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "c30d8de58970a1ee",
-      "title": "Private Party Financing - AgDirect",
-      "url": "https://www.agdirect.com/financing/private-party",
-      "summary": "Whether you're buying farm equipment from a neighbor or another producer, AgDirect offers flexible financing for private sales that helps you secure the equipment you need.",
-      "discovery_channel": "adjacent",
-      "query": "electrochromic eyeglass lenses",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "e75321e427fef7e4",
-      "title": "Rancho Cucamonga, California - Wikipedia",
-      "url": "https://en.m.wikipedia.org/wiki/Rancho_Cucamonga,_California",
-      "summary": "Rancho Cucamonga (/ ˌræntʃoʊ kuːkəˈmʌŋɡə / RAN-choh KOO-kə-MUNG-gə) is a city located just south of the foothills of the San Gabriel Mountains and Angeles National Forest in the Inland Empire region of San Bernardino County, California, United States.",
+      "id": "883c559d8804f779",
+      "title": "Shawnee, KS Estate Sales around 66216",
+      "url": "https://www.estatesales.net/KS/Shawnee/66216",
+      "summary": "View the best estate sales happening in Shawnee, KS around 66216. Find pictures, descriptions, and directions to local estate sales & auctions.",
       "discovery_channel": "adjacent",
       "query": "near-eye display optics",
       "source": "Bing web RSS",
@@ -637,12 +1061,44 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "276286faabd56a10",
-      "title": "Recent Earthquakes Near Rancho Cucamonga, California, United ...",
-      "url": "https://earthquaketrack.com/us-ca-rancho-cucamonga/recent",
-      "summary": "See if there was an earthquake just now in Rancho Cucamonga.",
+      "id": "21002c930daf4b47",
+      "title": "Top 165 Executive director Jobs in Wi | SimplyHired",
+      "url": "https://www.simplyhired.com/search?q=executive+director&l=wi",
+      "summary": "165 Executive director jobs available in Wi. See salaries, compare reviews, easily apply, and get hired. New Executive director careers in Wi are added daily on SimplyHired.com.",
       "discovery_channel": "adjacent",
-      "query": "near-eye display optics",
+      "query": "electrochromic eyeglass lenses",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "research_news_review",
+        "model_catalog_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4393b4df1c2511ae",
+      "title": "Track Your Package | The UPS Store > 420 US Hwy 70 Ste 102",
+      "url": "https://locations.theupsstore.com/nc/havelock/420-us-hwy-70/track-package",
+      "summary": "Use your tracking number to track the status of your package.",
+      "discovery_channel": "adjacent",
+      "query": "wearable AI interface",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -668,12 +1124,78 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "57badcc3183e1457",
-      "title": "Seattle’s 50 Best Restaurants",
-      "url": "https://www.seattlemet.com/best-of-the-city/best-seattle-restaurants/",
-      "summary": "This is the definitive list of the best restaurants in Seattle. From seafood to steakhouses, the list of the best is here.",
+      "id": "70bb2e694500e3df",
+      "title": "Watch Live - KPBS Public Media",
+      "url": "https://www.kpbs.org/watch-live",
+      "summary": "Watch KPBS live online in our video player. Children’s educational programs, award-winning news, and public affairs programs, local programs that highlight the San Diego community, as well as ...",
       "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "video",
+        "community"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "research_news_review",
+        "report_card_evidence",
+        "community_evidence_review",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "53655eaa7a2657dc",
+      "title": "Welcome to KPBS+ | KPBS Public Media",
+      "url": "https://www.kpbs.org/kpbsplus",
+      "summary": "Welcome to KPBS+. Discover the joy of streaming with the new, free KPBS+ streaming service! Watch live TV, binge your favorite KPBS and PBS shows, and enjoy exclusive content — all on your schedule.",
+      "discovery_channel": "adjacent",
+      "query": "wearable eye tracking",
+      "source": "Bing web RSS",
+      "source_lane": "adjacent_hci",
+      "materiality_score": 1,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "adjacent",
+      "content_types": [
+        "video"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "research_news_review",
+        "report_card_evidence",
+        "adjacent_radar"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "ad31033d765037d8",
+      "title": "Wisconsin Executive Director jobs in Wisconsin - Indeed",
+      "url": "https://www.indeed.com/q-Wisconsin-Executive-Director-l-Wisconsin-jobs.html",
+      "summary": "Browse 205 Wisconsin Executive Director jobs in Wisconsin. New jobs posted today. Apply now and find your next opportunity on Indeed.com.",
+      "discovery_channel": "adjacent",
+      "query": "electrochromic eyeglass lenses",
       "source": "Bing web RSS",
       "source_lane": "adjacent_hci",
       "materiality_score": 1,
@@ -699,15 +1221,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "fcb7927a04fbb382",
-      "title": "Seattle’s 50 Essential Restaurants",
-      "url": "https://www.seattletimes.com/life/food-drink/seattles-50-best-restaurants-2026-all-of-our-50-essential-restaurants/",
-      "summary": "Craving sushi, steak, French or Vietnamese? Taking mom out? Overthinking date night? Use our 50 Essential Restaurants list as a guide to the Seattle food scene.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
+      "id": "ac54b0a1d9b0ff04",
+      "title": "About Us - LinkedIn",
+      "url": "https://news.linkedin.com/about-us",
+      "summary": "LinkedIn has offices in more than 36 cities around the world. US offices are located in Bellevue, Carpinteria, Chicago, Detroit, Mountain View, New York, Omaha, San Francisco, Sunnyvale, and...",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
+      "source_lane": "research_radar",
+      "materiality_score": 3,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -715,30 +1237,30 @@
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "adjacent",
+      "relationship": "irrelevant",
       "content_types": [
-        "news"
+        "tool",
+        "sdk"
       ],
-      "primary_type": "news",
+      "primary_type": "tool",
       "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
+        "reject_noise"
       ],
       "triage_priority": "low",
       "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "8321fbab4a8ffee6",
-      "title": "THE 10 BEST Restaurants in Seattle (Updated January 2027)",
-      "url": "https://www.tripadvisor.com/Restaurants-g60878-Seattle_Washington.html",
-      "summary": "Best Dining in Seattle, Washington: See 171,787 Tripadvisor traveler reviews of 3,898 Seattle restaurants and search by cuisine, price, location, and more.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
+      "id": "dd76de5da51ce578",
+      "title": "Accedi o iscriviti | LinkedIn",
+      "url": "https://it.linkedin.com/",
+      "summary": "A chi può servire LinkedIn? A chiunque voglia orientarsi nella vita professionale.",
+      "discovery_channel": "developer",
+      "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
+      "source_lane": "research_radar",
+      "materiality_score": 3,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -746,77 +1268,260 @@
       "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
       "attribution_required": false,
-      "relationship": "adjacent",
+      "relationship": "irrelevant",
       "content_types": [
-        "retail"
+        "tool",
+        "sdk"
       ],
-      "primary_type": "retail",
+      "primary_type": "tool",
       "routing_targets": [
-        "research_news_review",
-        "retail_rebrand_review",
-        "adjacent_radar"
+        "reject_noise"
       ],
       "triage_priority": "low",
       "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "f7f307b5f7f64d2e",
-      "title": "The Best Restaurants in Seattle Right Now | OpenTable",
-      "url": "https://www.opentable.com/region/seattle/seattle-restaurants",
-      "summary": "For dinner, embrace the spirit of Seattle at any of the many award-winning eateries. Even the steakhouses are revolutionary, offering rare beef with expert preparations.",
-      "discovery_channel": "adjacent",
-      "query": "hearable AI interface",
-      "source": "Bing web RSS",
-      "source_lane": "adjacent_hci",
-      "materiality_score": 1,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "adjacent",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "research_news_review",
-        "adjacent_radar"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "neighboring wearable/HCI development without a concrete glasses claim",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "29671d0f358fd45b",
-      "title": "[US] Bing Weekly News Quiz (12-17-2021) : r/MicrosoftRewards - Reddit",
-      "url": "https://www.reddit.com/r/MicrosoftRewards/comments/riaylf/us_bing_weekly_news_quiz_12172021/",
-      "summary": "This week marked the one-year anniversary of the COVID-19 vaccine rollout. Which vaccine became available first? Answer: A) Pfizer-BioNTech Elon Musk announced Tesla will begin accepting what form of payment for certain merchandise? Answer: C) Dogecoin A TikToker earned herself a house by swapping items for more and more valuable items over 18 months. What was the first item she traded? Answer ...",
+      "id": "61a58ac4f7f9b151",
+      "title": "AMC 8 Problems and Solutions - AoPS Wiki - Art of Problem Solving",
+      "url": "https://artofproblemsolving.com/wiki/index.php?title=AMC_8_Problems_and_Solutions",
+      "summary": "Get started on your preparation for MATHCOUNTS and the AMC 8 with our MATHCOUNTS/AMC 8 Basics online course, and then level up to mastery in our MATHCOUNTS/AMC 8 Advanced online course.",
       "discovery_channel": "developer",
       "query": "Everysight Maverick SDK",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 4,
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "4645210b469facd2",
+      "title": "AoPS Wiki",
+      "url": "https://mediawiki.artofproblemsolving.com/wiki/",
+      "summary": "Welcome to the AoPS Wiki! The AoPS Wiki project is administered by the Art of Problem Solving for supporting educational content useful to avid math students.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "fa24a0567bde5dae",
+      "title": "Are You Ready? - Art of Problem Solving",
+      "url": "https://data.artofproblemsolving.com/course-docs/diagnostics/algebra-b-pretest.pdf",
+      "summary": "Are You Ready? This diagnostic test consists of two parts, Fundamentals and Problem Solving. If you can solve nearly all of the Fundamentals problems and at least half of the Problem Solving problems, then you are probably ready for the Art of Problem Solving Online Class Math 7: Introduction to Algebra (Part 2). Answers to these problems are included at the end of this document. Do not use a ...",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "297f351edec956c6",
+      "title": "Art of Problem Solving",
+      "url": "https://artofproblemsolving.com/",
+      "summary": "Online math classes, advanced math textbooks, math games, and more for high school and middle school students. Find out why our students win so many awards.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "577b28dff953639b",
+      "title": "Art of Problem Solving - AoPS News",
+      "url": "https://blog.artofproblemsolving.com/",
+      "summary": "With so many AoPS courses, books, and formats, where should your child begin? Dr. Yating Liu, our Chief Academic Officer, puts everything he tells his own friends and family into one practical guide, along with three parenting misconceptions worth rethinking.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "6051b9a1a2117f7f",
+      "title": "Art of Problem Solving - Sign In | AoPS",
+      "url": "https://login.artofproblemsolving.com/",
+      "summary": "Forgot password © 2026 AoPS Incorporated or its affiliates.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "f198acf30a108400",
+      "title": "Art of Problem Solving Volume 1",
+      "url": "http://aops-cdn.artofproblemsolving.com/products/aops-vol1/index.pdf",
+      "summary": "the ART of PROBLEM SOLVING quadratic, 52–63 systems of, 19 solving by elimination, 19 solving by substitution, 19 equilateral triangle area of, 111 equivalence relation, 209 Euclid, 117 Euler’s identity, 74 Euler, Leonhard, 51 expected value, 243 exponents, 1–5 base of, 1 fractional, 3 negative, 1 Exterior Angle Theorem, 87 extraneous roots, 59 factorial, 225 factoring, 52, 67–70, 207 ...",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "tool",
+        "sdk"
+      ],
+      "primary_type": "tool",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "80f61ae822ebf2d0",
+      "title": "Chronoboost Pro - Sleep, Mental Clarity & Energy Support",
+      "url": "https://chronoboostpro.wheretobuynow.com/",
+      "summary": "Chronoboost Pro Pricing:As of today, Chronoboost Pro is available at a massive discount from its original price: 1 Bottle: $79 per bottle + free shipping. 3 Bottles: $59 per bottle + free shipping.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 3,
       "keyword_hits": [
-        "announced"
+        "shipping"
       ],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
-      "attribution_required": true,
+      "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
         "model",
-        "tool",
-        "sdk",
-        "community"
+        "retail"
       ],
       "primary_type": "model",
       "routing_targets": [
@@ -828,10 +1533,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "1e7f458228d52336",
-      "title": "/r/mewgenics - A game about cats, and science. Kinda. - Reddit",
-      "url": "https://www.reddit.com/r/mewgenics/",
-      "summary": "Another week another dev blog coverage, and today we have a part two to the true dev blog which covers the status of the game as well as coming back to the \"can you guess the ability?\" quiz with explanations. let's first cover the important stuff, including a detailed animation of frank pondering while looking around nervously! 1. this animation was made by fellow animator kaylan https ...",
+      "id": "0a24b13156e81368",
+      "title": "Introduction to Algebra - Art of Problem Solving",
+      "url": "http://aops-cdn.artofproblemsolving.com/products/intro-algebra/index.pdf",
+      "summary": "Excerpt from \"Introduction to Algebra\" ©2014 AoPS Inc. www.artofproblemsolving.com",
       "discovery_channel": "developer",
       "query": "Everysight Maverick SDK",
       "source": "Bing web RSS",
@@ -840,15 +1545,14 @@
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
-      "attribution_required": true,
+      "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
         "tool",
-        "sdk",
-        "community"
+        "sdk"
       ],
       "primary_type": "tool",
       "routing_targets": [
@@ -860,10 +1564,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "12b9fde08017449b",
-      "title": "30 Best Things to Do in Las Vegas: Shows and Attractions",
-      "url": "https://www.travelandleisure.com/best-things-to-do-in-las-vegas-7558921",
-      "summary": "Explore Las Vegas with our list of the 30 best things to do, from gondola rides at The Venetian to epic Cirque du Soleil shows.",
+      "id": "4008d4d38a0d0a2a",
+      "title": "LinkedIn | LinkedIn",
+      "url": "https://www.linkedin.com/company/linkedin",
+      "summary": "With more than 1 billion members worldwide, including executives from every Fortune 500 company, LinkedIn is the world's largest professional network.",
       "discovery_channel": "developer",
       "query": "ActiveLook API BLE",
       "source": "Bing web RSS",
@@ -891,237 +1595,17 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "aba3de3e1c81f527",
-      "title": "Are weekly quizzes a good idea in math courses? - Reddit",
-      "url": "https://www.reddit.com/r/AskProfessors/comments/fubny8/are_weekly_quizzes_a_good_idea_in_math_courses/",
-      "summary": "Weekly quizzes were used in most of my math and science classes. Most of the students found them annoying, but for chronic procrastinators (like myself) they really were helpful. It forced me to avoid cramming material in the few days before the midterm or final exam.",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk",
-        "community"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "4ebcc7fded6cc30c",
-      "title": "Attractions & Things to Do In Las Vegas | Vegas.com",
-      "url": "https://www.vegas.com/attractions/",
-      "summary": "Make your trip unforgettable with top Las Vegas attractions - from thrill rides, roller coasters, and immersive experiences to museums, exhibits, escape rooms, and more.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "401c89bcf081de7b",
-      "title": "Eliminate Midterm & Final in Favor of Weekly, Cumulative Quizzes?",
-      "url": "https://www.reddit.com/r/Professors/comments/eg2l32/eliminate_midterm_final_in_favor_of_weekly/",
-      "summary": "So I have moved towards class-length cumulative assessments that are slightly less frequent than weekly/biweekly quizzes that give the students more time to think through the questions and gives me more room to assess them on more objectives.",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk",
-        "community"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "b3e6914bb3326fba",
-      "title": "Has anyone taken RST 242 before? UIUC : r/UIUC - Reddit",
-      "url": "https://www.reddit.com/r/UIUC/comments/17c2c13/has_anyone_taken_rst_242_before_uiuc/",
-      "summary": "How is it? Weekly quiz with unlimited attempts? A lot of reading and writing? Its hard to get an A?",
-      "discovery_channel": "developer",
-      "query": "Everysight Maverick SDK",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
-      "gr_conclusion_authorized": false,
-      "attribution_required": true,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk",
-        "community"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "dff633d09d2c528f",
-      "title": "Las Vegas, NV - Google Maps",
-      "url": "https://maps.google.com/maps/search/las+vegas/data=!4m2!3m1!1s0x80beb782a4f57dd1:0x3accd5e6d5b379a3",
-      "summary": "Las Vegas, colloquially shortened to Vegas, is the most populous city in the U.S. state of Nevada and the county seat of Clark County. It is the 24th-most populous city in the United States,...",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "22c08a1fc95bc8f6",
-      "title": "Las Vegas, NV: All You Must Know Before You Go (2027) - Tripadvisor",
-      "url": "https://www.tripadvisor.com/Tourism-g45963-Las_Vegas_Nevada-Vacations.html",
-      "summary": "Whatever you can dream up, Las Vegas delivers: Michelin-starred restaurants, 24-hour wedding chapels, larger-than-life scenery, slot machines, all of it. But just when you think you have Vegas pinned down, it surprises you.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "3dbd7c0b2ff874e2",
-      "title": "LasVegas.com",
-      "url": "https://www.lasvegas.com/",
-      "summary": "Visit Vegas.com to get the best rate on Las Vegas hotels guaranteed, find deals and save on Las Vegas show tickets, tours, clubs, attractions & more.",
-      "discovery_channel": "developer",
-      "query": "ActiveLook API BLE",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 3,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "tool",
-        "sdk"
-      ],
-      "primary_type": "tool",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "6f67d02aac3b6e84",
-      "title": "Portland Area Wait-line Cameras - Oregon.gov",
-      "url": "https://www.oregon.gov/deq/Vehicle-Inspection/Pages/Web-Cameras.aspx",
-      "summary": "Please review and consider the location that works best for you. Please also note that Clean Air Stations also tend to be less busy in the afternoons, and later in the week. Saturdays (Portland only), and the first and last week of each month, tend to be busier times.",
+      "id": "428305bb540d3773",
+      "title": "Sleep Support Supplements & Natural Sleep Aids | Mediprime at Medidime",
+      "url": "https://medidime.com/sleep-support-supplements",
+      "summary": "Explore clear answers across 25 topics, from teeth and gums to sleep, blood sugar, and healthy aging. Mediprime sleep support at Medidime: natural sleep aids, melatonin & calming blends to help you fall asleep faster and wake refreshed. Fast, trusted shipping.",
       "discovery_channel": "broad_web",
-      "query": "camera smart glasses",
+      "query": "ThinkAR AiLENS",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 3,
       "keyword_hits": [
-        "review"
+        "shipping"
       ],
       "status": "candidate",
       "disposition": "collected",
@@ -1131,9 +1615,9 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "review"
+        "model"
       ],
-      "primary_type": "review",
+      "primary_type": "model",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1143,10 +1627,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "127be59a2a2203d0",
-      "title": "Weekly quiz answers : r/HonkaiImpact3rd - Reddit",
-      "url": "https://www.reddit.com/r/HonkaiImpact3rd/comments/hdvzkh/weekly_quiz_answers/",
-      "summary": "The quiz was actually really REALLY easy, you can basically use common sense to get it all correct tbh.",
+      "id": "ba2660de8c5174a4",
+      "title": "Solutions for The Art and Craft of Problem Solving",
+      "url": "https://services.artofproblemsolving.com/download.php?id=YXR0YWNobWVudHMvNS84LzFhYzE0MjkzZmMyMmNhZjcyOGJkYThkODc3NDhiODg3ZWExMjg5LnBkZg==&rn=QUNvUFNTb2x1dGlvbnMucGRm",
+      "summary": "Chapter 3: Fundamental Tactics for Solving Problems 3.1: Symmetry 3.1.13 Reflect B across the x axis to a point B0 and then across the y axis to a point B00. Draw the straight line from A to B00. Reflecting this across the y axis, and then the sub x-axis portion across the x-axis produces the optimal path.",
       "discovery_channel": "developer",
       "query": "Everysight Maverick SDK",
       "source": "Bing web RSS",
@@ -1155,15 +1639,14 @@
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
-      "evidence_class": "community",
-      "delegated_action": "record_community_signal",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
       "gr_conclusion_authorized": false,
-      "attribution_required": true,
+      "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
         "tool",
-        "sdk",
-        "community"
+        "sdk"
       ],
       "primary_type": "tool",
       "routing_targets": [
@@ -1175,15 +1658,15 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "8a94892d3a8847f9",
-      "title": "10+ \"Klaus Volkmann\" profiles | LinkedIn",
-      "url": "https://www.linkedin.com/pub/dir/Klaus/Volkmann/de-0-Deutschland",
-      "summary": "View the profiles of professionals named \"Klaus Volkmann\" on LinkedIn. There are 10+ professionals named \"Klaus Volkmann\", who use LinkedIn to exchange information, ideas, and opportunities.",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
+      "id": "593a23b7ea602797",
+      "title": "Syllabus AMC 10/12 Comprehensive Training",
+      "url": "https://data.artofproblemsolving.com/images/academy/syllabi/amc10-12-pc-syllabus.pdf",
+      "summary": "Textbook(s): AMC 10/12 Comprehensive Training requires the Art of Problem Solving, Volume 2: and Beyond by Richard Rusczyk and Sandor Lehoczky.",
+      "discovery_channel": "developer",
+      "query": "Everysight Maverick SDK",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
-      "materiality_score": 2,
+      "materiality_score": 3,
       "keyword_hits": [],
       "status": "candidate",
       "disposition": "collected",
@@ -1193,9 +1676,10 @@
       "attribution_required": false,
       "relationship": "irrelevant",
       "content_types": [
-        "news"
+        "tool",
+        "sdk"
       ],
-      "primary_type": "news",
+      "primary_type": "tool",
       "routing_targets": [
         "reject_noise"
       ],
@@ -1205,130 +1689,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "4b0249bad9dffc7d",
-      "title": "10+ \"Klaus Volksmann\" profiles | LinkedIn",
-      "url": "https://www.linkedin.com/pub/dir/Klaus/Volksmann/de-0-Deutschland",
-      "summary": "There are 10+ professionals named \"Klaus Volksmann\", who use LinkedIn to exchange information, ideas, and opportunities.",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "91edeaa9223b9c9f",
-      "title": "10+ Profile mit dem Suchbegriff „Klaus Volkmann“ | LinkedIn",
-      "url": "https://de.linkedin.com/pub/dir/Klaus/Volkmann/de-0-Deutschland",
-      "summary": "Sehen Sie sich die Profile von LinkedIn Mitgliedern an, die Klaus Volkmann heißen. 10+ Personen namens Klaus Volkmann sind auf LinkedIn und finden hier Informationen, Ideen und Karrierechancen.",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "0c3e4c71173be0b8",
-      "title": "251 New Volkswagen Cars, SUVs in Stock | Ken Garff VW Gilbert",
-      "url": "https://www.kengarffvwgilbert.com/new-vehicles/",
-      "summary": "With 251 new Volkswagen vehicles in stock, Ken Garff VW Gilbert has what you're searching for. See our extensive inventory online now!",
-      "discovery_channel": "broad_web",
-      "query": "Volkswagen Smart Glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "bd12fb4aaf9066cd",
-      "title": "About Berge Volkswagen In Gilbert, AZ",
-      "url": "https://www.bergevw.com/about-us/",
-      "summary": "Learn all about Berge Volkswagen in Gilbert, AZ. See how our local team puts drivers first with transparent service and a welcoming experience.",
-      "discovery_channel": "broad_web",
-      "query": "Volkswagen Smart Glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "baf6c6285fc063cd",
-      "title": "Apartment complex owners could be charged in death",
-      "url": "https://www.electricityforum.com/news-archive/aug08/Ownerscouldbechargedinaccidentalelectrocution",
-      "summary": "Del City officials said the owners of an apartment complex could be charged after a man apparently trying to steal copper wire was electrocuted. Del City Police Lt. Jody Suit said the body of 32-year-old Damon Patrick Schmidt was found in a condemned area of the Kristie Manor Apartments. Suit said ...",
+      "id": "f4f8733f143182a2",
+      "title": "ALBUQUERQUE EVENTS",
+      "url": "https://www.hotelabq.com/experience/albuquerque-events",
+      "summary": "Planning an Albuquerque getaway? Discover the city's top events and attractions, from vibrant cultural festivals and Old Town to the famous Balloon Fiesta.",
       "discovery_channel": "broad_web",
       "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
@@ -1355,190 +1719,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "674208786c683263",
-      "title": "Arc Flash Electrical Safety Handbook Vol.12",
-      "url": "https://www.electricityforum.com/specssheet/the-electricity-forum/arc-flash-handbook-vol12",
-      "summary": "Arc flashes are a serious concern in the electrical industry, capable of causing catastrophic injuries or fatalities. In Volume 12, we delve deeper into the latest advancements in safety standards, risk assessment methodologies, and protective technologies, offering practical tools to minimize risks and enhance workplace safety. Through expert insights, case studies, and real-world ...",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "6ad234be1e228f64",
-      "title": "Coal plant fires up Painesville residents - EF News",
-      "url": "https://www.electricityforum.com/news-archive/oct09/Proposedcoalplantfiresupresidents",
-      "summary": "WILLOUGHBY, OHIO - A proposed coal plant could stabilize electric rates: sounds good, right? An environmental organization, a handful of Painesville residents and at least one councilman disagree and say it could mean increased rates. During a town hall-style forum, representatives from the Sierra ...",
-      "discovery_channel": "broad_web",
-      "query": "ActiveLook smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "4f03a137c71fe3ae",
-      "title": "Custom Cameras Map | TripCheck - Oregon Traveler Information",
-      "url": "https://www.tripcheck.com/Pages/Custom-Cameras",
-      "summary": "Customize a dashboard of your favorite cameras from TripCheck's collection of highway cameras.",
-      "discovery_channel": "broad_web",
-      "query": "camera smart glasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "48cf3055d9615b61",
-      "title": "Dr. Klaus J. Volkmann - Deutsche Anwaltauskunft",
-      "url": "https://anwaltauskunft.de/rechtsanwalt/volkmann-841507ce/",
-      "summary": "Bank- und Kapitalmarktrecht Europarecht Gesellschaftsrecht Gewerblicher Rechtsschutz Wettbewerbsrecht Standorte (1) Kanzlei Kontaktdaten speichern",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "6ced3014637e303e",
-      "title": "Dr. Klaus J. Volkmann - Deutsche Anwaltauskunft",
-      "url": "https://anwaltauskunft.de/anwaltssuche/extern/single/dr-klaus-j-volkmann-wbgpq",
-      "summary": "Dr. Klaus J. Volkmann Rechtsanwalt Brake & Scholz Rotteckring 4 79098 Freiburg im Breisgau Postfach 467, 79004 Freiburg im Breisgau Nachricht schreiben",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "b33e342794ff5bd3",
-      "title": "Dr. Klaus Volkmann Rechtsanwalt in Freiburg im Breisgau",
-      "url": "https://www.infobel.com/de/germany/dr_klaus_volkmann_rechtsanwalt/freiburg_im_breisgau/DE108850919-0761218060/businessdetails.aspx",
-      "summary": "In Freiburg im Breisgau hat Infobel eingetragene 22,348 registrierte Unternehmen aufgelistet. Diese Unternehmen haben einen geschätzten Umsatz von € 32.272 milliarden und beschäftigen eine Anzahl von Mitarbeitern, die auf 129,255 geschätzt werden. Das Unternehmen, das in unserem nationalen Ranking am besten in Freiburg im Breisgau platziert ist, befindet sich in Bezug auf den Umsatz in ...",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "980c78722d1488aa",
-      "title": "Edison International acquires Distributed Solar Company",
-      "url": "https://www.electricityforum.com/news-archive/aug13/edisonsolar",
-      "summary": "Edison International acquires Distributed Solar Company High Voltage Maintenance Training Online Our customized live online or in‑person group training can be delivered to your staff at your location.",
+      "id": "cf6d68a50658ac3a",
+      "title": "ALBUQUERQUE WEDDINGS - hotelabq.com",
+      "url": "https://www.hotelabq.com/meeting-wedding/wedding-venues",
+      "summary": "Hotel Albuquerque offers a flexible and elegant array of wedding venues and reception spaces, along with an onsite wedding chapel. This non-denominational chapel holds up to 150 guests.",
       "discovery_channel": "broad_web",
       "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
@@ -1565,12 +1749,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "0f8093162bcee1b1",
-      "title": "IELTS - Engnovate",
-      "url": "https://engnovate.com/ielts/",
-      "summary": "Free IELTS preparation IELTS Tests, Materials, & Answers Explore various IELTS tests and sample answers, complete with advanced tools to help you ace your examination.",
+      "id": "6f3b74e07f9aa975",
+      "title": "Amiri - Google Fonts",
+      "url": "https://fonts.google.com/specimen/Amiri",
+      "summary": "Amiri is a classical Arabic typeface in Naskh style for typesetting books and other running text. Its design is a revival of the beautiful typeface pioneered in",
       "discovery_channel": "broad_web",
-      "query": "ENGO smart glasses",
+      "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1595,42 +1779,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "e1e10900196b2a08",
-      "title": "Klaus Volkmann – -- | LinkedIn",
-      "url": "https://de.linkedin.com/in/klaus-volkmann-421532288",
-      "summary": "-- · Berufserfahrung: RWE · Standort: 50827 · Sehen Sie sich das Profil von Klaus Volkmann auf LinkedIn, einer professionellen Community mit mehr als 1 Milliarde Mitgliedern, an.",
+      "id": "7c357409bc195852",
+      "title": "Asap - Google Fonts",
+      "url": "https://fonts.google.com/specimen/Asap",
+      "summary": "Asap (\"as soon as possible\") is a contemporary sans-serif family with subtle rounded corners. This family, specially developed for screen and desktop use, offer",
       "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "community"
-      ],
-      "primary_type": "community",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "ef70ac2226982011",
-      "title": "McAdvo DeutschlandRechtsanwalt Freiburg im Breisgau · Klaus J. Volkmann ...",
-      "url": "https://www.mcadvo.de/rechtsanwalt/freiburg-im-breisgau/klaus-j-volkmann",
-      "summary": "Adresse Klaus J. Volkmann Brake & Scholz Rotteckring 4 79098 Freiburg im Breisgau Telefon: +49 (761) 218 06 0 Telefax: +49 (761) 218 06 39",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
+      "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1655,12 +1809,12 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "265e6f3a5b62d7c4",
-      "title": "Rechtsanwalt Dr. jur. Klaus Volkmann, Freiburg im Breisgau",
-      "url": "https://anwalt-lotse.de/rechtsanwalt/klaus-volkmann-freiburg-im-breisgau-yl89/",
-      "summary": "Daten aus dem amtlichen Verzeichnis der Bundesrechtsanwaltskammer 3Wverifiziert vor 3 Wochen Bearbeiten Beta Profil beanspruchen Herr Rechtsanwalt Dr. jur.KlausVolkmannAktiv Anwaltszulassung ohne Unterbrechung seit 55 Jahren Mitglied der Rechtsanwaltskammer Freiburg beA SAFE-ID: DE.BRAK.b92bb93c-3eee-4582-9c75-0a2d83f935db.7276 Brake & Scholz Rechtsanwaltsgesellschaft mbH Rotteckring 4 79098 ...",
+      "id": "91298f542f713be7",
+      "title": "Bangers - Google Fonts",
+      "url": "https://fonts.google.com/specimen/Bangers",
+      "summary": "Bangers is a comicbook style font which packs a punch! It was designed in the style of mid-20th century superhero comics cover lettering in mind. To contribute,",
       "discovery_channel": "broad_web",
-      "query": "smartglasses",
+      "query": "Everysight Maverick AI Kickstarter",
       "source": "Bing web RSS",
       "source_lane": "research_radar",
       "materiality_score": 2,
@@ -1685,10 +1839,160 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "ac6cd61d291b9b3f",
-      "title": "Track a package - FedEx",
-      "url": "https://www.fedex.com/wtrk/track/",
-      "summary": "Track and Manage FedEx Deliveries",
+      "id": "539f9b2ff81dfe70",
+      "title": "Chronoboost Pro - chronic fatigue, sleep-related problems | Official",
+      "url": "https://chronoboostpro.colibrim.ai/",
+      "summary": "Say goodbye to brain fog and hello to enhanced cognitive function! Whether you're struggling with sleep issues or simply want to boost your energy levels, Chronoboost Pro has got you covered. Don't let fatigue hold you back anymore - try Chronoboost Pro and unlock your full potential today!",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "1f8471e70c150f33",
+      "title": "Chronoboost Pro - Combat Chronic Fatigue & Sleep Issues | Official",
+      "url": "https://chronoboostpro.deliverycaviar.com/",
+      "summary": "Chronoboost Pro is the ultimate solution for all your sleep, mind, and energy needs! This revolutionary 3-in-1 formula is carefully designed to combat sleep-related problems and chronic fatigue.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "89a1a04a251dbf16",
+      "title": "Chronoboost Pro Sleep, Energy & Mental Clarity Formula | buy USA",
+      "url": "https://buynusa.com/sleep-support/chronoboost-pro-experience-the-perfect-source-for-sleep-buy-253",
+      "summary": "Chronoboost Pro 3-in-1 natural formula improves sleep, boosts energy and sharpens mental clarity. Non-GMO, vegan, gluten-free. Trusted by 74,783 customers.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "19bb0246e09c4b4c",
+      "title": "Chronoboost Pro: Enhance Energy and Focus",
+      "url": "https://healthy-ingredients.com/energy-supplements/chronoboost-pro-boost-energy-and-focus-naturally-buy-528",
+      "summary": "Chronoboost Pro provides several purchasing options depending on your preference. The more you purchase, the more you save. Here's a summary of current choices: All packages include a 60-day money-back policy. If you are not satisfied, you can return unopened bottles for a refund within 60 days.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "policy"
+      ],
+      "primary_type": "policy",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "dc92316980005d9d",
+      "title": "Chronoboost Supplement for Sleep, Focus & Energy | Colibrim",
+      "url": "https://colibrim.org/sleep-support/chronoboost-sleep-enhancement-and-energy-253",
+      "summary": "ChronoBoost Pro combines a wide range of neurological nutrients and relaxation-oriented botanicals in its stated formulation. Compare the complete current ingredients, serving instructions and purchase terms before deciding whether it fits your evening routine.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "9f491df7d069a6c5",
+      "title": "Commerce Bank",
+      "url": "https://banking.commercebank.com/CBI/Auth/Login",
+      "summary": "In an effort to improve the online experience for our clients, you will have the option of using Wealth Manager or the new Total Wealth interface to access your Commerce Trust investment account information.",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
@@ -1715,40 +2019,10 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "a0d032f76fadd592",
-      "title": "Volkmann, Klaus, Dr. jur. | Rechtsanwaltskammer Freiburg",
-      "url": "https://www.rak-freiburg.de/mitglied/volkmann-klaus-freiburg-im-breisgau/",
-      "summary": "Volkmann, Klaus, Dr. jur. Rechtsanwalt Anschrift ... Kontakt +49 761 218060 +49 761 2180639 Weiteres Die Kanzlei befindet sich in folgenden Gerichtsbezirken: Amtsgericht Freiburg im Breisgau Landgericht Freiburg im Breisgau",
-      "discovery_channel": "broad_web",
-      "query": "smartglasses",
-      "source": "Bing web RSS",
-      "source_lane": "research_radar",
-      "materiality_score": 2,
-      "keyword_hits": [],
-      "status": "candidate",
-      "disposition": "collected",
-      "evidence_class": "secondary",
-      "delegated_action": "queue_for_review",
-      "gr_conclusion_authorized": false,
-      "attribution_required": false,
-      "relationship": "irrelevant",
-      "content_types": [
-        "news"
-      ],
-      "primary_type": "news",
-      "routing_targets": [
-        "reject_noise"
-      ],
-      "triage_priority": "low",
-      "publication_eligible": false,
-      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
-      "site_action": "none_pending_editorial_review"
-    },
-    {
-      "id": "8f5ba6921495bbc0",
-      "title": "Winter Challenge Campaign Falls Short - EF News",
-      "url": "https://www.electricityforum.com/news-archive/nov09/WinterChallengecampaignfallsshort",
-      "summary": "Maritime Electric has signed up far fewer households than it wanted for this year's Winter Challenge on PEI. That could mean the utility won't meet its energy-saving target, which is required by law, next year. In the last few weeks, the utility has run an extensive marketing campaign Â— with ...",
+      "id": "e93287da25d670f4",
+      "title": "Eat and Drink - hotelabq.com",
+      "url": "https://www.hotelabq.com/eat-drink",
+      "summary": "EAT + DRINK GARDUÑO'S AT OLD TOWN Explore Albuquerque's best patio dining at Garduño's at Old Town and enjoy the delicious flavors of authentic regional New Mexico and Mexican cuisine. Garduño's serves breakfast, lunch, and dinner in its restaurant and on the outdoor patio.",
       "discovery_channel": "broad_web",
       "query": "ActiveLook smart glasses",
       "source": "Bing web RSS",
@@ -1775,10 +2049,521 @@
       "site_action": "none_pending_editorial_review"
     },
     {
-      "id": "95fbc9508b9bbdea",
-      "title": "查詢報關所需的運輸及裝運資料 - FedEx",
-      "url": "https://wap-asia.fedex.com/hkodds/zh-hk/",
-      "summary": "Here you’ll find the FedEx Online Declaration Details for Hong Kong. For more information, contact us by email or phone.",
+      "id": "dbbef8e07e703d56",
+      "title": "FAQ - hotelabq.com",
+      "url": "https://www.hotelabq.com/experience/faq",
+      "summary": "FAQ PLANNING A MEETING OR EVENT? Hotel Albuquerque at Old Town takes great pride in hosting exceptional and extravagant events through meticulous planning and flawless execution. Contact our Sales & Catering Department for more information 505-539-7282.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "cd03d0e57f2792d7",
+      "title": "Garduno's - hotelabq.com",
+      "url": "https://www.hotelabq.com/eat-drink/gardunos",
+      "summary": "Enjoy authentic regional New Mexican and Mexican cuisine at this favorite Old Town Albuquerque restaurant and bar in the inviting hacienda-style interior or the lush outdoor garden patio. Garduño's serves breakfast, lunch and dinner, and offers an extensive selection of tequila, wine, liqueurs, and world-class margaritas. Join us Wed-Sat from 5-7pm for live Spanish guitar.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5fb2573e5ba1b096",
+      "title": "Google AdSense - Earn Money from Your Website with Monetization",
+      "url": "https://adsense.google.com/start/",
+      "summary": "Start earning money from your website through ad and content monetization. Learn how to start using AdSense for your website today.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "143cd91bb7fa995f",
+      "title": "Google Flow - AI Creative Studio for Video, Images & Custom Tools",
+      "url": "https://flow.google.com/",
+      "summary": "Try Google Flow, the ultimate AI for creatives. Transform ideas into reality using Google’s advanced generative models for cinematic video, images, & tools.",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "video"
+      ],
+      "primary_type": "video",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "95fe6c3a48b137f4",
+      "title": "IFA Country Store - Ogden",
+      "url": "https://www.yelp.com/biz/ifa-country-store-ogden-ogden",
+      "summary": "Got a question about IFA Country Store - Ogden? Ask the Yelp community!",
+      "discovery_channel": "broad_web",
+      "query": "IFA 2026 smart glasses; IFA smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "community"
+      ],
+      "primary_type": "community",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "d99d0117ff5358ac",
+      "title": "Ikaria Juice - Lean Belly Juice | Fat Burn",
+      "url": "https://sleeplean.colibrim.net/",
+      "summary": "If you are pregnant, nursing, taking medication, or have a medical condition, consult your physician before using our products. The website’s content and the product for sale is based upon the author’s opinion and is provided solely on an “AS IS” and “AS AVAILABLE” basis.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model",
+        "retail"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "31dd1015d975de03",
+      "title": "Keravita Pro™ - $49/Bottle (OFFICIAL) | Keravita Pro 85% off",
+      "url": "https://keravita-pro.colibrim.us/",
+      "summary": "Introducing Keravita Pro – your secret weapon for radiant nails and luscious locks. This powerful natural supplement is packed with herbal ingredients that work in harmony to boost your body's health from the inside out. Imagine waking up every day to stronger nails that don't chip or break, and hair that shines with vitality.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "teardown"
+      ],
+      "primary_type": "teardown",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "5c80fe075167c040",
+      "title": "Location - hotelabq.com",
+      "url": "https://www.hotelabq.com/location",
+      "summary": "DIRECTIONS TO HOTEL ALBUQUERQUE AT OLD TOWN Hotel Directions From Santa Fe and the North -Take I-25 S. and take exit 226B to merge onto I-40 W toward Gallup, 2.3 miles.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "e4cbd2b58db6c4e4",
+      "title": "Meeting + Weddings",
+      "url": "https://www.hotelabq.com/meeting-wedding",
+      "summary": "Our superior services along with our attention to detail make Hotel Albuquerque at Old Town stand apart from other locations for meetings, conventions, and weddings.",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "8ecc5f3a0ba0e8d6",
+      "title": "New Volkswagen Cars, SUVs & EVs for Sale in Elgin, IL",
+      "url": "https://www.elginvw.com/new-vehicles/",
+      "summary": "Find 2026 Volkswagen Cars for Sale in Elgin, IL Drivers searching for 2026 Volkswagen cars for sale in Elgin can explore the latest inventory at Elgin Volkswagen. Our selection includes new Volkswagen sedans, SUVs, and EVs designed for performance, comfort, and advanced driver assistance technology.",
+      "discovery_channel": "broad_web",
+      "query": "Volkswagen Smart Glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "retail"
+      ],
+      "primary_type": "retail",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "99e21f937eaf19ab",
+      "title": "Open Knowledge Format のご紹介 | Google Cloud 公式ブログ",
+      "url": "https://cloud.google.com/blog/ja/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing",
+      "summary": "Open Knowledge Format が、標準化されたドキュメントでデータ共有を安全に行い、チーム間のコラボレーションを改善するうえでどのように役立つかについて説明します。",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "fa4946d6788390d8",
+      "title": "Patrick Hand - Google Fonts",
+      "url": "https://fonts.google.com/specimen/Patrick+Hand",
+      "summary": "Patrick Hand Patrick Hand is a font based on the designer's own handwriting. It is developed to bring an impressive and useful handwriting effect to your texts. There is a Small Caps sister family. It has all the basic latin characters as well as most of the latin extended ones. It also includes some fancy glyphs like heavy quotation marks and the floral heart! Ligatures, small caps and old ...",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "396228ca5ff368ee",
+      "title": "QBAR LOUNGE AT HOTEL ALBUQUERQUE",
+      "url": "https://www.hotelabq.com/eat-drink/qbar",
+      "summary": "Hotel Albuquerque at Old Town 800 Rio Grande Blvd. NW Albuquerque, New Mexico 87104 Hotel: 505.843.6300 Reservations: 1.866.505.7829 nmreservations@hhandr.com",
+      "discovery_channel": "broad_web",
+      "query": "ActiveLook smart glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "478b6c910097ef64",
+      "title": "Restless Sleep | Chronoboost Pro | Colibrim",
+      "url": "https://colibrim.us/sleep-support-supplement/chronoboost-pro-for-sleep-mind-and-energy-essential-nutrients-vitamins-buy-columbia-1744",
+      "summary": "Explore the available packages for Chronoboost Pro. Compare the ingredient list with your routine and check the current order terms. The original product information below includes promotional claims. Individual outcomes and claims about effectiveness have not been independently verified.",
+      "discovery_channel": "broad_web",
+      "query": "ThinkAR AiLENS",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "model"
+      ],
+      "primary_type": "model",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "b789f02144f90696",
+      "title": "Saira - Google Fonts",
+      "url": "https://fonts.google.com/specimen/Saira",
+      "summary": "Saira is a sans serif system. It features a huge range of weights and widths, ready for all kind of typographic challenges. This is the Normal family, which is",
+      "discovery_channel": "broad_web",
+      "query": "Everysight Maverick AI Kickstarter",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "2151acb3825b911a",
+      "title": "Welcome to Online Banking | Commerce Bank",
+      "url": "https://banking.commercebank.com/CBI/Help.aspx?questionID=CustomerService.AccountServices.AutoPay",
+      "summary": "Online Banking Terms and Conditions Request Copy of Cardholder Agreement Message Center Read Messages Send Us a Message Contact Us Open a New Account Sign up for AutoPay AutoPay allows you to automate the monthly payment to your Commerce Bank credit card account from your checking or savings account at any financial institution.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "741767e279356c31",
+      "title": "Welcome to Online Banking | Commerce Bank",
+      "url": "https://banking.commercebank.com/CBI/ForgottenPassword/ForgotYourPassword.aspx",
+      "summary": "In order to reset your Online Banking Password, we need to confirm your identity. Once you correctly answer the questions on the following pages, you will then be asked to create a new password. If you need additional assistance, please contact Online Banking Customer Support at 800-986-2265.",
+      "discovery_channel": "broad_web",
+      "query": "Xiaodu AI glasses",
+      "source": "Bing web RSS",
+      "source_lane": "research_radar",
+      "materiality_score": 2,
+      "keyword_hits": [],
+      "status": "candidate",
+      "disposition": "collected",
+      "evidence_class": "secondary",
+      "delegated_action": "queue_for_review",
+      "gr_conclusion_authorized": false,
+      "attribution_required": false,
+      "relationship": "irrelevant",
+      "content_types": [
+        "news"
+      ],
+      "primary_type": "news",
+      "routing_targets": [
+        "reject_noise"
+      ],
+      "triage_priority": "low",
+      "publication_eligible": false,
+      "publication_gate_reason": "no concrete smart-glasses, enabling-technology, or adjacent-HCI relationship detected",
+      "site_action": "none_pending_editorial_review"
+    },
+    {
+      "id": "d583b2e7952f9047",
+      "title": "Welcome to Online Banking | Commerce Bank",
+      "url": "https://banking.commercebank.com/CBI/RetailEnrollment.aspx",
+      "summary": "FDIC-Insured - Backed by the full faith and credit of the U.S. Government",
       "discovery_channel": "broad_web",
       "query": "Xiaodu AI glasses",
       "source": "Bing web RSS",
