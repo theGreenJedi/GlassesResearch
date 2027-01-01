@@ -1,22 +1,22 @@
 # Automated editorial triage — latest
 
-Generated: `2027-01-01T08:59:10.632024+00:00`
+Generated: `2027-01-01T11:26:33.887299+00:00`
 
-- Intake files inspected: **207**
-- Candidates retained in this review window/history: **6835**
+- Intake files inspected: **205**
+- Candidates retained in this review window/history: **6869**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 1563
+- `adjacent_radar`: 1584
 - `catalog_review`: 18
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 385
-- `rejected_noise`: 4749
+- `needs_editorial_verification`: 380
+- `rejected_noise`: 4765
 - `source_monitor`: 1
-- `source_review`: 56
-- `watching`: 59
+- `source_review`: 59
+- `watching`: 58
 
 ## Action queue
 
@@ -24,7 +24,6 @@ Generated: `2027-01-01T08:59:10.632024+00:00`
 |---|---|---|---|---|---|
 | high | needs_editorial_verification | direct | [CyanBridge v2.7.0](https://github.com/FerSaiyan/Alternative-HeyCyan-App-and-SDK/releases/tag/v2.7.0) | reachable (200) | research_news_review, report_card_evidence, development_hacking |
 | high | needs_editorial_verification | direct | [Apple's Upcoming Smart Glasses Face a Growing Privacy Backlash Before They Even Launch - Gadget Review](https://news.google.com/rss/articles/CBMitAFBVV95cUxOVWpva05lV2hJQzE2MjZsRFJSS19sRFRyY2cxZ0RLTXdnT0prdTNEUEhfSm4wMUNiMFVMOWFpLTZiODhZbGl1V2hnR0R3OGsxUlNhcklpWnREZWM2NTBtOXlpUjJTTU41SktCR2xkRDRjb2FxUG9WNzR3MmFFTHc2OFZWZHY1WHZXdFVFakJQdHgzWGtPUmlvUEJFeUNuMGg0STcwaWgxUnNJNlpwU2RKc1Q4OFA?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence, policy_privacy |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2088](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2088) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2089](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2089) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2090](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2090) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2091](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2091) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
@@ -272,6 +271,7 @@ Generated: `2027-01-01T08:59:10.632024+00:00`
 | normal | needs_editorial_verification | direct | [XREAL XBX a01+ AR Glasses Review: A Lightweight Starter Pair - G Style Magazine](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiZ0kxVUN5cHFoZ2loai1xbjJ5enlwRDlOb1RMR2pLOGl3eWt4el96dGNOd2lSZkhRdWZzNWozVFlpYXRDNjEzZW9aN3VaVkRyeVJodzBtMHNOYVhudS1jTGpxODA?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Xreal XBX a01+ review: Astoundingly bright, lightweight AR ...](https://www.engadget.com/2217308/xreal-xbx-a01-review/) | reachable (200) | research_news_review, report_card_evidence |
 | normal | needs_editorial_verification | direct | [【2027年あけましておめでとう】10周年のMATTU SQUARE！2026年の振り返りとスマートグラス・AI連携への期待 - MATTU SQUARE](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1XYlhWNTN1elF1ajlOcTFtX0ZHSXd2UTNjcXh5RGpnZllMWktBb25GaDZoRnNiUTh1NWx4YUxKeFJwc2xibEx4b0FB?oc=5) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [【スマートグラス編】キーパーソン4組が語る、2026年と2027年 - Mogura VR](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZZ1ZtODhTLThnR3FFcVU0SjVNV3M3SnVBN2M1T1JMUzdkdXk0eG52bGN3NmJOb0ZQT1IwN04tMGF4NFJUVDNLWVdLdjdBVEFPVkNwd2QxMjQxYmRMWlE?oc=5) | reachable (200) | research_news_review |
 
 ## Meaning of states
 
