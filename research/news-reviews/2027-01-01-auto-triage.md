@@ -1,19 +1,19 @@
 # Automated editorial triage — latest
 
-Generated: `2027-01-01T17:14:18.213710+00:00`
+Generated: `2027-01-01T20:02:59.248497+00:00`
 
-- Intake files inspected: **204**
-- Candidates retained in this review window/history: **6810**
+- Intake files inspected: **205**
+- Candidates retained in this review window/history: **6867**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 1598
+- `adjacent_radar`: 1619
 - `catalog_review`: 17
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 369
-- `rejected_noise`: 4706
+- `needs_editorial_verification`: 372
+- `rejected_noise`: 4739
 - `source_monitor`: 1
 - `source_review`: 59
 - `watching`: 56
@@ -181,6 +181,7 @@ Generated: `2027-01-01T17:14:18.213710+00:00`
 | normal | needs_editorial_verification | direct | [AI 안경 컨닝 시험 부정행위와 형사처벌 - 로톡](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCeFJ5MW16V0Z2a29WbWlGblpSVktrTTJPZFRMb1RrT1B4YjUxYzdyaVp3RkhYcTdSWnVaY29zbnlVOEhZQUszdENBVUJUQlE?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [AI 안경 팔면서 ‘불법 녹음’ 호소…메타 AI 수장 이중잣대 논란 - 한스경제](https://news.google.com/rss/articles/CBMia0FVX3lxTE1PMXBNNTVUMnRncTM4SDlpXzItbzRhYjI3WGZWSUo1endRcVo2cjdWaDdqVnZhYlc3ZXFERVZ1b3k5OXctN0xMejNWd25JUHlLdDUtUFFvWW8yZ0kySEtZeGp2c2FCaFowd3k0?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [AI眼镜路线生变：当巨头加码拍摄与显示，新玩家为何押注“无屏无摄+个人记忆”？ - 央广网](https://news.google.com/rss/articles/CBMic0FVX3lxTE9aYmlTLWpRWXFTZEZES244R2IyYjJwTU9jNFJaREg0NjM0aEp0OXdtZF8wWkt1X3RrZ05XbFY3MUtzblp0SGtOenQwQjczc3puY2dvbjU3aUgzMjRfU0hid2IxWWtTRF9oNTl6eDRxRzBQbFU?oc=5) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Amazon.com: Smart Glasses Prescription Ready](https://www.amazon.com/smart-glasses-prescription-ready/s?k=smart+glasses+prescription+ready) | reachable (200) | research_news_review, research_optics, retail_rebrand_review |
 | normal | needs_editorial_verification | direct | [Amid privacy concerns, Meta is launching camera-less smart glasses, featuring 6 microphones to talk with AI - TechPana](https://news.google.com/rss/articles/CBMikwFBVV95cUxPa3R2ZUNBdjZDRTlwT2ZmbldGUkxQOHVVOVVndWw0YjFmbUlFcThFRTRQLUg1VGJxeThncGlnR0FraGI5NE0xWm1rOFhPQ1VUT1A0VU1Fcy1YQXJMbWVwQXl6RElpSFU1amRFcm5fMW9xdEZsSVdDOV9GcDd2MGlxLW8wd3BwN2Rrcm8wVnluX3JOQTA?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | normal | needs_editorial_verification | direct | [Android XR智能眼镜配件费用飙升，价格迅速翻倍 - 搜狐网](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Rd0tTLUNZa3JwUnppcmF4bzU1cTZBOHV3YS1IMklpaXdDcElfWGYyT0xVU0ZHZjBSd2FMRmJCRWdlTjJ2QmFISXd2Mnphb0Y0dkI0?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Apple and OpenAI line up AI gadgets for 2027, from smart glasses to a screenless speaker - Arageek](https://news.google.com/rss/articles/CBMitAFBVV95cUxQNFpXZkVtYkpYUEU4cWFWUGxhYXVzSnBMRlpZSWU4bVplNEJ3anJKQnVuRmpabUhtdi1EUFRhMUdzNUJ2LVF2bWpWUVhNS3dUQW04RnNRSTdsV20zSzIzSHMxQ1lLVUswRXZseldEOHZjZlRQREpmVUVXeU1OcThJenNQb0ttOF92aV9TWHlkamY4eU40NnpyR3BBOVltU3d5MW1jd2RvLXJCa3VEdXk0TGdmNUw?oc=5) | reachable (200) | research_news_review |
@@ -271,7 +272,6 @@ Generated: `2027-01-01T17:14:18.213710+00:00`
 | normal | needs_editorial_verification | direct | [スマートリングとスマートグラスが米国のウェアラブル市場の伸びをけん引 スマートウォッチは5%減【海外ニュース】 - スマートウォッチライフ](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1na3g2OWVhWEU2V2RaX3c4aGk0V29zbkJiRVEyQ3RtZnRDTWJJOVBueGE5R01PRU9Ma2Y0cTNFVC1yWTRndVFRUXJybm0zZw?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [テック5大トレンドと2027年の展望 AI録音・スマートグラス・折りたたみiPhone「Duo」・スマートホーム - Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxQaHpPSmo5ZnR4N0psUXl5SEJHNi0zcloyck1xSDR5Q1o2MVZvdVNRRGhIU2JWeGUwUUs1MzlOQXlVX0dFZ2xlTXBuN2IxWlpWWnlPZ2R6dE5xekROQW1tLVdHR1VuVU1RWVNnb2NlLUpRbk1yZGxHT3FxdHVSWE50OHhaamVIMjk2YjZzN1BR?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [メタ社のスマートグラスが販売禁止へ。プライバシーをどう守る？ - ｄメニューニュース](https://news.google.com/rss/articles/CBMiekFVX3lxTE9Pd21zOGVrVEdOaG5yOXMzUEtKV2drcktVeVl4aC1QQ2NpOVg2M0JmV0RrWVVicWcyNFQxb25UVmR3UHhicl9hVC1kb19ManRuU05UTEpyRUxoelEza1hfY2Q5NV9FTG9tVy1EQ0UyX3lqNW5YWWYzTzB30gF_QVVfeXFMTWotTTJzakYzSWZRNmVvVFI1alU5LTZBcl9fcHBIN3JfcDFCWDl3YUI2eFpldGFCWkZiZ1B0Qm85cTkybUFrTl9jUFlpZkxjRWNJNzB3Ums1UGVUdmhUT2Zwc2xhdmh4QUVUNWc1UlZTZ3k2WkFrelRLQjVrUEo2OA?oc=5) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [三星电子半导体部门，限制携带智能眼镜进入公司…担忧产业机密泄露 - 朝鮮日報中文版](https://news.google.com/rss/articles/CBMinAFBVV95cUxPbjJGcDlSTTlCeV9UWHh3ejlJcDZPZkEtWUFDS3o2Wms5b0hvV1Z4Sm5KMnBWNUFOUi10clo3SUU3SWVMUUVKamNRdDlQVE9JYjBnVUxqSEFkVzY3aHRnOXYyME4wcUI2N1E2djZRbVJsNzU1cnQxY1NqX01yOTgyR09JSENHTUpwcEFmbGYzZmdNOHJWWERyYjVfQWc?oc=5) | reachable (200) | research_news_review |
 
 ## Meaning of states
 
