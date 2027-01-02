@@ -1,22 +1,22 @@
 # Automated editorial triage — latest
 
-Generated: `2027-01-02T03:12:56.326605+00:00`
+Generated: `2027-01-02T07:56:30.963171+00:00`
 
-- Intake files inspected: **202**
-- Candidates retained in this review window/history: **6860**
+- Intake files inspected: **199**
+- Candidates retained in this review window/history: **6757**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 1628
+- `adjacent_radar`: 1581
 - `catalog_review`: 17
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 357
-- `rejected_noise`: 4726
+- `needs_editorial_verification`: 352
+- `rejected_noise`: 4683
 - `source_monitor`: 1
-- `source_review`: 75
-- `watching`: 52
+- `source_review`: 69
+- `watching`: 50
 
 ## Action queue
 
@@ -24,14 +24,6 @@ Generated: `2027-01-02T03:12:56.326605+00:00`
 |---|---|---|---|---|---|
 | high | needs_editorial_verification | direct | [CyanBridge v2.7.0](https://github.com/FerSaiyan/Alternative-HeyCyan-App-and-SDK/releases/tag/v2.7.0) | reachable (200) | research_news_review, report_card_evidence, development_hacking |
 | high | needs_editorial_verification | direct | [Apple's Upcoming Smart Glasses Face a Growing Privacy Backlash Before They Even Launch - Gadget Review](https://news.google.com/rss/articles/CBMitAFBVV95cUxOVWpva05lV2hJQzE2MjZsRFJSS19sRFRyY2cxZ0RLTXdnT0prdTNEUEhfSm4wMUNiMFVMOWFpLTZiODhZbGl1V2hnR0R3OGsxUlNhcklpWnREZWM2NTBtOXlpUjJTTU41SktCR2xkRDRjb2FxUG9WNzR3MmFFTHc2OFZWZHY1WHZXdFVFakJQdHgzWGtPUmlvUEJFeUNuMGg0STcwaWgxUnNJNlpwU2RKc1Q4OFA?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence, policy_privacy |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2117](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2117) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2125](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2125) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2129](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2129) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2130](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2130) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2131](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2131) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2132](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2132) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2134](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2134) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2137](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2137) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2139](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2139) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2140](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2140) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2141](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2141) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
@@ -131,6 +123,7 @@ Generated: `2027-01-02T03:12:56.326605+00:00`
 | high | needs_editorial_verification | direct | [Dutch court bans sales of Meta smart glasses - AFP.com](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sNVhMbkFfbHRyanZPZUhMZGRMOE9yQUdEOFJtdENWSlJvMTZYdXFZSFJYaWpneTc4ZTB0aXgzWEdubC0zU3ptclREWQ?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Facebook to launch smart glasses in collaboration with Ray-Ban - TechPana](https://news.google.com/rss/articles/CBMiyAJBVV95cUxPRnUyRXFUbnBkSjVOWnJnek9qeWJUanpjV1Z1S0hRMlpkYllLZ2JIYjRIb2JwTFRqdUtDSWlTd1NONVhfdFg5bWZrMTBEblBXOVRDSTk3dWdsMHlfQ2F6X2VMV1l6M3NERm1lNnpvUGZGOHl5UDR0blppVDVrNmN6RzZkU3VhMzBncFMzSElGUkFRNG5tUEJaVG5SNHFhd1h2cG1WNUFYaEhmazAwNHNteUpUaVlJV2d6OVVhbVJGaWZtRm9Oel9EaWV2VkxRZl85Wm1zRHNWUFJSdDFEV2V0Qllkb3dNd0UyOFpyRXc5dFBhTmhSZzI5VkNVVTk1V2JEZ0w0VDFGM2EyeVZ6UjJNVlhrMWF0eElJejVmTUVhbzN6RjZTQ3oyVkdTRE1ZTXlKeVJaZGRyazA1RlQ0dDNqT2syMFBGMjBo?oc=5) | reachable (200) | research_news_review, model_catalog_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Florida mom takes her 13-year-old son to Urban Air, then says two boys kicked down his door in the bathroom and recorded him with Meta Glass](https://news.google.com/rss/articles/CBMigAFBVV95cUxNZjVSWHNMaHhlWkVCb2hhOHdZMFNTSkVhOG8yNUNDYUV2LW4tSE1WTjlpR01ZUUZmOG5EM1VJUDM4anVVV3NCM2t5WmxoYVF5dTV5dWFheGFWM21Uc0xVTjBReURSQXFUUzkwd0l4bzVyNkw3dy05Tk9qdHdFOTZ4Mw?oc=5) | reachable (200) | research_news_review, policy_privacy |
+| high | needs_editorial_verification | direct | [Free and Unobserved: The Dutch Ban on Meta’s Smart Glasses, and Whether a Polish Court Could Follow - Kancelaria Prawna Skarbiec](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBqbzFJQlRtVjlqWkJYOVFmcTJ4UjVESmJiYUN6cnJyaUlsc1lFMXJjeEM0Q0l0WjdGMlRXYnBPQ0ltOU1mQmVxMGhTQk1SYmRSNENadXJYV1dIMU85dDRMN1hXWQ?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Immersive Wire 9d ago How to track privacy in smart glasses](https://www.immersivewire.com/p/how-to-track-smart-glasses-privacy) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Inside the First Feature Shot with Ray-Ban Meta Glasses, Which Have More in Common with Film Cameras Than You’d Think - IMDb](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OT0Q3cjlMN3pjOEdyU1JQbHZsZ01HVjVXLVRGaDNZc2hKZ093cDFZNHFsWFFHT18xaVBET3ZXYmlPQzYyVkdtZU1qSzdRT0FNaVE?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | high | needs_editorial_verification | direct | [Netherlands bans Meta smart glasses, citing secret filming of women - Bitdefender](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRm0yeUtTdkZzZm1uZHZXcU9NME5MNHpwVkQyczB3SmRmODg4OW1HNkhpaTVGcWZ2cFFJaDdvaFhxcmo2aVBIdkExakRjcElYTHdqNXAwX2FIMU5DMTlLbzVSZ3oxd1RGUldaM3RGVk1RQm5ObUN1UlVLQXhIYndyaFozbDlKakxQSm1OTVZrZnZHT0Zoa0htTnF1V2xhREgxU050ZmN1S1gtZw?oc=5) | reachable (200) | research_news_review, policy_privacy |
@@ -227,6 +220,7 @@ Generated: `2027-01-02T03:12:56.326605+00:00`
 | normal | needs_editorial_verification | direct | [Ray-Ban Meta smart glasses: a turning point \| The Verge](https://www.theverge.com/23922425/ray-ban-meta-smart-glasses-review) | reachable (200) | research_news_review, report_card_evidence, policy_privacy |
 | normal | needs_editorial_verification | direct | [RayNeo Brings iO+ to CES After Its CEO Called Nearly All Color Waveguide Glasses Failures - https://vr.org/](https://news.google.com/rss/articles/CBMifEFVX3lxTE1XM3pmR1p6dlo5MnZVYmZBM084bnpQZTZuaHB2c09DWDRDVFAxS0dxNlZxdF8xY29vV0ZDTGI3NUEtQXQ2RmpvVTQ3ZWxwYnBKbk1HYkZmVHg4ZHJPcFprc0NNTlNUV3BSYnBWUUpYay1CSzNUTkdzZFpicmU?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Rokid Glasses 2 at CES 2027: Dual-Chip Design, Micro-LED Display, Camera Specs and What Is Confirmed - stupidDOPE](https://news.google.com/rss/articles/CBMickFVX3lxTFAwMDB1ZFFFbU1uZlVuMTFrMnZVM3U1Z3J5RmlQMkl4OU1pb29XSzBGdUEtRjBJLUlMbk5LS09jdmN3enpFeDRNUllRcl9pRTh5R3JSUVhfTUZCb2NLWExOcFktQzIyNWd4UFE1QVJmWTRmZw?oc=5) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Samsung, Google, Gentle Monster AI Glasses: One Month In — Hands-Free, but External App Integration Remains a Challenge - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE5DNDR6d2x3NFFwVUs5WXhhQ3kxRDlfclFrdXo5NHU4VUI0cEtHcHEweERaaHcxeXRCaG9MaklOdkJqSmlWUHNiclkwZkpLWGI3eGU3M1hNV1RFUXpzYzRaZDF0UF9jSW4zcmhtbWktVTU1Ni15MXc?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Smart Glasses Use Sound Waves to Assess Facial Paralysis - Gadget Review](https://news.google.com/rss/articles/CBMijgFBVV95cUxPMnA5ZTFoazF1S1loSkJRNnU0WE92NFNPd0RocUtTalBnSXV5WEd0QmNjYXJRc1RUa2ltbkRTMWFSV3BITDF5ODRqdjJtaExtRHU3OTlSZzYxQ1pwMlpQOTZqeFBGUTBsYS1UdTFuaGFjemdaTmk4MTV6bHpDWnlzakZWRGRYWXVxelJ3eE1R?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Smart Glasses with AI and Bluetooth Features](https://www.walmart.com/browse/electronics/smart-glasses/3944_1229723_2776031) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Smart Glasses: What They Are, How They Work & What's Next](https://www.allaboutvision.com/eyewear/specialty/smart-glasses/) | reachable (200) | research_news_review |
@@ -247,6 +241,7 @@ Generated: `2027-01-02T03:12:56.326605+00:00`
 | normal | needs_editorial_verification | direct | [X by XReal a01+ Review: The New Entry-Level Champion Among AR ... - PCMag](https://www.pcmag.com/reviews/x-by-xreal-a01-plus) | reachable (200) | research_news_review, report_card_evidence, retail_rebrand_review |
 | normal | needs_editorial_verification | direct | [XREAL XBX a01+ AR Glasses Review: A Lightweight Starter Pair - G Style Magazine](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiZ0kxVUN5cHFoZ2loai1xbjJ5enlwRDlOb1RMR2pLOGl3eWt4el96dGNOd2lSZkhRdWZzNWozVFlpYXRDNjEzZW9aN3VaVkRyeVJodzBtMHNOYVhudS1jTGpxODA?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [XREALの新春セールが1月3日から！ROG XREAL R1がブラックフライデーより7,080円安い - スマートウォッチライフ](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5iV1ZHbmNYS1NhcDFJNHJucGZPajJicDhMVXpKeWxCWkJlTWRMbW9CVTVpRzVOeUR0d25TZUF1UDdyXzczZlp2Q3BQbkFMZw?oc=5) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [「人が学ぶ意味ってあるの？」中国語の検定に合格した直後、スマートグラスがAI翻訳してくれた - ライフハッカー](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWXRpWlFQN2wxWHlVSDBWVlVSMmVHUEprVmQ1SXdRaXlqS215N2lyUGFyYS1EcmdIR3RDaDU4cXhnVVNlRk10R0NxNTUxd2lINFZSMXV4LXRfdVozdG5KbnBCUDhGMFJKcjAydzRYZ3NWWjVTOHo2aWt0b2ZUU0dDTzg2SHBtSlk?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [【2027年あけましておめでとう】10周年のMATTU SQUARE！2026年の振り返りとスマートグラス・AI連携への期待 - MATTU SQUARE](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1XYlhWNTN1elF1ajlOcTFtX0ZHSXd2UTNjcXh5RGpnZllMWktBb25GaDZoRnNiUTh1NWx4YUxKeFJwc2xibEx4b0FB?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [【スマートグラス編】キーパーソン4組が語る、2026年と2027年 - Mogura VR](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZZ1ZtODhTLThnR3FFcVU0SjVNV3M3SnVBN2M1T1JMUzdkdXk0eG52bGN3NmJOb0ZQT1IwN04tMGF4NFJUVDNLWVdLdjdBVEFPVkNwd2QxMjQxYmRMWlE?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [アップルのスマートグラスはiPhoneと連携する可能性がある。 - Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxORExBVjBZNnRmMlhMdUdZZDFaTjU0N2pGa3BYbWVxbVpQTGZRUmw0dWxTUEpvOFRMTmQtTTVmWktKUGxHMl9PY2MxcEpMZkx6OEVidE1ld1F1SlJyYzdrd2tza2VkYzlwSWRsNjNxdTZINzBGdkdzWkJ4UWNjQUd1cGRiWVY?oc=5) | reachable (200) | research_news_review |
@@ -272,6 +267,11 @@ Generated: `2027-01-02T03:12:56.326605+00:00`
 | normal | needs_editorial_verification | direct | [식재료 인식부터 명화 해설까지…'삼성·구글·젠몬' AI 안경 써보니 - 뉴스1](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yaGVScDJIVl9SUjFkV2Fsc1VZLWMyZndBMEFyMk1FY2hETWVQV1VMeGlIRGZhVGZXd2F6bF82a3pkaDBoOGZlVS1MTTRibWpjMm5ZRTUxX0ZDUQ?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [애플의 2027년 로드맵: 아이폰 20, 가정용 로봇, 그리고 20주년 기념 스마트 안경 - آي-فون إسلام](https://news.google.com/rss/articles/CBMilgFBVV95cUxOU3M5YkRfeXBHTnFzcGlwQS1xZ09yRGJqd2pmSG1lc09RQ3Y2alVwVy1tcjl0MDY0Z01rUmtxT0lYVzFGY0dXVWNBYmNwb0JxMi12WDRrcDVSM1g5YlpIVnVsc0I4VzUxbHdSOFMyTTBudU1qNko0NThiVWxVRWZHZ04xSDZmNkZ5YUNvbGdnRDVXakFqUXc?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [영화관 파고드는 AI 안경…국내 영화관 3사 별도 규정 없어 - www.ebn.co.kr](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yMVAtWlRWTGxYdjNBa2VlTGdOR2ppaXp4ZVJleGRib01hZnhGVjVkR2dhdmJwQm5hQU5zNzNwQzJUVF9FN3RzSVdDM0N0Yy1EQVpra0pRaVdoY0NmWnFVOGItbkNONUE4?oc=5) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [장 볼 땐 가격 비교, 책 읽을 땐 과외 선생님…AI 안경, 주변 시선은 부담 - 경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBidERUTFhXekxkZllwdmhoYWhxanZHQWdVaVdqQV9rU1JoMEJRcWtoVlZFdmQ0bXoyNjROZnB2NllUM2xmUUJNU1Y1ekpyM2cxQjc0UUJOcjREd9IBX0FVX3lxTE9xUWZzZkkyazB2MEZsZVBxUDktLXhQdjRGdkk3RVBaRnpSV2NmS2l6dE5ZRDh6R1d6WDhzNHhZcFl0Q3JRN2RUUUtkUHdrNWI1TGhObmp4X1Zqb3hXN0E4?oc=5) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [지금 예약해도 5월까지 기다려야 한다는 65만 원대 AI 안경, 지금 어디서 살 수 있나… 예약 매장 13곳·수령 시기 - 뉴스버즈](https://news.google.com/rss/articles/CBMibEFVX3lxTE9KZFVSQWhsVFhnRko0aVVSbzlQdnMyeHh0VHM3UzBkSHJrcmpuVE94X0k0T2lhU1ZzV3RFTEJMVndGamxOVkJ5NVBkclRhakdaZjhJaVpoNWJCczBZX2p5bDhkeU1wN0hXRWZOTg?oc=5) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [#metaglasses - Search / X](https://x.com/hashtag/metaglasses) | reachable (200) | research_news_review, research_optics |
+| normal | needs_editorial_verification | direct | ['AI Glasses' Cheat Their Way Through 6 Certification Exams... Now Training Proctors to Catch Them - 아시아경제](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TSGxvYkV3TUJFNTRhRUZMckRGUE1rRnhYS2Z2V3d4Z29JdGh4Zk9iUlVGRUZBVmZ4d093Mjk3RHBxeFZxMTZJWE5HYmF0TThEVE5KMHM3S09HclZqUzRaQU9RU3I?oc=5) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [AI Glasses Face Sales Ban in Netherlands Over Hidden Camera Fears - 조선일보](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWEdDcW1iWklLcHU2VVM4R0hrSUhvdU4yS3RFOGN5YzhCZU5IanJubFRxZlR0bzVoMlVROWRscWI0XzRhbFNCWmNfUDZ1ejBYZE1IUmNxQkdHeDBiZDRIaW05a3NDSjFtRWZHa3QxQTFpR0p6ZmFaVllZR2FsWmhOc2lUQVdUQWY5?oc=5) | reachable (200) | research_news_review, policy_privacy |
 
 ## Meaning of states
 
