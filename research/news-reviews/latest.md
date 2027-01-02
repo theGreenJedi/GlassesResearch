@@ -1,22 +1,22 @@
 # Automated editorial triage — latest
 
-Generated: `2027-01-01T22:49:02.591791+00:00`
+Generated: `2027-01-02T01:18:49.700825+00:00`
 
-- Intake files inspected: **204**
-- Candidates retained in this review window/history: **6845**
+- Intake files inspected: **201**
+- Candidates retained in this review window/history: **6783**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 1640
+- `adjacent_radar`: 1620
 - `catalog_review`: 17
 - `editorial_published`: 3
 - `editorial_watch`: 1
-- `needs_editorial_verification`: 362
-- `rejected_noise`: 4708
+- `needs_editorial_verification`: 367
+- `rejected_noise`: 4667
 - `source_monitor`: 1
-- `source_review`: 59
-- `watching`: 54
+- `source_review`: 55
+- `watching`: 52
 
 ## Action queue
 
@@ -24,12 +24,6 @@ Generated: `2027-01-01T22:49:02.591791+00:00`
 |---|---|---|---|---|---|
 | high | needs_editorial_verification | direct | [CyanBridge v2.7.0](https://github.com/FerSaiyan/Alternative-HeyCyan-App-and-SDK/releases/tag/v2.7.0) | reachable (200) | research_news_review, report_card_evidence, development_hacking |
 | high | needs_editorial_verification | direct | [Apple's Upcoming Smart Glasses Face a Growing Privacy Backlash Before They Even Launch - Gadget Review](https://news.google.com/rss/articles/CBMitAFBVV95cUxOVWpva05lV2hJQzE2MjZsRFJSS19sRFRyY2cxZ0RLTXdnT0prdTNEUEhfSm4wMUNiMFVMOWFpLTZiODhZbGl1V2hnR0R3OGsxUlNhcklpWnREZWM2NTBtOXlpUjJTTU41SktCR2xkRDRjb2FxUG9WNzR3MmFFTHc2OFZWZHY1WHZXdFVFakJQdHgzWGtPUmlvUEJFeUNuMGg0STcwaWgxUnNJNlpwU2RKc1Q4OFA?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence, policy_privacy |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2103](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2103) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2104](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2104) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2107](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2107) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2109](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2109) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2114](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2114) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2116](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2116) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2117](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2117) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2125](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2125) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2129](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2129) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
@@ -178,10 +172,15 @@ Generated: `2027-01-01T22:49:02.591791+00:00`
 | normal | needs_editorial_verification | direct | [AI 안경 컨닝 시험 부정행위와 형사처벌 - 로톡](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCeFJ5MW16V0Z2a29WbWlGblpSVktrTTJPZFRMb1RrT1B4YjUxYzdyaVp3RkhYcTdSWnVaY29zbnlVOEhZQUszdENBVUJUQlE?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [AI 안경 팔면서 ‘불법 녹음’ 호소…메타 AI 수장 이중잣대 논란 - 한스경제](https://news.google.com/rss/articles/CBMia0FVX3lxTE1PMXBNNTVUMnRncTM4SDlpXzItbzRhYjI3WGZWSUo1endRcVo2cjdWaDdqVnZhYlc3ZXFERVZ1b3k5OXctN0xMejNWd25JUHlLdDUtUFFvWW8yZ0kySEtZeGp2c2FCaFowd3k0?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [AI眼镜路线生变：当巨头加码拍摄与显示，新玩家为何押注“无屏无摄+个人记忆”？ - 央广网](https://news.google.com/rss/articles/CBMic0FVX3lxTE9aYmlTLWpRWXFTZEZES244R2IyYjJwTU9jNFJaREg0NjM0aEp0OXdtZF8wWkt1X3RrZ05XbFY3MUtzblp0SGtOenQwQjczc3puY2dvbjU3aUgzMjRfU0hid2IxWWtTRF9oNTl6eDRxRzBQbFU?oc=5) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Amazon.com: Ai Glasses](https://www.amazon.com/ai-glasses/s?k=ai+glasses) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Amazon.com: Ai Smart Glasses](https://www.amazon.com/ai-smart-glasses/s?k=ai+smart+glasses) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Amazon.com: Augmented Reality Glasses](https://www.amazon.com/augmented-reality-glasses/s?k=augmented+reality+glasses) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Amazon.com: Smart Glasses Prescription Ready](https://www.amazon.com/smart-glasses-prescription-ready/s?k=smart+glasses+prescription+ready) | reachable (200) | research_news_review, research_optics, retail_rebrand_review |
 | normal | needs_editorial_verification | direct | [Amid privacy concerns, Meta is launching camera-less smart glasses, featuring 6 microphones to talk with AI - TechPana](https://news.google.com/rss/articles/CBMikwFBVV95cUxPa3R2ZUNBdjZDRTlwT2ZmbldGUkxQOHVVOVVndWw0YjFmbUlFcThFRTRQLUg1VGJxeThncGlnR0FraGI5NE0xWm1rOFhPQ1VUT1A0VU1Fcy1YQXJMbWVwQXl6RElpSFU1amRFcm5fMW9xdEZsSVdDOV9GcDd2MGlxLW8wd3BwN2Rrcm8wVnluX3JOQTA?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | normal | needs_editorial_verification | direct | [Android XR智能眼镜配件费用飙升，价格迅速翻倍 - 搜狐网](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Rd0tTLUNZa3JwUnppcmF4bzU1cTZBOHV3YS1IMklpaXdDcElfWGYyT0xVU0ZHZjBSd2FMRmJCRWdlTjJ2QmFISXd2Mnphb0Y0dkI0?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Apple and OpenAI line up AI gadgets for 2027, from smart glasses to a screenless speaker - Arageek](https://news.google.com/rss/articles/CBMitAFBVV95cUxQNFpXZkVtYkpYUEU4cWFWUGxhYXVzSnBMRlpZSWU4bVplNEJ3anJKQnVuRmpabUhtdi1EUFRhMUdzNUJ2LVF2bWpWUVhNS3dUQW04RnNRSTdsV20zSzIzSHMxQ1lLVUswRXZseldEOHZjZlRQREpmVUVXeU1OcThJenNQb0ttOF92aV9TWHlkamY4eU40NnpyR3BBOVltU3d5MW1jd2RvLXJCa3VEdXk0TGdmNUw?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Apple glasses just tipped for 2027 launch — here's everything we know](https://www.tomsguide.com/computing/smart-glasses/apple-smart-glasses-just-tipped-for-2027-launch-and-theres-6-other-head-mounted-wearable-devices-on-the-way) | reachable (200) | research_news_review, model_catalog_review |
+| normal | needs_editorial_verification | direct | [Apple Smart Glasses Could Challenge Meta Without a Display](https://www.geeky-gadgets.com/apple-smart-glasses-rumors-3/) | reachable (200) | research_news_review, policy_privacy |
 | normal | needs_editorial_verification | direct | [Appleの2027年ロードマップ：20周年記念にiPhone 20、ホームロボット、スマートグラスが登場か \| iPhone Islam - آي-فون إسلام](https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ3RrT3h6Zk9Rc1M1TUd1bVZaV3o0UWstQnRNZEUwdzNBNzFBSTl1bTVNQUFGWTNYMFUtR2FNb1BBaDJTRzVjT0RkTnhpVmZENGRZLTV4TmtxQnFodmVYRjFYMDB6eXNWTU5SN1lhMG9VZW5CY2JLZUNGQmlDYWxhd09JNWJJbjRrNUotT1lkX0dDaWZXWEE?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Auganix 17d ago AR Glasses Test System Developer Havuja Solutions Raises €3 Million in Seed Funding](https://www.auganix.org/ar-news-havuja-solutions-seed-funding/) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Auganix Nov 25, 2026 Miru and Biel Partner to Develop Electrochromic Lenses for AR Glasses](https://www.auganix.org/ar-news-miru-biel-electrochromic-lenses-ar-glasses/) | reachable (200) | research_news_review |
@@ -203,6 +202,7 @@ Generated: `2027-01-01T22:49:02.591791+00:00`
 | normal | needs_editorial_verification | direct | [Grabar con unas gafas inteligentes no es lo mismo que hacerlo con el móvil: la AEPD advierte de sus riesgos para la privacidad - Gizmodo en ](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYjQxd0FyMS1zQkFJLVVacmh2TEhqdElYY3ZWc2VfRVFGVFN6c2ZPeGNfdm5jOFVUQTlCSWQ3cUlqek5IQkx5anNuR29XT1hhSU10OXFMSVF4VmpVcXlrVzBlYlVuQU5XdnBvNXB0WldudmpNTXhURlJkNWRUVmxlQzRyMGZUeTdrTVFoeUpCZ0lpTjA2Z0Fyalpqd0k3QWtEQVlnS1pyTWZTaHN5Y2RMeUdXbU51VDE4Q2hIZHc5dlcwQzlMSnZiWGpVNF9GSjdmbHlpUC1qOHUyWGJVQXFWdWFkSjZFa3RlMlpoc0ctRGI?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Himax to Showcase New Front-lit LCoS Microdisplay and Integrated LCoS-Tcon Solution at CES 2027 Driving Display Innovation for AR Glasses - ](https://news.google.com/rss/articles/CBMitgJBVV95cUxNWFkzeDNtZjhiajVqYkw2dXN2YnpUZV8yUW13TDRqRF9RMG5YelFxVV9GUlpFdFNxRWRYaEZPOXROVklOSzU4R2tUbUd6cDlieHBQSFJ0Z2RtV09KLV83cllFRlZzcDYxRFJEYUFRcERGb3dOQW9vVEdMQzVvZ2xvLTljVG9mQTVrWHZsRUtXdWlBU2FjQm1pLW9zSWYtak5NYVRJQVg2MzFVcEY1UHFUYlExSGhNX2g0OE5iYWNkRFpoaUMwU3F2VHBEaHF5YXpMeGpqcFdRc0tHQXJTS2NkUF83WXF2VG8wZllLZ2tOenRoUXBvTUZjcEVVUVN3b0RCa25SQ3RCekZCeHo2dlY5a3piVkRGWG9KX1p6eXppOVpwVktpRVE1Zkh2bnhkODl1X2Z3NWhR0gG7AkFVX3lxTE9nVGE5RTEtNlQ1WXhZekF4ZmxlZlNFeGo1MHZHRmNpVDZybnZfT2NVNGNmQzFPRGdtU2RnZG5QVlZSUThqYm5hWDJlalk4dXFwWTdaRVJreXJLQVRScEs1R3NOeUNIeEhuX1g1Q3hlbWlXZ2JkVDk2R3VSak9XUTNuaTIwMGpzUEFCZWYtUFFSOEJ3aWw2TlhuNTBTTlZHdTZkbFJ0Mmp2bFBkVzhlSzl1eVBTN0I0MVh6VFBtVEYxT2lRTTdJWHFia2pyN2NGdUNKdkxiWUt4bWJQV3M1WFk2bTI0elg1VWFyVjM1bG1XNzVyQUc4bTkwdFBFeTAyT1VjX0l5eFpfTXN1SkhicTZNc0JfUFVDbWJOaG9mb3FZNWpwSm5iNF9CTGlaZFRTRUFyRm9yNW9YWm92bw?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [How to Read Eye Prescription Numbers: Chart & Examples](https://dymesty.com/blogs/articles/how-to-read-eye-prescription) | reachable (200) | research_news_review, research_optics, deep_research |
+| normal | needs_editorial_verification | direct | [How to replace your AI glasses \| AI Glasses Help \| Meta](https://www.meta.com/help/ai-glasses/902463205490027/) | reachable (200) | research_news_review, research_optics |
 | normal | needs_editorial_verification | direct | [HTC's Vive Eagle smart glasses will gain more attention thanks to its steep price drop to $196 - Android Police](https://news.google.com/rss/articles/CBMigwFBVV95cUxNbC1JZkhNVl9EazNTQmZaUmk2SDctdTVDS09VLU82QndrM3lIWkFqYlA4S3FCejdsRWpSNDhyYzN3eldKWmZQM25YcnhjaFVTcGdZZk1sZGpuek5rSFlDdzFicWJLN2xfZEk0NXAxYXdaUnQ2SzEyQm5rNGVDOURqV1BLUQ?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [I tested these Xreal glasses with my Pixel and MacBook, and I'll never travel without them again - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVW1mN29VWkZuLXRZR0FGeEhDUnRHX2lQcUczbUtiYkNTVlVzRDNfd1Z4bE1keE9tWDFOLXFySW5WZ1hPZjRoWEJJZzZiX0tFMU1PNnlLSVM0ZzRxZXpyS1UwcmllaDhLMllXX2hjb3VOOEVUS3pTQTdsVFUzc0tYc3c1V3ZHREV1SmR2VndIZTQ0OGpKWDJIRWJ1bWFZejd3UmM3OWlUZHNqb2lvUDM4NjE1STBiYU9GWHZJTVRwc3ZSQ3hnQlB3R1NOamM1U1VsY21pZTk3YXp1Mm8yMkF5X1JiRlRUamhQYzlaaHJB?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [I've tested dozens of smart glasses. This is the best in the world. - Mashable](https://news.google.com/rss/articles/CBMiV0FVX3lxTE52dDY2SVI4MjJ2VFJFaUkzcTd3RWhoR1ozSzUzems1T2xUb1BINFVTSG5fNkhtMkhoWHNndlZ3VHFWQVR2MFBscWJoQThHX1hIVjFEajBzZw?oc=5) | reachable (200) | research_news_review |
@@ -240,6 +240,7 @@ Generated: `2027-01-01T22:49:02.591791+00:00`
 | normal | needs_editorial_verification | direct | [Snap’s SPECS AR Glasses Have Landed: Here’s What You Should Know - IGN](https://news.google.com/rss/articles/CBMilAFBVV95cUxPeXlEdDExZVVrLVNLN1F1ZS1ZVm5LYllLOFNPejk0ZGVjQzlESlREb2hSM3l0WDdCWmcxWHQzZ3ZnckJiRkJwTjVvOEVmSVRXRXhfYTNSblNSU05NZF9ja1ZJRlQ1eXZVRExvdXU5U3otZ0J1eEYyZGVySUxhdlhobVN4c2RvZ3pkSkYzTEx3WHZNZHF0?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [TechFirst Leaders、Android XR対応スマートグラス「XREAL AURA」向けARアクションゲーム『Spatial Slash!』をGoogle Playで無料配信開始 - 朝日新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nYVg4WXVVc2xpUzFZcnF3cEpsWkFBYkk3NnkyMjM4dWtuYkZuUFlDVVd3SVg1ZkF5TWJYZ1VmUnRkWW5CZzBmcUNCMjdZTnhxdm51azJBMlhGNUk?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [TechRadar Nov 25, 2026 Smart glasses face scrutiny as 'pervert glasses' becomes word of the year](https://www.techradar.com/computing/virtual-reality-augmented-reality/pervert-glasses-named-word-of-the-year-in-fresh-blow-to-meta-as-dutch-regulator-urges-citizens-to-skip-ai-powered-smart-glasses) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [The 11 Best Smart Glasses with Camera in 2026 \| Reviews by REMOVU](https://removu.com/best-smart-glasses-with-camera/) | reachable (200) | research_news_review, deep_research |
 | normal | needs_editorial_verification | direct | [Tom's Guide 15h ago CES 2027: 7 biggest tech trends to watch — from Samsung’s humanoid robot to a new wave of AI wearables and smart glasses](https://www.tomsguide.com/tech-events/ces-2027-7-biggest-tech-trends-to-watch-including-samsungs-humanoid-robot-agentic-ai-tvs-camera-earbuds-and-the-electric-bmw-m3) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [Video \| Record number of patients treated on trolleys in 2026 - INMO \| RTÉ - RTE.ie](https://news.google.com/rss/articles/CBMiSEFVX3lxTE42eUlBeVBnLVh6RmpDeXFSNkNycTRSWDlWSmJnamE1Z3hvOFJaSURYWC1vR1BNZ01oMTkwOXdHR0M3Z05Wc3JuTw?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [VIVE Eagle - New AI Glasses with Translation, Bluetooth, Music \| VIVE ...](https://www.vive.com/us/product/vive-eagle/overview/) | reachable (200) | research_news_review, research_optics, policy_privacy |
@@ -271,7 +272,6 @@ Generated: `2027-01-01T22:49:02.591791+00:00`
 | normal | needs_editorial_verification | direct | [次世代マイクロLEDを徹底解説！ スマートグラスの未来を変える日本発「超高精細ディスプレイ技術」の現在地 - ｄメニューニュース](https://news.google.com/rss/articles/CBMifkFVX3lxTFB1TF9aMVk5Wjc5NGdVd0Vvc1pHVF9hemxHSjRJb19va0lqWGdDcXE1Ukxpbkcya0wxcndLd1hNZTdYRGFlQ19Oa1B6LTB1WTFuaG5pNG04dHpHVmdnNFNtNC1GME5zU0F4Q0ZTX1Z5b3JxcHhGV3NGUFhHY1liZ9IBekFVX3lxTE5tSTRLMFRZTEhVTEFoc3dpMGJULXJGYmRibHVhWlFUcVJNSEFDeHdGV2tQaUk0elVSeVpWY3dsOW9MVzFiYllPV0xkLXdBTVlyYUpNcUw1cXhDOHVsREp5dkxOMHJuRUhYa19zZnJjTnBFcjgwSlZvOUln?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [汗液渗入或导致过热烫伤，Meta在澳大利亚召回五款AI眼镜 - Nweon](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBSbzFWMGxYaDE5SWtGR216NWpIeWJJMzBXSmJGalpRRll6eUxBWUhjQkhuQkNfMmtQemZZSy00Y3VKSnc?oc=5) | reachable (200) | research_news_review |
 | normal | needs_editorial_verification | direct | [美国多地学校禁止学生佩戴AI眼镜，配有近视镜片同样受限 - Nweon](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBxTXotUmUwTldkV1JMdHZIaFc4MFNYUDFYYWFYenFUbE1KWnZVZXhrVDJUYUV5MVVISDlfcEJWMGJVb1k?oc=5) | reachable (200) | research_news_review |
-| normal | needs_editorial_verification | direct | [苹果2027年产品阵容曝光：智能眼镜、二十周年版iPhone与更强Siri AI将接连登场- Apple 苹果 - cnBeta.COM](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sUlZlc2dRNzZHZmZGVkpyUXJVRjMwRUhIZ21FeGN0eEVsZThOMUx0SG1jTUQ0T2tsNWxUU1lidzFOQ0toQXNDTG5XaVdYZ21xcjdwZndvQzE0RTVvZHdERw?oc=5) | reachable (200) | research_news_review |
 
 ## Meaning of states
 
