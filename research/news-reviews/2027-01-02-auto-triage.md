@@ -1,21 +1,21 @@
 # Automated editorial triage — latest
 
-Generated: `2027-01-02T17:03:20.065351+00:00`
+Generated: `2027-01-02T20:54:15.230979+00:00`
 
-- Intake files inspected: **199**
-- Candidates retained in this review window/history: **6824**
+- Intake files inspected: **197**
+- Candidates retained in this review window/history: **6756**
 - **Bounded evidence authority:** explicit regulatory, primary-artifact, manufacturer-primary, and community evidence may be recorded in its attributed lane. GlassesResearch conclusions remain gated.
 
 ## Queue state
 
-- `adjacent_radar`: 1614
+- `adjacent_radar`: 1607
 - `catalog_review`: 17
 - `editorial_published`: 3
 - `editorial_watch`: 1
 - `needs_editorial_verification`: 330
-- `rejected_noise`: 4737
+- `rejected_noise`: 4680
 - `source_monitor`: 1
-- `source_review`: 70
+- `source_review`: 66
 - `watching`: 51
 
 ## Action queue
@@ -24,11 +24,6 @@ Generated: `2027-01-02T17:03:20.065351+00:00`
 |---|---|---|---|---|---|
 | high | needs_editorial_verification | direct | [CyanBridge v2.7.0](https://github.com/FerSaiyan/Alternative-HeyCyan-App-and-SDK/releases/tag/v2.7.0) | reachable (200) | research_news_review, report_card_evidence, development_hacking |
 | high | needs_editorial_verification | direct | [Apple's Upcoming Smart Glasses Face a Growing Privacy Backlash Before They Even Launch - Gadget Review](https://news.google.com/rss/articles/CBMitAFBVV95cUxOVWpva05lV2hJQzE2MjZsRFJSS19sRFRyY2cxZ0RLTXdnT0prdTNEUEhfSm4wMUNiMFVMOWFpLTZiODhZbGl1V2hnR0R3OGsxUlNhcklpWnREZWM2NTBtOXlpUjJTTU41SktCR2xkRDRjb2FxUG9WNzR3MmFFTHc2OFZWZHY1WHZXdFVFakJQdHgzWGtPUmlvUEJFeUNuMGg0STcwaWgxUnNJNlpwU2RKc1Q4OFA?oc=5) | reachable (200) | research_news_review, model_catalog_review, report_card_evidence, policy_privacy |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2164](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2164) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2165](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2165) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2167](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2167) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2168](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2168) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
-| high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2169](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2169) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2170](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2170) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2171](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2171) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
 | high | needs_editorial_verification | direct | [Mentra 3.6.0-dev.2172](https://github.com/Mentra-Community/MentraOS/releases/tag/mentra-v3.6.0-dev.2172) | reachable (200) | research_news_review, model_catalog_review, development_hacking, community_evidence_review |
@@ -265,6 +260,7 @@ Generated: `2027-01-02T17:03:20.065351+00:00`
 | normal | needs_editorial_verification | direct | [Court orders Meta to stop selling AI glasses due to privacy threat - WKRC](https://news.google.com/rss/articles/CBMi6wJBVV95cUxOOURPM3ZBTVduUkE4V0FyanBPbDNsN3pONnJpS1RFamp5VWZtLTA5dTZOSGZBS3hHY2YwRUlEb3RPMnUxbS1GOXJ6NVBrUExoXzBkaUZnbkRkVjhoT0NmMVVkYVl0c1ByeGsxd3BvOVpXVXJMbzR4U1RGNlNmdnZ1aWpNbTlxREpEeHgteVg2MEZKak53Uk1WM2MxOGNLbjNmY2lGMzAzQXhNYVFROVp3cXVsZWt5eUVFVEFXMGxzSDVYMXJrTHFXcUJ3WU12Wi1xemtKRDlhTUhHQ2VGSTh6ZnFrTGxsZ3E2NFM3RkJScTBqeTE0SS13VFYyOWVTN2hKNWJXV19TOHF3Smd0WGZhWU5CU2xxV0ZQTG1DM1JxenZmZVdhZFExVWx4enBmOVBSZG1Ga1Y4NldEMUphMW1aSG5uNWxFVUJ4RjlWNTI1ME9DY0R6Q1VuUng5SEU5YVkyb09nRHptV2l1c1k?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | normal | needs_editorial_verification | direct | [Court orders Meta to stop selling AI glasses due to privacy threat - WKRC](https://news.google.com/rss/articles/CBMi9gJBVV95cUxNdVd1MEhJZWhZSzc0Z2Z3S0FabG9nbHFGY21MX1pZU1UwYklQcnRVSUtMdWdIejRlenhjSHJkX2I4UkVyZmFtejNMVTVnM0JROHF3V082U3JJbFZoVHdHLUhkOVFWb0VNc0FISERuUkRwcEJMUWl0YVVLdHlGTG5ONXcyZGtpNHhRMXAydUpSUi1KZkNCQWJiTTRuY0VLY0dVM3QxajFSMTRTZ1VIQUJkOFVuS0JhcWlIV04tTGVtal9fSGMxYUlYOFRwSGNGUTRTdXhJNXVmTlIybUt2cng5c0dNcmNlWlVGZmk0VlNrLUxIMlQ0QVNtT0tuczRreVFhQmxobDQzbS1LYm5WbF8yR2J2anQzUWJNMWNNSjJfX3FrWFNYVjhjVnVHaExzY1g3a3B4RVJxd25TRExhbGI2bUFYeWVIejMtUVh6QkJMaVBtWUh2WU5lTFczbkRtLXBNbEVtRGwxd2FkeTdmZHl2aktyZG1oUQ?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | normal | needs_editorial_verification | direct | [Court orders Meta to stop selling AI glasses due to privacy threat - WKRC](https://news.google.com/rss/articles/CBMigANBVV95cUxPSEJETEcwbmlwX2pTTE0zeXNDVDdYMkoyaVZIYW9xeXRiVjdFa0gxckZRQ1JpSWhxV3hDRGRHOV9MNkZBMzQ2QjVyanpHdWNGc2F6ZUVTd1AxUWlMMDhoeUlxQ0pLNFF2OGtYd2ROOS1nLTJVNmtMbkJCTU1RSWI0SnVwb2ZwcGhiUE5IbVB1TllkSjh2TnJGekVSbkVWMC1lX3ZBeURuZXBYaWlXYllrZUR5RkJsM29sM3RNS05BRk9SWFJkOWhtNW4xQ1hwYjNHWFdXaUo5QlBEN0FLNjdndVFtYVQyT19icGdxQVJNbWFISzQ1S2hmeEhuY0NZdEtVZTFuSDlrUkdyUkZwRk0yQ3NNb3h5Y0lDU2FyWXExaDBfNGtVS2tTWm1yTFgtNkxRZ2thU2Z4M0FlY3lkdnJwS0dFOE5XRjI2SG8yN0lSbF9XV3hRU0RmaXhKSjVkM2lSa2lzemh1QTYtczZ0MFF5am44cXJIQUdUYXIyTlRoY0w?oc=5) | reachable (200) | research_news_review, policy_privacy |
+| normal | needs_editorial_verification | direct | [Descrai (@descrailabs) / X](https://x.com/descrailabs) | reachable (200) | research_news_review, report_card_evidence |
 | normal | needs_editorial_verification | direct | [Dutch court bans Meta smart glasses sales over privacy and AI data concerns - Investing.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxPYlRQbVJ1TGxkQ2Iwa2RfZDhocDJMVVBNOGVWX04weGxVRTZFVU9oSEJBbFE0OGtSTFIwbWcyMHEyc2llTXExcW5TOXVycVFEajJHMWJ0eXBwbnI2aDc4RGo4OWlvX1hPbXgxY291aWdDN3JTN0w4UnZVc2c3Tmp4ay0yclp2NWwxY0owbDJlRk9EbFVpUEdJRjlWQkpoVTRoM2J3N3FfZndjel9QLWRMRFdoQ2dib1hSSUh3dnBucEkyWU1TQ1VQdlhjdUs?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | normal | needs_editorial_verification | direct | [Dutch court bans Meta smart glasses with a camera over privacy - Around Prague](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeUpERlptNk9tVmR4S3lQbVR0NHJsVzJaR1VBTHdnRklnU2s0bzM4UXNibHduU0duT3FNTnl5UzdnMnRpRkdmeEFlTG82Z2FyLW9oV0F3bF8taGI4bWp6ak9QaVNmWGVrUkJaMWlTaHFRZkRxTHZCTmpqa2R2aUM3Z2xEcGRraWo5S19DT1plVFUwUERrM0J3RlhTc3FoQTlvaVBEWEJCb1ZHdUE?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | normal | needs_editorial_verification | direct | [Dutch Court Bans Sale of Meta Camera Glasses Over Privacy Concerns - TechStory](https://news.google.com/rss/articles/CBMikgFBVV95cUxNOFlzSmZmVVh1cVB0N2RPWkZ1MndhRV80c2RmNThJTEZ5M2NycUNlQlRkMXpMdEdnbmtHWWRMQl84M3d0Nm5QZlpwLWhhOVBtV0pqTTNfbkc2RnZwcjNhWHQxbUpBVTBsXzJ1dWhiX19EN3YtTmFMX2R2aW81M0haNEYyaW9WdVlVaHRDSWMtekg5QQ?oc=5) | reachable (200) | research_news_review, policy_privacy, retail_rebrand_review |
@@ -272,6 +268,10 @@ Generated: `2027-01-02T17:03:20.065351+00:00`
 | normal | needs_editorial_verification | direct | [Dutch Court Bans Sale of Meta’s Smart Glasses Over Privacy Fears, Bars Use of Recordings to Train AI - Moneylife](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV0hmamtEX2JOeEhYb2h1R0h4N3l6U3hJd0wxMF91TkVXUkZTUDlfTFZXbEczX1pIcXBjV0RjNXlEdTZwb2dqNUpNSDB1U1pxb0JPZVVPS0plUWFvR0VnbDZydml4VW5QcHNkWWFiUXktTkFzaEJlS3FjU0dubDVwOEttaFVZdkd5R2pneUx3QlJPT2dSNmJvTVo4cGdyQXQxWTNoRkRON0drT0Y2cGl3RkVwX0RsZ0publlUYXJVcmc5Qzl3ZXN5T0tQTDBGRUZvaTk0d1pITnk0dw?oc=5) | reachable (200) | research_news_review, policy_privacy, retail_rebrand_review |
 | normal | needs_editorial_verification | direct | [Dutch Court Bans Sales of Meta AI Smart Glasses Over Privacy Concerns - Law Commentary](https://news.google.com/rss/articles/CBMiigFBVV95cUxPcG5GdWU4eGNfX1B6cHlrOUgxUnRCdTh6WjhDbzRnQnhFQnBiUDZVXzJXS1lZR202ck5Mbm9nZlBUNUFmSVNDUVphcWpORWJGR1NlZmJKRkhQa0E4aE9QVFVDbVlEQTAyQ19hVnNYS1BIVWRqdHdJeGZJT3FqZFFJQ1JTZ2c5bEpGaHc?oc=5) | reachable (200) | research_news_review, policy_privacy |
 | normal | needs_editorial_verification | direct | [Dutch Court Halts Meta Smart Glasses Sales Over Privacy - Global Banking & Finance Review](https://news.google.com/rss/articles/CBMiowFBVV95cUxONjhaVmJsWFI4eFJ1d3l2b2w2QVp5ZHVEUWJGYk0yMUJ0SXJJaHZialBBSzVEdHdsbFVGdW5SX0VkSlpFTnFJTjlPcHoxaXhTUXpIbURxUC1lbTZQbzV5cTc2Q0VqMUpWbkZPQm05UXBfV1UyRUowVXRpTUdmNnRlcTcyUUl6SWJldC1Val9LaFFmOTk1a244VmE0ZjI4QjVBaUxR?oc=5) | reachable (200) | research_news_review, report_card_evidence, policy_privacy |
+| normal | needs_editorial_verification | direct | [Dutch court orders Meta to halt smart glasses sales over privacy violations - Biometric Update](https://news.google.com/rss/articles/CBMitAFBVV95cUxNWV9McmlMeHZCN0FnS3R2dXRVVTIxbkJESEdqVmcxZUFxZGFfWDU4R0lxdWVYb053ODE3SmxIMUNtUWJmTGtFVjJFVGJ2eDZzQVJuazZUZXZPbVRqczBRck5hR1dVVWcyWXVHRDdUOVRsVWkxOHlpYkhrazYyWjd3amhFVFc0RlJ6NUFCVnBjMFlwZzRwUkppeG5QX2RKeVJtU1NlRDRnWEpZdl9uQjZUUU1WLVg?oc=5) | reachable (200) | research_news_review, policy_privacy |
+| normal | needs_editorial_verification | direct | [Envision (@LetsEnvision) / X](https://x.com/letsenvision) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Fix a problem \| AI Glasses Help \| Meta](https://www.meta.com/help/ai-glasses/1850804715893800/) | reachable (200) | research_news_review |
+| normal | needs_editorial_verification | direct | [Halliday (@Halliday_Global) / X](https://x.com/Halliday_global) | reachable (200) | research_news_review, report_card_evidence, community_evidence_review |
 
 ## Meaning of states
 
